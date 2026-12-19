@@ -32,7 +32,12 @@ export const FREE_DAYS = 2
 export const FREE_TOPICS = 2
 
 /** Always reachable: it holds no answers and gates each day server-side. */
-const ALWAYS_FREE = ['/study/daily-test-engine.html']
+const ALWAYS_FREE = [
+  '/study/daily-test-engine.html',
+  // The Day 0 free-demo class (/day-0). Signed-in free accounts must be able to
+  // open it; keep in sync with DAY0_LESSON_PATHS in src/lib/day0/config.ts.
+  '/study/polity-constitution-rights.html',
+]
 
 function buildFreeStudyPaths(): ReadonlySet<string> {
   const paths = new Set<string>(ALWAYS_FREE)

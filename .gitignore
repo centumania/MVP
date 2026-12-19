@@ -41,3 +41,6 @@ yarn-error.log*
 next-env.d.ts
 .env*.local
 .superpowers/
+
+# Day 0 local test video (large; not for the repo)
+/public/day0-local/

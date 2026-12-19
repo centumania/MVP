@@ -16,6 +16,7 @@ const NAV = [
   { href: '/admin/centum',    label: 'Centum',    icon: TrendingIcon },
   { href: '/admin/materials', label: 'Materials', icon: BookIcon    },
   { href: '/admin/payments',  label: 'Payments',  icon: CheckIcon   },
+  { href: '/admin/day0',      label: 'Day 0',     icon: BoltIcon    },
 ] as const
 
 function GridIcon({ active }: { active: boolean }) {

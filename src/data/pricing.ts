@@ -33,3 +33,24 @@ export function getProgramme(value: string | null | undefined): Programme {
 export function formatINR(n: number): string {
   return '₹' + n.toLocaleString('en-IN')
 }
+
+// ── UDC tournament plans (owner, 18 Dec 2026: maiden-batch prices) ──────────
+// The four ways to buy the UDC tournament. Not yet wired to /payment or to
+// PaymentGate, which still sell the single UDC programme above.
+export interface UdcPlan {
+  key: 'paper1' | 'paper2' | 'both' | 'arena'
+  name: string
+  priceINR: number
+  courses: ('p1' | 'p2')[]     // tournament courses the plan opens
+  marks: string                // exam marks the plan prepares for, as the owner states it
+  aiAssistance: boolean
+  leaderboard: boolean
+  refundScheme: boolean        // eligible for the Centum Index refund
+}
+
+export const UDC_PLANS: UdcPlan[] = [
+  { key: 'paper1', name: 'Paper I course',  priceINR: 1999, courses: ['p1'],       marks: '70 to 75 marks',   aiAssistance: false, leaderboard: false, refundScheme: false },
+  { key: 'paper2', name: 'Paper II course', priceINR: 2999, courses: ['p2'],       marks: '125 to 130 marks', aiAssistance: false, leaderboard: false, refundScheme: false },
+  { key: 'both',   name: 'Both courses',    priceINR: 3499, courses: ['p1', 'p2'], marks: '200 marks',        aiAssistance: false, leaderboard: false, refundScheme: false },
+  { key: 'arena',  name: 'Arena',           priceINR: 3999, courses: ['p1', 'p2'], marks: '200 marks',        aiAssistance: true,  leaderboard: true,  refundScheme: true },
+]
