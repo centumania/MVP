@@ -1,73 +1,82 @@
 import { PublicPage } from '@/src/components/layout/PublicPage'
+import { MAX_MISSED_DAYS, RANK_PAYOUT, SLABS } from '@/src/lib/tournament/scoring'
+import { UDC_PLANS } from '@/src/data/pricing'
 
+// Every number on this page is read from the same rules the site uses to settle a
+// batch (src/lib/tournament/scoring.ts) and from the plan list, so the page cannot
+// drift from what is actually paid.
 export default function RefundPage() {
+  const slabs = [...SLABS].sort((a, b) => a.min - b.min)
+  const plans = UDC_PLANS.filter((p) => p.refundScheme).map((p) => p.name)
+  const ranks: string[] = []
+  RANK_PAYOUT.forEach((pct, i) => { ranks.push(`Rank ${i + 1}: ${pct}%`) })
+
   return (
     <PublicPage
       eyebrow="Legal"
       title="Refund Policy"
-      lead="CentuMania offers a performance-linked refund guarantee. If you complete the programme and still don't improve, we return your money — no arguments."
+      lead="In the Puducherry UDC tournament, a refund is earned by the work you do. It is decided by your Centum Index at the end of the batch, not by your exam result."
     >
-      <h2>Who Is Eligible</h2>
-      <p>You qualify for a full refund if you meet <strong>all four</strong> of the following conditions:</p>
+      <h2>Which plan has the refund</h2>
+      <p>
+        The refund scheme is part of the <strong>{plans.join(', ')}</strong> plan only. The other plans do not carry a refund.
+      </p>
+
+      <h2>How much is returned</h2>
+      <p>Your final Centum Index decides the share of your fee that is returned:</p>
       <ul>
-        <li>Attempted <strong>every daily exam</strong> in the batch without missing a single day</li>
-        <li>Maintained an <strong>average score below 50%</strong> across all exams</li>
-        <li>Submitted the refund request <strong>within 7 days</strong> of the final exam day</li>
-        <li>Completed all exam sessions for each programme day</li>
+        {slabs.map((s) => (
+          <li key={s.min}>Centum Index <strong>{s.min} or above</strong>: <strong>{s.pct}%</strong> of the fee</li>
+        ))}
+        <li>Below {slabs[0].min}: no refund</li>
       </ul>
 
-      <h2>How to Request a Refund</h2>
+      <h2>What the Centum Index is</h2>
       <p>
-        Message us on WhatsApp at{' '}
-        <a href="https://wa.me/917200132957" target="_blank" rel="noopener noreferrer" style={{ color: '#22C55E', fontWeight: 600 }}>
-          +91 72001 32957
-        </a>{' '}
-        within 7 days of the batch end date. Include your registered email address or registration number.
-        We will verify your eligibility automatically from your submission data — no documents required.
+        Each paper has its own index out of 100. Half of it comes from the course (tasks finished, first-attempt accuracy and
+        your streak) and half from the 7 AM daily test (showing up and scoring). The Centum Index is the average of your
+        Paper I index and your Paper II index, so you need to be entered in both papers to have one.
       </p>
 
-      <h2>How Eligibility Is Verified</h2>
-      <p>
-        Eligibility is checked against your exam submission records stored on the platform. Specifically:
-      </p>
+      <h2>Conditions you must also meet</h2>
       <ul>
-        <li>Attendance is verified by checking that a submission exists for every scheduled exam day</li>
-        <li>Average score is calculated across all valid submissions</li>
-        <li>The request timestamp is compared against the batch end date</li>
-      </ul>
-      <p>
-        There is no manual review or negotiation. If the data shows you are eligible, the refund is approved.
-        If it shows you are not, it is declined. This keeps the process fair and fast.
-      </p>
-
-      <h2>Refund Processing</h2>
-      <p>
-        Approved refunds are processed within <strong>7 business days</strong> to the original payment method
-        (the UPI ID used at the time of payment). We will confirm processing via WhatsApp.
-      </p>
-
-      <h2>What Is Not Covered</h2>
-      <ul>
-        <li>Refunds for dissatisfaction without meeting the eligibility criteria</li>
-        <li>Refunds for missed exams due to personal reasons</li>
-        <li>Refunds for accounts terminated due to Terms of Service violations</li>
-        <li>Refunds for second or repeat enrolments</li>
-        <li>Partial refunds for partial programme completion</li>
+        <li>No more than <strong>{MAX_MISSED_DAYS} missed days</strong> in each paper. A missed day is a day on which you did nothing in that paper.</li>
+        <li><strong>Every scheduled mock test</strong> taken.</li>
       </ul>
 
-      <h2>Why This Policy Exists</h2>
+      <h2>If the refund pool runs short</h2>
       <p>
-        This guarantee exists because we are confident in the programme. If you show up every day and
-        still don&apos;t improve, we don&apos;t deserve your money. But the key word is &ldquo;show up&rdquo;
-        — the refund is only available to students who actually completed the programme fully.
+        Refunds are paid from the refund pool of the batch. If the refunds earned by all students come to more than the pool,
+        the index levels above are set aside and the pool is paid in order of final rank instead:
       </p>
+      <ul>
+        {ranks.map((r) => <li key={r}>{r} of the fee</li>)}
+      </ul>
+      <p>Ties are broken by mock-test average, then by who submitted earlier on average.</p>
+
+      <h2>How it is verified</h2>
+      <p>
+        Everything is calculated from your records on the platform: the classes you completed, your first attempts, your
+        7 AM tests and your mocks. Scores are marked on our servers, not on your phone. There is no manual review or
+        negotiation.
+      </p>
+
+      <h2>Processing</h2>
+      <p>
+        Refunds are settled after the batch ends and are paid to the original payment method. We confirm on WhatsApp.
+      </p>
+
+      <h2>What is not covered</h2>
+      <ul>
+        <li>Refunds on plans that do not include the refund scheme</li>
+        <li>Refunds for dissatisfaction without meeting the conditions above</li>
+        <li>Accounts closed for breaking the Terms of Service, including sharing or recording class videos</li>
+      </ul>
 
       <h2>Contact</h2>
       <p>
-        For refund requests or questions about eligibility, message us on WhatsApp:{' '}
-        <a href="https://wa.me/917200132957" target="_blank" rel="noopener noreferrer" style={{ color: '#22C55E', fontWeight: 600 }}>
-          +91 72001 32957
-        </a>
+        Questions about the refund scheme: message us on WhatsApp at{' '}
+        <a href="https://wa.me/917200132957" target="_blank" rel="noopener noreferrer">+91 72001 32957</a>.
       </p>
     </PublicPage>
   )
