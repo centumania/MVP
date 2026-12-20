@@ -23,9 +23,31 @@ export function signedBunnyUrl(host: string, key: string, path: string, expires:
   return `https://${host}${path}?token=${token}&expires=${expires}`
 }
 
+/** The host's settings as pasted into the environment, forgiving a stray space, quote, "https://" or trailing slash. */
+function bunnyEnv(): { host: string; key: string } {
+  const clean = (v: string | undefined) => (v ?? '').trim().replace(/^["']|["']$/g, '').trim()
+  return { host: clean(process.env.BUNNY_CDN_HOST).replace(/^https?:\/\//i, '').replace(/\/.*$/, ''), key: clean(process.env.BUNNY_TOKEN_KEY) }
+}
+
+/** Whether the host actually serves this signed link (one byte asked for). Remembered for ten minutes per file. */
+const served = new Map<string, { ok: boolean; at: number }>()
+async function bunnyServes(url: string): Promise<boolean> {
+  const file = url.split('?')[0], hit = served.get(file)
+  if (hit && Date.now() - hit.at < 600_000) return hit.ok
+  let ok = false
+  try {
+    const r = await fetch(url, { headers: { Range: 'bytes=0-0' }, signal: AbortSignal.timeout(4000), cache: 'no-store' })
+    ok = r.status === 200 || r.status === 206
+    if (!ok) console.error(`[video] Bunny refused ${file} with ${r.status}; check BUNNY_TOKEN_KEY and BUNNY_CDN_HOST`)
+    void r.body?.cancel()
+  } catch (e) { console.error(`[video] Bunny not reachable for ${file}: ${String(e)}`) }
+  served.set(file, { ok, at: Date.now() })
+  return ok
+}
+
 /** The address the player is given for a stored video. */
 export function playbackUrl(stored: string, nowMs: number = Date.now()): string {
-  const host = process.env.BUNNY_CDN_HOST, key = process.env.BUNNY_TOKEN_KEY
+  const { host, key } = bunnyEnv()
   if (!stored || !host || !key) return stored
   const file = stored.split('?')[0].split('/').pop() ?? ''
   if (!/^[A-Za-z0-9._-]+\.mp4$/.test(file)) return stored
@@ -43,7 +65,9 @@ export async function resolvePlaybackUrl(stored: string): Promise<string> {
   const m = /^supabase:\/\/([a-z0-9-]+)\/([A-Za-z0-9._/-]+)$/.exec(stored ?? '')
   if (!m) return playbackUrl(stored)
   // When Bunny is configured it serves every class, including rows that still name the bucket.
-  if (process.env.BUNNY_CDN_HOST && process.env.BUNNY_TOKEN_KEY) { const viaBunny = playbackUrl(stored); if (viaBunny !== stored) return viaBunny }
+  // If Bunny refuses the link (a wrong key or host in the settings), the class still plays from the bucket copy.
+  const viaBunny = playbackUrl(stored)
+  if (viaBunny !== stored && await bunnyServes(viaBunny)) return viaBunny
   const { getSupabaseAdminClient } = await import('@/src/lib/supabase/server')
   const { data, error } = await getSupabaseAdminClient().storage.from(m[1]).createSignedUrl(m[2], VIDEO_LINK_TTL_S)
   return error || !data ? '' : data.signedUrl
