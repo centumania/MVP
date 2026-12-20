@@ -33,7 +33,7 @@ const siteUrl =
   (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : 'http://localhost:3000')
 
 const DESCRIPTION =
-  "Disciplined daily preparation for India's competitive government exams — SSC (CGL, CHSL, MTS, CPO), RRB (NTPC, Group D), Banking and Tamil Nadu & Puducherry state exams. Daily timed tests, AI mentor coaching, a live leaderboard and a performance-linked refund guarantee. More exams coming soon."
+  "CentuMania's tournament for the Puducherry UDC exam. One room a day: watch each class in full, answer its questions, sit the 7 AM test, and climb the rank for the work you actually did."
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
