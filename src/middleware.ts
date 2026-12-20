@@ -27,7 +27,7 @@ function buildStrictCsp(nonce: string): string {
     "img-src 'self' data: blob: https:",
     "connect-src 'self' https://*.supabase.co wss://*.supabase.co https://fonts.googleapis.com",
     "frame-src 'self' blob: https://*.supabase.co https://www.youtube-nocookie.com",
-    "media-src 'self' blob: https://*.supabase.co",   // class videos play from signed links to the private storage bucket
+    "media-src 'self' blob: https://*.supabase.co https://*.b-cdn.net",   // class videos play from signed links: Bunny when configured, else the private storage bucket
     "object-src 'none'",
     "base-uri 'self'",
     "form-action 'self'",

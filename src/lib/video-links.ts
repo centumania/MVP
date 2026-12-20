@@ -42,6 +42,8 @@ export function playbackUrl(stored: string, nowMs: number = Date.now()): string 
 export async function resolvePlaybackUrl(stored: string): Promise<string> {
   const m = /^supabase:\/\/([a-z0-9-]+)\/([A-Za-z0-9._/-]+)$/.exec(stored ?? '')
   if (!m) return playbackUrl(stored)
+  // When Bunny is configured it serves every class, including rows that still name the bucket.
+  if (process.env.BUNNY_CDN_HOST && process.env.BUNNY_TOKEN_KEY) { const viaBunny = playbackUrl(stored); if (viaBunny !== stored) return viaBunny }
   const { getSupabaseAdminClient } = await import('@/src/lib/supabase/server')
   const { data, error } = await getSupabaseAdminClient().storage.from(m[1]).createSignedUrl(m[2], VIDEO_LINK_TTL_S)
   return error || !data ? '' : data.signedUrl
