@@ -23,6 +23,9 @@ const N = {
   C01: 'Inside a Computer', C02: 'Software, Operating Systems, Networks & Cyber Safety', C03: 'Artificial Intelligence — The Basics', C04: 'Machine Learning & Deep Learning',
   C05: 'Data, Big Data & Analytics', C06: 'MS Office, Shortcuts & C Basics', C07: 'Networking Protocols & DBMS/SQL',
   'W1-S14': 'Two-Statement Elimination Technique', GK: 'Static GK Rapid-Fire',
+  // Paper I general awareness is 30 of the 100 marks; one test per area (added 20 Dec 2026).
+  'GA-01': 'General Awareness: Polity & Constitution', 'GA-02': 'General Awareness: History & Culture', 'GA-03': 'General Awareness: Geography & Environment',
+  'GA-04': 'General Awareness: Economy & Government Schemes', 'GA-05': 'General Awareness: General Science', 'GA-06': 'General Awareness: Current Affairs',
   'POL-01': 'Constituent Assembly', 'POL-02': 'Preamble', 'POL-03': 'Union & Its Territory', 'POL-04': 'Citizenship', 'POL-05': 'Fundamental Rights', 'POL-06': 'Directive Principles of State Policy',
   'POL-07': 'Fundamental Duties', 'POL-08': 'President', 'POL-09': 'Vice President', 'POL-10': 'Prime Minister', 'POL-11': 'Council of Ministers', 'POL-12A': 'Parliament — Part 1',
   'POL-12B': 'Parliament — Part 2', 'POL-13': 'Governor', 'POL-14': 'Chief Minister', 'POL-15': 'State Legislature', 'POL-16': 'Panchayati Raj & Municipalities', 'POL-17': 'Judiciary',
@@ -43,24 +46,40 @@ const N = {
   'ECON-11': 'Economic Systems, Thinkers & Types of Goods', 'ECON-12': 'Industry, Rural Economy, Population & Markets', 'ECON-13': 'Macro Models, RBI Transmission Drills & Commerce Quick-Ref',
   'WLD-01': 'Mesopotamia & Ancient World Civilizations', 'WLD-02': 'Renaissance & Reformation', 'WLD-03': 'Industrial Revolution', 'WLD-04': 'American & French Revolutions, Napoleon',
   'WLD-05': 'Unification of Italy & Germany', 'WLD-06': 'Imperialism & Colonialism', 'WLD-07': 'First World War & Treaty of Versailles', 'WLD-08': 'Russian Revolution (1917)',
-  'WLD-09': 'Great Depression & Inter-War Dictatorships', 'WLD-10': 'Second World War & United Nations', 'WLD-11': 'Cold War, Decolonization & Contemporary World (rapid notes)',
+  'WLD-09': 'Great Depression & Inter-War Dictatorships', 'WLD-10': 'Second World War', 'WLD-11': 'United Nations, Bretton Woods & Decolonization',
+  'WLD-12': 'Cold War, NAM & Collapse of the USSR', 'WLD-13': 'Chinese Revolution, Middle East & European Union',
+  'COM-01': 'Commerce: Companies Act, Costing, Contract Act & Marketing',
   'CA-01': 'Geopolitics & Summits 2026', 'CA-02': 'Space, Defence & Future Tech 2026', 'CA-03': 'Polity, Supreme Court & Who’s Who 2026', 'CA-04': 'Economy, Union Budget & Global Rankings 2026',
   'CA-05': 'Environment, Ramsar, Tigers & Cyclones 2026', 'CA-06': 'Awards & Sports 2026', 'CA-07': 'Tamil Nadu & Puducherry 2026', 'CA-08': 'Important Days, Themes & Chronology',
   'CA-09': 'Central Government Schemes Function-Matcher', 'CA-10': 'Late 2025 – Early 2026 Tail', 'CA-11': 'Oct–Dec 2026 Late Top-Up', 'PUD-01': 'Puducherry UT Power Pack',
-  'ANC-02': 'Indus Valley', 'ANC-05': 'Buddhism', 'ANC-06': 'Jainism', 'ANC-07': 'Mauryan Empire & Ashoka', 'ANC-09': 'Sangam Age', 'ANC-10': 'Gupta Empire',
+  'ANC-01': 'Prehistoric & Stone Age', 'ANC-02': 'Indus Valley', 'ANC-03': 'Vedic Civilization', 'ANC-04': 'Mahajanapadas, Magadha & Invasions', 'ANC-05': 'Buddhism', 'ANC-06': 'Jainism',
+  'ANC-07': 'Mauryan Empire & Ashoka', 'ANC-08': 'Post-Mauryan India', 'ANC-09': 'Sangam Age', 'ANC-10': 'Gupta Empire', 'ANC-11': 'Post-Gupta, Harshavardhana & Tripartite Struggle',
+  'ANC-12': 'Early Medieval South & Deccan', 'ANC-13': 'Ancient Art, Architecture, Philosophy & Travellers',
+  'MV-01': 'Early Medieval India, Tripartite Struggle & Rajputs', 'MV-09': 'Marathas & Decline of the Mughals',
   'MV-02': 'Cholas', 'MV-03': 'Delhi Sultanate (Slave–Khilji)', 'MV-04': 'Delhi Sultanate (Tughlaq–Lodi)', 'MV-05': 'Vijayanagara & Bahmani', 'MV-06': 'Bhakti & Sufi',
   'MV-07': 'Mughals (Babur–Akbar)', 'MV-08': 'Mughals (Jahangir–Aurangzeb)', 'MED-DRILL': 'Medieval Statement Drill',
   'BIO-01': 'Taxonomy', 'BIO-02': 'Five Kingdoms', 'BIO-03': 'Plant Kingdom', 'BIO-04': 'Animal Kingdom', 'BIO-05': 'Tissues', 'BIO-06': 'Cell Structure', 'BIO-07': 'Biomolecules, Vitamins & Nutrition',
-  'BIO-08': 'Cell Cycle & Division', 'BIO-09': 'Plant Transport', 'BIO-15': 'Human Circulatory System',
+  'BIO-08': 'Cell Cycle & Division', 'BIO-09': 'Plant Transport', 'BIO-10': 'Photosynthesis', 'BIO-11': 'Cellular Respiration', 'BIO-12': 'Human Digestive System',
+  'BIO-13': 'Breathing & Exchange of Gases', 'BIO-14': 'Excretion', 'BIO-15': 'Human Circulatory System', 'BIO-16': 'Locomotion, Skeleton & Movement',
+  'BIO-17': 'Neural Control, Brain & Sense Organs', 'BIO-18': 'Chemical Coordination & Endocrine System', 'BIO-19': 'Reproduction in Plants & Humans',
+  'BIO-20': 'Genetics: Principles of Inheritance', 'BIO-21': 'Molecular Basis of Inheritance', 'BIO-22': 'Evolution', 'BIO-23': 'Human Health, Immunity & Disease',
+  'BIO-24': 'Microbes, Antibiotics & Agriculture', 'BIO-25': 'Biotechnology & Its Applications', 'BIO-26': 'Ecology, Ecosystems & Environmental Issues',
   'CHM-01': 'Basic Concepts & Matter', 'CHM-02': 'Atomic Structure', 'CHM-03': 'Periodic Table', 'CHM-04': 'Chemical Bonding', 'CHM-05': 'States of Matter', 'CHM-06': 'Thermodynamics',
   'CHM-07': 'Equilibrium & Catalysis', 'CHM-08': 'Acids, Bases & Salts', 'CHM-09': 'Redox Reactions', 'CHM-10': 'Hydrogen & Water',
+  'CHM-11': 's-Block Elements: Alkali & Alkaline Earth Metals', 'CHM-12': 'p-Block Elements: Groups 13–18', 'CHM-13': 'd- and f-Block Elements & Metallurgy', 'CHM-14': 'Coordination Compounds',
+  'CHM-15': 'Organic Chemistry Fundamentals', 'CHM-16': 'Hydrocarbons, Coal & Fuels', 'CHM-17': 'Haloalkanes & Haloarenes', 'CHM-18': 'Alcohols, Phenols & Ethers',
+  'CHM-19': 'Aldehydes, Ketones & Carboxylic Acids', 'CHM-20': 'Amines & Nitrogen Compounds', 'CHM-21': 'Polymers, Biomolecules & Everyday Chemistry',
+  'CHM-22': 'Electrochemistry & Batteries', 'CHM-23': 'Chemical Kinetics & Atmospheric Chemistry',
   'PHY-01': 'Units & Measurements', 'PHY-02': 'Motion & Kinematics', 'PHY-03': 'Laws of Motion & Friction', 'PHY-04': 'Work, Energy & Power', 'PHY-05': 'Gravitation & Satellites',
-  'PHY-06': 'Properties of Matter & Fluids', 'PHY-07': 'Thermal Physics', 'PHY-08': 'Thermodynamics', 'PHY-09': 'Oscillations & SHM', 'PHY-10': 'Waves', 'PHY-17': 'Electromagnetic Induction',
+  'PHY-06': 'Properties of Matter & Fluids', 'PHY-07': 'Thermal Physics', 'PHY-08': 'Thermodynamics', 'PHY-09': 'Oscillations & SHM', 'PHY-10': 'Waves',
+  'PHY-11': 'Sound & Doppler Effect', 'PHY-12': 'Ray Optics & Optical Instruments', 'PHY-13': 'Wave Optics', 'PHY-14': 'Electrostatics', 'PHY-15': 'Current Electricity',
+  'PHY-16': 'Magnetic Effects of Current & Magnetism', 'PHY-17': 'Electromagnetic Induction', 'PHY-18': 'Alternating Current & Transformers', 'PHY-19': 'Electromagnetic Waves',
+  'PHY-20': 'Modern Physics: Dual Nature', 'PHY-21': 'Atomic Physics', 'PHY-22': 'Nuclear Physics & Radioactivity', 'PHY-23': 'Semiconductor Electronics',
   'STAT-01': 'Statistics 1', 'STAT-02': 'Statistics 2', 'STAT-03': 'Statistics 3', 'STAT-04': 'Statistics 4', 'MATH-01': 'Degree Maths 1', 'MATH-02': 'Degree Maths 2', 'MATH-03': 'Degree Maths 3',
   'SCI-REV': 'Science, Maths & Statistics full revision',
 }
 // Not made yet, per the master plan's red marks.
-const TO_BUILD = new Set(['R13', 'Q13', 'EN04', 'EN05', 'EN06', 'EN07', 'EN08', 'EN09', 'EN10', 'EN11', 'EN12', 'E07', 'C06', 'C07', 'W1-S14', 'GK', 'POL-DRILL', 'PI-01', 'PI-02',
+const TO_BUILD = new Set(['GA-01', 'GA-02', 'GA-03', 'GA-04', 'GA-05', 'GA-06', 'COM-01', 'R13', 'Q13', 'EN04', 'EN05', 'EN06', 'EN07', 'EN08', 'EN09', 'EN10', 'EN11', 'EN12', 'E07', 'C06', 'C07', 'W1-S14', 'GK', 'POL-DRILL', 'PI-01', 'PI-02',
   'GEO-15', 'ENV-01', 'ENV-02', 'ECON-13', 'CA-09', 'CA-10', 'CA-11', 'PUD-01', 'MED-DRILL', 'STAT-02', 'STAT-03', 'STAT-04', 'MATH-01', 'MATH-02', 'MATH-03', 'SCI-REV'])
 
 const t = (kind, code, title, status, counts = 'task') => ({ kind, code, title: title ?? N[code], status: status ?? (TO_BUILD.has(code) ? 'to_build' : 'draft'), counts })
@@ -73,22 +92,22 @@ const made = (kind, title, counts = 'task') => t(kind, '', title, 'to_build', co
 const P1 = [
   ['Series and reading', 'study', tests('R01', 'R02', 'EN01')],
   ['Numbers and hardware', 'study', tests('Q01', 'Q02', 'C01')],
-  ['Coding and ethics basics', 'study', tests('R03', 'E01')],
+  ['Coding and ethics basics', 'study', tests('R03', 'E01', 'GA-01')],
   ['Percentage and voice', 'study', tests('Q03', 'EN02')],
-  ['Operators and software', 'study', tests('R04', 'C02')],
+  ['Operators and software', 'study', tests('R04', 'C02', 'GA-02')],
   ['Ratio, averages and tenses', 'study', tests('Q04', 'Q05', 'EN03', 'E02')],
   ['Week 1 test', 'test', [...tests('W1-S14'), made('test', 'Week-1 mixed timed test (50 questions, 45 minutes)')]],
   ['Analogy and prepositions', 'study', tests('R05', 'EN04')],
-  ['Equations and duty', 'study', tests('Q06', 'E03')],
+  ['Equations and duty', 'study', tests('Q06', 'E03', 'GA-03')],
   ['Blood relations and AI', 'study', tests('R06', 'C03')],
   ['Profit and vocabulary', 'study', tests('Q07', 'EN05')],
-  ['Directions and character', 'study', tests('R07', 'E04')],
+  ['Directions and character', 'study', tests('R07', 'E04', 'GA-04')],
   ['Interest, ML and cloze', 'study', tests('Q08', 'C04', 'EN06')],
   ['Week 2 test', 'test', [made('test', 'Week-2 mixed sectional test (60 questions, 55 minutes)')]],
   ['Syllogism and idioms', 'study', tests('R08', 'EN07')],
-  ['Time and work, moral growth', 'study', tests('Q09', 'E05')],
+  ['Time and work, moral growth', 'study', tests('Q09', 'E05', 'GA-05')],
   ['Venn, assertion and data', 'study', tests('R09', 'R10', 'C05')],
-  ['Speed and para-jumbles', 'study', tests('Q10', 'EN08')],
+  ['Speed and para-jumbles', 'study', tests('Q10', 'EN08', 'GA-06')],
   ['Puzzles and public ethics', 'study', tests('R11', 'R12', 'E06')],
   ['Mensuration, DI, Office and errors', 'study', tests('Q11', 'Q12', 'C06', 'EN09')],
   ['Week 3 test', 'test', [made('test', 'Week-3 mixed sectional test (80 questions, 75 minutes)')]],
@@ -104,22 +123,23 @@ const P1 = [
 ]
 
 // ── Paper II: 34 days of class segments ─────────────────────────────────────
-// Order set by the owner on 18 Dec 2026: the subjects whose videos are fully made
-// come first — Polity, Ancient, Medieval, Modern history, Economy, Geography — and
-// finish inside the first 20 days. Science is not fully made, so it and everything
-// else (World history, Current affairs, Puducherry, Statistics, Maths, and the few
-// lessons of the first six subjects that are not made yet) come on Days 21–31.
-// Days 32–34 are mocks and revision. No block is dropped. 34 days, not 35 (owner,
-// 19 Dec 2026): Paper II ends on 23 Jan so it does not run into the assumed Paper I
-// exam on 24 Jan; the revision day is folded into the Mock 1 day.
-const SCIENCE = [
-  ['BIO-01'], ['BIO-02'], ['BIO-03'], ['BIO-04'], ['BIO-05'], ['BIO-06'], ['BIO-07'], ['BIO-08', 'BIO-09'], ['BIO-15'],
-  ['CHM-01'], ['CHM-02'], ['CHM-03'], ['CHM-04'], ['CHM-05'], ['CHM-06'], ['CHM-07'], ['CHM-08'], ['CHM-09', 'CHM-10'],
-  ['PHY-01', 'PHY-02'], ['PHY-03'], ['PHY-04'], ['PHY-05'], ['PHY-06', 'PHY-07'], ['PHY-08'], ['PHY-09', 'PHY-10'], ['PHY-17'],
-  ['STAT-01'], ['STAT-02'], ['STAT-03'], ['STAT-04', 'MATH-01'], ['MATH-02', 'MATH-03'],
-]
-// How many science slots each day carries (day number: slots). 31 in all.
-const SCI_ON = { 21: 2, 22: 2, 23: 2, 24: 2, 25: 2, 26: 2, 27: 3, 28: 3, 29: 4, 30: 4, 31: 5 }
+// Order set by the owner on 18 Dec 2026: Polity, Ancient, Medieval, Modern history,
+// Economy, Geography first; then World history, Current affairs and the rest.
+// 20 Dec 2026 (owner: "is any topic missing add it too"): every finished video on disk
+// is now in the plan — Ancient 13 (was 6), Medieval 9 (was 7), World history 13 (was 11),
+// Biology 26 (was 10), Chemistry 23 (was 10), Physics 23 (was 11) — plus Commerce.
+// All science videos are made, so science runs as three classes a day from Day 4 to
+// Day 27 instead of being packed into the last days. Days 1–3 (the trial) are unchanged.
+// Ancient now takes two days, so every later block moves one day; the six core subjects
+// end on Day 21. Days 32–34 are mocks. 34 days, ending 23 Jan (owner, 19 Dec 2026).
+const SCI_LIST = ['BIO-01', 'BIO-02', 'BIO-03', 'BIO-04', 'BIO-05', 'BIO-06', 'BIO-07', 'BIO-08', 'BIO-09', 'BIO-10', 'BIO-11', 'BIO-12', 'BIO-13', 'BIO-14', 'BIO-15', 'BIO-16', 'BIO-17', 'BIO-18', 'BIO-19', 'BIO-20', 'BIO-21', 'BIO-22', 'BIO-23', 'BIO-24', 'BIO-25', 'BIO-26',
+  'CHM-01', 'CHM-02', 'CHM-03', 'CHM-04', 'CHM-05', 'CHM-06', 'CHM-07', 'CHM-08', 'CHM-09', 'CHM-10', 'CHM-11', 'CHM-12', 'CHM-13', 'CHM-14', 'CHM-15', 'CHM-16', 'CHM-17', 'CHM-18', 'CHM-19', 'CHM-20', 'CHM-21', 'CHM-22', 'CHM-23',
+  'PHY-01', 'PHY-02', 'PHY-03', 'PHY-04', 'PHY-05', 'PHY-06', 'PHY-07', 'PHY-08', 'PHY-09', 'PHY-10', 'PHY-11', 'PHY-12', 'PHY-13', 'PHY-14', 'PHY-15', 'PHY-16', 'PHY-17', 'PHY-18', 'PHY-19', 'PHY-20', 'PHY-21', 'PHY-22', 'PHY-23']
+const SCIENCE = []
+for (let i = 0; i < SCI_LIST.length; i += 3) SCIENCE.push(SCI_LIST.slice(i, i + 3))   // 24 groups of three: Days 4–27
+SCIENCE.push(['STAT-01', 'STAT-02'], ['STAT-03', 'STAT-04'], ['MATH-01', 'MATH-02', 'MATH-03'])   // Days 28–30
+// How many science groups each day carries (day number: groups).
+const SCI_ON = Object.fromEntries(Array.from({ length: 27 }, (_, i) => [i + 4, 1]))
 const P2_CLASSES = [
   ['Polity: making, Preamble, territory, citizenship', 'study', classes('POL-01', 'POL-02', 'POL-03', 'POL-04')],
   ['Polity: rights, directives, duties, President', 'study', classes('POL-05', 'POL-06', 'POL-07', 'POL-08')],
@@ -128,8 +148,9 @@ const P2_CLASSES = [
   ['Polity: local bodies, courts, bodies', 'study', classes('POL-16', 'POL-17', 'POL-18', 'POL-19')],
   ['Polity: Union Territories, Centre–State, finance, services', 'study', classes('POL-20', 'POL-21', 'POL-22', 'POL-23')],
   ['Polity: elections, emergency, amendments', 'study', [...classes('POL-24', 'POL-25', 'POL-26'), t('drill', 'POL-DRILL'), made('test', 'Polity block test (100 questions)')]],
-  ['Ancient history: the core six', 'study', classes('ANC-02', 'ANC-05', 'ANC-06', 'ANC-07', 'ANC-09', 'ANC-10')],
-  ['Medieval history: the core', 'study', [...classes('MV-02', 'MV-03', 'MV-04', 'MV-05', 'MV-06', 'MV-07', 'MV-08'), t('drill', 'MED-DRILL')]],
+  ['Ancient history: Stone Age to the Mauryas', 'study', classes('ANC-01', 'ANC-02', 'ANC-03', 'ANC-04', 'ANC-05', 'ANC-06', 'ANC-07')],
+  ['Ancient history: after the Mauryas to early medieval', 'study', classes('ANC-08', 'ANC-09', 'ANC-10', 'ANC-11', 'ANC-12', 'ANC-13')],
+  ['Medieval history', 'study', [...classes('MV-01', 'MV-02', 'MV-03', 'MV-04', 'MV-05', 'MV-06', 'MV-07', 'MV-08', 'MV-09'), t('drill', 'MED-DRILL')]],
   ['Modern history: Europeans to the drain of wealth', 'study', classes('V01', 'V02', 'V03', 'V04')],
   ['Modern history: uprisings, 1857, Acts, reformers', 'study', classes('V05', 'M09', 'V06', 'V07')],
   ['Modern history: early Congress to Gandhi', 'study', classes('V08', 'V09', 'V10', 'V11')],
@@ -143,16 +164,15 @@ const P2_CLASSES = [
   ['Geography: landforms, minerals', 'study', [...classes('GEO-13', 'GEO-14'), made('test', 'Geography block test (60 questions)')]],
   ['World history: ancient to revolutions', 'study', classes('WLD-01', 'WLD-02', 'WLD-03', 'WLD-04')],
   ['World history: unifications to Russia', 'study', classes('WLD-05', 'WLD-06', 'WLD-07', 'WLD-08')],
-  ['World history: Depression to today', 'study', [...classes('WLD-09', 'WLD-10', 'WLD-11'), made('test', 'World history block test (50 questions)')]],
+  ['World history: Depression to today', 'study', [...classes('WLD-09', 'WLD-10', 'WLD-11', 'WLD-12', 'WLD-13'), made('test', 'World history block test (50 questions)')]],
   ['Current affairs 1', 'study', classes('CA-01', 'CA-02', 'CA-03', 'CA-04')],
   ['Current affairs 2', 'study', classes('CA-05', 'CA-06', 'CA-07', 'CA-08')],
   ['Schemes, late top-up, Puducherry', 'study', classes('CA-09', 'CA-10', 'CA-11', 'PUD-01')],
   ['India after 1947 and geography theories', 'study', classes('PI-01', 'PI-02', 'GEO-15')],
-  ['Environment and macro models', 'study', classes('ENV-01', 'ENV-02', 'ECON-13')],
-  ['Physics 1', 'study', []],
-  ['Physics 2 and statistics', 'study', []],
-  ['Statistics and degree maths', 'study', []],
-  ['Mock 1 and revision: science and one-liners', 'mock', [made('mock', 'Full-length Paper II Mock 1 (100 questions, 2 hours)', 'mock'), ...sci('SCI-REV'), made('drill', 'Rapid one-liner sweep: Polity, Modern history, rivers and dams, environment')]],
+  ['Environment, macro models and commerce', 'study', classes('ENV-01', 'ENV-02', 'ECON-13', 'COM-01')],
+  ['Degree maths', 'study', []],
+  ['Revision: science and one-liners', 'repair', [...sci('SCI-REV'), made('drill', 'Rapid one-liner sweep: Polity, Modern history, rivers and dams, environment')]],
+  ['Mock 1', 'mock', [made('mock', 'Full-length Paper II Mock 1 (100 questions, 2 hours)', 'mock')]],
   ['Mock 2', 'mock', [made('mock', 'Full-length Paper II Mock 2 (100 questions, 2 hours)', 'mock')]],
   ['Mock 3', 'mock', [made('mock', 'Full-length Paper II Mock 3 (100 questions, 2 hours)', 'mock')]],
 ]
@@ -163,7 +183,7 @@ const P2 = P2_CLASSES.map(([title, kind, tasks], i) => {
 })
 if (sciAt !== SCIENCE.length) throw new Error(`science slots placed: ${sciAt} of ${SCIENCE.length}`)
 // Nothing may be lost or doubled when the order changes.
-{ const seen = P2.flatMap(([, , tasks]) => tasks.map((x) => x.code).filter(Boolean)), want = Object.keys(N).filter((c) => /^(POL|V\d|M09|PI|GEO|ENV|ECON|WLD|CA|PUD|ANC|MV|MED|BIO|CHM|PHY|STAT|MATH|SCI)/.test(c))
+{ const seen = P2.flatMap(([, , tasks]) => tasks.map((x) => x.code).filter(Boolean)), want = Object.keys(N).filter((c) => /^(POL|V\d|M09|PI|GEO|ENV|ECON|WLD|CA-|PUD|ANC|MV|MED|BIO|CHM|PHY|STAT|MATH|SCI|COM)/.test(c))
   const missing = want.filter((c) => !seen.includes(c)), twice = seen.filter((c, i) => seen.indexOf(c) !== i)
   if (missing.length || twice.length) throw new Error(`Paper II plan — missing: ${missing.join(', ') || 'none'}; twice: ${twice.join(', ') || 'none'}`) }
 
