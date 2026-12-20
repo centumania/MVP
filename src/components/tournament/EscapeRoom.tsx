@@ -3,7 +3,7 @@
 /**
  * The day's escape room — the game every tournament day is played in.
  *
- * Third person: the student's own avatar stands in a concrete-and-brick hall
+ * The hub previews the player in third person; the mission itself is first person. The student's own avatar stands in a concrete-and-brick hall
  * lit through high windows. Each of the day's masterclasses is a steel vault
  * door with a lit sign beside it: red while sealed, cyan and pulsing for the
  * one to open next, swung open and green once cleared. A glowing trail on the
@@ -521,6 +521,7 @@ export function EscapeRoom({ dayNo, tasks, fieldSize, rank, streak, closesAt, lo
       you.position.set(0, 0, 1.8)
       let heading = 0           // facing -z, the back wall
       let walking: { curve: T.CatmullRomCurve3; len: number; s: number; then: (() => void) | null; face: number } | null = null
+      let autoFor: string | null = null   // the door the player has already been walked to on their own
       let camYaw = 0, camYawTo = 0, camPitch = 0.22, camPitchTo = 0.22, userLook = -10
       let visible = true, dragging = false, sx = 0, sy = 0, syaw = 0, spitch = 0, moved = 0
       const keys = new Set<string>()
@@ -583,7 +584,7 @@ export function EscapeRoom({ dayNo, tasks, fieldSize, rank, streak, closesAt, lo
         const t = (ts - t0) / 1000, L = live.current
         const byId = new Map(L.tasks.map((x) => [x.id, x]))
         if (L.mission !== wasMission) {
-          wasMission = L.mission
+          wasMission = L.mission; autoFor = null
           let seen = false
           try { seen = sessionStorage.getItem(`cm-entered-${dayNo}`) === '1' } catch { /* private mode */ }
           if (L.mission && !L.locked && !still && !seen) {
@@ -699,14 +700,21 @@ export function EscapeRoom({ dayNo, tasks, fieldSize, rank, streak, closesAt, lo
           // the hub's preview: the player stands centred, facing the viewer, the vault doors behind
           camPos.copy(you.position).addScaledVector(fwd, tall ? -3.4 : -2.7).setY(1.45); followLook.copy(you.position).setY(tall ? 0.95 : 0.8)
         }
-        if (entry >= 0) {
+        if (L.mission) {
+          // first person (owner, 20 Dec 2026): the room is seen through the player's own eyes,
+          // so the walk-in, the doors and the exit are all met at eye level
+          const eye = 1.6 * you.scale.y + (moving ? Math.sin(t * 9) * 0.025 : 0)
+          camPos.copy(you.position).setY(eye)
+          followLook.copy(camPos).addScaledVector(fwd, 4).setY(eye - (camPitch - 0.22) * 4)
+        }
+        if (entry >= 0 && !L.mission) {
           // watched from inside the room, then the camera swings round behind the avatar
           const k0 = clamp((entry - (WALK_IN + 1.5)) / 1.2, 0, 1), k = k0 * k0 * (3 - 2 * k0)
           camera.position.lerpVectors(cineAt, camPos, k); look.lerpVectors(cineLook, followLook, k)
         } else { camera.position.copy(camPos); look.copy(followLook) }
         if (shake > 0) { camera.position.x += (Math.random() - 0.5) * 0.14 * shake; camera.position.y += (Math.random() - 0.5) * 0.14 * shake }
         camera.lookAt(look)
-        cut.visible = cutReady && !L.mission && entry < 0; body.visible = !cut.visible
+        cut.visible = cutReady && !L.mission && entry < 0; body.visible = !cut.visible && !L.mission; ring.visible = !L.mission
         if (cut.visible) cut.lookAt(camera.position.x, you.position.y + cutH / 2, camera.position.z)
 
         // the "tap to enter" prompt over the next door
@@ -730,6 +738,9 @@ export function EscapeRoom({ dayNo, tasks, fieldSize, rank, streak, closesAt, lo
           let nid: string | null = null
           if (L.mission && entry < 0 && !walking) { let best = 2.3; for (const d of doors) { const m = Math.hypot(d.front.x - you.position.x, d.front.z - you.position.z); if (m < best) { best = m; nid = d.id } } }
           if (nid !== nearId) { nearId = nid; setNear(nid) }
+          // no tap needed: once inside, the player walks to the next sealed vault on their own
+          // (once per door, so tapping another door or walking away is still theirs to do)
+          if (L.mission && entry < 0 && !walking && !L.locked) { const nd = nextDoor(); if (nd && autoFor !== nd.id) { autoFor = nd.id; if (nearId !== nd.id) walkTo(nd.front, nd.ry, null) } }
         }
         composer.render(dt)
       }
@@ -893,7 +904,7 @@ export function EscapeRoom({ dayNo, tasks, fieldSize, rank, streak, closesAt, lo
               <p className="text-[13px] leading-snug text-[#F3F5F8]">{flash ?? objective}</p>
               {subjectTa && !flash && <p className="mt-0.5 text-[12px] leading-snug text-[#8B95A7]" style={{ fontFamily: 'var(--font-ta), "Noto Sans Tamil", sans-serif' }}>இன்றைய பணி · {subjectTa}</p>}
             </div>
-            <p className="mt-1 font-mono text-[10px] uppercase tracking-[0.1em] text-[#8B95A7]"><span className="md:hidden">Tap a door or its number to walk there · drag to look</span><span className="hidden md:inline">W A S D move · E at a door · drag look · Esc hub</span>
+            <p className="mt-1 font-mono text-[10px] uppercase tracking-[0.1em] text-[#8B95A7]"><span className="md:hidden">You walk to the next vault on your own · tap a number for another door · drag to look</span><span className="hidden md:inline">W A S D move · E at a door · drag look · Esc hub</span>
               {entryLeft !== null && entryLeft > 0 && <span className="ml-2 text-[#f59e0b]">Entry closes in {Math.floor(entryLeft / 86400e3)}d {Math.floor((entryLeft % 86400e3) / 3600e3)}h</span>}</p>
           </div>
 
