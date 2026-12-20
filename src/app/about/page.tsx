@@ -38,6 +38,9 @@ export default function AboutPage() {
         <a href="/refund">Refund Policy</a> page.
       </p>
 
+      <h2>Credits</h2>
+      <p>The two player figures in the arena were made with Meshy (meshy.ai) and are used under the CC BY 4.0 licence.</p>
+
       <h2>Contact us</h2>
       <p>
         For any question, reach us on WhatsApp:{' '}

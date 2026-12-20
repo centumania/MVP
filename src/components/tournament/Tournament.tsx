@@ -12,6 +12,7 @@ import { useCallback, useEffect, useState } from 'react'
 import { EscapeRoom } from '@/src/components/tournament/EscapeRoom'
 import { GameStyle } from '@/src/components/day0/game'
 import { api } from '@/src/components/day0/shared'
+import { getSupabaseBrowserClient } from '@/src/lib/supabase/client'
 import type { CourseView, TaskView, TournamentState } from '@/src/lib/tournament/server'
 
 const BG = '#080b10'
@@ -83,7 +84,26 @@ function Hub({ c, state, onJoin, busy, note, onTask, onTab }: {
   const [pick, setPick] = useState(c.room)
   const [mission, setMission] = useState(false)
   const [avatar, setAvatar] = useState<'m' | 'f'>('m')
-  useEffect(() => { const id = setTimeout(() => { try { if (localStorage.getItem('cm-avatar') === 'f') setAvatar('f') } catch { /* private mode */ } }, 0); return () => clearTimeout(id) }, [])
+  // The figure follows the player's sex, saved once on their account (asked at sign-up; older
+  // accounts are asked here once). A visitor who is not signed in may switch freely.
+  const [sex, setSex] = useState<'m' | 'f' | null | undefined>(undefined)   // undefined = not read yet
+  const [savingSex, setSavingSex] = useState(false)
+  useEffect(() => {
+    let off = false
+    ;(async () => {
+      let v: 'm' | 'f' | null = null
+      try { const { data } = await getSupabaseBrowserClient().auth.getUser(); const m = data.user?.user_metadata?.sex; if (m === 'm' || m === 'f') v = m } catch { /* signed out */ }
+      if (off) return
+      setSex(v)
+      if (v) setAvatar(v); else { try { if (localStorage.getItem('cm-avatar') === 'f') setAvatar('f') } catch { /* private mode */ } }
+    })()
+    return () => { off = true }
+  }, [])
+  const fixSex = async (v: 'm' | 'f') => {
+    setSavingSex(true); setAvatar(v)
+    try { const { error } = await getSupabaseBrowserClient().auth.updateUser({ data: { sex: v } }); if (!error) setSex(v) } catch { /* asked again next visit */ }
+    setSavingSex(false)
+  }
   const pickAvatar = (a: 'm' | 'f') => { setAvatar(a); try { localStorage.setItem('cm-avatar', a) } catch { /* private mode */ } }
   const shown = rooms.find((d) => d.dayNo === pick) ?? { dayNo: c.room, date: c.roomDate, tasks: c.tasks }
   const done = shown.tasks.filter((t) => t.state === 'cleared').length
@@ -158,7 +178,18 @@ function Hub({ c, state, onJoin, busy, note, onTask, onTab }: {
               tasks={shown.tasks.map((t) => ({ id: t.id, code: t.code, title: t.title, open: t.open, state: roomLocked ? 'locked' : t.state }))}
               locked={roomLocked} lockedText={lockedText} nextDay={shown.dayNo < c.days ? shown.dayNo + 1 : null} onOpen={onTask}
               onExit={rooms.some((d) => d.dayNo === shown.dayNo + 1) ? () => setPick(shown.dayNo + 1) : undefined}
-              mission={mission} onEnter={() => setMission(true)} onLeave={() => setMission(false)} avatar={avatar} onAvatar={pickAvatar} />
+              mission={mission} onEnter={() => setMission(true)} onLeave={() => setMission(false)} avatar={avatar} onAvatar={state.signedIn ? undefined : pickAvatar} />
+            {state.signedIn && sex === null && (
+              <div className={`${CARD} mt-3 p-3.5`} role="group" aria-label="Your player">
+                <p className="text-[14px] font-bold text-[#F3F5F8]">Set your player <span className="font-normal text-[#8B95A7]" style={TA}>· உங்கள் வீரர்</span></p>
+                <p className="mt-0.5 text-[12.5px] text-[#8B95A7]">Your figure in the arena follows this. It is asked once.</p>
+                <div className="mt-2.5 grid grid-cols-2 gap-2">
+                  {(['m', 'f'] as const).map((v) => (
+                    <button key={v} type="button" disabled={savingSex} onClick={() => fixSex(v)} className="rounded-lg border border-[#10b981]/60 px-3 py-3 text-[14px] font-semibold text-[#10b981] outline-none focus-visible:ring-2 focus-visible:ring-[#10b981] disabled:opacity-60">{v === 'm' ? 'Male · ஆண்' : 'Female · பெண்'}</button>
+                  ))}
+                </div>
+              </div>
+            )}
             {note && <p className="mt-2 rounded-lg border border-[#f59e0b]/40 px-3 py-2 text-[13px] text-[#f59e0b]" role="status">{note}</p>}
             {!c.joined && (
               !state.signedIn ? (

@@ -14,6 +14,7 @@ import { AuthButton, Checkbox, ErrorBanner, Field, PasswordField, StatusIcon } f
 
 export default function RegisterPage() {
   const [form, setForm] = useState({ name: '', phone: '', email: '', password: '' })
+  const [sex, setSex] = useState<'m' | 'f' | null>(null)   // decides the player's figure in the arena
   const [consent, setConsent] = useState(false)
   const [waOptIn, setWaOptIn] = useState(true) // WhatsApp reminders — opt-in, on by default but freely unchecked
   const [error, setError] = useState<string | null>(null)
@@ -31,6 +32,7 @@ export default function RegisterPage() {
     if (form.name.trim().length < 2) { setError('Please enter your full name.'); return }
     if (!/^[6-9][0-9]{9}$/.test(form.phone)) { setError('Enter a valid 10-digit Indian mobile number.'); return }
     if (form.password.length < 8) { setError('Password must be at least 8 characters.'); return }
+    if (!sex) { setError('Please choose Male or Female.'); return }
     if (!consent) { setError('Please agree to the Privacy Policy and Terms to continue.'); return }
     setLoading(true)
     try {
@@ -56,6 +58,7 @@ export default function RegisterPage() {
         password: form.password,
       })
       if (signInError) { setSuccess(true); return }
+      try { await getSupabaseBrowserClient().auth.updateUser({ data: { sex } }) } catch { /* the hub asks once if this did not save */ }
       window.location.href = '/tournament'
     } catch {
       setError('Something went wrong. Please try again.')
@@ -151,6 +154,17 @@ export default function RegisterPage() {
           onChange={update('password')}
           placeholder="Min 8 characters"
         />
+
+        <div role="radiogroup" aria-label="Sex">
+          <p className="mb-1.5 text-sm font-medium text-gray-700">I am</p>
+          <div className="grid grid-cols-2 gap-2">
+            {(['m', 'f'] as const).map((v) => (
+              <button key={v} type="button" role="radio" aria-checked={sex === v} onClick={() => setSex(v)}
+                className={`rounded-lg border px-3 py-2.5 text-sm font-semibold ${sex === v ? 'border-sky-600 bg-sky-50 text-sky-700' : 'border-gray-300 text-gray-700'}`}>{v === 'm' ? 'Male' : 'Female'}</button>
+            ))}
+          </div>
+          <p className="mt-1 text-xs text-gray-500">Sets your player in the arena.</p>
+        </div>
 
         <Checkbox checked={consent} onChange={setConsent}>
           I have read and agree to the{' '}

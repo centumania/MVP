@@ -71,7 +71,7 @@ export function EscapeRoom({ dayNo, tasks, fieldSize, rank, streak, closesAt, lo
   onEnter: () => void
   onLeave: () => void
   avatar: 'm' | 'f'          // which of the two player figures walks the room
-  onAvatar: (a: 'm' | 'f') => void
+  onAvatar?: (a: 'm' | 'f') => void   // absent once the player's figure is fixed by their profile
 }) {
   const box = useRef<HTMLDivElement>(null)
   const canvas = useRef<HTMLCanvasElement>(null)
@@ -435,7 +435,23 @@ export function EscapeRoom({ dayNo, tasks, fieldSize, rank, streak, closesAt, lo
         for (let k = 0; k < 26; k++) { const a = rnd() * Math.PI * 2, up = rnd() * 1.25; part(body, new THREE.SphereGeometry(0.036 + rnd() * 0.014, 8, 6), hair, Math.sin(a) * Math.sin(up) * 0.115, 1.71 + Math.cos(up) * 0.115, 0.01 + Math.cos(a) * Math.sin(up) * 0.12) }
         part(body, new THREE.SphereGeometry(0.1, 14, 8, 0, Math.PI * 2, Math.PI * 0.55, Math.PI * 0.45), hair, 0, 1.665, -0.022).scale.set(0.93, 1.05, 1)   // beard
       }
+      // the face (on -z): eyes, brows, and a bindi for the woman
+      const eyeW = std({ color: 0xf2efe9, roughness: 0.4 }), dark = std({ color: 0x120c08, roughness: 0.5 })
+      for (const x of [-0.04, 0.04]) {
+        part(body, new THREE.SphereGeometry(0.017, 10, 8), eyeW, x, 1.695, -0.108).scale.set(1.25, 0.8, 0.5)
+        part(body, new THREE.SphereGeometry(0.0095, 8, 6), dark, x, 1.695, -0.117)
+        part(body, new THREE.BoxGeometry(0.042, 0.009, 0.012), hair, x, 1.722, -0.112).rotation.z = x < 0 ? -0.12 : 0.12
+      }
+      part(body, new THREE.ConeGeometry(0.014, 0.04, 6), skin, 0, 1.672, -0.122).rotation.x = -0.5
+      if (female) { part(body, new THREE.SphereGeometry(0.006, 6, 5), std({ color: 0x8a0f1a }), 0, 1.728, -0.116); part(body, new THREE.BoxGeometry(0.036, 0.008, 0.008), std({ color: 0xb5565f }), 0, 1.64, -0.106) }
       you.scale.setScalar(female ? 0.95 : 1)
+      // The hub's preview shows the player as a realistic full-body cut-out (public/avatars), always
+      // turned to the viewer; inside the mission the 3D figure above walks the room.
+      const cutH = 1.8, cutW = cutH * (female ? 360 / 900 : 334 / 900)
+      const cutMat = new THREE.MeshBasicMaterial({ transparent: true, alphaTest: 0.35, color: 0xd9d9d9, side: THREE.DoubleSide, toneMapped: false })
+      const cut = new THREE.Mesh(new THREE.PlaneGeometry(cutW, cutH), cutMat); cut.position.y = cutH / 2; cut.visible = false; you.add(cut)
+      let cutReady = false
+      new THREE.TextureLoader().load(female ? '/avatars/female.webp' : '/avatars/male.webp', (tx) => { tx.colorSpace = THREE.SRGBColorSpace; cutMat.map = tx; cutMat.needsUpdate = true; cutReady = true })
       part(body, new RoundedBoxGeometry(0.34, 0.42, 0.16, 3, 0.05), std({ color: 0x1d2027, roughness: 0.75 }), 0, 1.28, 0.2)
       part(body, new RoundedBoxGeometry(0.26, 0.14, 0.06, 2, 0.02), std({ color: 0x272b33, roughness: 0.75 }), 0, 1.16, 0.3)
       add(body, new THREE.BoxGeometry(0.3, 0.02, 0.01), accent, 0, 1.42, 0.285)
@@ -655,6 +671,8 @@ export function EscapeRoom({ dayNo, tasks, fieldSize, rank, streak, closesAt, lo
           setTrail(target ? curveTo(you.position.clone(), target) : null, target ? `idle:${target.x},${target.z}:${you.position.x.toFixed(1)},${you.position.z.toFixed(1)}` : 'none')
         }
         you.rotation.y = heading
+        // in the hub's preview the player faces the viewer; in the mission they face the room
+        body.rotation.y += ((L.mission ? 0 : Math.PI) - body.rotation.y) * Math.min(1, dt * 5)
         const w = moving ? t * 8.5 : 0, sw = moving ? Math.sin(w) : 0
         legL.rotation.x = sw * 0.6; legR.rotation.x = -sw * 0.6
         shinL.rotation.x = moving ? Math.max(0, -Math.sin(w)) * 0.9 : 0; shinR.rotation.x = moving ? Math.max(0, Math.sin(w)) * 0.9 : 0
@@ -677,6 +695,10 @@ export function EscapeRoom({ dayNo, tasks, fieldSize, rank, streak, closesAt, lo
         camPos.copy(you.position).addScaledVector(fwd, -dist).addScaledVector(side, 0.6).setY(h)
         camPos.x = Math.max(-HW + 0.4, Math.min(HW - 0.4, camPos.x)); camPos.z = Math.max(BACK + 0.4, Math.min(FRONT - 0.75, camPos.z))
         followLook.copy(you.position).addScaledVector(fwd, 3.5).addScaledVector(side, 0.6).setY(1.35)
+        if (!L.mission && entry < 0) {
+          // the hub's preview: the player stands centred, facing the viewer, the vault doors behind
+          camPos.copy(you.position).addScaledVector(fwd, tall ? -3.4 : -2.7).setY(1.45); followLook.copy(you.position).setY(tall ? 0.95 : 0.8)
+        }
         if (entry >= 0) {
           // watched from inside the room, then the camera swings round behind the avatar
           const k0 = clamp((entry - (WALK_IN + 1.5)) / 1.2, 0, 1), k = k0 * k0 * (3 - 2 * k0)
@@ -684,6 +706,8 @@ export function EscapeRoom({ dayNo, tasks, fieldSize, rank, streak, closesAt, lo
         } else { camera.position.copy(camPos); look.copy(followLook) }
         if (shake > 0) { camera.position.x += (Math.random() - 0.5) * 0.14 * shake; camera.position.y += (Math.random() - 0.5) * 0.14 * shake }
         camera.lookAt(look)
+        cut.visible = cutReady && !L.mission && entry < 0; body.visible = !cut.visible
+        if (cut.visible) cut.lookAt(camera.position.x, you.position.y + cutH / 2, camera.position.z)
 
         // the "tap to enter" prompt over the next door
         if (promptEl) {
@@ -822,12 +846,12 @@ export function EscapeRoom({ dayNo, tasks, fieldSize, rank, streak, closesAt, lo
         <>
           {/* viewport corner brackets */}
           {['left-2 top-2 border-l-2 border-t-2', 'right-2 top-2 border-r-2 border-t-2', 'left-2 bottom-2 border-l-2 border-b-2', 'right-2 bottom-2 border-r-2 border-b-2'].map((c) => <span key={c} aria-hidden="true" className={`pointer-events-none absolute h-5 w-5 border-[#10b981] ${c}`} />)}
-          <div className="absolute right-3 top-12 flex overflow-hidden rounded-md border border-[#232f42] bg-[#080b10]/80 font-mono text-[10.5px] font-semibold uppercase tracking-[0.08em] backdrop-blur-sm" role="group" aria-label="Choose your player">
+          {onAvatar && <div className="absolute right-3 top-12 flex overflow-hidden rounded-md border border-[#232f42] bg-[#080b10]/80 font-mono text-[10.5px] font-semibold uppercase tracking-[0.08em] backdrop-blur-sm" role="group" aria-label="Choose your player">
             {(['m', 'f'] as const).map((a) => (
               <button key={a} type="button" aria-pressed={avatar === a} onClick={() => onAvatar(a)}
                 className={`px-2.5 py-1.5 outline-none focus-visible:ring-2 focus-visible:ring-white ${avatar === a ? 'bg-[#10b981] text-[#04130d]' : 'text-[#8B95A7]'}`}>{a === 'm' ? 'Male' : 'Female'}</button>
             ))}
-          </div>
+          </div>}
           <p className="pointer-events-none absolute left-4 top-3 font-mono text-[10px] uppercase tracking-[0.16em] text-[#38bdf8]">Safehouse · Day {pad(dayNo)} · {cleared}/{tasks.length} vaults</p>
           <div className="absolute inset-x-0 bottom-4 flex flex-col items-center gap-1.5 px-4">
             {locked
