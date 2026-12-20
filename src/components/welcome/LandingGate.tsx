@@ -56,7 +56,7 @@ export default function LandingGate({ children }: { children: React.ReactNode })
         // Logged-in students never need the funnel — straight to their dashboard.
         const { data: { session } } = await getSupabaseBrowserClient().auth.getSession()
         if (cancelled) return
-        if (session) { router.replace('/dashboard'); return }
+        if (session) { router.replace('/tournament'); return }
 
         // Returning visitor who already chose a language → the landing.
         let hasLang = false

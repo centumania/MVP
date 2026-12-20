@@ -59,7 +59,7 @@ function ConfirmInner() {
           if (session) {
             console.log('[confirm] Session found via hash (implicit flow) — proceeding')
             setState('success')
-            router.replace('/dashboard')
+            router.replace('/tournament')
             return
           }
           // Truly expired / invalid
@@ -69,7 +69,7 @@ function ConfirmInner() {
         }
 
         setState('success')
-        router.replace('/dashboard')
+        router.replace('/tournament')
         return
       }
 
@@ -81,7 +81,7 @@ function ConfirmInner() {
       if (session) {
         console.log('[confirm] Session confirmed (implicit flow)')
         setState('success')
-        router.replace('/dashboard')
+        router.replace('/tournament')
         return
       }
 

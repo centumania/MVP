@@ -39,26 +39,6 @@ function Chip({ tone, children }: { tone: string; children: React.ReactNode }) {
   return <span className={`shrink-0 whitespace-nowrap rounded-full border px-3 py-1.5 text-[11px] font-semibold uppercase tracking-[0.08em] ${MONO}`} style={{ borderColor: `${tone}80`, color: tone, backgroundColor: `${tone}14` }}>{children}</span>
 }
 
-function MissionCard({ t, n, roomLocked }: { t: TaskView; n: number; roomLocked: boolean }) {
-  const state = roomLocked ? 'locked' : t.state
-  const w = worldOf(t.code)
-  const tone = state === 'cleared' ? '#10b981' : state === 'current' ? '#f59e0b' : '#8B95A7'
-  const tag = state === 'cleared' ? '✓ Completed' : state === 'current' ? (t.open ? 'Active' : 'Not loaded') : 'Locked'
-  return (
-    <li>
-      <div className="w-full rounded-lg border bg-[#151c28] px-3.5 py-3 text-left"
-        style={{ borderColor: state === 'locked' ? '#232f42' : `${tone}99`, backgroundColor: state === 'current' ? '#f59e0b12' : state === 'cleared' ? '#10b98110' : undefined }}>
-        <span className="flex items-start justify-between gap-2">
-          <span className={`min-w-0 text-[14.5px] font-semibold leading-snug ${state === 'locked' ? 'text-[#8B95A7]' : 'text-[#F3F5F8]'}`}>{t.title}</span>
-          <span className={`shrink-0 rounded-full border px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.08em] ${MONO}`} style={{ borderColor: `${tone}80`, color: tone }}>{tag}</span>
-        </span>
-        <span className="mt-1 block text-[12px] text-[#8B95A7]">Door {pad(n)} · {t.code || t.kind} · {w.name} <span style={TA}>· {w.ta}</span></span>
-        <span className="mt-2 block h-1 overflow-hidden rounded-full bg-[#232f42]"><span className="block h-full" style={{ width: state === 'cleared' ? '100%' : '0%', backgroundColor: tone }} /></span>
-      </div>
-    </li>
-  )
-}
-
 /** The radar of subject worlds: one spoke per world the open days touch, one dot per task. */
 function Worlds({ tasks }: { tasks: TaskView[] }) {
   const groups = WORLDS.map((w) => ({ w, list: tasks.filter((t) => worldOf(t.code) === w) })).filter((g) => g.list.length > 0)
@@ -199,11 +179,10 @@ function Hub({ c, state, onJoin, busy, note, onTask, onTab }: {
               <span className={`${MONO} text-[11px] text-[#8B95A7]`}>[ {done} / {shown.tasks.length} complete ]</span>
             </div>
             <p className="mt-0.5 text-[12px] text-[#8B95A7]">{day(shown.date)} <span style={TA}>· இன்றைய பணிகள்</span></p>
-            <p className="mt-1 text-[12px] text-[#8B95A7]">Status only. Each class is opened at its door inside the room.</p>
-            <ul className="mt-2.5 space-y-2">
-              {shown.tasks.map((t, i) => <MissionCard key={t.id} t={t} n={i + 1} roomLocked={roomLocked} />)}
-              {shown.tasks.length === 0 && <li className="text-[13px] text-[#8B95A7]">No missions are set for this day.</li>}
-            </ul>
+            <p className="mt-1 text-[12px] text-[#8B95A7]">Walk to a door inside the room to open its class.</p>
+            <div className="mt-2.5 flex gap-1.5" aria-hidden>
+              {shown.tasks.map((t) => <span key={t.id} className="h-1.5 flex-1 rounded-full" style={{ backgroundColor: !roomLocked && t.state === 'cleared' ? '#10b981' : '#232f42' }} />)}
+            </div>
           </section>
         </div>
 

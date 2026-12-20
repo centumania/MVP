@@ -10,6 +10,7 @@
  * Refund (risk reversal) → Testimonials (social proof) →
  * Pricing (offer) → FAQ (objections) → Closing (final push).
  */
+import Link from 'next/link'
 import Nav from './Nav'
 import Hero from './Hero'
 import Problem from './Problem'
@@ -50,6 +51,9 @@ export default function LandingV2() {
       style={{ fontFamily: 'var(--font-inter), Inter, system-ui, sans-serif' }}
     >
       <style>{REVEAL_CSS}</style>
+      <Link href="/tournament" className="block bg-[#0B0E14] px-4 py-3 text-center text-[14px] font-semibold text-[#F3F5F8]">
+        <span className="text-[#f59e0b]">Puducherry UDC · The Tournament</span> — 3 days free. Enter the 3D escape arena <span aria-hidden>→</span>
+      </Link>
       <Nav />
       <main id="main-content">
         <Hero />

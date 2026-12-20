@@ -56,7 +56,7 @@ export default function RegisterPage() {
         password: form.password,
       })
       if (signInError) { setSuccess(true); return }
-      window.location.href = '/dashboard'
+      window.location.href = '/tournament'
     } catch {
       setError('Something went wrong. Please try again.')
     } finally {

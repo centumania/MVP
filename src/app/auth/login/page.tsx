@@ -52,11 +52,11 @@ function LoginForm() {
           .select('is_admin')
           .eq('id', data.user.id)
           .single()
-        router.push(profile?.is_admin ? '/admin' : '/dashboard')
+        router.push(profile?.is_admin ? '/admin' : '/tournament')
         router.refresh()
         return
       }
-      router.push('/dashboard')
+      router.push('/tournament')
       router.refresh()
     } catch {
       setError('Something went wrong. Please try again.')
