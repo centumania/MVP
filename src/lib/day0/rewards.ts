@@ -78,7 +78,7 @@ export function scoreStudent(
       { label: `Class verified to ${minWatchPct}%`, xp: XP.classVerified, earned: watched },
       { label: 'Notes read for at least a minute', xp: XP.notesOpened, earned: (p?.notes_seconds ?? 0) >= NOTES_MIN_S },
       { label: first ? `First attempt: ${firstCorrect} of ${first.total ?? paperSize} correct` : 'First attempt: correct answers', xp: first ? XP.firstAttemptCorrect * firstCorrect : XP.firstAttemptCorrect * paperSize, earned: !!first && firstCorrect > 0 },
-      { label: 'Segment mastered', xp: XP.mastered, earned: isMastered },
+      { label: 'Class mastered', xp: XP.mastered, earned: isMastered },
       { label: first && first.correct !== first.total ? 'Mastered on the first attempt (no longer available)' : 'Mastered on the first attempt', xp: XP.firstAttemptMastery, earned: masteredNo === 1 },
     ]
     if (comebacks > 0) lines.push({ label: `Revised as Nila advised, then got it right (${comebacks} concept${comebacks > 1 ? 's' : ''})`, xp: XP.comeback * comebacks, earned: true })

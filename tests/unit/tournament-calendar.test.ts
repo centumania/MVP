@@ -7,6 +7,7 @@ describe('tournament calendar', () => {
     expect(dayOn('2026-12-21', [], 30, '2026-12-21')).toBe(1)
     expect(dateOfDay('2026-12-21', [], 30)).toBe('2027-01-19')
     expect(dayOn('2026-12-21', [], 30, '2027-01-25')).toBe(31)
+    expect(dateOfDay('2026-12-21', [], 34)).toBe('2027-01-23')   // Paper II's last day, before the 24 Jan exam
     expect(istDate(Date.parse('2026-12-20T19:00:00Z'))).toBe('2026-12-21')   // 00:30 on the 21st in India
   })
   it('sorts a cleared task into the window, the day, or late', () => {

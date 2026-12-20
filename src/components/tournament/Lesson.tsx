@@ -30,7 +30,10 @@ export default function Lesson({ code }: { code: string }) {
 
   useEffect(() => { const t = window.setTimeout(() => void refresh(), 0); return () => window.clearTimeout(t) }, [refresh])
 
-  const seg = state?.segments.find((s) => s.key === segKey) ?? null
+  // A class with one part opens straight into it; leaving it goes back to the hub.
+  const single = state?.segments.length === 1 ? state.segments[0] : null
+  const seg = state?.segments.find((s) => s.key === segKey) ?? (single && single.status !== 'locked' ? single : null)
+  const toHub = () => { window.location.assign('/tournament') }
   const cleared = state ? state.segments.filter((s) => s.status === 'mastered').length : 0
 
   return (
@@ -76,10 +79,10 @@ export default function Lesson({ code }: { code: string }) {
           </>
         )}
         {seg && state && (
-          <SegmentStep key={seg.key} seg={seg} minWatchPct={state.minWatchPct} rewards={state.rewards}
-            onBack={() => { setSegKey(null); void refresh() }} onChanged={refresh}
+          <SegmentStep arena key={seg.key} seg={seg} minWatchPct={state.minWatchPct} rewards={state.rewards} mark={state.watermark}
+            onBack={() => { if (single) toHub(); else { setSegKey(null); void refresh() } }} onChanged={refresh}
             isLast={seg.position === state.segments.length}
-            onNext={() => { const n = state.segments.find((s) => s.position === seg.position + 1); void refresh(); setSegKey(n ? n.key : null) }} />
+            onNext={() => { const n = state.segments.find((s) => s.position === seg.position + 1); if (!n && single) { toHub(); return } void refresh(); setSegKey(n ? n.key : null) }} />
         )}
       </div>
     </main>

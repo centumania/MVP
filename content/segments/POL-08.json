@@ -1,0 +1,596 @@
+{
+  "code": "POL-08",
+  "title": "The President of India",
+  "paper": "p2",
+  "language": "ta",
+  "video_file": "POL-08-President-Masterclass-V2-1080p.mp4",
+  "video_seconds": 1360,
+  "parts": [
+    {
+      "key": "POL-08-a",
+      "title": "குடியரசுத் தலைவர்: தேர்தல், பதவிக்காலம், Impeachment, அதிகாரங்கள், Veto, Ordinance, Pardon",
+      "start_s": 0,
+      "end_s": 1360,
+      "concepts": [
+        {
+          "key": "office_election",
+          "title": "Articles 52, 53, 73 மற்றும் Electoral College (Articles 54, 55, 71)",
+          "start_s": 0,
+          "end_s": 167
+        },
+        {
+          "key": "term_oath",
+          "title": "பதவிக்காலம், தகுதிகள், Oath, பதவி காலியாதல் (Articles 56–60, 62)",
+          "start_s": 167,
+          "end_s": 320
+        },
+        {
+          "key": "impeachment",
+          "title": "Impeachment (Article 61); தேர்தலிலும் Impeachment-இலும் யார் பங்கேற்பர்",
+          "start_s": 320,
+          "end_s": 458
+        },
+        {
+          "key": "powers",
+          "title": "அதிகாரங்களின் வகைகள், 104வது திருத்தம், Situational Discretion",
+          "start_s": 458,
+          "end_s": 616
+        },
+        {
+          "key": "veto_ordinance",
+          "title": "Veto (Article 111) மற்றும் Ordinance (Article 123)",
+          "start_s": 616,
+          "end_s": 895
+        },
+        {
+          "key": "pardon_presidents",
+          "title": "Pardoning Powers (Article 72), President vs Governor, முக்கியக் குடியரசுத் தலைவர்கள்",
+          "start_s": 895,
+          "end_s": 1057
+        }
+      ],
+      "questions": [
+        {
+          "id": "POL-08-a-01",
+          "topic": "POL-08",
+          "concept": "office_election",
+          "qtype": "standard",
+          "question": "Who among the following are not part of the Electoral College (Article 54) that elects the President?\n\nகுடியரசுத் தலைவரைத் தேர்ந்தெடுக்கும் Electoral College-ல் (Article 54) இடம்பெறாதவர்கள் யார்?",
+          "options": [
+            "Elected members of the Lok Sabha / மக்களவையின் தேர்ந்தெடுக்கப்பட்ட உறுப்பினர்கள்",
+            "Elected members of the Rajya Sabha / மாநிலங்களவையின் தேர்ந்தெடுக்கப்பட்ட உறுப்பினர்கள்",
+            "Elected members of the Legislative Assemblies of Delhi and Puducherry / டெல்லி, புதுச்சேரி சட்டமன்றங்களின் தேர்ந்தெடுக்கப்பட்ட உறுப்பினர்கள்",
+            "Elected members of the State Legislative Councils / மாநில Legislative Council-களின் தேர்ந்தெடுக்கப்பட்ட உறுப்பினர்கள்"
+          ],
+          "correct": 3,
+          "explanation": "Members of a Legislative Council (MLCs), whether elected or nominated, are not in the Electoral College. The trap is to think that MLCs are included because the words \"elected members\" appear. The MLAs of Delhi and Puducherry were included by the 70th Amendment.\n\nLegislative Council (MLC) உறுப்பினர்கள், தேர்ந்தெடுக்கப்பட்டவரானாலும் நியமிக்கப்பட்டவரானாலும், Electoral College-ல் இல்லை. \"தேர்ந்தெடுக்கப்பட்ட உறுப்பினர்கள்\" என்ற சொல் இருப்பதால் MLC-களும் சேர்வர் என்று நினைப்பதே பொறி. டெல்லி, புதுச்சேரி MLA-க்கள் 70வது திருத்தம் மூலம் சேர்க்கப்பட்டவர்கள்.",
+          "source_ref": "POL-08 lesson pack L02, Electoral College (Art 54) – EXCLUDED (record C067)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q1"
+        },
+        {
+          "id": "POL-08-a-02",
+          "topic": "POL-08",
+          "concept": "office_election",
+          "qtype": "standard",
+          "question": "Which Amendment included the elected members of the Legislative Assemblies of Delhi and Puducherry in the Electoral College?\n\nடெல்லி மற்றும் புதுச்சேரி சட்டமன்றங்களின் தேர்ந்தெடுக்கப்பட்ட உறுப்பினர்களை Electoral College-ல் சேர்த்த திருத்தம் எது?",
+          "options": [
+            "70th Amendment / 70வது திருத்தம்",
+            "69th Amendment / 69வது திருத்தம்",
+            "84th Amendment / 84வது திருத்தம்",
+            "104th Amendment / 104வது திருத்தம்"
+          ],
+          "correct": 0,
+          "explanation": "The 70th Amendment (1992) included the elected members of these two Assemblies. The 84th Amendment relates to freezing the 1971 Census population for calculating the value of votes; it causes confusion because it comes in the same lesson.\n\n70வது திருத்தம் (1992) இவ்விரு சட்டமன்றங்களின் தேர்ந்தெடுக்கப்பட்ட உறுப்பினர்களைச் சேர்த்தது. 84வது திருத்தம் என்பது வாக்கு மதிப்புக் கணக்கீட்டுக்கு 1971 Census மக்கள்தொகையை முடக்கி வைத்தது தொடர்பானது; அதே பாடத்தில் வருவதால் குழம்பும்.",
+          "source_ref": "POL-08 lesson pack L02, Electoral College (Art 54) – 70th Amendment Act, 1992 (record C067)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q2"
+        },
+        {
+          "id": "POL-08-a-03",
+          "topic": "POL-08",
+          "concept": "office_election",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. The election of the President is held by Proportional Representation by Single Transferable Vote, through Secret Ballot.\n2. In this election, parties may issue a whip to their members.\n3. The value of the vote of an MLA is calculated on the basis of the population of the 1971 Census.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. குடியரசுத் தலைவர் தேர்தல், Proportional Representation by Single Transferable Vote முறையில், Secret Ballot மூலம் நடைபெறுகிறது.\n2. இத்தேர்தலில் கட்சிகள் தம் உறுப்பினர்களுக்கு whip பிறப்பிக்கலாம்.\n3. ஒரு MLA-வின் வாக்கு மதிப்பு 1971 Census மக்கள்தொகையின் அடிப்படையில் கணக்கிடப்படுகிறது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3"
+          ],
+          "correct": 1,
+          "explanation": "Statements 1 and 3 are correct. Statement 2 is wrong: this is a Secret Ballot election; there is no place for a party whip. The trap is to think that a whip applies here too because it applies to votes in Parliament.\n\nகூற்று 1, 3 சரி. கூற்று 2 தவறு: இது Secret Ballot தேர்தல்; கட்சி whip-க்கு இடமில்லை. Parliament வாக்கெடுப்புகளில் whip உண்டு என்பதால் இங்கும் உண்டு என்று நினைப்பதே பொறி.",
+          "source_ref": "POL-08 lesson pack L02, Manner of Election (Art 55) (record C068)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-08-a-04",
+          "topic": "POL-08",
+          "concept": "office_election",
+          "qtype": "standard",
+          "question": "How many Proposers and Seconders are needed for the nomination of a candidate in the election of the President?\n\nகுடியரசுத் தலைவர் தேர்தலில் ஒரு வேட்பாளரின் வேட்புமனுவுக்கு எத்தனை Proposers மற்றும் Seconders தேவை?",
+          "options": [
+            "10 + 10",
+            "20 + 20",
+            "50 + 50",
+            "100 + 100"
+          ],
+          "correct": 2,
+          "explanation": "For the election of the President, 50 Proposers + 50 Seconders. 20 + 20 is for the election of the Vice-President; interchanging the two is the usual mistake.\n\nகுடியரசுத் தலைவர் தேர்தலுக்கு 50 Proposers + 50 Seconders. 20 + 20 என்பது துணைக் குடியரசுத் தலைவர் தேர்தலுக்கு உரியது; இரண்டையும் மாற்றிப் போடுவதே வழக்கமான தவறு.",
+          "source_ref": "POL-08 lesson pack L02, Manner of Election – Proposers & Seconders (record C068)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q15"
+        },
+        {
+          "id": "POL-08-a-05",
+          "topic": "POL-08",
+          "concept": "office_election",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): All disputes relating to the election of the President are decided only by the Supreme Court.\nReason (R): In the Electoral College that elects the President, only elected members vote.\n\nகூற்று (Assertion - A): குடியரசுத் தலைவர் தேர்தல் தொடர்பான எல்லாத் தகராறுகளையும் உச்ச நீதிமன்றம் மட்டுமே தீர்க்கும்.\nகாரணம் (Reason - R): குடியரசுத் தலைவரைத் தேர்ந்தெடுக்கும் Electoral College-ல் தேர்ந்தெடுக்கப்பட்ட உறுப்பினர்கள் மட்டுமே வாக்களிக்கின்றனர்.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both are correct facts: the first is Article 71, the second is Article 54. But the rule on who votes is not the reason why only the Supreme Court decides the disputes; the two are separate provisions.\n\nஇரண்டும் சரியான உண்மைகள்: முதலாவது Article 71, இரண்டாவது Article 54. ஆனால் யார் வாக்களிக்கின்றனர் என்ற விதி, தகராறுகளை உச்ச நீதிமன்றம் மட்டுமே தீர்க்கும் என்பதற்கான காரணம் அல்ல; இரண்டும் தனித்தனி விதிகள்.",
+          "source_ref": "POL-08 lesson pack L02, Art 71 (record C084) மற்றும் Electoral College (Art 54) (record C067)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q6"
+        },
+        {
+          "id": "POL-08-a-06",
+          "topic": "POL-08",
+          "concept": "term_oath",
+          "qtype": "standard",
+          "question": "To whom should the President submit the letter of resignation?\n\nகுடியரசுத் தலைவர் தம் பதவி விலகல் கடிதத்தை யாரிடம் அளிக்க வேண்டும்?",
+          "options": [
+            "Chief Justice of India / இந்தியத் தலைமை நீதிபதி",
+            "Prime Minister / பிரதமர்",
+            "Speaker of the Lok Sabha / மக்களவை சபாநாயகர்",
+            "Vice-President / துணைக் குடியரசுத் தலைவர்"
+          ],
+          "correct": 3,
+          "explanation": "Under Article 56, the letter of resignation is addressed to the Vice-President, who immediately communicates it to the Speaker of the Lok Sabha. The Speaker only receives the information; the letter is not submitted to the Speaker.\n\nArticle 56-ன்படி பதவி விலகல் கடிதம் துணைக் குடியரசுத் தலைவருக்கு அளிக்கப்படுகிறது; அவர் அதை உடனே மக்களவை சபாநாயகருக்குத் தெரிவிக்கிறார். சபாநாயகர் தகவல் பெறுபவர் மட்டுமே; கடிதம் அவருக்கு அளிக்கப்படுவதில்லை.",
+          "source_ref": "POL-08 lesson pack L03, Term (Art 56) (record C069)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q7"
+        },
+        {
+          "id": "POL-08-a-07",
+          "topic": "POL-08",
+          "concept": "term_oath",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. The minimum age to become President is 35.\n2. The person should be qualified for election as a member of the Rajya Sabha.\n3. An Indian citizen who acquired citizenship by naturalisation can also become President.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. குடியரசுத் தலைவர் ஆக குறைந்தபட்ச வயது 35.\n2. அவர் மாநிலங்களவை (Rajya Sabha) உறுப்பினராகத் தேர்ந்தெடுக்கப்படத் தகுதி பெற்றிருக்க வேண்டும்.\n3. Naturalisation மூலம் குடியுரிமை பெற்ற இந்தியக் குடிமகனும் குடியரசுத் தலைவர் ஆகலாம்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3"
+          ],
+          "correct": 0,
+          "explanation": "Statements 1 and 3 are correct. Statement 2 is wrong: what Article 58 requires is qualification for election as a member of the Lok Sabha. Changing only the House is the trap here.\n\nகூற்று 1, 3 சரி. கூற்று 2 தவறு: Article 58 கேட்பது மக்களவை (Lok Sabha) உறுப்பினராகத் தேர்ந்தெடுக்கப்படும் தகுதி. அவையை மட்டும் மாற்றி வைப்பதே இங்குள்ள பொறி.",
+          "source_ref": "POL-08 lesson pack L03, Qualifications (Art 58) (record C071)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-08-a-08",
+          "topic": "POL-08",
+          "concept": "term_oath",
+          "qtype": "standard",
+          "question": "Who administers the oath of office to the President?\n\nகுடியரசுத் தலைவருக்குப் பதவிப்பிரமாணம் (Oath) செய்து வைப்பவர் யார்?",
+          "options": [
+            "Chief Justice of India (CJI) / இந்தியத் தலைமை நீதிபதி (CJI)",
+            "Vice-President / துணைக் குடியரசுத் தலைவர்",
+            "Prime Minister / பிரதமர்",
+            "Speaker of the Lok Sabha / மக்களவை சபாநாயகர்"
+          ],
+          "correct": 0,
+          "explanation": "Under Article 60, the Chief Justice of India (or, in the absence of the CJI, the senior-most judge of the Supreme Court) administers the oath. The Vice-President is the one who receives the letter of resignation and has nothing to do with the oath.\n\nArticle 60-ன்படி இந்தியத் தலைமை நீதிபதி (அவர் இல்லையெனில் மூத்த உச்ச நீதிமன்ற நீதிபதி) பதவிப்பிரமாணம் செய்து வைக்கிறார். துணைக் குடியரசுத் தலைவர் என்பவர் பதவி விலகல் கடிதத்தைப் பெறுபவர்; பதவிப்பிரமாணத்துடன் அவருக்குத் தொடர்பில்லை.",
+          "source_ref": "POL-08 lesson pack L03, Oath (Art 60) (record C073)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-08-a-09",
+          "topic": "POL-08",
+          "concept": "term_oath",
+          "qtype": "tricky",
+          "question": "Where in the Constitution is the text of the oath of the President found?\n\nகுடியரசுத் தலைவரின் பதவிப்பிரமாண வாசகம் அரசியலமைப்பில் எங்கு உள்ளது?",
+          "options": [
+            "Third Schedule / Third Schedule (3வது அட்டவணை)",
+            "Article 60",
+            "Fourth Schedule / Fourth Schedule (4வது அட்டவணை)",
+            "Article 56"
+          ],
+          "correct": 1,
+          "explanation": "The oath of the President is in Article 60 itself; it is not in the Third Schedule. The trap is to think of the Third Schedule whenever oaths are mentioned.\n\nகுடியரசுத் தலைவரின் பதவிப்பிரமாணம் Article 60-லேயே உள்ளது; Third Schedule-ல் இல்லை. பதவிப்பிரமாணங்கள் என்றாலே Third Schedule என்று நினைப்பதுதான் பொறி.",
+          "source_ref": "POL-08 lesson pack L03, Oath (Art 60) – NOT in Schedule 3 (record C073)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-08-a-10",
+          "topic": "POL-08",
+          "concept": "term_oath",
+          "qtype": "application",
+          "question": "When the office of President falls vacant and the office of Vice-President is also vacant, who acts as President (Acting President)?\n\nகுடியரசுத் தலைவர் பதவி காலியாகும்போது துணைக் குடியரசுத் தலைவர் பதவியும் காலியாக இருந்தால், Acting President ஆகச் செயல்படுபவர் யார்?",
+          "options": [
+            "Prime Minister / பிரதமர்",
+            "Speaker of the Lok Sabha / மக்களவை சபாநாயகர்",
+            "Chief Justice of India (CJI) / இந்தியத் தலைமை நீதிபதி (CJI)",
+            "Senior-most Governor / மூத்த ஆளுநர்"
+          ],
+          "correct": 2,
+          "explanation": "If both offices are vacant, the Chief Justice of India becomes the Acting President; Justice M. Hidayatullah acted so in 1969. Neither the Prime Minister nor the Speaker is in this line.\n\nஇரு பதவிகளும் காலியாக இருந்தால் இந்தியத் தலைமை நீதிபதி Acting President ஆகிறார்; 1969-ல் Justice M. Hidayatullah அவ்வாறு செயல்பட்டார். பிரதமரோ சபாநாயகரோ இந்த வரிசையில் இல்லை.",
+          "source_ref": "POL-08 lesson pack L03, Vacancy (Art 62) – Justice M. Hidayatullah, 1969 (record C075)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q14"
+        },
+        {
+          "id": "POL-08-a-11",
+          "topic": "POL-08",
+          "concept": "impeachment",
+          "qtype": "standard",
+          "question": "What is the only ground stated in the Constitution for removing the President by impeachment?\n\nகுடியரசுத் தலைவரை Impeachment மூலம் நீக்க அரசியலமைப்பு கூறும் ஒரே காரணம் எது?",
+          "options": [
+            "Violation of the Constitution / அரசியலமைப்பை மீறுதல் (Violation of the Constitution)",
+            "Proved misbehaviour / நிரூபிக்கப்பட்ட தவறான நடத்தை (Proved misbehaviour)",
+            "Incapacity / இயலாமை (Incapacity)",
+            "Corruption / ஊழல்"
+          ],
+          "correct": 0,
+          "explanation": "The only ground stated in Article 61 is \"Violation of the Constitution\"; this phrase is not defined in the Constitution. Proved misbehaviour and incapacity are known as the grounds for the removal of judges; applying them here is wrong.\n\nArticle 61 கூறும் ஒரே காரணம் \"Violation of the Constitution\"; இந்தச் சொற்றொடருக்கு அரசியலமைப்பில் வரையறை இல்லை. Proved misbehaviour, incapacity என்பவை நீதிபதிகளை நீக்குவதற்கான காரணங்களாக அறியப்படுபவை; அவற்றை இங்கு பொருத்துவது தவறு.",
+          "source_ref": "POL-08 lesson pack L04, Impeachment – Single Ground (record C074)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q5"
+        },
+        {
+          "id": "POL-08-a-12",
+          "topic": "POL-08",
+          "concept": "impeachment",
+          "qtype": "tricky",
+          "question": "By what majority must the impeachment resolution be passed in each House?\n\nImpeachment தீர்மானம் ஒவ்வொரு அவையிலும் எந்தப் பெரும்பான்மையுடன் நிறைவேற வேண்டும்?",
+          "options": [
+            "2/3 of the members present and voting / வந்திருந்து வாக்களிப்போரில் 2/3 பங்கு",
+            "2/3 of the total membership of the House / அவையின் மொத்த உறுப்பினர் எண்ணிக்கையில் 2/3 பங்கு",
+            "Simple majority of the total membership of the House / அவையின் மொத்த உறுப்பினர் எண்ணிக்கையில் சாதாரணப் பெரும்பான்மை",
+            "3/4 of the total membership of the House / அவையின் மொத்த உறுப்பினர் எண்ணிக்கையில் 3/4 பங்கு"
+          ],
+          "correct": 1,
+          "explanation": "Article 61: 2/3 of the total membership of the House is required. \"2/3 of the members present and voting\" is a different kind of majority; since the fraction 2/3 is the same, the mistake happens over what it is 2/3 of.\n\nArticle 61: அவையின் மொத்த உறுப்பினர் எண்ணிக்கையில் (total membership) 2/3 பங்கு தேவை. \"வந்திருந்து வாக்களிப்போரில் 2/3\" என்பது வேறு வகைப் பெரும்பான்மை; 2/3 என்ற பின்னம் ஒன்றே என்பதால் எதன் 2/3 என்பதில்தான் தவறு நடக்கும்.",
+          "source_ref": "POL-08 lesson pack L04, Impeachment – Quasi-Judicial Procedure (record C074)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q4"
+        },
+        {
+          "id": "POL-08-a-13",
+          "topic": "POL-08",
+          "concept": "impeachment",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. The impeachment charge can be initiated in either of the two Houses of Parliament.\n2. The resolution containing the charge must be signed by 1/4 of the total members of that House, and 14 days' notice must be given.\n3. The elected members of the State Legislative Assemblies also take part in the impeachment process.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Impeachment குற்றச்சாட்டை Parliament-ன் இரு அவைகளில் எதிலும் தொடங்கலாம்.\n2. குற்றச்சாட்டுத் தீர்மானத்தில் அந்த அவையின் மொத்த உறுப்பினர்களில் 1/4 பங்கினர் கையெழுத்திட வேண்டும்; 14 நாள் முன்னறிவிப்பு தர வேண்டும்.\n3. மாநிலச் சட்டமன்றங்களின் தேர்ந்தெடுக்கப்பட்ட உறுப்பினர்களும் Impeachment நடைமுறையில் பங்கேற்கின்றனர்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3"
+          ],
+          "correct": 2,
+          "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: MLAs vote in the election, but impeachment takes place only in the two Houses of Parliament, and they have no part in it. The trap is to think that those who elect are the ones who remove.\n\nகூற்று 1, 2 சரி. கூற்று 3 தவறு: MLA-க்கள் தேர்தலில் வாக்களிப்பர்; ஆனால் Impeachment என்பது Parliament-ன் இரு அவைகளில் மட்டும் நடப்பது, அதில் அவர்களுக்குப் பங்கில்லை. தேர்ந்தெடுப்பவர்களே நீக்குவர் என்று நினைப்பதுதான் பொறி.",
+          "source_ref": "POL-08 lesson pack L04, Impeachment Procedure மற்றும் Electoral College vs Impeachment Trap (record C074)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-08-a-14",
+          "topic": "POL-08",
+          "concept": "impeachment",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Nominated members of Parliament (Nominated MPs) take part in the impeachment process of the President.\nReason (R): Nominated members of Parliament are members of the Electoral College that elects the President.\n\nகூற்று (Assertion - A): நியமன Parliament உறுப்பினர்கள் (Nominated MPs) குடியரசுத் தலைவரின் Impeachment நடைமுறையில் பங்கேற்கின்றனர்.\nகாரணம் (Reason - R): நியமன Parliament உறுப்பினர்கள் குடியரசுத் தலைவரைத் தேர்ந்தெடுக்கும் Electoral College-ன் உறுப்பினர்கள் ஆவர்.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 2,
+          "explanation": "A is true: all the members of the House, including nominated members, take part in impeachment. R is false: the Electoral College has only elected members; nominated members do not vote in the election.\n\nA சரி: Impeachment-ல் அவையின் மொத்த உறுப்பினர்களும், நியமன உறுப்பினர்கள் உட்பட, பங்கேற்கின்றனர். R தவறு: Electoral College-ல் தேர்ந்தெடுக்கப்பட்ட உறுப்பினர்கள் மட்டுமே உள்ளனர்; நியமன உறுப்பினர்கள் தேர்தலில் வாக்களிப்பதில்லை.",
+          "source_ref": "POL-08 lesson pack L04, Electoral College vs Impeachment Trap (record C074)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q3"
+        },
+        {
+          "id": "POL-08-a-15",
+          "topic": "POL-08",
+          "concept": "impeachment",
+          "qtype": "application",
+          "question": "What is the role of an elected member (MLA) of the Puducherry Legislative Assembly in the election of the President and in the impeachment?\n\nபுதுச்சேரி சட்டமன்றத்தின் தேர்ந்தெடுக்கப்பட்ட உறுப்பினர் (MLA) ஒருவருக்கு, குடியரசுத் தலைவர் தேர்தலிலும் Impeachment-இலும் உள்ள பங்கு என்ன?",
+          "options": [
+            "Takes part in both / இரண்டிலும் பங்கேற்பார்",
+            "Has no part in either / இரண்டிலும் பங்கில்லை",
+            "No vote in the election; takes part in the impeachment / தேர்தலில் வாக்கில்லை; Impeachment-ல் பங்கேற்பார்",
+            "Votes in the election; has no part in the impeachment / தேர்தலில் வாக்களிப்பார்; Impeachment-ல் பங்கில்லை"
+          ],
+          "correct": 3,
+          "explanation": "The elected MLAs of the Legislative Assemblies, including Delhi and Puducherry, vote in the election; they do not take part in impeachment. The position \"no vote in the election, but a part in the impeachment\" belongs to nominated MPs; applying it to an MLA is wrong.\n\nடெல்லி, புதுச்சேரி உள்ளிட்ட சட்டமன்றங்களின் தேர்ந்தெடுக்கப்பட்ட MLA-க்கள் தேர்தலில் வாக்களிப்பர்; Impeachment-ல் பங்கேற்பதில்லை. \"தேர்தலில் வாக்கில்லை, Impeachment-ல் உண்டு\" என்ற நிலை நியமன MP-க்களுக்கு உரியது; அதை MLA-வுக்குப் பொருத்தினால் தவறு.",
+          "source_ref": "POL-08 lesson pack L04, Electoral College vs Impeachment Trap; L02, Electoral College (records C067, C074)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-08-a-16",
+          "topic": "POL-08",
+          "concept": "powers",
+          "qtype": "tricky",
+          "question": "At present, which members does the President nominate to Parliament?\n\nதற்போது குடியரசுத் தலைவர் Parliament-க்கு நியமிக்கும் உறுப்பினர்கள் யார்?",
+          "options": [
+            "12 to the Rajya Sabha; 2 Anglo-Indian members to the Lok Sabha / மாநிலங்களவைக்கு 12 பேர்; மக்களவைக்கு 2 Anglo-Indian உறுப்பினர்கள்",
+            "12 to the Rajya Sabha only / மாநிலங்களவைக்கு 12 பேர் மட்டும்",
+            "2 Anglo-Indian members to the Lok Sabha only / மக்களவைக்கு 2 Anglo-Indian உறுப்பினர்கள் மட்டும்",
+            "10 to the Rajya Sabha; 2 to the Lok Sabha / மாநிலங்களவைக்கு 10 பேர்; மக்களவைக்கு 2 பேர்"
+          ],
+          "correct": 1,
+          "explanation": "The practice of nominating 2 Anglo-Indian members to the Lok Sabha came to an end on 25 January 2020 through the 104th Amendment (2019). Now there are only the 12 members of the Rajya Sabha (literature, science, art, social service). The \"12 + 2\" found in older books is a wrong answer today.\n\nமக்களவைக்கு 2 Anglo-Indian உறுப்பினர்களை நியமிக்கும் முறை, 104வது திருத்தம் (2019) மூலம் 25 ஜனவரி 2020 அன்று முடிவுக்கு வந்தது. இப்போது மாநிலங்களவைக்கு 12 பேர் (இலக்கியம், அறிவியல், கலை, சமூக சேவை) மட்டுமே. பழைய நூல்களில் உள்ள \"12 + 2\" என்பது இன்று தவறான விடை.",
+          "source_ref": "POL-08 lesson pack GV Kaksha PDF Corrections (2) மற்றும் L05, Legislative powers (record C419)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-08-a-17",
+          "topic": "POL-08",
+          "concept": "powers",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. The President does not have constitutional discretion of the kind the Governor has.\n2. Appointing the Prime Minister when no party has a majority in the Lok Sabha (Hung Lok Sabha) is one of the President's situational discretions.\n3. The prior recommendation of the President is not required to introduce a Money Bill.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. ஆளுநருக்கு இருப்பது போன்ற அரசியலமைப்பு விருப்புரிமை (constitutional discretion) குடியரசுத் தலைவருக்கு இல்லை.\n2. எந்தக் கட்சிக்கும் பெரும்பான்மை இல்லாத மக்களவையில் (Hung Lok Sabha) பிரதமரை நியமிப்பது அவரது situational discretion-ல் ஒன்று.\n3. Money Bill-ஐ அறிமுகப்படுத்தக் குடியரசுத் தலைவரின் முன் பரிந்துரை (prior recommendation) தேவையில்லை.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+            "1 only / 1 மட்டும்",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3"
+          ],
+          "correct": 0,
+          "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: that the prior recommendation of the President is required for a Money Bill and for a Bill under Article 3 is one of the President's legislative powers.\n\nகூற்று 1, 2 சரி. கூற்று 3 தவறு: Money Bill மற்றும் Article 3-ன் கீழான Bill ஆகியவற்றுக்குக் குடியரசுத் தலைவரின் முன் பரிந்துரை தேவை என்பது அவரது legislative அதிகாரங்களில் ஒன்று.",
+          "source_ref": "POL-08 lesson pack L05, Legislative powers மற்றும் Situational Discretion (record P0017)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-08-a-18",
+          "topic": "POL-08",
+          "concept": "powers",
+          "qtype": "conceptual",
+          "question": "Which of the following does not fall within the situational discretion of the President?\n\nபின்வருவனவற்றில் குடியரசுத் தலைவரின் situational discretion-ல் அடங்காதது எது?",
+          "options": [
+            "Appointing the Prime Minister in a Hung Lok Sabha / Hung Lok Sabha-வில் பிரதமரை நியமித்தல்",
+            "Dismissing a Council of Ministers that has lost its majority / பெரும்பான்மை இழந்த அமைச்சரவையை நீக்குதல்",
+            "Refusing assent to a Constitutional Amendment Bill / Constitutional Amendment Bill-க்கு ஒப்புதல் அளிக்க மறுத்தல்",
+            "Dissolving the Lok Sabha when the Council of Ministers has lost its majority / அமைச்சரவை பெரும்பான்மை இழந்தபோது மக்களவையைக் கலைத்தல்"
+          ],
+          "correct": 2,
+          "explanation": "The three situational discretions the lesson gives: appointment of the Prime Minister in a Hung Lok Sabha, dismissing a Council of Ministers that has lost its majority, and dissolving the Lok Sabha. The President must give assent to a Constitutional Amendment Bill (24th Amendment, 1971); there is no discretion there.\n\nபாடம் தரும் மூன்று situational discretion: Hung Lok Sabha-வில் பிரதமர் நியமனம், பெரும்பான்மை இழந்த அமைச்சரவையை நீக்குதல், மக்களவையைக் கலைத்தல். Constitutional Amendment Bill-க்கு அவர் ஒப்புதல் அளித்தே ஆக வேண்டும் (24வது திருத்தம், 1971); அங்கு எந்த விருப்புரிமையும் இல்லை.",
+          "source_ref": "POL-08 lesson pack L05, Situational Discretion (record P0017); L06, Constitutional Amendment Bills",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-08-a-19",
+          "topic": "POL-08",
+          "concept": "veto_ordinance",
+          "qtype": "standard",
+          "question": "Which veto power does the President of India not have?\n\nஇந்தியக் குடியரசுத் தலைவரிடம் இல்லாத Veto அதிகாரம் எது?",
+          "options": [
+            "Absolute Veto",
+            "Suspensive Veto",
+            "Qualified Veto",
+            "Pocket Veto"
+          ],
+          "correct": 2,
+          "explanation": "The President of India has three vetoes: Absolute, Suspensive and Pocket; there is no Qualified Veto (that belongs to the American President). Taking the Suspensive Veto to be the Qualified Veto is the usual confusion.\n\nஇந்தியக் குடியரசுத் தலைவருக்கு Absolute, Suspensive, Pocket ஆகிய மூன்று Veto-க்கள் உண்டு; Qualified Veto இல்லை (அது அமெரிக்க அதிபருக்கு உரியது). Suspensive Veto-வை Qualified Veto என்று நினைப்பதே வழக்கமான குழப்பம்.",
+          "source_ref": "POL-08 lesson pack L06, Three Veto Powers (Art 111) – NO Qualified Veto",
+          "label": "practice",
+          "origin": "rewritten:LP-Q9"
+        },
+        {
+          "id": "POL-08-a-20",
+          "topic": "POL-08",
+          "concept": "veto_ordinance",
+          "qtype": "standard",
+          "question": "Which President used the Pocket Veto on the Indian Post Office (Amendment) Bill, 1986?\n\nIndian Post Office (Amendment) Bill, 1986 மீது Pocket Veto-வைப் பயன்படுத்திய குடியரசுத் தலைவர் யார்?",
+          "options": [
+            "Giani Zail Singh",
+            "Dr. Rajendra Prasad",
+            "R. Venkataraman",
+            "Neelam Sanjiva Reddy"
+          ],
+          "correct": 0,
+          "explanation": "In 1986 Giani Zail Singh (the 7th President) kept this Bill without either giving assent or returning it. The names get confused because R. Venkataraman was the next (8th) President.\n\n1986-ல் Giani Zail Singh (7வது குடியரசுத் தலைவர்) இந்த Bill-க்கு ஒப்புதலும் அளிக்காமல், திருப்பியும் அனுப்பாமல் வைத்திருந்தார். R. Venkataraman அவருக்கு அடுத்த (8வது) குடியரசுத் தலைவர் என்பதால் பெயர் குழம்பும்.",
+          "source_ref": "POL-08 lesson pack L06, Pocket Veto; L05, Notable Presidents (record P0017)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q11"
+        },
+        {
+          "id": "POL-08-a-21",
+          "topic": "POL-08",
+          "concept": "veto_ordinance",
+          "qtype": "application",
+          "question": "The President returns an Ordinary Bill for reconsideration. Parliament passes it again without change by a simple majority and sends it back. What must the President do now?\n\nகுடியரசுத் தலைவர் ஒரு சாதாரண மசோதாவை (Ordinary Bill) மறுபரிசீலனைக்குத் திருப்பி அனுப்புகிறார். Parliament அதை மாற்றமின்றி simple majority-யுடன் மீண்டும் நிறைவேற்றி அனுப்புகிறது. இப்போது குடியரசுத் தலைவர் என்ன செய்ய வேண்டும்?",
+          "options": [
+            "May return it once more / மீண்டும் ஒருமுறை திருப்பி அனுப்பலாம்",
+            "May refuse assent / ஒப்புதல் அளிக்க மறுக்கலாம்",
+            "Must summon a Joint Sitting / Joint Sitting கூட்ட வேண்டும்",
+            "Must give assent / ஒப்புதல் அளித்தே ஆக வேண்டும்"
+          ],
+          "correct": 3,
+          "explanation": "The Suspensive Veto can be used only once. If Parliament passes the Bill again by a simple majority, the President must give assent; there is no way to return it a second time.\n\nSuspensive Veto-வை ஒருமுறை மட்டுமே பயன்படுத்த முடியும். Parliament simple majority-யுடன் மீண்டும் நிறைவேற்றினால் குடியரசுத் தலைவர் ஒப்புதல் அளித்தே ஆக வேண்டும்; இரண்டாம் முறை திருப்பி அனுப்ப வழியில்லை.",
+          "source_ref": "POL-08 lesson pack L06, Suspensive Veto (Art 111)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-08-a-22",
+          "topic": "POL-08",
+          "concept": "veto_ordinance",
+          "qtype": "conceptual",
+          "question": "Can the President return a Money Bill to Parliament for reconsideration?\n\nMoney Bill ஒன்றைக் குடியரசுத் தலைவர் மறுபரிசீலனைக்காக Parliament-க்குத் திருப்பி அனுப்ப முடியுமா?",
+          "options": [
+            "Yes; only once / முடியும்; ஒருமுறை மட்டும்",
+            "Yes; if the Rajya Sabha recommends it / முடியும்; மாநிலங்களவை பரிந்துரைத்தால்",
+            "Yes; within 6 weeks / முடியும்; 6 வாரங்களுக்குள்",
+            "No; there is no Suspensive Veto for a Money Bill / முடியாது; Money Bill-க்கு Suspensive Veto இல்லை"
+          ],
+          "correct": 3,
+          "explanation": "There is no Suspensive Veto for a Money Bill; it cannot be returned. \"It may be returned once\" is the rule for an Ordinary Bill; applying it to a Money Bill as well is the mistake.\n\nMoney Bill-க்கு Suspensive Veto கிடையாது; அதைத் திருப்பி அனுப்ப முடியாது. \"ஒருமுறை திருப்பி அனுப்பலாம்\" என்பது Ordinary Bill-க்கான விதி; அதை Money Bill-க்கும் பொருத்துவதே தவறு.",
+          "source_ref": "POL-08 lesson pack L06, Suspensive Veto – NO Suspensive Veto on Money Bills",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-08-a-23",
+          "topic": "POL-08",
+          "concept": "veto_ordinance",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The President cannot use any veto on a Constitutional Amendment Bill.\nReason (R): The 24th Amendment (1971) made it obligatory for the President to give assent to a Constitutional Amendment Bill.\n\nகூற்று (Assertion - A): Constitutional Amendment Bill மீது குடியரசுத் தலைவர் எந்த Veto-வையும் பயன்படுத்த முடியாது.\nகாரணம் (Reason - R): 24வது திருத்தம் (1971), Constitutional Amendment Bill-க்குக் குடியரசுத் தலைவர் ஒப்புதல் அளிப்பதைக் கட்டாயமாக்கியது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true, and R is the reason for A. As the 24th Amendment made assent obligatory, the President can neither withhold assent, nor return the Bill, nor keep it pending.\n\nஇரண்டும் சரி; R தான் A-க்கான காரணம். 24வது திருத்தம் ஒப்புதலைக் கட்டாயமாக்கியதால், ஒப்புதலை மறுக்கவோ, திருப்பி அனுப்பவோ, கிடப்பில் போடவோ அவரால் முடியாது.",
+          "source_ref": "POL-08 lesson pack L06, Constitutional Amendment Bills (24th Amend, 1971)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q10"
+        },
+        {
+          "id": "POL-08-a-24",
+          "topic": "POL-08",
+          "concept": "veto_ordinance",
+          "qtype": "tricky",
+          "question": "What is the maximum life of an Ordinance promulgated under Article 123?\n\nArticle 123-ன் கீழ் பிறப்பிக்கப்படும் Ordinance ஒன்றின் அதிகபட்ச ஆயுள் எவ்வளவு?",
+          "options": [
+            "6 months / 6 மாதங்கள்",
+            "6 months + 6 weeks / 6 மாதங்கள் + 6 வாரங்கள்",
+            "6 weeks / 6 வாரங்கள்",
+            "1 year / 1 ஆண்டு"
+          ],
+          "correct": 1,
+          "explanation": "An Ordinance must be approved within 6 weeks of the reassembly of Parliament; hence its maximum life is 6 months + 6 weeks. \"6 weeks\" is only the time limit after the Houses meet; \"6 months\" is only one part of it.\n\nParliament மீண்டும் கூடிய 6 வாரங்களுக்குள் Ordinance அங்கீகரிக்கப்பட வேண்டும்; அதனால் அதிகபட்ச ஆயுள் 6 மாதங்கள் + 6 வாரங்கள். \"6 வாரங்கள்\" என்பது அவை கூடிய பின் உள்ள கெடு மட்டும்; \"6 மாதங்கள்\" என்பது அதில் ஒரு பகுதி மட்டும்.",
+          "source_ref": "POL-08 lesson pack L06, Ordinance Power (Art 123) (record C136)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q8"
+        },
+        {
+          "id": "POL-08-a-25",
+          "topic": "POL-08",
+          "concept": "veto_ordinance",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. The President can promulgate an Ordinance only when both Houses of Parliament are in session.\n2. An Ordinance must be approved within 6 weeks of the reassembly of Parliament.\n3. It was held in the D. C. Wadhwa (1987) and Krishna Kumar Singh (2017) cases that repeatedly promulgating an Ordinance without placing it before the legislature is a \"fraud on the Constitution\".\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Parliament-ன் இரு அவைகளும் கூட்டத்தொடரில் இருக்கும்போது மட்டுமே குடியரசுத் தலைவர் Ordinance பிறப்பிக்க முடியும்.\n2. Parliament மீண்டும் கூடிய 6 வாரங்களுக்குள் Ordinance அங்கீகரிக்கப்பட வேண்டும்.\n3. சட்டமன்றத்தின் முன் வைக்காமல் Ordinance-ஐத் திரும்பத் திரும்பப் பிறப்பிப்பது \"fraud on the Constitution\" என்று D. C. Wadhwa (1987) மற்றும் Krishna Kumar Singh (2017) வழக்குகளில் கூறப்பட்டது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+            "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3"
+          ],
+          "correct": 2,
+          "explanation": "Statements 2 and 3 are correct. Statement 1 is wrong: an Ordinance can be promulgated only when at least one House is not in session. The trap is that it has been reversed to \"are in session\".\n\nகூற்று 2, 3 சரி. கூற்று 1 தவறு: குறைந்தது ஒரு அவையாவது கூட்டத்தொடரில் இல்லாதபோது மட்டுமே Ordinance பிறப்பிக்க முடியும். \"இருக்கும்போது\" என்று நேர்மாறாக மாற்றியிருப்பதே பொறி.",
+          "source_ref": "POL-08 lesson pack L06, Ordinance Power (Art 123) – D. C. Wadhwa 1987, Krishna Kumar Singh 2017 (record C136)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-08-a-26",
+          "topic": "POL-08",
+          "concept": "pardon_presidents",
+          "qtype": "standard",
+          "question": "What is it called when only the period of a sentence is reduced without changing its character?\n\nதண்டனையின் தன்மையை மாற்றாமல் அதன் கால அளவை மட்டும் குறைப்பது எவ்வாறு அழைக்கப்படுகிறது?",
+          "options": [
+            "Commutation",
+            "Respite",
+            "Reprieve",
+            "Remission"
+          ],
+          "correct": 3,
+          "explanation": "Reducing only the period without changing the character is Remission. Commutation is changing the very form of the punishment to a lighter one; the two get confused because both carry the sense of \"reducing\".\n\nதன்மையை மாற்றாமல் காலத்தை மட்டும் குறைப்பது Remission. Commutation என்பது தண்டனையின் வடிவத்தையே இலகுவான ஒன்றாக மாற்றுவது; \"குறைத்தல்\" என்ற பொருள் இரண்டிலும் இருப்பதால் இவை குழம்பும்.",
+          "source_ref": "POL-08 lesson pack L06, Five Pardoning Powers (Art 72) (record C085)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q13"
+        },
+        {
+          "id": "POL-08-a-27",
+          "topic": "POL-08",
+          "concept": "pardon_presidents",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Only the President has the power to pardon a sentence awarded by a Court-Martial (military court).\n2. The Governor (Article 161) can grant a full pardon in respect of a death sentence.\n3. The Governor can suspend, remit or commute a death sentence.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Court-Martial (ராணுவ நீதிமன்றம்) விதித்த தண்டனையை மன்னிக்கும் அதிகாரம் குடியரசுத் தலைவருக்கு மட்டுமே உண்டு.\n2. மரண தண்டனையை ஆளுநர் (Article 161) முழுமையாக மன்னிக்க (Pardon) முடியும்.\n3. மரண தண்டனையை ஆளுநர் நிறுத்தி வைக்கவோ (suspend), குறைக்கவோ (remit), மாற்றவோ (commute) முடியும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3"
+          ],
+          "correct": 1,
+          "explanation": "Statements 1 and 3 are correct. Statement 2 is wrong: the power to grant a full pardon in respect of a death sentence lies only with the President. The Governor can only suspend, remit or commute it.\n\nகூற்று 1, 3 சரி. கூற்று 2 தவறு: மரண தண்டனையை முழுமையாக Pardon செய்யும் அதிகாரம் குடியரசுத் தலைவருக்கு மட்டுமே. ஆளுநர் அதை suspend, remit, commute செய்ய மட்டுமே முடியும்.",
+          "source_ref": "POL-08 lesson pack L06, President (Art 72) vs Governor (Art 161) Trap (record C085)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q12"
+        },
+        {
+          "id": "POL-08-a-28",
+          "topic": "POL-08",
+          "concept": "pardon_presidents",
+          "qtype": "application",
+          "question": "A convicted woman is awarded a lesser sentence than the one originally imposed on her, for the special reason that she is pregnant. Which kind of pardoning power is this?\n\nதண்டனை பெற்ற பெண் ஒருவர் கர்ப்பமாக இருக்கிறார் என்ற சிறப்புக் காரணத்துக்காக, அவருக்கு விதிக்கப்பட்டதை விடக் குறைந்த தண்டனை வழங்கப்படுகிறது. இது எந்த வகை மன்னிப்பு அதிகாரம்?",
+          "options": [
+            "Respite",
+            "Pardon",
+            "Reprieve",
+            "Commutation"
+          ],
+          "correct": 0,
+          "explanation": "Awarding a lesser sentence for a special reason such as pregnancy or physical disability is Respite. Reprieve is only a temporary stay of the execution of a sentence; the two get confused because the names are similar.\n\nகர்ப்பம், உடல் ஊனம் போன்ற சிறப்புக் காரணத்துக்காகக் குறைந்த தண்டனை வழங்குவது Respite. Reprieve என்பது தண்டனை நிறைவேற்றத்தைத் தற்காலிகமாக நிறுத்தி வைப்பது மட்டும்; பெயர் ஒத்திருப்பதால் இவ்விரண்டும் குழம்பும்.",
+          "source_ref": "POL-08 lesson pack L06, Five Pardoning Powers (Art 72) – Respite (record C085)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-08-a-29",
+          "topic": "POL-08",
+          "concept": "pardon_presidents",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): If the President exercises the pardoning power arbitrarily, it is subject to judicial review.\nReason (R): The President must exercise the pardoning power under Article 72 only on the advice of the Council of Ministers.\n\nகூற்று (Assertion - A): குடியரசுத் தலைவர் மன்னிப்பு அதிகாரத்தைத் தன்னிச்சையாகப் (arbitrary) பயன்படுத்தினால், அது நீதிமன்ற ஆய்வுக்கு (judicial review) உட்பட்டது.\nகாரணம் (Reason - R): Article 72-ன் மன்னிப்பு அதிகாரத்தைக் குடியரசுத் தலைவர் அமைச்சரவையின் ஆலோசனைப்படியே பயன்படுத்த வேண்டும்.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both are true: the first is the Epuru Sudhakar (2006) case; the second is the Maru Ram (1980) case. But the advice of the Council of Ministers is not the reason for judicial review; they are separate rules given by separate judgments.\n\nஇரண்டும் சரி: முதலாவது Epuru Sudhakar (2006) வழக்கு; இரண்டாவது Maru Ram (1980) வழக்கு. ஆனால் அமைச்சரவை ஆலோசனை என்பது நீதிமன்ற ஆய்வுக்கான காரணம் அல்ல; இரண்டும் தனித்தனித் தீர்ப்புகள் தந்த தனித்தனி விதிகள்.",
+          "source_ref": "POL-08 lesson pack L06, Five Pardoning Powers (Art 72) – Maru Ram 1980, Epuru Sudhakar 2006 (record C085)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-08-a-30",
+          "topic": "POL-08",
+          "concept": "pardon_presidents",
+          "qtype": "standard",
+          "question": "Which of the following pairs is correctly matched?\n\nபின்வரும் இணைகளில் சரியாகப் பொருந்துவது எது?",
+          "options": [
+            "Neelam Sanjiva Reddy – first President to die in office / Neelam Sanjiva Reddy – பதவியில் இருக்கும்போது மறைந்த முதல் குடியரசுத் தலைவர்",
+            "Dr. Zakir Husain – first President to die in office / Dr. Zakir Husain – பதவியில் இருக்கும்போது மறைந்த முதல் குடியரசுத் தலைவர்",
+            "Pratibha Patil – first tribal President / Pratibha Patil – முதல் பழங்குடியினக் குடியரசுத் தலைவர்",
+            "Dr. S. Radhakrishnan – served two full terms / Dr. S. Radhakrishnan – இரண்டு முழுப் பதவிக்காலம் வகித்தவர்"
+          ],
+          "correct": 1,
+          "explanation": "Dr. Zakir Husain, the 3rd President, was the first President to die in office. Neelam Sanjiva Reddy was elected unopposed; Pratibha Patil was the first woman President (the first tribal President is Droupadi Murmu); the one who served two full terms is Dr. Rajendra Prasad.\n\n3வது குடியரசுத் தலைவர் Dr. Zakir Husain பதவியில் இருக்கும்போது மறைந்த முதல் குடியரசுத் தலைவர். Neelam Sanjiva Reddy போட்டியின்றித் தேர்வானவர்; Pratibha Patil முதல் பெண் குடியரசுத் தலைவர் (முதல் பழங்குடியினர் Droupadi Murmu); இரண்டு முழுப் பதவிக்காலம் வகித்தவர் Dr. Rajendra Prasad.",
+          "source_ref": "POL-08 lesson pack L05, Notable Presidents (1950–2026) (record P0017)",
+          "label": "practice",
+          "origin": "new"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,468 @@
+{
+  "date": "2026-12-23",
+  "covers": {
+    "p2": [
+      "POL-05",
+      "POL-06",
+      "POL-07",
+      "POL-08"
+    ],
+    "p1": [
+      "Q01",
+      "Q02",
+      "C01"
+    ]
+  },
+  "questions": [
+    {
+      "id": "1223-P2-01",
+      "paper": "p2",
+      "topic": "POL-05",
+      "qtype": "statement",
+      "question": "Consider the following statements about the 44th Constitutional Amendment (1978):\n1. It removed the Right to Property from the Fundamental Rights and made it a legal right under Article 300A in Part XII.\n2. Articles 20 and 21 cannot be suspended even during a National Emergency.\n3. Even when a National Emergency is declared on the ground of armed rebellion, Article 19 is automatically suspended under Article 358.\nWhich of the statements given above is/are correct?\n\n44வது அரசியலமைப்புத் திருத்தம் (1978) தொடர்பான பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. அது Right to Property-ஐ அடிப்படை உரிமைகளிலிருந்து நீக்கி, Part XII-ல் உள்ள Article 300A-ன் கீழ் ஒரு legal right ஆக்கியது.\n2. National Emergency காலத்திலும் Articles 20 மற்றும் 21-ஐ இடைநிறுத்த முடியாது.\n3. Armed rebellion காரணமாக National Emergency அறிவிக்கப்பட்டாலும், Article 358-ன் கீழ் Article 19 தானாகவே இடைநிறுத்தப்படும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+      "options": [
+        "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+        "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+        "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+        "1, 2 and 3 / 1, 2 மற்றும் 3"
+      ],
+      "correct": 2,
+      "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: Article 19 is automatically suspended under Article 358 only when the Emergency is declared on the ground of War or External Aggression; this does not apply to the ground of armed rebellion. The trap here is to think that 'Article 19 goes in any Emergency'.\n\nகூற்று 1, 2 சரி. கூற்று 3 தவறு: Article 358-ன் கீழ் Article 19 தானாக இடைநிறுத்தப்படுவது போர் (War) அல்லது வெளிநாட்டு ஆக்கிரமிப்பு (External Aggression) காரணமாக Emergency அறிவிக்கப்படும்போது மட்டுமே; armed rebellion காரணத்துக்கு இது பொருந்தாது. 'எந்த Emergency-யிலும் Article 19 போய்விடும்' என்று நினைப்பதுதான் இங்குள்ள பொறி.",
+      "source_ref": "POL-05 lesson pack L01 (Originally 7 Rights → Now 6 Rights; National Emergency Suspension); record P0014",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1223-P2-02",
+      "paper": "p2",
+      "topic": "POL-05",
+      "qtype": "assertion_reason",
+      "question": "Assertion (A): Article 16, on public employment, prohibits discrimination on seven grounds: the five grounds in Article 15 together with Descent and Residence.\nReason (R): The rights given by Articles 15 and 16 are available only to citizens of India.\n\nகூற்று (Assertion - A): பொது வேலைவாய்ப்பு தொடர்பான Article 16, Article 15-ல் உள்ள ஐந்து காரணங்களுடன் Descent, Residence ஆகிய இரண்டையும் சேர்த்து ஏழு காரணங்களின் அடிப்படையில் பாகுபாட்டைத் தடை செய்கிறது.\nகாரணம் (Reason - R): Articles 15 மற்றும் 16 வழங்கும் உரிமைகள் இந்தியக் குடிமக்களுக்கு மட்டுமே கிடைக்கும்.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+        "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+        "A is true, but R is false. / A சரி; ஆனால் R தவறு.",
+        "A is false, but R is true. / A தவறு; ஆனால் R சரி."
+      ],
+      "correct": 1,
+      "explanation": "Both A and R are true, but R is not the explanation of A. Article 15 has 5 grounds (Religion, Race, Caste, Sex, Place of Birth); Article 16 adds Descent and Residence to them, making 7. That both Articles are for citizens only is a separate fact; it does not explain why the number of grounds differs.\n\nA, R இரண்டும் சரி, ஆனால் R என்பது A-க்கான விளக்கம் அல்ல. Article 15-ல் 5 காரணங்கள் (Religion, Race, Caste, Sex, Place of Birth); Article 16-ல் அவற்றுடன் Descent, Residence சேர்ந்து 7. இரண்டு சரத்துகளும் குடிமக்களுக்கு மட்டும் என்பது தனி உண்மை; அது காரணங்களின் எண்ணிக்கை ஏன் வேறுபடுகிறது என்பதை விளக்கவில்லை.",
+      "source_ref": "POL-05 lesson pack L04 (Grounds Trap 5 vs 7); L01 (Citizens ONLY: Arts 15, 16, 19, 29, 30); records C017, C018, P0014",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1223-P2-03",
+      "paper": "p2",
+      "topic": "POL-05",
+      "qtype": "statement",
+      "question": "Consider the following statements about Article 20:\n1. The protection against ex post facto law applies only to criminal laws; civil and tax laws can be made with retrospective effect.\n2. The protection against double jeopardy applies to departmental inquiries as well.\n3. According to Selvi v. State of Karnataka (2010), narco-analysis conducted without a person's consent violates the protection against self-incrimination.\nWhich of the statements given above is/are correct?\n\nArticle 20 பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Ex post facto law-க்கு எதிரான பாதுகாப்பு criminal laws-க்கு மட்டுமே பொருந்தும்; civil மற்றும் tax சட்டங்களைப் பின்தேதியிட்டு (retrospective) இயற்றலாம்.\n2. Double jeopardy-க்கு எதிரான பாதுகாப்பு துறை ரீதியான விசாரணைகளுக்கும் (departmental inquiries) பொருந்தும்.\n3. Selvi v. State of Karnataka (2010) வழக்கின்படி, ஒருவரின் விருப்பமின்றி நடத்தப்படும் narco-analysis, self-incrimination-க்கு எதிரான பாதுகாப்பை மீறுகிறது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+      "options": [
+        "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+        "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+        "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+        "1, 2 and 3 / 1, 2 மற்றும் 3"
+      ],
+      "correct": 1,
+      "explanation": "Statements 1 and 3 are correct. Statement 2 is wrong: the double jeopardy protection of Article 20(2) is only for proceedings before courts and judicial tribunals; it does not apply to departmental inquiries. Narco-analysis, polygraph and brain-mapping are covered by 20(3); fingerprints, blood samples and handwriting specimens are not.\n\nகூற்று 1, 3 சரி. கூற்று 2 தவறு: Article 20(2)-ன் double jeopardy பாதுகாப்பு நீதிமன்றங்கள், judicial tribunals முன் நடக்கும் நடவடிக்கைகளுக்கு மட்டுமே; departmental inquiries-க்குப் பொருந்தாது. Narco-analysis, polygraph, brain-mapping ஆகியவை 20(3)-ல் அடங்கும்; fingerprints, blood samples, handwriting specimens அடங்காது.",
+      "source_ref": "POL-05 lesson pack L07 (Article 20: 3 Absolute Safeguards); record C022",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1223-P2-04",
+      "paper": "p2",
+      "topic": "POL-05",
+      "qtype": "assertion_reason",
+      "question": "Assertion (A): Under Article 22 as it is in force at present, the maximum period for which a person can be kept in preventive detention without the approval of an Advisory Board is 2 months.\nReason (R): The 44th Amendment (1978) sought to reduce this period from 3 months to 2 months, but that provision has not been notified so far.\n\nகூற்று (Assertion - A): தற்போது நடைமுறையில் உள்ள Article 22-ன்படி, Advisory Board-ன் ஒப்புதல் இல்லாமல் ஒருவரை preventive detention-ல் வைக்கக்கூடிய அதிகபட்ச காலம் 2 மாதங்கள்.\nகாரணம் (Reason - R): 44வது திருத்தம் (1978) இந்தக் காலத்தை 3 மாதங்களிலிருந்து 2 மாதங்களாகக் குறைக்க முயன்றது; ஆனால் அந்தப் பிரிவு இதுவரை notify செய்யப்படவில்லை.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+        "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+        "A is true, but R is false. / A சரி; ஆனால் R தவறு.",
+        "A is false, but R is true. / A தவறு; ஆனால் R சரி."
+      ],
+      "correct": 3,
+      "explanation": "A is false and R is true. The 2-month provision of the 44th Amendment never came into force; so even today the maximum without Advisory Board approval is 3 months. The trap here is to conclude it is 2 months because the Amendment was passed.\n\nA தவறு, R சரி. 44வது திருத்தத்தின் 2 மாதப் பிரிவு நடைமுறைக்கு வரவே இல்லை; எனவே இன்றும் Advisory Board ஒப்புதல் இன்றி அதிகபட்சம் 3 மாதங்கள்தான். திருத்தம் நிறைவேறியதை வைத்து 2 மாதம் என்று முடிவு செய்வதுதான் இங்குள்ள பொறி.",
+      "source_ref": "POL-05 lesson pack L09 (Article 22: Preventive Detention, Exam Trap on 44th Amendment); record C025",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1223-P2-05",
+      "paper": "p2",
+      "topic": "POL-05",
+      "qtype": "statement",
+      "question": "Consider the following statements:\n1. Under Article 33, both Parliament and the State Legislatures can make a law restricting the Fundamental Rights of members of the armed forces.\n2. The term \"Martial Law\" in Article 34 is not defined in the Constitution.\n3. Article 27 bars compelling a person to pay a tax for the promotion of a particular religion, but it does not bar the levy of a fee for the administration of endowments.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Article 33-ன் கீழ், ஆயுதப் படையினரின் அடிப்படை உரிமைகளைக் கட்டுப்படுத்தும் சட்டத்தை Parliament-ம் State Legislatures-ம் இயற்றலாம்.\n2. Article 34-ல் வரும் \"Martial Law\" என்ற சொல்லுக்கு அரசியலமைப்பில் வரையறை தரப்படவில்லை.\n3. Article 27, ஒரு குறிப்பிட்ட மதத்தை வளர்ப்பதற்காக tax செலுத்தக் கட்டாயப்படுத்துவதைத் தடுக்கிறது; ஆனால் அறக்கட்டளைகளின் நிர்வாகத்துக்கான fee வசூலிப்பதைத் தடுக்கவில்லை.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+      "options": [
+        "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+        "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+        "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+        "1, 2 and 3 / 1, 2 மற்றும் 3"
+      ],
+      "correct": 0,
+      "explanation": "Statements 2 and 3 are correct. Statement 1 is wrong: under Article 33, only Parliament has the power to restrict the Fundamental Rights of the armed forces, paramilitary forces, police and intelligence agencies; the State Legislatures do not. Also remember the distinction in Article 27: a tax is barred, a fee is allowed.\n\nகூற்று 2, 3 சரி. கூற்று 1 தவறு: Article 33-ன் கீழ் ஆயுதப் படைகள், paramilitary, காவல்துறை, உளவு அமைப்புகளின் அடிப்படை உரிமைகளைக் கட்டுப்படுத்தும் அதிகாரம் Parliament-க்கு மட்டுமே உண்டு; State Legislatures-க்கு இல்லை. Article 27-ல் tax தடை, fee அனுமதி என்ற வேறுபாட்டையும் நினைவில் கொள்க.",
+      "source_ref": "POL-05 lesson pack L15 (Arts 33, 34) and L11 (Art 27); records C041, C042, C030",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1223-P2-06",
+      "paper": "p2",
+      "topic": "POL-06",
+      "qtype": "statement",
+      "question": "Consider the following statements about the DPSPs:\n1. The DPSPs were taken from the Irish Constitution; they resemble the Instrument of Instructions in the Government of India Act, 1935.\n2. It was Dr. B. R. Ambedkar who called Part IV a \"novel feature\" of the Constitution.\n3. It was Sir Ivor Jennings who described the DPSPs as a \"manifesto of aims and aspirations\".\nWhich of the statements given above is/are correct?\n\nDPSP-கள் பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. DPSP-கள் அயர்லாந்து அரசியலமைப்பிலிருந்து பெறப்பட்டவை; அவை Government of India Act, 1935-ல் இருந்த Instrument of Instructions-ஐ ஒத்தவை.\n2. Part IV-ஐ அரசியலமைப்பின் \"novel feature\" என்று அழைத்தவர் டாக்டர் பி. ஆர். அம்பேத்கர்.\n3. DPSP-களை \"manifesto of aims and aspirations\" என்று விவரித்தவர் Sir Ivor Jennings.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+      "options": [
+        "1 only / 1 மட்டும்",
+        "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+        "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+        "1, 2 and 3 / 1, 2 மற்றும் 3"
+      ],
+      "correct": 1,
+      "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: it was K. C. Wheare who said \"manifesto of aims and aspirations\"; what Sir Ivor Jennings said was that the DPSPs have \"no consistent philosophy\". The trap here is swapping the remarks of the two critics.\n\nகூற்று 1, 2 சரி. கூற்று 3 தவறு: \"manifesto of aims and aspirations\" என்று சொன்னவர் K. C. Wheare; Sir Ivor Jennings சொன்னது DPSP-களுக்கு \"no consistent philosophy\" என்பது. இரண்டு விமர்சகர்களின் கூற்றுகளை மாற்றிப் போடுவதுதான் இங்குள்ள பொறி.",
+      "source_ref": "POL-06 lesson pack L01 (Irish origin, Instrument of Instructions, Ambedkar 'novel feature'); Bonus Deep-Dive (5 Extra Scholar & Critic Quotes); records C044, C045",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1223-P2-07",
+      "paper": "p2",
+      "topic": "POL-06",
+      "qtype": "assertion_reason",
+      "question": "Assertion (A): The framers of the Constitution made the DPSPs non-justiciable, that is, not enforceable by the courts.\nReason (R): The newly independent country did not have enough financial resources; time was needed to implement these principles step by step.\n\nகூற்று (Assertion - A): அரசியலமைப்பை உருவாக்கியவர்கள் DPSP-களை நீதிமன்றத்தால் நடைமுறைப்படுத்த முடியாதவையாக (non-justiciable) வைத்தனர்.\nகாரணம் (Reason - R): புதிதாகச் சுதந்திரம் பெற்ற நாட்டிடம் போதிய நிதி வளம் இல்லை; இந்த நெறிமுறைகளைப் படிப்படியாக நடைமுறைப்படுத்தக் கால அவகாசம் தேவைப்பட்டது.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+        "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+        "A is true, but R is false. / A சரி; ஆனால் R தவறு.",
+        "A is false, but R is true. / A தவறு; ஆனால் R சரி."
+      ],
+      "correct": 0,
+      "explanation": "Both A and R are true, and R is the reason for A. The reasons the lesson gives for making the DPSPs non-justiciable are: lack of enough financial resources, the vast diversity of the country, the immediate challenges of a new nation, and the time needed for gradual implementation. The mistake here is to treat these as two unconnected facts.\n\nA, R இரண்டும் சரி; R தான் A-க்கான காரணம். DPSP-கள் non-justiciable ஆக்கப்பட்டதற்குப் பாடம் தரும் காரணங்கள்: போதிய நிதி வளம் இல்லாமை, நாட்டின் பரந்த பன்முகத்தன்மை, புதிய நாட்டின் உடனடிச் சவால்கள், படிப்படியான நடைமுறைக்குத் தேவையான காலம். இவற்றைத் தொடர்பில்லாத இரு உண்மைகளாக நினைப்பதுதான் இங்குள்ள தவறு.",
+      "source_ref": "POL-06 lesson pack L01 (Art 37 non-justiciable); Bonus Deep-Dive (4 Reasons DPSPs Were Made Non-Justiciable); record C045",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1223-P2-08",
+      "paper": "p2",
+      "topic": "POL-06",
+      "qtype": "statement",
+      "question": "Consider the following statements about these DPSP Articles:\n1. Article 41: right to work and to education; public assistance in cases of unemployment, old age and sickness.\n2. Article 43: just and humane conditions of work, and maternity relief.\n3. Article 47: raising the level of nutrition and public health; prohibition of intoxicating drinks that are injurious to health.\nWhich of the statements given above is/are correct?\n\nபின்வரும் DPSP சரத்துகளைப் பற்றிய கூற்றுகளைக் கவனிக்க:\n1. Article 41: வேலை, கல்வி பெறும் உரிமை; வேலையின்மை, முதுமை, நோய் ஆகிய நிலைகளில் public assistance.\n2. Article 43: நியாயமான, மனிதாபிமானமான பணிச் சூழல் மற்றும் maternity relief.\n3. Article 47: ஊட்டச்சத்து, பொது சுகாதாரத்தை உயர்த்துதல்; உடல்நலத்துக்குக் கேடான போதைப் பானங்களைத் தடை செய்தல்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+      "options": [
+        "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+        "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+        "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+        "1, 2 and 3 / 1, 2 மற்றும் 3"
+      ],
+      "correct": 2,
+      "explanation": "Statements 1 and 3 are correct. Statement 2 is wrong: just conditions of work and maternity relief are in Article 42; Article 43 is about a living wage for workers and rural cottage industries. The trap here is swapping the consecutive numbers 42 and 43.\n\nகூற்று 1, 3 சரி. கூற்று 2 தவறு: நியாயமான பணிச் சூழலும் maternity relief-ம் இருப்பது Article 42-ல்; Article 43 என்பது தொழிலாளர்களுக்கு living wage மற்றும் கிராமப்புறக் குடிசைத் தொழில்கள் பற்றியது. அடுத்தடுத்த எண்களான 42, 43-ஐ மாற்றிப் போடுவதுதான் இங்குள்ள பொறி.",
+      "source_ref": "POL-06 lesson pack L02 (Arts 41, 42, 43, 47) and L03 (Art 47 Gandhian aspect); records C050, C051, C052, C058",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1223-P2-09",
+      "paper": "p2",
+      "topic": "POL-07",
+      "qtype": "statement",
+      "question": "Consider the following statements about the Fundamental Duties:\n1. The Swaran Singh Committee recommended 8 duties, but the 42nd Amendment (1976) added 10 duties.\n2. The duty in Article 51A(k) is laid on the parent or guardian of a child between 6 and 14 years of age.\n3. Part IVA, added by the 42nd Amendment, came into force from 3 January 1977.\nWhich of the statements given above is/are correct?\n\nஅடிப்படைக் கடமைகள் (Fundamental Duties) பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Swaran Singh Committee 8 கடமைகளைப் பரிந்துரைத்தது; ஆனால் 42வது திருத்தம் (1976) 10 கடமைகளைச் சேர்த்தது.\n2. Article 51A(k)-ன் கடமை, 6 முதல் 14 வயதுக் குழந்தையின் பெற்றோர் அல்லது பாதுகாவலர் மீது விதிக்கப்பட்டுள்ளது.\n3. 42வது திருத்தம் சேர்த்த Part IVA, 3 ஜனவரி 1977 முதல் நடைமுறைக்கு வந்தது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+      "options": [
+        "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+        "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+        "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+        "1, 2 and 3 / 1, 2 மற்றும் 3"
+      ],
+      "correct": 3,
+      "explanation": "All three statements are correct. The Committee recommended 8, Parliament added 10, and with 51A(k) added later by the 86th Amendment (2002) the total is 11. 51A(k) is not the child's duty; it is the duty of the parent or guardian. The trap here is to take statement 1 as wrong, thinking 'the number recommended and the number added are the same'.\n\nமூன்று கூற்றுகளும் சரி. Committee பரிந்துரைத்தது 8, Parliament சேர்த்தது 10, பின்னர் 86வது திருத்தம் (2002) சேர்த்த 51A(k)-உடன் மொத்தம் 11. 51A(k) குழந்தையின் கடமை அல்ல, பெற்றோர் அல்லது பாதுகாவலரின் கடமை. 'பரிந்துரைத்ததும் சேர்த்ததும் ஒரே எண்ணிக்கை' என்று நினைத்துக் கூற்று 1-ஐத் தவறு என்று கொள்வதுதான் இங்குள்ள பொறி.",
+      "source_ref": "POL-07 lesson pack L01 (Swaran Singh Committee; 42nd Amendment effective 3 Jan 1977; 11th Fundamental Duty 51A(k)); record C064",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1223-P2-10",
+      "paper": "p2",
+      "topic": "POL-07",
+      "qtype": "assertion_reason",
+      "question": "Assertion (A): Article 51A(a) lays a duty on citizens to respect the Constitution, the National Flag and the National Anthem.\nReason (R): The Verma Committee (1999) named the Prevention of Damage to Public Property Act, 1984 as the law that enforces this duty.\n\nகூற்று (Assertion - A): Article 51A(a), அரசியலமைப்பையும் தேசியக் கொடியையும் தேசிய கீதத்தையும் (National Anthem) மதிக்க வேண்டும் என்று குடிமக்களுக்குக் கடமை விதிக்கிறது.\nகாரணம் (Reason - R): Verma Committee (1999), இந்தக் கடமையை நடைமுறைப்படுத்தும் சட்டமாக Prevention of Damage to Public Property Act, 1984-ஐக் குறிப்பிட்டது.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+        "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+        "A is true, but R is false. / A சரி; ஆனால் R தவறு.",
+        "A is false, but R is true. / A தவறு; ஆனால் R சரி."
+      ],
+      "correct": 2,
+      "explanation": "A is true and R is false. The law for this duty about the National Flag and the National Anthem is the Prevention of Insults to National Honour Act, 1971. The Prevention of Damage to Public Property Act, 1984 is for 51A(i), which asks citizens to safeguard public property. The trap here is swapping the two Acts and their clauses.\n\nA சரி, R தவறு. தேசியக் கொடி, தேசிய கீதம் பற்றிய இந்தக் கடமைக்கான சட்டம் Prevention of Insults to National Honour Act, 1971. Prevention of Damage to Public Property Act, 1984 என்பது பொதுச் சொத்தைப் பாதுகாக்கச் சொல்லும் 51A(i)-க்கானது. இரண்டு சட்டங்களையும் அவற்றின் clause-களையும் மாற்றிப் போடுவதுதான் இங்குள்ள பொறி.",
+      "source_ref": "POL-07 lesson pack L02 (11 Duties table: clauses (a) and (i), Statutory Enforcement column, Verma Committee 1999); record P0016",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1223-P2-11",
+      "paper": "p2",
+      "topic": "POL-07",
+      "qtype": "statement",
+      "question": "Consider the following statements about the clauses of Article 51A:\n1. 51A(e): to promote harmony and brotherhood; to renounce practices derogatory to the dignity of women.\n2. 51A(h): to develop scientific temper, humanism and the spirit of inquiry and reform.\n3. 51A(f): to protect and improve the natural environment including forests, lakes, rivers and wildlife.\nWhich of the statements given above is/are correct?\n\nArticle 51A-ன் clause-கள் பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. 51A(e): நல்லிணக்கத்தையும் சகோதரத்துவத்தையும் வளர்த்தல்; பெண்களின் கண்ணியத்தை இழிவுபடுத்தும் பழக்கங்களைக் கைவிடுதல்.\n2. 51A(h): scientific temper, humanism, ஆராய்ந்து சீர்திருத்தும் மனப்பான்மை ஆகியவற்றை வளர்த்தல்.\n3. 51A(f): காடுகள், ஏரிகள், ஆறுகள், வனவிலங்குகள் உள்ளிட்ட இயற்கைச் சூழலைப் பாதுகாத்து மேம்படுத்துதல்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+      "options": [
+        "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+        "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+        "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+        "1, 2 and 3 / 1, 2 மற்றும் 3"
+      ],
+      "correct": 0,
+      "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: protecting the natural environment is 51A(g); 51A(f) is to value and preserve the rich heritage of our composite culture. Remember it in A-B-C order as F = Folk (culture), G = Green (environment).\n\nகூற்று 1, 2 சரி. கூற்று 3 தவறு: இயற்கைச் சூழலைப் பாதுகாப்பது 51A(g); 51A(f) என்பது நம் composite culture-ன் வளமான மரபை மதித்துப் பாதுகாப்பது. A-B-C வரிசையில் F = Folk (culture), G = Green (environment) என்று நினைவில் கொள்க.",
+      "source_ref": "POL-07 lesson pack L02 (11 Duties table: clauses (e), (f), (g), (h)); record P0016",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1223-P2-12",
+      "paper": "p2",
+      "topic": "POL-08",
+      "qtype": "statement",
+      "question": "Consider the following statements about the election of the President:\n1. The elected members of the State Legislative Councils are part of the Electoral College.\n2. The elected members of the Legislative Assemblies of Delhi and Puducherry were included in the Electoral College by the 70th Amendment (1992).\n3. A candidate who gets less than one-sixth of the valid votes polled forfeits his security deposit.\nWhich of the statements given above is/are correct?\n\nகுடியரசுத் தலைவர் தேர்தல் பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. மாநில Legislative Council-களின் தேர்ந்தெடுக்கப்பட்ட உறுப்பினர்கள் Electoral College-ல் இடம்பெறுகின்றனர்.\n2. டெல்லி, புதுச்சேரி சட்டமன்றங்களின் தேர்ந்தெடுக்கப்பட்ட உறுப்பினர்கள் 70வது திருத்தம் (1992) மூலம் Electoral College-ல் சேர்க்கப்பட்டனர்.\n3. செலுத்தப்பட்ட செல்லுபடியான வாக்குகளில் ஆறில் ஒரு பங்குக்கும் குறைவாகப் பெறும் வேட்பாளர் தம் security deposit-ஐ இழப்பார்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+      "options": [
+        "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+        "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+        "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+        "1, 2 and 3 / 1, 2 மற்றும் 3"
+      ],
+      "correct": 1,
+      "explanation": "Statements 2 and 3 are correct. Statement 1 is wrong: members of the Legislative Councils, whether elected or nominated, are not in the Electoral College. The trap here is to take it as correct on seeing the words 'elected members'; only the elected members of both Houses of Parliament and of the Legislative Assemblies are included.\n\nகூற்று 2, 3 சரி. கூற்று 1 தவறு: Legislative Council உறுப்பினர்கள், தேர்ந்தெடுக்கப்பட்டவர்களாக இருந்தாலும் நியமிக்கப்பட்டவர்களாக இருந்தாலும், Electoral College-ல் இல்லை. 'தேர்ந்தெடுக்கப்பட்ட உறுப்பினர்' என்ற சொல்லைப் பார்த்தவுடன் சரி என்று கொள்வதுதான் இங்குள்ள பொறி; இடம்பெறுவது Parliament-ன் இரு அவைகள் மற்றும் Legislative Assembly-களின் தேர்ந்தெடுக்கப்பட்ட உறுப்பினர்கள் மட்டுமே.",
+      "source_ref": "POL-08 lesson pack L02 (Electoral College Art 54; 70th Amendment 1992); Bonus Deep-Dive (1997 Nomination Revision & Forfeiture); records C067, C068",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1223-P2-13",
+      "paper": "p2",
+      "topic": "POL-08",
+      "qtype": "assertion_reason",
+      "question": "Assertion (A): In 1969, the Chief Justice of India (CJI), M. Hidayatullah, acted as Acting President.\nReason (R): When the office of President falls vacant and the office of Vice-President is also vacant, the CJI acts as President.\n\nகூற்று (Assertion - A): 1969-ல் இந்தியத் தலைமை நீதிபதி (CJI) எம். ஹிதாயத்துல்லா Acting President ஆகச் செயல்பட்டார்.\nகாரணம் (Reason - R): குடியரசுத் தலைவர் பதவி காலியாகும்போது துணைக் குடியரசுத் தலைவர் பதவியும் காலியாக இருந்தால், CJI குடியரசுத் தலைவராகச் செயல்படுவார்.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+        "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+        "A is true, but R is false. / A சரி; ஆனால் R தவறு.",
+        "A is false, but R is true. / A தவறு; ஆனால் R சரி."
+      ],
+      "correct": 0,
+      "explanation": "Both A and R are true, and R is the reason for A. If the office falls vacant, the Vice-President acts first; if his office is also vacant, the CJI acts. It was because that situation arose in 1969 that Justice Hidayatullah became Acting President. The mistake here is to treat the two as unconnected facts.\n\nA, R இரண்டும் சரி; R தான் A-க்கான காரணம். பதவி காலியானால் முதலில் துணைக் குடியரசுத் தலைவர் செயல்படுவார்; அவர் பதவியும் காலியாக இருந்தால் CJI செயல்படுவார். 1969-ல் அந்த நிலை ஏற்பட்டதால்தான் நீதிபதி ஹிதாயத்துல்லா Acting President ஆனார். இரண்டையும் தொடர்பில்லாத உண்மைகளாக நினைப்பதுதான் இங்குள்ள தவறு.",
+      "source_ref": "POL-08 lesson pack L03 (Vacancy, Art 62: VP acts; if VP vacant too, CJI, Justice M. Hidayatullah 1969); records C075, C083",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1223-P2-14",
+      "paper": "p2",
+      "topic": "POL-08",
+      "qtype": "statement",
+      "question": "Consider the following statements about the Veto powers of the President:\n1. If Parliament passes again, by a simple majority, an ordinary Bill returned for reconsideration, the President must give his assent.\n2. The President can return a Money Bill also once for reconsideration.\n3. The Constitution does not lay down any time limit for the use of the Pocket Veto.\nWhich of the statements given above is/are correct?\n\nகுடியரசுத் தலைவரின் Veto அதிகாரங்கள் பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. மறுபரிசீலனைக்காகத் திருப்பி அனுப்பப்பட்ட ஒரு சாதாரண மசோதாவை Parliament simple majority-ல் மீண்டும் நிறைவேற்றினால், குடியரசுத் தலைவர் ஒப்புதல் அளித்தே ஆக வேண்டும்.\n2. Money Bill-ஐயும் குடியரசுத் தலைவர் ஒரு முறை மறுபரிசீலனைக்காகத் திருப்பி அனுப்பலாம்.\n3. Pocket Veto-வைப் பயன்படுத்த அரசியலமைப்பில் கால வரம்பு எதுவும் விதிக்கப்படவில்லை.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+      "options": [
+        "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+        "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+        "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+        "1, 2 and 3 / 1, 2 மற்றும் 3"
+      ],
+      "correct": 0,
+      "explanation": "Statements 1 and 3 are correct. Statement 2 is wrong: there is no Suspensive Veto on a Money Bill; it cannot be returned. It is because the Pocket Veto has no time limit that Giani Zail Singh could keep the Indian Post Office (Amendment) Bill pending without a decision in 1986.\n\nகூற்று 1, 3 சரி. கூற்று 2 தவறு: Money Bill மீது Suspensive Veto கிடையாது; அதைத் திருப்பி அனுப்ப முடியாது. Pocket Veto-வுக்குக் கால வரம்பு இல்லாததால்தான் Giani Zail Singh 1986-ல் Indian Post Office (Amendment) Bill-ஐ முடிவெடுக்காமல் வைத்திருக்க முடிந்தது.",
+      "source_ref": "POL-08 lesson pack L06 (Three Veto Powers, Art 111: Suspensive Veto, Pocket Veto); record P0017",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1223-P2-15",
+      "paper": "p2",
+      "topic": "POL-08",
+      "qtype": "assertion_reason",
+      "question": "Assertion (A): The President can promulgate an Ordinance under Article 123 only when at least one House of Parliament is not in session.\nReason (R): An Ordinance promulgated with mala fide intention is subject to judicial review.\n\nகூற்று (Assertion - A): Parliament-ன் குறைந்தது ஒரு அவையாவது கூட்டத்தொடரில் இல்லாதபோது மட்டுமே குடியரசுத் தலைவர் Article 123-ன் கீழ் Ordinance பிறப்பிக்க முடியும்.\nகாரணம் (Reason - R): தீய நோக்கத்துடன் (mala fide) பிறப்பிக்கப்படும் Ordinance நீதிமன்ற ஆய்வுக்கு (judicial review) உட்பட்டது.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+        "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+        "A is true, but R is false. / A சரி; ஆனால் R தவறு.",
+        "A is false, but R is true. / A தவறு; ஆனால் R சரி."
+      ],
+      "correct": 1,
+      "explanation": "Both A and R are true, but R is not the explanation of A. A states the condition for when an Ordinance can be promulgated; R says that after it is promulgated the court can review it (R. C. Cooper, 1970). Both are separate facts about Article 123; one is not the cause of the other.\n\nA, R இரண்டும் சரி, ஆனால் R என்பது A-க்கான விளக்கம் அல்ல. A சொல்வது Ordinance எப்போது பிறப்பிக்கலாம் என்ற நிபந்தனை; R சொல்வது பிறப்பித்த பின் நீதிமன்றம் அதை ஆய்வு செய்யலாம் என்பது (R. C. Cooper, 1970). இரண்டும் Article 123 பற்றிய தனித்தனி உண்மைகள்; ஒன்று மற்றொன்றுக்குக் காரணம் அல்ல.",
+      "source_ref": "POL-08 lesson pack L06 (Ordinance Power, Art 123: session condition; judicial review for mala fide, R. C. Cooper 1970); record C136",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1223-P1-01",
+      "paper": "p1",
+      "topic": "Q01",
+      "qtype": "application",
+      "question": "How many factors of 600 are odd numbers?\n\n600-ன் காரணிகளில் (factors) எத்தனை ஒற்றை எண்கள்?",
+      "options": [
+        "18",
+        "6",
+        "24",
+        "8"
+      ],
+      "correct": 1,
+      "explanation": "600 = 2^3 × 3^1 × 5^2. Odd factors use only the odd primes, 3^1 × 5^2: add one to each power and multiply, 2 × 3 = 6. 24 is the total number of factors (4 × 2 × 3), and 18 is the number of even factors (24 − 6), so both answer a different question.\n\n600 = 2^3 × 3^1 × 5^2. ஒற்றைக் காரணிகள் ஒற்றைப் பகா எண்களை மட்டுமே பயன்படுத்தும், அதாவது 3^1 × 5^2: ஒவ்வோர் அடுக்குடனும் ஒன்றைக் கூட்டிப் பெருக்கவும், 2 × 3 = 6. 24 என்பது மொத்தக் காரணிகளின் எண்ணிக்கை (4 × 2 × 3); 18 என்பது இரட்டைக் காரணிகளின் எண்ணிக்கை (24 − 6); எனவே இரண்டும் வேறு வினாவுக்கான விடைகள்.",
+      "source_ref": "Q01 text course (courses/quantitative-aptitude/levels/Q01.md), Method, Factors (odd factors come from the odd primes only)",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1223-P1-02",
+      "paper": "p1",
+      "topic": "Q01",
+      "qtype": "application",
+      "question": "The five-digit number 3k927 is divisible by 11, where k is a single digit. What is k?\n\n3k927 என்ற ஐந்து இலக்க எண் 11-ஆல் வகுபடும்; இங்கு k என்பது ஓர் ஒற்றை இலக்கம். k-ன் மதிப்பு என்ன?",
+      "options": [
+        "5",
+        "8",
+        "4",
+        "6"
+      ],
+      "correct": 3,
+      "explanation": "Digits in places 1, 3 and 5: 3 + 9 + 7 = 19. Digits in places 2 and 4: k + 2. The difference 19 − (k + 2) = 17 − k must be 0 or a multiple of 11. Only 17 − k = 11 gives a single digit, so k = 6. Check: 36,927 = 11 × 3,357. Testing the plain digit sum, as for 9, leads to the wrong digit.\n\n1, 3, 5-ஆம் இடங்களின் இலக்கங்கள்: 3 + 9 + 7 = 19. 2, 4-ஆம் இடங்களின் இலக்கங்கள்: k + 2. வேறுபாடு 19 − (k + 2) = 17 − k என்பது 0 அல்லது 11-ன் மடங்காக இருக்க வேண்டும். 17 − k = 11 மட்டுமே ஒற்றை இலக்கத்தைத் தருகிறது; எனவே k = 6. சரிபார்ப்பு: 36,927 = 11 × 3,357. 9-க்குச் செய்வது போல இலக்கங்களின் நேரடிக் கூட்டுத்தொகையைச் சோதித்தால் தவறான இலக்கம் கிடைக்கும்.",
+      "source_ref": "Q01 text course (courses/quantitative-aptitude/levels/Q01.md), Method, Divisibility (rule for 11: alternate digits)",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1223-P1-03",
+      "paper": "p1",
+      "topic": "Q01",
+      "qtype": "application",
+      "question": "What is the remainder when 4^23 is divided by 7?\n\n4^23-ஐ 7-ஆல் வகுத்தால் கிடைக்கும் மீதி என்ன?",
+      "options": [
+        "2",
+        "1",
+        "4",
+        "6"
+      ],
+      "correct": 0,
+      "explanation": "Write out the first remainders: 4^1 leaves 4, 4^2 = 16 leaves 2, 4^3 = 64 leaves 1, and then the cycle 4, 2, 1 repeats. Since 23 = 3 × 7 + 2, 4^23 sits at the second place of the cycle, so the remainder is 2. A remainder of 1 would be right only if the power were a multiple of 3.\n\nமுதல் சில மீதிகளை எழுதுங்கள்: 4^1 மீதி 4, 4^2 = 16 மீதி 2, 4^3 = 64 மீதி 1; பிறகு 4, 2, 1 என்ற சுழற்சி திரும்பத் திரும்ப வரும். 23 = 3 × 7 + 2 என்பதால், 4^23 சுழற்சியின் இரண்டாம் இடத்தில் உள்ளது; எனவே மீதி 2. அடுக்கு 3-ன் மடங்காக இருந்தால் மட்டுமே மீதி 1 சரியாகும்.",
+      "source_ref": "Q01 text course (courses/quantitative-aptitude/levels/Q01.md), Method, Remainders (repeating cycle for a large power)",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1223-P1-04",
+      "paper": "p1",
+      "topic": "Q01",
+      "qtype": "application",
+      "question": "The product of two positive integers is 72. What is the difference between the greatest and the least possible values of their sum?\n\nஇரண்டு மிகை முழு எண்களின் பெருக்கற்பலன் 72. அவற்றின் கூட்டுத்தொகையின் மிகப்பெரிய மதிப்புக்கும் மிகச்சிறிய மதிப்புக்கும் உள்ள வேறுபாடு என்ன?",
+      "options": [
+        "55",
+        "64",
+        "56",
+        "73"
+      ],
+      "correct": 2,
+      "explanation": "With a fixed product, the sum is greatest when one number is 1: 1 + 72 = 73. The sum is least when the numbers are closest: 8 + 9 = 17. Difference = 73 − 17 = 56. 73 is only the greatest sum, not the difference asked for.\n\nபெருக்கற்பலன் நிலையாக இருக்கும்போது, ஓர் எண் 1 ஆக இருந்தால் கூட்டுத்தொகை மிகப்பெரியது: 1 + 72 = 73. எண்கள் ஒன்றுக்கொன்று மிக நெருக்கமாக இருந்தால் கூட்டுத்தொகை மிகச்சிறியது: 8 + 9 = 17. வேறுபாடு = 73 − 17 = 56. 73 என்பது மிகப்பெரிய கூட்டுத்தொகை மட்டுமே; கேட்கப்பட்ட வேறுபாடு அல்ல.",
+      "source_ref": "Q01 text course (courses/quantitative-aptitude/levels/Q01.md), Method, Greatest and least (fixed product); Worked example 2",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1223-P1-05",
+      "paper": "p1",
+      "topic": "Q02",
+      "qtype": "application",
+      "question": "Simplify: 72 ÷ 8 × 3 − (14 − 5) × 2\n\nசுருக்குக: 72 ÷ 8 × 3 − (14 − 5) × 2",
+      "options": [
+        "−15",
+        "9",
+        "18",
+        "45"
+      ],
+      "correct": 1,
+      "explanation": "Bracket first: 14 − 5 = 9. Then left to right: 72 ÷ 8 = 9, and 9 × 3 = 27. Next: 9 × 2 = 18. Subtract: 27 − 18 = 9. Multiplying 8 × 3 before dividing gives 72 ÷ 24 = 3 and then −15, which breaks the left-to-right rule for division and multiplication.\n\nமுதலில் அடைப்புக்குறி: 14 − 5 = 9. பிறகு இடமிருந்து வலமாக: 72 ÷ 8 = 9, 9 × 3 = 27. அடுத்து: 9 × 2 = 18. கழிக்கவும்: 27 − 18 = 9. வகுப்பதற்கு முன் 8 × 3-ஐப் பெருக்கினால் 72 ÷ 24 = 3, பிறகு −15 வரும்; இது வகுத்தல், பெருக்கலுக்கான \"இடமிருந்து வலம்\" என்ற விதியை மீறுகிறது.",
+      "source_ref": "Q02 text course (courses/quantitative-aptitude/levels/Q02.md), Method, Order of operations (BODMAS); Trap (left to right)",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1223-P1-06",
+      "paper": "p1",
+      "topic": "Q02",
+      "qtype": "application",
+      "question": "Three bells ring every 8, 12 and 18 minutes. They ring together at 7:00 a.m. At what time will they next ring together?\n\nமூன்று மணிகள் 8, 12, 18 நிமிடங்களுக்கு ஒருமுறை ஒலிக்கின்றன. அவை காலை 7:00 மணிக்கு ஒன்றாக ஒலிக்கின்றன. அடுத்து அவை எத்தனை மணிக்கு ஒன்றாக ஒலிக்கும்?",
+      "options": [
+        "7:36 a.m. / காலை 7:36",
+        "8:24 a.m. / காலை 8:24",
+        "9:00 a.m. / காலை 9:00",
+        "8:12 a.m. / காலை 8:12"
+      ],
+      "correct": 3,
+      "explanation": "Things that repeat need the LCM. 8 = 2^3, 12 = 2^2 × 3 and 18 = 2 × 3^2, so LCM = 2^3 × 3^2 = 72 minutes, which is 1 hour 12 minutes. They next ring together at 8:12 a.m. 36 minutes is the LCM of 12 and 18 only; the 8-minute bell does not ring at 7:36.\n\nதிரும்பத் திரும்ப நிகழ்பவற்றுக்கு LCM தேவை. 8 = 2^3, 12 = 2^2 × 3, 18 = 2 × 3^2; எனவே LCM = 2^3 × 3^2 = 72 நிமிடங்கள், அதாவது 1 மணி 12 நிமிடம். அவை அடுத்து காலை 8:12 மணிக்கு ஒன்றாக ஒலிக்கும். 36 நிமிடம் என்பது 12, 18 ஆகியவற்றின் LCM மட்டுமே; 8 நிமிட மணி 7:36-க்கு ஒலிக்காது.",
+      "source_ref": "Q02 text course (courses/quantitative-aptitude/levels/Q02.md), Method, LCM or HCF? (things that repeat); Worked example 2",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1223-P1-07",
+      "paper": "p1",
+      "topic": "Q02",
+      "qtype": "application",
+      "question": "Three ropes of 48 m, 80 m and 112 m are cut into equal pieces of the greatest possible length, with nothing left over. How many pieces are there in all?\n\n48 மீ, 80 மீ, 112 மீ நீளமுள்ள மூன்று கயிறுகள், மீதம் எதுவும் இல்லாமல், இயன்ற அளவு மிக நீளமான சம துண்டுகளாக வெட்டப்படுகின்றன. மொத்தம் எத்தனை துண்டுகள் கிடைக்கும்?",
+      "options": [
+        "15",
+        "16",
+        "30",
+        "12"
+      ],
+      "correct": 0,
+      "explanation": "Cutting into the largest equal size needs the HCF. 48 = 16 × 3, 80 = 16 × 5 and 112 = 16 × 7, so the HCF is 16 m. Number of pieces = 3 + 5 + 7 = 15. 16 is the length of each piece in metres, not the number of pieces.\n\nமிகப்பெரிய சம அளவில் வெட்ட HCF தேவை. 48 = 16 × 3, 80 = 16 × 5, 112 = 16 × 7; எனவே HCF 16 மீ. துண்டுகளின் எண்ணிக்கை = 3 + 5 + 7 = 15. 16 என்பது ஒவ்வொரு துண்டின் நீளம் (மீட்டரில்); துண்டுகளின் எண்ணிக்கை அல்ல.",
+      "source_ref": "Q02 text course (courses/quantitative-aptitude/levels/Q02.md), Method, LCM or HCF? (cut into the largest equal size)",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1223-P1-08",
+      "paper": "p1",
+      "topic": "C01",
+      "qtype": "statement",
+      "question": "Consider the following statements about computer memory.\n1. Cache is faster than RAM but holds less.\n2. ROM loses its contents when the power is switched off.\n3. Secondary storage is slower than main memory, but it keeps data without power.\nWhich of the statements given above is/are correct?\n\nகணினி நினைவகம் (computer memory) பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Cache, RAM-ஐ விட வேகமானது; ஆனால் குறைவாகவே கொள்ளும்.\n2. மின்சாரம் நிறுத்தப்பட்டால் ROM தன் உள்ளடக்கத்தை இழந்துவிடும்.\n3. Secondary storage, main memory-ஐ விட மெதுவானது; ஆனால் மின்சாரம் இல்லாமலும் தரவை வைத்திருக்கும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+      "options": [
+        "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+        "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+        "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+        "1, 2 and 3 / 1, 2 மற்றும் 3"
+      ],
+      "correct": 2,
+      "explanation": "Statements 1 and 3 are correct. Statement 2 is wrong: ROM is non-volatile, so it keeps the start-up instructions without power. The memory that loses its contents when the power goes off is RAM, and swapping the two is the usual slip.\n\nகூற்று 1, 3 சரி. கூற்று 2 தவறு: ROM என்பது non-volatile; எனவே மின்சாரம் இல்லாமலும் start-up instructions-ஐ அது வைத்திருக்கும். மின்சாரம் போனால் உள்ளடக்கத்தை இழக்கும் நினைவகம் RAM; இவ்விரண்டையும் மாற்றிப் போடுவதுதான் வழக்கமான தவறு.",
+      "source_ref": "C01 text course (courses/computer-knowledge/levels/C01.md), Reading, Memory and storage",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1223-P1-09",
+      "paper": "p1",
+      "topic": "C01",
+      "qtype": "standard",
+      "question": "Which of the following computers is correctly paired with the technology of its generation?\n\nபின்வரும் கணினிகளில் எது, அதன் தலைமுறைக்குரிய (generation) தொழில்நுட்பத்துடன் சரியாக இணைக்கப்பட்டுள்ளது?",
+      "options": [
+        "ENIAC: transistors",
+        "UNIVAC: integrated circuits",
+        "TX-0: vacuum tubes",
+        "IBM System/360: integrated circuits"
+      ],
+      "correct": 3,
+      "explanation": "The IBM System/360 is the third-generation example, and the third generation used integrated circuits. ENIAC and UNIVAC are first-generation machines built with vacuum tubes, and the TX-0 is the second-generation example built with transistors. Pairing ENIAC with transistors is the common mistake, because the transistor came only later.\n\nIBM System/360 மூன்றாம் தலைமுறைக்கான எடுத்துக்காட்டு; மூன்றாம் தலைமுறை integrated circuits-ஐப் பயன்படுத்தியது. ENIAC, UNIVAC ஆகியவை vacuum tubes கொண்டு உருவாக்கப்பட்ட முதல் தலைமுறைக் கணினிகள்; TX-0 என்பது transistors கொண்டு உருவாக்கப்பட்ட இரண்டாம் தலைமுறை எடுத்துக்காட்டு. ENIAC-ஐ transistors உடன் இணைப்பது பொதுவான தவறு; ஏனெனில் transistor பின்னர்தான் வந்தது.",
+      "source_ref": "C01 text course (courses/computer-knowledge/levels/C01.md), Reading, Generations of computers (table)",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1223-P1-10",
+      "paper": "p1",
+      "topic": "C01",
+      "qtype": "application",
+      "question": "How many bits are there in one kibibyte?\n\nஒரு kibibyte-ல் எத்தனை bits உள்ளன?",
+      "options": [
+        "8,192",
+        "8,000",
+        "1,024",
+        "10,240"
+      ],
+      "correct": 0,
+      "explanation": "A kibibyte is exactly 1,024 bytes, and one byte is 8 bits. So one kibibyte = 1,024 × 8 = 8,192 bits. 8,000 comes from taking kilo as 1,000, which is the strict metric kilobyte, not the kibibyte; 1,024 is the number of bytes, not bits.\n\nஒரு kibibyte என்பது சரியாக 1,024 bytes; ஒரு byte என்பது 8 bits. எனவே ஒரு kibibyte = 1,024 × 8 = 8,192 bits. kilo-வை 1,000 என எடுத்தால் 8,000 வரும்; அது கண்டிப்பான metric kilobyte, kibibyte அல்ல. 1,024 என்பது bytes-ன் எண்ணிக்கை, bits-ன் எண்ணிக்கை அல்ல.",
+      "source_ref": "C01 text course (courses/computer-knowledge/levels/C01.md), Reading, Units of storage",
+      "label": "practice",
+      "origin": "new"
+    }
+  ]
+}

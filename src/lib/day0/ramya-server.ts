@@ -4,6 +4,7 @@
  * Never import this file from a Client Component.
  */
 import type { Day0Config } from './config'
+import { resolvePlaybackUrl } from '@/src/lib/video-links'
 import { day0Db, logDay0Event } from './server'
 import {
   buildFeedback, clock, completionPct, coveredInRange, evaluate, paperDeadlineMs, paperSeconds, paperSizeFor, replayedRanges, repeatedlyMissed, retryNeeds, segmentStatus,
@@ -187,7 +188,7 @@ export function monitorView(seg: SegmentRow, p: ProgressRow | undefined) {
     pauseCount: p?.pause_count ?? 0, resumeCount: p?.resume_count ?? 0, seekCount: p?.seek_count ?? 0,
     replayCount: p?.replay_count ?? 0,
     replayed: replayedRanges(buckets, seg.video_start_s, seg.video_end_s).map((r) => ({ ...r, label: `${clock(r.startS)}–${clock(r.endS)}` })),
-    rates: p?.rate_seconds ?? {},
+    rates: Object.fromEntries(Object.entries(p?.rate_seconds ?? {}).filter(([k]) => !k.startsWith('_'))),
     lastPositionS: p?.last_position_s ?? null,
     notesOpenCount: p?.notes_open_count ?? 0, notesSeconds: p?.notes_seconds ?? 0, notesFirstAt: p?.notes_first_at ?? null,
     revisionCount: p?.revision_count ?? 0,
@@ -213,6 +214,7 @@ export async function buildSegmentViews(userId: string, config: Day0Config, grou
     if (progress.get(seg.key)?.mastered_at) return
     gates.set(seg.key, await loadRetryGate(userId, seg, attempts.filter((a) => a.segment_key === seg.key && a.submitted_at)))
   }))
+  const links = new Map(await Promise.all(segments.map(async (seg) => [seg.key, await resolvePlaybackUrl(seg.video_url)] as const)))
   let prevMastered = true
   return segments.map((seg) => {
     const p = progress.get(seg.key)
@@ -225,7 +227,7 @@ export async function buildSegmentViews(userId: string, config: Day0Config, grou
     const paperSize = paperSizeFor(seg.concepts.map((c) => segPool.filter((q) => q.concept_key === c.key).length), seg.video_end_s - seg.video_start_s, config.segmentQuestionsPerConcept)
     return {
       key: seg.key, position: seg.position, title: seg.title, summary: seg.summary,
-      videoUrl: seg.video_url, startS: seg.video_start_s, endS: seg.video_end_s, pdfUrl: seg.pdf_url,
+      videoUrl: status === 'locked' ? '' : (links.get(seg.key) ?? ''), startS: seg.video_start_s, endS: seg.video_end_s, pdfUrl: seg.pdf_url,
       concepts: seg.concepts, notes: status === 'locked' ? [] : seg.notes,
       status, poolSize: segPool.length, paperSize, monitor,
       attempts: submitted.map(attemptView), openAttempt: mine.some((a) => !a.submitted_at),

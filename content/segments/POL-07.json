@@ -1,0 +1,428 @@
+{
+  "code": "POL-07",
+  "title": "Fundamental Duties",
+  "paper": "p2",
+  "language": "ta",
+  "video_file": "POL-07-Fundamental-Duties-Masterclass-V2-1080p.mp4",
+  "video_seconds": 931,
+  "parts": [
+    {
+      "key": "POL-07-a",
+      "title": "அடிப்படைக் கடமைகள்: Part IVA, Article 51A – 11 கடமைகள், Swaran Singh மற்றும் Verma Committee",
+      "start_s": 0,
+      "end_s": 931,
+      "concepts": [
+        {
+          "key": "origin",
+          "title": "தோற்றம்: USSR, Swaran Singh Committee, 42வது மற்றும் 86வது திருத்தங்கள்",
+          "start_s": 0,
+          "end_s": 151
+        },
+        {
+          "key": "duties_a_f",
+          "title": "முதல் 6 கடமைகள்: Article 51A(a) முதல் (f) வரை",
+          "start_s": 151,
+          "end_s": 274
+        },
+        {
+          "key": "duties_g_k",
+          "title": "மீதி 5 கடமைகள்: Article 51A(g) முதல் (k) வரை",
+          "start_s": 274,
+          "end_s": 409
+        },
+        {
+          "key": "enforcement",
+          "title": "Verma Committee (1999), நடைமுறைப்படுத்தும் சட்டங்கள், AIIMS வழக்கு",
+          "start_s": 409,
+          "end_s": 567
+        },
+        {
+          "key": "traps",
+          "title": "Exam traps, Education Triad, FR–DPSP–FD ஒப்பீடு, 44வது திருத்தம் மற்றும் விமர்சனங்கள்",
+          "start_s": 567,
+          "end_s": 799
+        }
+      ],
+      "questions": [
+        {
+          "id": "POL-07-a-01",
+          "topic": "POL-07",
+          "concept": "origin",
+          "qtype": "standard",
+          "question": "The Fundamental Duties in the Constitution of India were added on the model of the Constitution of which country?\n\nஇந்திய அரசியலமைப்பின் Fundamental Duties (அடிப்படைக் கடமைகள்) எந்த நாட்டின் அரசியலமைப்பைப் பின்பற்றிச் சேர்க்கப்பட்டவை?",
+          "options": [
+            "USA / அமெரிக்கா (USA)",
+            "Ireland / அயர்லாந்து",
+            "Soviet Union (USSR) / சோவியத் யூனியன் (USSR)",
+            "Japan / ஜப்பான்"
+          ],
+          "correct": 2,
+          "explanation": "The Fundamental Duties were taken from the Constitution of the former USSR. The lesson notes that the Constitution of Japan also contains duties of citizens, but the source India followed is the USSR. Ireland is the source of the DPSP.\n\nFundamental Duties முன்னாள் USSR அரசியலமைப்பிலிருந்து பெறப்பட்டவை. ஜப்பான் அரசியலமைப்பிலும் குடிமக்களின் கடமைகள் உள்ளன என்று பாடம் குறிப்பிடுகிறது; ஆனால் இந்தியா பின்பற்றிய மூலம் USSR தான். அயர்லாந்து என்பது DPSP-க்கான மூலம்.",
+          "source_ref": "POL-07 lesson pack L01, Origin – USSR (record C064)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q4"
+        },
+        {
+          "id": "POL-07-a-02",
+          "topic": "POL-07",
+          "concept": "origin",
+          "qtype": "tricky",
+          "question": "What are, respectively, the number of Fundamental Duties recommended by the Swaran Singh Committee (1976) and the number of duties added by Parliament through the 42nd Amendment?\n\nSwaran Singh Committee (1976) பரிந்துரைத்த அடிப்படைக் கடமைகளின் எண்ணிக்கையும், 42வது திருத்தம் மூலம் Parliament சேர்த்த கடமைகளின் எண்ணிக்கையும் முறையே எவை?",
+          "options": [
+            "8 recommended; 10 added / 8 பரிந்துரை; 10 சேர்க்கப்பட்டன",
+            "10 recommended; 10 added / 10 பரிந்துரை; 10 சேர்க்கப்பட்டன",
+            "10 recommended; 11 added / 10 பரிந்துரை; 11 சேர்க்கப்பட்டன",
+            "8 recommended; 8 added / 8 பரிந்துரை; 8 சேர்க்கப்பட்டன"
+          ],
+          "correct": 0,
+          "explanation": "The Committee recommended 8 duties; Parliament added 10 duties through the 42nd Amendment (1976). The number 11 came only after the 86th Amendment added one duty in 2002; so 11 is wrong for 1976.\n\nCommittee 8 கடமைகளைப் பரிந்துரைத்தது; Parliament 42வது திருத்தம் (1976) மூலம் 10 கடமைகளைச் சேர்த்தது. 11 என்ற எண்ணிக்கை 2002-ல் 86வது திருத்தம் ஒரு கடமையைச் சேர்த்த பிறகே வந்தது; எனவே 1976-க்கு 11 என்பது தவறு.",
+          "source_ref": "POL-07 lesson pack L01, Swaran Singh Committee (record C064)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q2"
+        },
+        {
+          "id": "POL-07-a-03",
+          "topic": "POL-07",
+          "concept": "origin",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. The Swaran Singh Committee's recommendation that paying taxes should be made a Fundamental Duty was not accepted.\n2. Parliament accepted the Committee's recommendation that punishment may be imposed on those who violate the duties and included it in Article 51A.\n3. Part IVA and Article 51A were added by the Constitution (42nd Amendment) Act, 1976.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. வரி செலுத்துவதை (paying taxes) அடிப்படைக் கடமையாக்க வேண்டும் என்ற Swaran Singh Committee-யின் பரிந்துரை ஏற்கப்படவில்லை.\n2. கடமைகளை மீறுவோருக்குத் தண்டனை விதிக்கலாம் என்ற Committee-யின் பரிந்துரையை Parliament ஏற்று Article 51A-ல் சேர்த்தது.\n3. Part IVA மற்றும் Article 51A ஆகியவை 42வது அரசியலமைப்புத் திருத்தச் சட்டம், 1976 மூலம் சேர்க்கப்பட்டன.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+            "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3"
+          ],
+          "correct": 2,
+          "explanation": "Statements 1 and 3 are correct. Statement 2 is wrong: the recommendation on punishment is one of the three recommendations that were not accepted (the duty to pay taxes, punishment, and protecting laws on duties from judicial review). The trap is to think that, because Part IVA came from the Committee's recommendation, all its recommendations were accepted.\n\nகூற்று 1, 3 சரி. கூற்று 2 தவறு: தண்டனை விதிக்கும் பரிந்துரை ஏற்கப்படாத மூன்று பரிந்துரைகளில் ஒன்று (வரி செலுத்தும் கடமை, தண்டனை, கடமைச் சட்டங்களை நீதிமன்ற ஆய்விலிருந்து பாதுகாத்தல்). Committee-யின் பரிந்துரையால் Part IVA வந்தது என்பதால், எல்லாப் பரிந்துரைகளும் ஏற்கப்பட்டன என்று நினைப்பதே பொறி.",
+          "source_ref": "POL-07 lesson pack L01, 3 Rejected Recommendations (record C064)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q1"
+        },
+        {
+          "id": "POL-07-a-04",
+          "topic": "POL-07",
+          "concept": "origin",
+          "qtype": "standard",
+          "question": "Which Constitutional Amendment added Article 51A(k), the 11th Fundamental Duty?\n\n11வது அடிப்படைக் கடமையான Article 51A(k)-ஐச் சேர்த்த அரசியலமைப்புத் திருத்தம் எது?",
+          "options": [
+            "42nd Amendment (1976) / 42வது திருத்தம் (1976)",
+            "44th Amendment (1978) / 44வது திருத்தம் (1978)",
+            "97th Amendment (2011) / 97வது திருத்தம் (2011)",
+            "86th Amendment (2002) / 86வது திருத்தம் (2002)"
+          ],
+          "correct": 3,
+          "explanation": "The 86th Amendment (2002) added 51A(k) and raised the number of duties from 10 to 11. The 42nd Amendment added the first 10 duties; confusing it with the 11th duty is the usual mistake.\n\n86வது திருத்தம் (2002) 51A(k)-ஐச் சேர்த்து, கடமைகளின் எண்ணிக்கையை 10-லிருந்து 11 ஆக்கியது. 42வது திருத்தம் முதல் 10 கடமைகளைச் சேர்த்தது; அதையும் 11வது கடமையையும் குழப்புவதுதான் வழக்கமான தவறு.",
+          "source_ref": "POL-07 lesson pack L01, 11th Fundamental Duty (record C064)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q3"
+        },
+        {
+          "id": "POL-07-a-05",
+          "topic": "POL-07",
+          "concept": "duties_a_f",
+          "qtype": "standard",
+          "question": "Article 51A(a) asks citizens to respect the Constitution and the National Flag, and also which of the following?\n\nArticle 51A(a), அரசியலமைப்பையும் தேசியக் கொடியையும் மதிப்பதுடன் வேறு எதை மதிக்குமாறு குடிமக்களைக் கேட்கிறது?",
+          "options": [
+            "National Song / தேசியப் பாடல் (National Song)",
+            "National Anthem / தேசிய கீதம் (National Anthem)",
+            "National Emblem / தேசியச் சின்னம் (National Emblem)",
+            "National Bird / தேசியப் பறவை"
+          ],
+          "correct": 1,
+          "explanation": "The first duty in 51A mentions the National Flag and the National Anthem. The National Song does not figure in it; swapping the Anthem and the Song is the trap here.\n\n51A-ன் முதல் கடமை தேசியக் கொடியையும் தேசிய கீதத்தையும் (National Anthem) குறிப்பிடுகிறது. தேசியப் பாடல் (National Song) அதில் இடம்பெறவில்லை; கீதத்தையும் பாடலையும் மாற்றிப் போடுவதே இங்குள்ள பொறி.",
+          "source_ref": "POL-07 lesson pack L02, Clause (a) மற்றும் Top 4 Exam Traps – 51A(a) Trap (record P0016)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q7"
+        },
+        {
+          "id": "POL-07-a-06",
+          "topic": "POL-07",
+          "concept": "duties_a_f",
+          "qtype": "standard",
+          "question": "In which clause of Article 51A is the duty to renounce practices derogatory to the dignity of women found?\n\nபெண்களின் கண்ணியத்தை இழிவுபடுத்தும் பழக்கங்களைக் கைவிடுதல் (renounce practices derogatory to the dignity of women) Article 51A-ன் எந்த clause-ல் உள்ளது?",
+          "options": [
+            "51A(c)",
+            "51A(f)",
+            "51A(i)",
+            "51A(e)"
+          ],
+          "correct": 3,
+          "explanation": "Promoting harmony and the spirit of brotherhood, and renouncing practices derogatory to the dignity of women, are both in 51A(e). 51A(f) is about preserving the heritage of our composite culture; the two get confused because they are adjacent clauses.\n\nநல்லிணக்கத்தையும் சகோதரத்துவத்தையும் வளர்ப்பதும், பெண்களின் கண்ணியத்தை இழிவுபடுத்தும் பழக்கங்களைக் கைவிடுவதும் 51A(e)-ல் உள்ளன. 51A(f) என்பது composite culture-ன் மரபைப் பாதுகாப்பது பற்றியது; அடுத்தடுத்த clause என்பதால் இவை குழம்புகின்றன.",
+          "source_ref": "POL-07 lesson pack L02, Clause (e) (record P0016)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q10"
+        },
+        {
+          "id": "POL-07-a-07",
+          "topic": "POL-07",
+          "concept": "duties_a_f",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Article 51A(c): to uphold and protect the sovereignty, unity and integrity of India.\n2. Article 51A(d): to defend the country and render national service when called upon.\n3. Article 51A(f): to cherish and follow the noble ideals that inspired the freedom struggle.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Article 51A(c): இந்தியாவின் இறையாண்மை, ஒற்றுமை, ஒருமைப்பாடு (sovereignty, unity and integrity) ஆகியவற்றைப் பேணிப் பாதுகாத்தல்.\n2. Article 51A(d): நாட்டைப் பாதுகாத்தல்; அழைக்கப்படும்போது தேசியச் சேவை புரிதல்.\n3. Article 51A(f): விடுதலைப் போராட்டத்துக்கு ஊக்கமளித்த உன்னத இலட்சியங்களைப் போற்றிப் பின்பற்றுதல்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+            "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3"
+          ],
+          "correct": 0,
+          "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: cherishing the ideals of the freedom struggle is the second duty of 51A, that is, clause b. 51A(f) is to value and preserve the rich heritage of our composite culture.\n\nகூற்று 1, 2 சரி. கூற்று 3 தவறு: விடுதலைப் போராட்ட இலட்சியங்களைப் போற்றுவது 51A-ன் இரண்டாவது கடமை, அதாவது clause b. 51A(f) என்பது நமது composite culture-ன் வளமான மரபை மதித்துப் பாதுகாப்பது.",
+          "source_ref": "POL-07 lesson pack L02, Clauses (b), (c), (d), (f) (record P0016)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-07-a-08",
+          "topic": "POL-07",
+          "concept": "duties_a_f",
+          "qtype": "application",
+          "question": "A citizen documents and preserves the traditional arts of the locality and our heritage in which many cultures are blended (composite culture). Which duty under Article 51A does this fulfil?\n\nஒரு குடிமகன் தன் பகுதியின் பாரம்பரியக் கலைகளையும், பல பண்பாடுகள் கலந்த நம் மரபையும் (composite culture) ஆவணப்படுத்திப் பாதுகாக்கிறார். இது Article 51A-ன் எந்தக் கடமையை நிறைவேற்றுவதாகும்?",
+          "options": [
+            "51A(b)",
+            "51A(h)",
+            "51A(f)",
+            "51A(j)"
+          ],
+          "correct": 2,
+          "explanation": "Valuing and preserving the rich heritage of our composite culture is 51A(f). 51A(h) is about scientific temper and humanism; 51A(j) is about striving towards excellence in all spheres.\n\nநமது composite culture-ன் வளமான மரபை மதித்துப் பாதுகாப்பது 51A(f). 51A(h) என்பது scientific temper மற்றும் மனிதநேயம் பற்றியது; 51A(j) என்பது எல்லாத் துறைகளிலும் சிறப்பை (excellence) நோக்கி உழைப்பது.",
+          "source_ref": "POL-07 lesson pack L02, Clause (f) (record P0016)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-07-a-09",
+          "topic": "POL-07",
+          "concept": "duties_g_k",
+          "qtype": "standard",
+          "question": "Protecting and improving the natural environment, including forests, lakes, rivers and wildlife, is which clause of Article 51A?\n\nகாடுகள், ஏரிகள், ஆறுகள், வனவிலங்குகள் உள்ளிட்ட இயற்கைச் சூழலைப் பாதுகாத்து மேம்படுத்துதல் Article 51A-ன் எந்த clause?",
+          "options": [
+            "51A(e)",
+            "51A(g)",
+            "51A(h)",
+            "51A(i)"
+          ],
+          "correct": 1,
+          "explanation": "Protecting the natural environment and having compassion for living creatures is 51A(g). 51A(h) is scientific temper; 51A(i) is safeguarding public property. As g, h and i come one after another, the clause letter has to be remembered exactly.\n\nஇயற்கைச் சூழலைப் பாதுகாப்பதும் உயிரினங்களிடம் இரக்கம் காட்டுவதும் 51A(g). 51A(h) என்பது scientific temper; 51A(i) என்பது பொதுச் சொத்தைப் பாதுகாத்தல். g, h, i மூன்றும் அடுத்தடுத்து வருவதால் clause எழுத்தைத் துல்லியமாக நினைவில் வைக்க வேண்டும்.",
+          "source_ref": "POL-07 lesson pack L02, Clause (g) (record P0016)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q8"
+        },
+        {
+          "id": "POL-07-a-10",
+          "topic": "POL-07",
+          "concept": "duties_g_k",
+          "qtype": "standard",
+          "question": "In which clause is the duty to develop scientific temper, humanism and the spirit of inquiry and reform found?\n\nScientific temper, மனிதநேயம் (humanism), ஆராய்ந்து சீர்திருத்தும் மனப்பான்மை ஆகியவற்றை வளர்த்தல் எந்த clause-ல் உள்ளது?",
+          "options": [
+            "51A(f)",
+            "51A(g)",
+            "51A(j)",
+            "51A(h)"
+          ],
+          "correct": 3,
+          "explanation": "Scientific temper, humanism and the spirit of inquiry and reform are in 51A(h). 51A(j) is about striving towards excellence in individual and collective activity; it gets confused with this because it also relates to knowledge.\n\nScientific temper, humanism, spirit of inquiry and reform ஆகியவை 51A(h)-ல் உள்ளன. 51A(j) என்பது தனிநபர் மற்றும் கூட்டுச் செயல்பாடுகளில் சிறப்பை நோக்கி உழைப்பது; அறிவு தொடர்பானது என்பதால் அதனுடன் குழப்பம் வரும்.",
+          "source_ref": "POL-07 lesson pack L02, Clause (h) (record P0016)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q13"
+        },
+        {
+          "id": "POL-07-a-11",
+          "topic": "POL-07",
+          "concept": "duties_g_k",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Article 51A(i): to safeguard public property and abjure violence.\n2. Article 51A(j): to strive towards excellence in all spheres of individual and collective activity.\n3. Article 51A(k): it is the duty of a parent or guardian to provide opportunities for education to a child between the ages of 6 and 18.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Article 51A(i): பொதுச் சொத்தைப் பாதுகாத்தல்; வன்முறையைக் கைவிடுதல்.\n2. Article 51A(j): தனிநபர் மற்றும் கூட்டுச் செயல்பாடுகளின் எல்லாத் துறைகளிலும் சிறப்பை (excellence) நோக்கி உழைத்தல்.\n3. Article 51A(k): 6 முதல் 18 வயது வரையுள்ள குழந்தைக்குக் கல்வி வாய்ப்பு வழங்குவது பெற்றோர் அல்லது பாதுகாவலரின் கடமை.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3"
+          ],
+          "correct": 2,
+          "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: the age mentioned in 51A(k) is 6 to 14, not 18. Changing only the age limit is the trap here.\n\nகூற்று 1, 2 சரி. கூற்று 3 தவறு: 51A(k) குறிப்பிடும் வயது 6 முதல் 14 வரை; 18 அல்ல. வயது வரம்பை மட்டும் மாற்றி வைப்பதே இங்குள்ள பொறி.",
+          "source_ref": "POL-07 lesson pack L02, Clauses (i), (j), (k) (record P0016)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q11"
+        },
+        {
+          "id": "POL-07-a-12",
+          "topic": "POL-07",
+          "concept": "duties_g_k",
+          "qtype": "tricky",
+          "question": "Under Article 51A(k), on whom does the duty lie to provide opportunities for education to a child between the ages of 6 and 14?\n\nArticle 51A(k)-ன்படி, 6 முதல் 14 வயது வரையுள்ள குழந்தைக்குக் கல்வி வாய்ப்பை வழங்கும் கடமை யார் மீது உள்ளது?",
+          "options": [
+            "Parent or guardian / பெற்றோர் அல்லது பாதுகாவலர்",
+            "The State / அரசு (State)",
+            "School management / பள்ளி நிர்வாகம்",
+            "Local bodies / உள்ளாட்சி அமைப்புகள்"
+          ],
+          "correct": 0,
+          "explanation": "51A(k) is a duty of the citizen: a parent or guardian must provide opportunities for education to the child. That providing free education to children of the same age is the responsibility of the State comes from Article 21A (a Fundamental Right); treating the two as one leads to a mistake.\n\n51A(k) என்பது குடிமகனின் கடமை: பெற்றோர் அல்லது பாதுகாவலர் தம் குழந்தைக்குக் கல்வி வாய்ப்பு வழங்க வேண்டும். அதே வயதுக் குழந்தைகளுக்கு இலவசக் கல்வி வழங்குவது அரசின் பொறுப்பு என்பது Article 21A (அடிப்படை உரிமை); இரண்டையும் ஒன்றாக்கினால் தவறு வரும்.",
+          "source_ref": "POL-07 lesson pack L01, 11th Fundamental Duty; POL-07 lesson pack L02, Clause (k) மற்றும் Education Triad",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-07-a-13",
+          "topic": "POL-07",
+          "concept": "enforcement",
+          "qtype": "standard",
+          "question": "Which committee (1999) identified the existing laws for the implementation of the Fundamental Duties?\n\nஅடிப்படைக் கடமைகளை நடைமுறைப்படுத்த ஏற்கெனவே உள்ள சட்டங்களை அடையாளம் கண்ட குழு (1999) எது?",
+          "options": [
+            "Swaran Singh Committee",
+            "Sarkaria Commission",
+            "Justice J. S. Verma Committee",
+            "Punchhi Commission"
+          ],
+          "correct": 2,
+          "explanation": "The Justice J. S. Verma Committee, set up in 1999, listed the laws that implement the duties. The Swaran Singh Committee (1976) is the committee that recommended the inclusion of the duties; the work of the two committees should not be interchanged.\n\n1999-ல் அமைந்த Justice J. S. Verma Committee, கடமைகளை நடைமுறைப்படுத்தும் சட்டங்களைப் பட்டியலிட்டது. Swaran Singh Committee (1976) கடமைகளைச் சேர்க்கப் பரிந்துரைத்த குழு; இரு குழுக்களின் பணியையும் மாற்றிப் போடக் கூடாது.",
+          "source_ref": "POL-07 lesson pack L02, Statutory Enforcement (Verma Committee, 1999) (record P0016)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q9"
+        },
+        {
+          "id": "POL-07-a-14",
+          "topic": "POL-07",
+          "concept": "enforcement",
+          "qtype": "standard",
+          "question": "According to the Verma Committee's list, which of the following pairs is correctly matched?\n\nVerma Committee பட்டியலின்படி, பின்வரும் இணைகளில் சரியாகப் பொருந்துவது எது?",
+          "options": [
+            "Wildlife Protection Act, 1972 – Article 51A(i)",
+            "Prevention of Damage to Public Property Act, 1984 – Article 51A(g)",
+            "RTE Act, 2009 – Article 51A(e)",
+            "Prevention of Insults to National Honour Act, 1971 – Article 51A(a)"
+          ],
+          "correct": 3,
+          "explanation": "The 1971 Act, which punishes insults to the National Flag and the National Anthem, matches the first duty, which asks citizens to respect them. The Wildlife Protection Act belongs to the environment duty (51A g), the Public Property Act to the public property duty (51A i), and the RTE Act to the education duty (51A k).\n\nதேசியக் கொடி, தேசிய கீதத்தை அவமதிப்பதைத் தண்டிக்கும் 1971 சட்டம், அவற்றை மதிக்கச் சொல்லும் முதல் கடமையுடன் பொருந்துகிறது. Wildlife Protection Act சுற்றுச்சூழல் கடமைக்கும் (51A g), Public Property Act பொதுச் சொத்துக் கடமைக்கும் (51A i), RTE Act கல்விக் கடமைக்கும் (51A k) உரியவை.",
+          "source_ref": "POL-07 lesson pack L02, 11 Duties table – Statutory Enforcement column (record P0016)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-07-a-15",
+          "topic": "POL-07",
+          "concept": "enforcement",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): A writ cannot be filed directly in a court against a citizen who has violated a Fundamental Duty, seeking the performance of that duty.\nReason (R): The Fundamental Duties are non-justiciable; they can be enforced only through an ordinary law made by Parliament.\n\nகூற்று (Assertion - A): அடிப்படைக் கடமையை மீறிய குடிமகன் மீது, அந்தக் கடமையை நிறைவேற்றக் கோரி நேரடியாக நீதிமன்றத்தில் writ தாக்கல் செய்ய முடியாது.\nகாரணம் (Reason - R): அடிப்படைக் கடமைகள் non-justiciable; Parliament இயற்றும் சாதாரணச் சட்டம் மூலமே அவற்றை நடைமுறைப்படுத்த முடியும்.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true, and R is the reason for A. There is no writ remedy precisely because the duties cannot be enforced directly by a court. If Parliament makes a law (e.g. the National Honour Act of 1971), action can be taken under that law.\n\nஇரண்டும் சரி; R தான் A-க்கான காரணம். கடமைகள் நேரடியாக நீதிமன்றத்தால் நடைமுறைப்படுத்த முடியாதவை என்பதால்தான் writ வழி இல்லை. Parliament சட்டம் இயற்றினால் (எ.கா. 1971 National Honour சட்டம்) அந்தச் சட்டத்தின் கீழ் நடவடிக்கை எடுக்கலாம்.",
+          "source_ref": "POL-07 lesson pack L01, Key Legal Features (record C064)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q14"
+        },
+        {
+          "id": "POL-07-a-16",
+          "topic": "POL-07",
+          "concept": "enforcement",
+          "qtype": "conceptual",
+          "question": "What did the Supreme Court say about the Fundamental Duties in AIIMS Students' Union v. AIIMS (2001)?\n\nAIIMS Students' Union v. AIIMS (2001) வழக்கில் உச்ச நீதிமன்றம் அடிப்படைக் கடமைகள் பற்றிக் கூறியது எது?",
+          "options": [
+            "The Fundamental Duties can be enforced directly through a writ / அடிப்படைக் கடமைகளை writ மூலம் நேரடியாக நடைமுறைப்படுத்தலாம்",
+            "They are an aid of equal value in interpreting laws and in testing the reasonableness of restrictions / சட்டங்களுக்குப் பொருள் கொள்வதிலும், கட்டுப்பாடுகளின் நியாயத்தன்மையைச் சோதிப்பதிலும் அவை சம மதிப்புள்ள துணையாகும்",
+            "The Fundamental Duties apply to foreigners as well / அடிப்படைக் கடமைகள் வெளிநாட்டினருக்கும் பொருந்தும்",
+            "Parliament cannot make a law to enforce the Fundamental Duties / அடிப்படைக் கடமைகளை நடைமுறைப்படுத்த Parliament சட்டம் இயற்ற முடியாது"
+          ],
+          "correct": 1,
+          "explanation": "The Court said that although the duties are non-justiciable, they are an aid of equal value when interpreting laws and when testing reasonableness. That did not make them directly enforceable through a writ; that answer is wrong.\n\nகடமைகள் non-justiciable ஆக இருந்தாலும், சட்டங்களை விளக்கும்போதும் reasonableness-ஐச் சோதிக்கும்போதும் அவை சம மதிப்புள்ள துணை என்று நீதிமன்றம் கூறியது. அதனால் அவை writ மூலம் நேரடியாக நடைமுறைப்படுத்தக்கூடியவை ஆகிவிடவில்லை; அந்த விடை தவறு.",
+          "source_ref": "POL-07 lesson pack L01, Key Legal Features – AIIMS Students' Union v. AIIMS, 2001 (record C064)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-07-a-17",
+          "topic": "POL-07",
+          "concept": "traps",
+          "qtype": "standard",
+          "question": "Which of the following does not figure in Article 51A?\n\nபின்வருவனவற்றில் Article 51A-ல் இடம்பெறாதது எது?",
+          "options": [
+            "Voting in elections / தேர்தலில் வாக்களித்தல்",
+            "Developing scientific temper / Scientific temper-ஐ வளர்த்தல்",
+            "Safeguarding public property / பொதுச் சொத்தைப் பாதுகாத்தல்",
+            "Protecting the natural environment / இயற்கைச் சூழலைப் பாதுகாத்தல்"
+          ],
+          "correct": 0,
+          "explanation": "Voting, paying taxes and family planning are all three absent from Article 51A. The other three are duties found in clauses h, i and g of 51A. Because voting is commonly spoken of as a citizen's responsibility, the trap is to think it is in the list of duties.\n\nவாக்களித்தல், வரி செலுத்துதல், குடும்பக் கட்டுப்பாடு ஆகிய மூன்றும் Article 51A-ல் இல்லை. மற்ற மூன்றும் 51A-ன் h, i, g clause-களில் உள்ள கடமைகள். வாக்களிப்பது குடிமகனின் பொறுப்பு என்று பொதுவாகச் சொல்லப்படுவதால் அது கடமைப் பட்டியலில் உள்ளது என்று நினைப்பதே பொறி.",
+          "source_ref": "POL-07 lesson pack L02, Top 4 Exam Traps – Not Fundamental Duties (record P0016)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q6"
+        },
+        {
+          "id": "POL-07-a-18",
+          "topic": "POL-07",
+          "concept": "traps",
+          "qtype": "standard",
+          "question": "Which Constitutional Amendment made changes, at the same time and in relation to education, in all three: a Fundamental Right, a DPSP and a Fundamental Duty?\n\nகல்வி தொடர்பாக ஒரே நேரத்தில் அடிப்படை உரிமை, DPSP, அடிப்படைக் கடமை ஆகிய மூன்றிலும் மாற்றம் செய்த அரசியலமைப்புத் திருத்தம் எது?",
+          "options": [
+            "42nd Amendment (1976) / 42வது திருத்தம் (1976)",
+            "86th Amendment (2002) / 86வது திருத்தம் (2002)",
+            "44th Amendment (1978) / 44வது திருத்தம் (1978)",
+            "93rd Amendment / 93வது திருத்தம்"
+          ],
+          "correct": 1,
+          "explanation": "The 86th Amendment (2002) touched all three: Article 21A (right to education for ages 6–14), Article 45 (early childhood care and education below the age of 6) and the 11th duty in Article 51A. It is true that the 42nd Amendment added the duties, but this education triad does not belong to it.\n\n86வது திருத்தம் (2002) Article 21A (6–14 வயதுக் கல்வி உரிமை), Article 45 (6 வயதுக்குக் கீழ் குழந்தைப் பராமரிப்பு, கல்வி), Article 51A-ன் 11வது கடமை ஆகிய மூன்றையும் தொட்டது. 42வது திருத்தம் கடமைகளைச் சேர்த்தது உண்மை; ஆனால் இந்தக் கல்வி முக்கோணம் அதனுடையது அல்ல.",
+          "source_ref": "POL-07 lesson pack L02, Top 4 Exam Traps – Education Triad (record P0016)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q12"
+        },
+        {
+          "id": "POL-07-a-19",
+          "topic": "POL-07",
+          "concept": "traps",
+          "qtype": "tricky",
+          "question": "Protection of the environment appears in both Article 48A and Article 51A(g). Which is the correct distinction between them?\n\nசுற்றுச்சூழல் பாதுகாப்பு Article 48A மற்றும் Article 51A(g) ஆகிய இரண்டிலும் வருகிறது. இவற்றின் சரியான வேறுபாடு எது?",
+          "options": [
+            "48A – Fundamental Duty of the citizen; 51A(g) – DPSP for the State / 48A – குடிமகனின் அடிப்படைக் கடமை; 51A(g) – அரசுக்கான DPSP",
+            "Both are DPSPs for the State / இரண்டும் அரசுக்கான DPSP-கள்",
+            "48A – DPSP for the State; 51A(g) – Fundamental Duty of the citizen / 48A – அரசுக்கான DPSP; 51A(g) – குடிமகனின் அடிப்படைக் கடமை",
+            "Both are Fundamental Duties of the citizen / இரண்டும் குடிமகனின் அடிப்படைக் கடமைகள்"
+          ],
+          "correct": 2,
+          "explanation": "Article 48A is a directive to the State (DPSP) in Part IV; clause g of Article 51A is a duty of the citizen in Part IVA. As the subject is the same, the trap is to swap whom each one is addressed to.\n\nArticle 48A, Part IV-ல் உள்ள அரசுக்கான நெறிமுறை (DPSP); Article 51A-ன் g clause, Part IVA-ல் உள்ள குடிமகனின் கடமை. பொருள் ஒன்றே என்பதால் யாருக்கு உரியது என்பதை மாற்றிப் போடுவதுதான் பொறி.",
+          "source_ref": "POL-07 lesson pack L02, Top 4 Exam Traps – Environment Triad (record P0016)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-07-a-20",
+          "topic": "POL-07",
+          "concept": "traps",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The 44th Amendment (1978), though it changed many provisions of the 42nd Amendment, neither removed nor altered the Fundamental Duties.\nReason (R): The Fundamental Duties apply only to citizens of India, not to foreigners.\n\nகூற்று (Assertion - A): 44வது திருத்தம் (1978), 42வது திருத்தத்தின் பல விதிகளை மாற்றியபோதும் அடிப்படைக் கடமைகளை நீக்கவோ மாற்றவோ இல்லை.\nகாரணம் (Reason - R): அடிப்படைக் கடமைகள் இந்தியக் குடிமக்களுக்கு மட்டுமே பொருந்தும்; வெளிநாட்டினருக்கு அல்ல.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both are correct facts taught in the lesson. But the fact that the duties are only for citizens is not the reason why the 44th Amendment left them untouched; there is no cause-and-effect link between the two.\n\nஇரண்டும் பாடம் தரும் சரியான உண்மைகள். ஆனால் கடமைகள் குடிமக்களுக்கு மட்டும் என்பது, 44வது திருத்தம் அவற்றைத் தொடாமல் விட்டதற்கான காரணம் அல்ல; இரண்டுக்கும் காரண–காரியத் தொடர்பு இல்லை.",
+          "source_ref": "POL-07 lesson pack Bonus Deep-Dive – 44th Amendment Trap; POL-07 lesson pack L01, Key Legal Features",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-07-a-21",
+          "topic": "POL-07",
+          "concept": "traps",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. The Fundamental Duties are in Part IVA, in a single Article, Article 51A.\n2. Like the DPSPs, the Fundamental Duties are also non-justiciable.\n3. The Fundamental Duties apply to everyone, including foreigners residing in India.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. அடிப்படைக் கடமைகள் Part IVA-ல், Article 51A என்ற ஒரே சரத்தில் உள்ளன.\n2. DPSP-களைப் போலவே அடிப்படைக் கடமைகளும் non-justiciable ஆகும்.\n3. அடிப்படைக் கடமைகள் இந்தியாவில் வசிக்கும் வெளிநாட்டினர் உட்பட அனைவருக்கும் பொருந்தும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3"
+          ],
+          "correct": 1,
+          "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: the Fundamental Duties are only for citizens of India. Because some Fundamental Rights are available to foreigners as well, it is a mistake to think the duties are the same.\n\nகூற்று 1, 2 சரி. கூற்று 3 தவறு: அடிப்படைக் கடமைகள் இந்தியக் குடிமக்களுக்கு மட்டுமே. சில அடிப்படை உரிமைகள் வெளிநாட்டினருக்கும் கிடைப்பதால், கடமைகளும் அப்படியே என்று நினைப்பது தவறு.",
+          "source_ref": "POL-07 lesson pack L01, Key Legal Features; POL-07 lesson pack Bonus Deep-Dive – 4 Key Features",
+          "label": "practice",
+          "origin": "rewritten:LP-Q5"
+        }
+      ]
+    }
+  ]
+}

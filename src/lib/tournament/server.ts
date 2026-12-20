@@ -17,7 +17,17 @@ interface DayRow { course_key: PaperKey; day_no: number; title: string; kind: st
 interface TaskRow { id: string; course_key: PaperKey; day_no: number; position: number; kind: string; code: string; title: string; status: string; counts_as: 'task' | 'mock' | 'daily' }
 /** The 7 AM cohort test: the one test common to both papers, on the previous day's topics. One mark. */
 interface DailyRow { test_date: string; submitted_at: string; score: number | null; total: number | null }
-interface ResultRow { task_id: string; first_score: number | null; cleared_at: string | null; cleared_on_day: boolean | null; cleared_in_window: boolean | null }
+interface ResultRow { task_id: string; first_score: number | null; cleared_at: string | null; cleared_on_day: boolean | null; cleared_in_window: boolean | null; attempts: number | null }
+
+/** One day of a student's survival record, counted from their stored results. */
+export interface DayStat {
+  dayNo: number; date: string | null
+  total: number; cleared: number; onTime: number      // the day's tasks: how many exist, are cleared, were cleared on time
+  papers: number; retries: number                     // question papers submitted for the day's tasks, and how many of those were retries
+  firstPct: number | null                             // first-attempt accuracy over the tasks attempted, 0..100
+  test: { attended: boolean; score: number | null; total: number | null } | null   // that morning's 7 AM test; null when the day has none or it is still ahead
+  status: 'survived' | 'late' | 'open' | 'missed'     // every task on time / every task, some late / still inside its time / its time has passed
+}
 
 export interface TaskView {
   id: string; position: number; kind: string; code: string; title: string
@@ -38,6 +48,7 @@ export interface CourseView {
   joined: boolean
   needsPayment: boolean               // the room is past the trial and the student has not paid
   index: PaperIndex | null            // null until the student has joined
+  record: DayStat[]                   // one row per day that has opened; empty until the student has joined
   rank: number                        // game rank on the field, from the index points earned
 }
 export interface TournamentState {
@@ -65,7 +76,7 @@ export async function loadTournament(userId: string | null, nowMs: number, inclu
   if (userId) {
     const [{ data: e }, { data: r }, { data: p }, { data: ds }] = await Promise.all([
       db.from('tournament_entries').select('course_key').eq('user_id', userId),
-      db.from('tournament_results').select('task_id, first_score, cleared_at, cleared_on_day, cleared_in_window').eq('user_id', userId),
+      db.from('tournament_results').select('task_id, first_score, cleared_at, cleared_on_day, cleared_in_window, attempts').eq('user_id', userId),
       db.from('profiles').select('payment_verified').eq('id', userId).maybeSingle(),
       db.from('tournament_daily_results').select('test_date, submitted_at, score, total').eq('user_id', userId),
     ])
@@ -121,6 +132,25 @@ export async function loadTournament(userId: string | null, nowMs: number, inclu
       dayNo: n, title: days.find((x) => x.course_key === course.key && x.day_no === n)?.title ?? '',
       date: course.starts_on ? dateOfDay(course.starts_on, course.pause_dates ?? [], n) : null, tasks: tasksOf(n),
     }))
+    // The survival record: a day is survived when every task of it was cleared on time.
+    const inGrace = (dayNo: number) => dayNo >= today || (dayNo <= course.trial_days && today <= course.trial_days + 1)
+    const record: DayStat[] = !joined ? [] : Array.from({ length: openThrough }, (_, i) => i + 1).map((dayNo) => {
+      const list = course_.filter((x) => x.day_no === dayNo), recs = list.map(rec)
+      const cleared = recs.filter((r) => r?.cleared_at).length, onTime = recs.filter((r) => r?.cleared_at && r.cleared_on_day).length
+      const tried = recs.filter((r) => (r?.attempts ?? 0) > 0), firsts = recs.filter((r) => r?.first_score != null)
+      const date = course.starts_on ? dateOfDay(course.starts_on, course.pause_dates ?? [], dayNo) : null
+      const row = date ? daily.get(date) : undefined
+      const sat = !!row && !!date && clearedAs(Date.parse(row.submitted_at), date, slot) === 'in_window'
+      const testDue = dayNo >= 2 && !!date && (date < todayDate || (date === todayDate && (!!row || !slot || new Date(nowMs + 5.5 * 3600e3).toISOString().slice(11, 16) > slot.end)))
+      const all = list.length > 0 && cleared === list.length
+      return {
+        dayNo, date, total: list.length, cleared, onTime,
+        papers: tried.reduce((n, r) => n + (r!.attempts ?? 0), 0), retries: tried.reduce((n, r) => n + Math.max(0, (r!.attempts ?? 0) - 1), 0),
+        firstPct: firsts.length ? Math.round((firsts.reduce((n, r) => n + Number(r!.first_score), 0) / firsts.length) * 100) : null,
+        test: testDue ? { attended: sat, score: sat && row!.score !== null ? Number(row!.score) : null, total: sat ? row!.total : null } : null,
+        status: all && onTime === list.length ? 'survived' : all ? 'late' : inGrace(dayNo) ? 'open' : 'missed',
+      }
+    })
     const closes = course.entry_closes_at ? Date.parse(course.entry_closes_at) : NaN
     return {
       key: course.key, title: course.title, kind: course.kind, days: course.days,
@@ -132,7 +162,7 @@ export async function loadTournament(userId: string | null, nowMs: number, inclu
       roomTitle: days.find((x) => x.course_key === course.key && x.day_no === room)?.title ?? '',
       roomDate: course.starts_on ? dateOfDay(course.starts_on, course.pause_dates ?? [], room) : null,
       tasks: roomTasks, otherDays, joined, needsPayment: room > course.trial_days && !paid,
-      index, rank: rankFor(course.field_size, index?.final ?? 0),
+      index, record, rank: rankFor(course.field_size, index?.final ?? 0),
     }
   })
 

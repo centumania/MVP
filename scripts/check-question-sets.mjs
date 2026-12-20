@@ -6,7 +6,7 @@
 //   node scripts/check-question-sets.mjs all                   check every file that exists
 //
 // Rules it enforces (owner, 18 Dec 2026):
-//   segment : every part is at least 15 minutes of video (the lesson's last part may run short), at least 1 question a minute
+//   segment : one part = the whole masterclass, start to end (owner, 19 Dec 2026: no splitting), at least 1 question a minute
 //   daily   : 25 questions = 15 from Paper II (statement or assertion-reason only) + 10 from Paper I,
 //             all on the PREVIOUS day's topics of that paper
 //   both    : four different options, one correct, an explanation, a source; nothing is called a PYQ
@@ -23,7 +23,8 @@ const pad = (n) => String(n).padStart(2, '0')
 export const DAILY = { p2: 15, p1: 10 }
 export const P2_TYPES = ['statement', 'assertion_reason']
 const TYPES = ['standard', 'statement', 'assertion_reason', 'conceptual', 'application', 'tricky']
-const MIN_PART_S = 15 * 60
+// No minimum length (owner, 19 Dec 2026): a masterclass is never trimmed, joined or split.
+// The whole class is one task, however long it runs; a short class still needs 1 question a minute.
 // Phrases left by the old auto-generator: an option built this way is not a real distractor.
 const JUNK = [/the exact inverse of/i, /^neither .* nor .* govern/i, /only holds under zero-energy/i, /which of the following statements accurately describes a verified/i]
 
@@ -97,14 +98,14 @@ export function checkSegmentFile(doc, code) {
   if (doc.code !== code) e.push(`code is "${doc.code}", expected "${code}"`)
   if (!Number.isFinite(doc.video_seconds) || doc.video_seconds <= 0) e.push('video_seconds missing: the real length of the video must be measured, not guessed')
   if (!Array.isArray(doc.parts) || !doc.parts.length) return [...e, 'no parts']
+  if (doc.parts.length !== 1) e.push(`${doc.parts.length} parts: a masterclass is one task, start to end, not split (owner, 19 Dec 2026)`)
   const ids = new Set()
   let cursor = 0
   doc.parts.forEach((p, i) => {
-    const at = `part ${i + 1}`, len = p.end_s - p.start_s, last = i === doc.parts.length - 1
+    const at = `part ${i + 1}`, len = p.end_s - p.start_s
     if (!(len > 0)) e.push(`${at}: end_s must be after start_s`)
     if (p.start_s > cursor) e.push(`${at}: gap in the video between ${cursor}s and ${p.start_s}s`)
     cursor = Math.max(cursor, p.end_s)
-    if (len < MIN_PART_S && !(last && doc.parts.length > 1)) e.push(`${at}: ${Math.floor(len / 60)}m ${len % 60}s of video, the minimum is 15 minutes`)
     const need = Math.ceil(len / 60), have = (p.questions ?? []).length
     if (have < need) e.push(`${at}: ${have} questions for ${need} minutes, needs at least ${need}`)
     if (!Array.isArray(p.concepts) || !p.concepts.length) e.push(`${at}: no concepts`)

@@ -91,8 +91,20 @@ export async function POST(request: NextRequest) {
     }
     // Nothing is credited while a paper is open: the class cannot be played alongside the questions.
     if (segAttempts.some((a) => !a.submitted_at)) return beat(p)
-    const credit = creditHeartbeat(p, body.spans, nowMs, range)
     const session = typeof body.session === 'string' ? body.session.slice(0, 40) : null
+    // One playing session per account. If another page of this account has been playing in the last
+    // 45 seconds and it started after this one, this one is stopped and earns nothing: the newest wins.
+    if (session) {
+      const first = async (sid: string) => (await db.from('day0_playback_events').select('id').eq('user_id', user.id).eq('session_id', sid).order('id', { ascending: true }).limit(1).maybeSingle()).data as { id: number } | null
+      const { data: other } = await db.from('day0_playback_events').select('session_id').eq('user_id', user.id).eq('type', 'span').neq('session_id', session)
+        .gt('created_at', new Date(nowMs - 45_000).toISOString()).order('id', { ascending: false }).limit(1).maybeSingle()
+      const otherId = (other as { session_id: string | null } | null)?.session_id
+      if (otherId) {
+        const [mine, theirs] = await Promise.all([first(session), first(otherId)])
+        if (mine && theirs && mine.id < theirs.id) return json({ error: 'This account started playing on another device or tab, so playback has stopped here. Reload this page to continue here.', displaced: true }, 409)
+      }
+    }
+    const credit = creditHeartbeat(p, body.spans, nowMs, range)
     let endedSeen = false
     const events = (Array.isArray(body.events) ? body.events.slice(0, 40) : [])
       .filter((e): e is Record<string, unknown> => !!e && typeof e === 'object' && (PLAYER_EVENTS as readonly unknown[]).includes((e as Record<string, unknown>).type))

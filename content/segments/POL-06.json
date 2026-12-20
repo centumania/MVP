@@ -1,0 +1,596 @@
+{
+  "code": "POL-06",
+  "title": "Directive Principles of State Policy (DPSPs)",
+  "paper": "p2",
+  "language": "ta",
+  "video_file": "POL-06-DPSPs-Masterclass-V2-1080p.mp4",
+  "video_seconds": 1338,
+  "parts": [
+    {
+      "key": "POL-06-a",
+      "title": "அரசு நெறிமுறைக் கோட்பாடுகள் (DPSP): Part IV, Articles 36–51, 4 திருத்தங்கள், FR vs DPSP",
+      "start_s": 0,
+      "end_s": 1338,
+      "concepts": [
+        {
+          "key": "nature",
+          "title": "DPSP-ன் தோற்றமும் தன்மையும்: அயர்லாந்து, Instrument of Instructions, Articles 36–37",
+          "start_s": 0,
+          "end_s": 159
+        },
+        {
+          "key": "socialistic",
+          "title": "Socialistic நெறிமுறைகள்: Articles 38, 39, 39A, 41, 42, 43, 43A, 47",
+          "start_s": 159,
+          "end_s": 454
+        },
+        {
+          "key": "gandhian",
+          "title": "Gandhian நெறிமுறைகள்: Articles 40, 43, 43B, 46, 47, 48",
+          "start_s": 454,
+          "end_s": 590
+        },
+        {
+          "key": "liberal",
+          "title": "Liberal-Intellectual நெறிமுறைகள்: Articles 44, 45, 48A, 49, 50, 51",
+          "start_s": 590,
+          "end_s": 757
+        },
+        {
+          "key": "amendments",
+          "title": "DPSP-ஐ மாற்றிய 4 திருத்தங்கள்: 42, 44, 86, 97",
+          "start_s": 757,
+          "end_s": 903
+        },
+        {
+          "key": "fr_vs_dpsp",
+          "title": "FR vs DPSP: Champakam முதல் Minerva Mills வரை; விமர்சகர் கூற்றுகள்",
+          "start_s": 903,
+          "end_s": 1180
+        }
+      ],
+      "questions": [
+        {
+          "id": "POL-06-a-01",
+          "topic": "POL-06",
+          "concept": "nature",
+          "qtype": "standard",
+          "question": "From the Constitution of which country were the DPSPs (Part IV) of the Constitution of India taken?\n\nஇந்திய அரசியலமைப்பின் DPSP-கள் (Part IV) எந்த நாட்டின் அரசியலமைப்பிலிருந்து பெறப்பட்டவை?",
+          "options": [
+            "USA / அமெரிக்கா (USA)",
+            "Spain / ஸ்பெயின்",
+            "Ireland / அயர்லாந்து",
+            "Canada / கனடா"
+          ],
+          "correct": 2,
+          "explanation": "The DPSPs were taken from the Irish Constitution of 1937. The lesson says that Ireland took the idea from Spain; but the direct source for India is Ireland, not Spain.\n\nDPSP-கள் 1937 அயர்லாந்து அரசியலமைப்பிலிருந்து பெறப்பட்டவை. அயர்லாந்து அதை ஸ்பெயினிடமிருந்து பெற்றது என்று பாடம் சொல்கிறது; ஆனால் இந்தியாவுக்கான நேரடி மூலம் அயர்லாந்துதான், ஸ்பெயின் அல்ல.",
+          "source_ref": "POL-06 lesson pack L01, Borrowed from Irish Constitution (records C044–C045)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q1"
+        },
+        {
+          "id": "POL-06-a-02",
+          "topic": "POL-06",
+          "concept": "nature",
+          "qtype": "standard",
+          "question": "Which Article says that the DPSPs are not enforceable by a court (non-justiciable), and yet are fundamental in the governance of the country?\n\nDPSP-கள் நீதிமன்றத்தால் நடைமுறைப்படுத்த முடியாதவை (non-justiciable); இருப்பினும் நாட்டின் ஆட்சியில் அடிப்படையானவை என்று கூறும் சரத்து எது?",
+          "options": [
+            "Article 36",
+            "Article 38",
+            "Article 39A",
+            "Article 37"
+          ],
+          "correct": 3,
+          "explanation": "It is Article 37 that states the nature of the DPSPs: non-justiciable, but \"fundamental in the governance of the country\". Article 36 says only that the term \"State\" has the same meaning as in Article 12; they get confused because the Articles are consecutive.\n\nArticle 37 தான் DPSP-களின் தன்மையைக் கூறுகிறது: non-justiciable, ஆனால் \"fundamental in the governance of the country\". Article 36 என்பது \"State\" என்ற சொல்லுக்கு Article 12-ல் உள்ள அதே பொருள் என்பதை மட்டும் சொல்கிறது; அடுத்தடுத்த சரத்துகள் என்பதால் குழம்பும்.",
+          "source_ref": "POL-06 lesson pack L01, Art 37 (record C045)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q2"
+        },
+        {
+          "id": "POL-06-a-03",
+          "topic": "POL-06",
+          "concept": "nature",
+          "qtype": "tricky",
+          "question": "The DPSPs resemble which feature of the Government of India Act, 1935?\n\nDPSP-கள், Government of India Act, 1935-ல் இருந்த எதை ஒத்திருக்கின்றன?",
+          "options": [
+            "Instrument of Instructions",
+            "Instrument of Accession",
+            "Federal List",
+            "Objectives Resolution"
+          ],
+          "correct": 0,
+          "explanation": "The DPSPs resemble the \"Instrument of Instructions\" of the 1935 Act. The Instrument of Accession, though similar in name, is a different document; the similarity of names is the trap here.\n\nDPSP-கள் 1935 சட்டத்தின் \"Instrument of Instructions\"-ஐ ஒத்தவை. Instrument of Accession என்பது பெயரில் ஒத்திருந்தாலும் வேறு ஆவணம்; பெயர் ஒற்றுமைதான் இங்குள்ள பொறி.",
+          "source_ref": "POL-06 lesson pack L01, Resembles Instrument of Instructions (GoI Act 1935)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-06-a-04",
+          "topic": "POL-06",
+          "concept": "nature",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The enforcement of the DPSPs cannot be sought through any court.\nReason (R): Article 37 says that it is the duty of the State to apply the DPSPs in making laws.\n\nகூற்று (Assertion - A): DPSP-களை எந்த நீதிமன்றத்தின் மூலமும் நடைமுறைப்படுத்தக் கோர முடியாது.\nகாரணம் (Reason - R): சட்டங்களை இயற்றும்போது DPSP-களைப் பயன்படுத்துவது அரசின் கடமை என்று Article 37 கூறுகிறது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both are true facts found in Article 37. But saying that it is the State's duty is not the reason why they cannot be enforced by a court; it is another, separate rule that goes along with their non-justiciable nature.\n\nஇரண்டும் Article 37-ல் உள்ள சரியான உண்மைகள். ஆனால் அரசின் கடமை என்று சொல்வது, அவை நீதிமன்றத்தால் நடைமுறைப்படுத்த முடியாதவை என்பதற்கான காரணம் அல்ல; அது non-justiciable தன்மையுடன் சேர்ந்து வரும் மற்றொரு தனி விதி.",
+          "source_ref": "POL-06 lesson pack L01, Art 37 (record C045)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-06-a-05",
+          "topic": "POL-06",
+          "concept": "nature",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Under Article 36, the term \"State\" in Part IV has the same meaning as in Article 12.\n2. The Constitution itself divides the DPSPs into three kinds: Socialistic, Gandhian and Liberal-Intellectual.\n3. Granville Austin called the fundamental rights and the DPSPs together the \"Conscience of the Constitution\".\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Article 36-ன்படி, Part IV-ல் \"State\" என்ற சொல்லுக்கு Article 12-ல் உள்ள அதே பொருள்தான்.\n2. DPSP-களை Socialistic, Gandhian, Liberal-Intellectual என்று அரசியலமைப்பே மூன்று வகையாகப் பிரித்துள்ளது.\n3. அடிப்படை உரிமைகளையும் DPSP-களையும் சேர்த்து Granville Austin \"Conscience of the Constitution\" என்று அழைத்தார்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+            "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3"
+          ],
+          "correct": 2,
+          "explanation": "Statements 1 and 3 are correct. Statement 2 is wrong: the Constitution does not classify the DPSPs; Socialistic, Gandhian and Liberal-Intellectual is only a division used by textbooks and examinations.\n\nகூற்று 1, 3 சரி. கூற்று 2 தவறு: அரசியலமைப்பு DPSP-களை வகைப்படுத்தவில்லை; Socialistic, Gandhian, Liberal-Intellectual என்பது பாடநூல்களும் தேர்வுகளும் பயன்படுத்தும் பிரிவு மட்டுமே.",
+          "source_ref": "POL-06 lesson pack L01 (Art 36, Granville Austin) மற்றும் Unit 2 Exam Trap (classification)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q14"
+        },
+        {
+          "id": "POL-06-a-06",
+          "topic": "POL-06",
+          "concept": "socialistic",
+          "qtype": "standard",
+          "question": "By which amendment was equal justice and free legal aid to the poor (Article 39A) added?\n\nஏழைகளுக்குச் சம நீதியும் இலவசச் சட்ட உதவியும் (Article 39A) எந்தத் திருத்தத்தால் சேர்க்கப்பட்டது?",
+          "options": [
+            "44th Amendment (1978) / 44வது திருத்தம் (1978)",
+            "86th Amendment (2002) / 86வது திருத்தம் (2002)",
+            "42nd Amendment (1976) / 42வது திருத்தம் (1976)",
+            "97th Amendment (2011) / 97வது திருத்தம் (2011)"
+          ],
+          "correct": 2,
+          "explanation": "Article 39A was added by the 42nd Amendment (1976). What the 44th Amendment added was only the second clause of Article 38; interchanging the roles of these two amendments is the usual mistake.\n\nArticle 39A, 42வது திருத்தம் (1976) சேர்த்தது. 44வது திருத்தம் சேர்த்தது Article 38-ன் இரண்டாம் clause மட்டும்; இவ்விரு திருத்தங்களின் பங்கையும் மாற்றிப் போடுவது வழக்கமான தவறு.",
+          "source_ref": "POL-06 lesson pack L02, Art 39A (record C048)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q4"
+        },
+        {
+          "id": "POL-06-a-07",
+          "topic": "POL-06",
+          "concept": "socialistic",
+          "qtype": "standard",
+          "question": "In which Article are just and humane conditions of work and maternity relief found?\n\nநியாயமான, மனிதாபிமானமான பணிச் சூழலும் மகப்பேறு உதவியும் (maternity relief) எந்தச் சரத்தில் உள்ளன?",
+          "options": [
+            "Article 41",
+            "Article 42",
+            "Article 43",
+            "Article 47"
+          ],
+          "correct": 1,
+          "explanation": "Article 42: just and humane conditions of work and maternity relief. Article 41 is work, education and public assistance in old age and sickness; Article 43 is living wage. The numbers get confused because all three concern the welfare of workers.\n\nArticle 42: just and humane conditions of work மற்றும் maternity relief. Article 41 என்பது வேலை, கல்வி, முதுமை–நோய்க் கால அரசு உதவி; Article 43 என்பது living wage. மூன்றும் தொழிலாளர் நலன் சார்ந்தவை என்பதால் எண்கள் குழம்பும்.",
+          "source_ref": "POL-06 lesson pack L02, Art 42 (record C051)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q15"
+        },
+        {
+          "id": "POL-06-a-08",
+          "topic": "POL-06",
+          "concept": "socialistic",
+          "qtype": "standard",
+          "question": "In which clause of Article 39 is equal pay for equal work found?\n\nசம வேலைக்குச் சம ஊதியம் (equal pay for equal work) Article 39-ன் எந்த clause-ல் உள்ளது?",
+          "options": [
+            "39(a)",
+            "39(b)",
+            "39(d)",
+            "39(f)"
+          ],
+          "correct": 2,
+          "explanation": "The fourth clause of Article 39 provides for equal pay for equal work (Randhir Singh, 1982). The first clause is about adequate means of livelihood; (f) is the healthy development of children.\n\nArticle 39-ன் நான்காவது clause சம வேலைக்குச் சம ஊதியத்தைக் கூறுகிறது (Randhir Singh, 1982). முதல் clause போதுமான வாழ்வாதாரம் பற்றியது; (f) என்பது குழந்தைகளின் ஆரோக்கியமான வளர்ச்சி.",
+          "source_ref": "POL-06 lesson pack L02, Art 39 – six clauses (record C047)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-06-a-09",
+          "topic": "POL-06",
+          "concept": "socialistic",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Article 38(2), which asks the State to minimise inequalities in income, status, facilities and opportunities, was added by the 44th Amendment (1978).\n2. Article 43A, on the participation of workers in the management of industries, was added by the 42nd Amendment (1976).\n3. It is Article 41 that speaks of a living wage and a decent standard of life for workers.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. வருமானம், அந்தஸ்து, வசதிகள், வாய்ப்புகளில் ஏற்றத்தாழ்வைக் குறைக்கச் சொல்லும் Article 38(2), 44வது திருத்தம் (1978) மூலம் சேர்க்கப்பட்டது.\n2. தொழிற்சாலை நிர்வாகத்தில் தொழிலாளர் பங்கேற்பைக் கூறும் Article 43A, 42வது திருத்தம் (1976) மூலம் சேர்க்கப்பட்டது.\n3. தொழிலாளர்களுக்கு living wage மற்றும் கண்ணியமான வாழ்க்கைத் தரம் பற்றிக் கூறுவது Article 41.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3",
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்"
+          ],
+          "correct": 3,
+          "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: living wage is Article 43. Article 41 is the right to work and to education, and public assistance in cases of unemployment, old age, sickness and disablement.\n\nகூற்று 1, 2 சரி. கூற்று 3 தவறு: living wage என்பது Article 43. Article 41 என்பது வேலை, கல்வி பெறும் உரிமை மற்றும் வேலையின்மை, முதுமை, நோய், இயலாமைக் காலங்களில் அரசு உதவி.",
+          "source_ref": "POL-06 lesson pack L02, Arts 38, 41, 43, 43A (records C046, C050, C052, C053)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q12"
+        },
+        {
+          "id": "POL-06-a-10",
+          "topic": "POL-06",
+          "concept": "socialistic",
+          "qtype": "application",
+          "question": "A State Government starts a scheme that gives financial assistance to persons in unemployment, old age, sickness and disablement. Which DPSP does this fulfil?\n\nஒரு மாநில அரசு, வேலையின்மை, முதுமை, நோய், இயலாமை ஆகிய நிலைகளில் உள்ளவர்களுக்கு உதவித்தொகை வழங்கும் திட்டத்தைத் தொடங்குகிறது. இது எந்த DPSP-ஐ நிறைவேற்றுகிறது?",
+          "options": [
+            "Article 41",
+            "Article 39A",
+            "Article 42",
+            "Article 43A"
+          ],
+          "correct": 0,
+          "explanation": "The right to work and to education, and public assistance in cases of unemployment, old age, sickness and disablement, are Article 41 (MGNREGA 2005 is based on this). Article 42 is only conditions of work and maternity relief; so it does not apply.\n\nவேலை, கல்வி பெறும் உரிமையும், வேலையின்மை, முதுமை, நோய், இயலாமைக் காலங்களில் அரசு உதவியும் Article 41 (இதன் அடிப்படையில்தான் MGNREGA 2005). Article 42 என்பது பணிச் சூழல் மற்றும் மகப்பேறு உதவி மட்டும்; ஆகவே அது பொருந்தாது.",
+          "source_ref": "POL-06 lesson pack L02, Art 41 (record C050)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-06-a-11",
+          "topic": "POL-06",
+          "concept": "socialistic",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): NALSA was set up under the Legal Services Authorities Act, 1987.\nReason (R): Article 39A directs the State to provide equal justice and free legal aid to the poor.\n\nகூற்று (Assertion - A): Legal Services Authorities Act, 1987-ன் கீழ் NALSA அமைக்கப்பட்டது.\nகாரணம் (Reason - R): ஏழைகளுக்குச் சம நீதியும் இலவசச் சட்ட உதவியும் வழங்க வேண்டும் என்று Article 39A அரசுக்கு நெறிமுறை வழங்குகிறது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true, and R is the reason for A. The 1987 Act and NALSA came precisely to fulfil the directive of Article 39A. This is an example that, although the DPSPs cannot be enforced by a court, the State can implement them by making laws.\n\nஇரண்டும் சரி; R தான் A-க்கான காரணம். Article 39A-ன் நெறிமுறையை நிறைவேற்றவே 1987 சட்டமும் NALSA-வும் வந்தன. DPSP-கள் நீதிமன்றத்தால் நடைமுறைப்படுத்த முடியாதவை என்றாலும், அரசு சட்டம் இயற்றி அவற்றைச் செயல்படுத்தலாம் என்பதற்கு இது எடுத்துக்காட்டு.",
+          "source_ref": "POL-06 lesson pack L02, Art 39A → NALSA (record C048)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-06-a-12",
+          "topic": "POL-06",
+          "concept": "gandhian",
+          "qtype": "standard",
+          "question": "Which DPSP says that village panchayats should be organised as units of self-government?\n\nகிராமப் பஞ்சாயத்துகளைத் தன்னாட்சி அலகுகளாக அமைக்க வேண்டும் என்று கூறும் DPSP எது?",
+          "options": [
+            "Article 39",
+            "Article 43",
+            "Article 48",
+            "Article 40"
+          ],
+          "correct": 3,
+          "explanation": "Article 40 asks for village panchayats to be organised; it was the 73rd Amendment (1992) that implemented this. Article 43 is cottage industries; Article 48 is the prohibition of cow slaughter, and agriculture.\n\nArticle 40 கிராமப் பஞ்சாயத்துகளை அமைக்கச் சொல்கிறது; இதை நடைமுறைப்படுத்தியதே 73வது திருத்தம் (1992). Article 43 என்பது குடிசைத் தொழில்கள்; Article 48 என்பது பசுவதைத் தடை மற்றும் வேளாண்மை.",
+          "source_ref": "POL-06 lesson pack L03, Art 40 (record C049)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q5"
+        },
+        {
+          "id": "POL-06-a-13",
+          "topic": "POL-06",
+          "concept": "gandhian",
+          "qtype": "standard",
+          "question": "By which amendment was Article 43B, which asks for the promotion of Co-operative Societies, added?\n\nகூட்டுறவுச் சங்கங்களை (Co-operative Societies) ஊக்குவிக்கச் சொல்லும் Article 43B எந்தத் திருத்தத்தால் சேர்க்கப்பட்டது?",
+          "options": [
+            "97th Amendment (2011) / 97வது திருத்தம் (2011)",
+            "42nd Amendment (1976) / 42வது திருத்தம் (1976)",
+            "73rd Amendment (1992) / 73வது திருத்தம் (1992)",
+            "86th Amendment (2002) / 86வது திருத்தம் (2002)"
+          ],
+          "correct": 0,
+          "explanation": "Article 43B was added by the 97th Amendment (2011). What the 42nd Amendment added is Article 43A (participation of workers in management); thinking that 43A and 43B both belong to the same amendment is the trap.\n\nArticle 43B, 97வது திருத்தம் (2011) சேர்த்தது. 42வது திருத்தம் சேர்த்தது Article 43A (நிர்வாகத்தில் தொழிலாளர் பங்கேற்பு); 43A, 43B ஆகிய இரண்டையும் ஒரே திருத்தத்துக்கு உரியவை என்று நினைப்பதே பொறி.",
+          "source_ref": "POL-06 lesson pack L03, Art 43B (record C054)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q6"
+        },
+        {
+          "id": "POL-06-a-14",
+          "topic": "POL-06",
+          "concept": "gandhian",
+          "qtype": "tricky",
+          "question": "Article 47 appears in both the Socialistic and the Gandhian groups. Which is its Gandhian element?\n\nArticle 47, Socialistic மற்றும் Gandhian ஆகிய இரு பிரிவுகளிலும் இடம்பெறுகிறது. அதன் Gandhian அம்சம் எது?",
+          "options": [
+            "Raising the level of nutrition, the standard of living and public health / ஊட்டச்சத்து, வாழ்க்கைத் தரம், பொது சுகாதாரத்தை உயர்த்துதல்",
+            "Prohibiting intoxicating drinks and drugs that are injurious to health / உடல்நலத்துக்குக் கேடான போதைப் பானங்களையும் மருந்துகளையும் தடை செய்தல்",
+            "Promoting cottage industries in rural areas / கிராமப்புறங்களில் குடிசைத் தொழில்களை ஊக்குவித்தல்",
+            "Prohibiting the slaughter of cows and calves / பசுக்கள், கன்றுகள் வதையைத் தடை செய்தல்"
+          ],
+          "correct": 1,
+          "explanation": "The Gandhian element of Article 47 is prohibition (the ban on intoxicating drinks and drugs). Nutrition and public health are also Article 47; but that is its Socialistic element. Cottage industries are Article 43; the prohibition of cow slaughter is Article 48.\n\nArticle 47-ன் Gandhian அம்சம் மதுவிலக்கு (intoxicating drinks and drugs தடை). ஊட்டச்சத்து, பொது சுகாதாரம் என்பதும் Article 47 தான்; ஆனால் அது அதன் Socialistic அம்சம். குடிசைத் தொழில் Article 43; பசுவதைத் தடை Article 48.",
+          "source_ref": "POL-06 lesson pack L02 மற்றும் L03, Art 47 – socialistic aspect / Gandhian aspect (record C058)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-06-a-15",
+          "topic": "POL-06",
+          "concept": "gandhian",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Article 43: promotion of cottage industries in rural areas.\n2. Article 46: promotion of the educational and economic interests of the SCs, STs and other weaker sections.\n3. The directive of Article 40 was implemented by the 74th Constitutional Amendment Act, 1992.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Article 43: கிராமப்புறங்களில் குடிசைத் தொழில்களை (cottage industries) ஊக்குவித்தல்.\n2. Article 46: SC, ST மற்றும் பிற நலிந்த பிரிவினரின் கல்வி, பொருளாதார நலன்களை மேம்படுத்துதல்.\n3. Article 40-ன் நெறிமுறையை நடைமுறைப்படுத்தியது 74வது அரசியலமைப்புத் திருத்தச் சட்டம், 1992.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3"
+          ],
+          "correct": 2,
+          "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: Article 40, on village panchayats, was implemented by the 73rd Amendment (1992). Changing the amendment number by one is the trap here.\n\nகூற்று 1, 2 சரி. கூற்று 3 தவறு: கிராமப் பஞ்சாயத்துகள் பற்றிய Article 40-ஐ நடைமுறைப்படுத்தியது 73வது திருத்தம் (1992). திருத்த எண்ணை ஒன்று மாற்றி வைப்பதே இங்குள்ள பொறி.",
+          "source_ref": "POL-06 lesson pack L03, Arts 40, 43, 46 (records C049, C052, C057)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-06-a-16",
+          "topic": "POL-06",
+          "concept": "gandhian",
+          "qtype": "conceptual",
+          "question": "Which is the only Article that contains both a living wage for workers (Socialistic) and the promotion of cottage industries (Gandhian)?\n\nதொழிலாளர்களுக்கு living wage (Socialistic) மற்றும் குடிசைத் தொழில் ஊக்குவிப்பு (Gandhian) ஆகிய இரண்டையும் கொண்டுள்ள ஒரே சரத்து எது?",
+          "options": [
+            "Article 41",
+            "Article 42",
+            "Article 43",
+            "Article 43A"
+          ],
+          "correct": 2,
+          "explanation": "Article 43 has both elements: a living wage and a decent standard of life (Socialistic), and rural cottage industries (Gandhian). Article 43A is only the participation of workers in management; it gets confused because the number is similar.\n\nArticle 43-ல் இரண்டு அம்சங்களும் உள்ளன: living wage மற்றும் கண்ணியமான வாழ்க்கைத் தரம் (Socialistic), கிராமப்புறக் குடிசைத் தொழில்கள் (Gandhian). Article 43A என்பது நிர்வாகத்தில் தொழிலாளர் பங்கேற்பு மட்டும்; எண் ஒத்திருப்பதால் குழம்பும்.",
+          "source_ref": "POL-06 lesson pack L02 மற்றும் L03, Art 43 (record C052)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-06-a-17",
+          "topic": "POL-06",
+          "concept": "liberal",
+          "qtype": "standard",
+          "question": "Which Article says that the State shall endeavour to bring in a Uniform Civil Code throughout India?\n\nஇந்தியா முழுவதும் பொது சிவில் சட்டம் (Uniform Civil Code) கொண்டுவர அரசு முயல வேண்டும் என்று கூறும் சரத்து எது?",
+          "options": [
+            "Article 44",
+            "Article 40",
+            "Article 42",
+            "Article 45"
+          ],
+          "correct": 0,
+          "explanation": "The UCC is Article 44. Article 45 is the care and education of children below the age of 6; the confusion comes because the numbers are consecutive.\n\nUCC என்பது Article 44. Article 45 என்பது 6 வயதுக்குக் கீழ் உள்ள குழந்தைகளின் பராமரிப்பு மற்றும் கல்வி; அடுத்தடுத்த எண்கள் என்பதால் குழப்பம் வரும்.",
+          "source_ref": "POL-06 lesson pack L04, Art 44 (record C055)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q7"
+        },
+        {
+          "id": "POL-06-a-18",
+          "topic": "POL-06",
+          "concept": "liberal",
+          "qtype": "standard",
+          "question": "Which Article says that the judiciary should be separated from the executive in the public services of the State?\n\nஅரசின் பொதுப் பணிகளில் நீதித்துறையை நிர்வாகத்துறையிலிருந்து பிரிக்க வேண்டும் என்று கூறும் சரத்து எது?",
+          "options": [
+            "Article 48A",
+            "Article 49",
+            "Article 50",
+            "Article 51"
+          ],
+          "correct": 2,
+          "explanation": "Article 50 provides for the separation of the judiciary from the executive; this was put into effect through the CrPC, 1973. Article 51 is international peace and security.\n\nArticle 50 நீதித்துறை–நிர்வாகத்துறைப் பிரிவினையைக் கூறுகிறது; இது CrPC, 1973 மூலம் நடைமுறைக்கு வந்தது. Article 51 என்பது பன்னாட்டு அமைதி மற்றும் பாதுகாப்பு.",
+          "source_ref": "POL-06 lesson pack L04, Art 50 (record C062)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q10"
+        },
+        {
+          "id": "POL-06-a-19",
+          "topic": "POL-06",
+          "concept": "liberal",
+          "qtype": "tricky",
+          "question": "Which DPSP directs the State to protect and improve the environment, forests and wildlife?\n\nசுற்றுச்சூழல், காடுகள், வனவிலங்குகளைப் பாதுகாத்து மேம்படுத்த வேண்டும் என்று அரசுக்கு நெறிமுறை வழங்கும் DPSP எது?",
+          "options": [
+            "Article 48",
+            "Article 49",
+            "Article 51A(g)",
+            "Article 48A"
+          ],
+          "correct": 3,
+          "explanation": "The directive to the State is Article 48A (42nd Amendment, 1976). Clause g of Article 51A is also about the environment; but that is a fundamental duty of the citizen, not a DPSP. Article 48 is agriculture and animal husbandry.\n\nஅரசுக்கான நெறிமுறை Article 48A (42வது திருத்தம், 1976). Article 51A-ன் g clause-ம் சுற்றுச்சூழலைப் பற்றியதே; ஆனால் அது குடிமகனின் அடிப்படைக் கடமை, DPSP அல்ல. Article 48 என்பது வேளாண்மை, கால்நடை வளர்ப்பு.",
+          "source_ref": "POL-06 lesson pack L04, Art 48A மற்றும் Trap (48A vs 51A(g)) (record C060)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q9"
+        },
+        {
+          "id": "POL-06-a-20",
+          "topic": "POL-06",
+          "concept": "liberal",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. After the 86th Amendment (2002), Article 45 deals with the care and education of children below the age of 6.\n2. Article 49: protection of monuments, places and objects of national importance.\n3. Article 51: separation of the judiciary from the executive.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. 86வது திருத்தத்துக்குப் (2002) பின், Article 45 என்பது 6 வயதுக்குக் கீழ் உள்ள குழந்தைகளின் பராமரிப்பு மற்றும் கல்வி பற்றியது.\n2. Article 49: தேசிய முக்கியத்துவம் வாய்ந்த நினைவுச்சின்னங்கள், இடங்கள், பொருட்களைப் பாதுகாத்தல்.\n3. Article 51: நீதித்துறையை நிர்வாகத்துறையிலிருந்து பிரித்தல்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3"
+          ],
+          "correct": 1,
+          "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: Article 51 is international peace and security, and respect for international law. Separation of the judiciary is Article 50; interchanging 50 and 51 is the trap.\n\nகூற்று 1, 2 சரி. கூற்று 3 தவறு: Article 51 என்பது பன்னாட்டு அமைதி, பாதுகாப்பு மற்றும் பன்னாட்டுச் சட்டத்துக்கு மதிப்பு. நீதித்துறைப் பிரிவினை Article 50; 50, 51 ஆகியவற்றை மாற்றிப் போடுவதுதான் பொறி.",
+          "source_ref": "POL-06 lesson pack L04, Arts 45, 49, 50, 51 (records C056, C061–C063)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q8"
+        },
+        {
+          "id": "POL-06-a-21",
+          "topic": "POL-06",
+          "concept": "liberal",
+          "qtype": "tricky",
+          "question": "Which was the first State to enact a Uniform Civil Code law after Independence?\n\nசுதந்திரத்துக்குப் பின் Uniform Civil Code சட்டத்தை இயற்றிய முதல் மாநிலம் எது?",
+          "options": [
+            "Goa / கோவா",
+            "Gujarat / குஜராத்",
+            "Uttarakhand / உத்தரகாண்ட்",
+            "Assam / அசாம்"
+          ],
+          "correct": 2,
+          "explanation": "With the Uttarakhand UCC Act, 2024, Uttarakhand became the first State to enact a UCC after Independence. It is true that a common civil code is in force in Goa; but that is the Portuguese Civil Code of the Portuguese period, not one enacted after Independence.\n\nUttarakhand UCC Act, 2024 மூலம் உத்தரகாண்ட், சுதந்திரத்துக்குப் பின் UCC இயற்றிய முதல் மாநிலம் ஆனது. கோவாவில் பொது சிவில் சட்டம் நடைமுறையில் உள்ளது உண்மை; ஆனால் அது போர்த்துகீசியர் காலத்து Portuguese Civil Code, சுதந்திரத்துக்குப் பின் இயற்றப்பட்டது அல்ல.",
+          "source_ref": "POL-06 lesson pack L04, Art 44 – Goa Portuguese Civil Code; Uttarakhand UCC Act, 2024 (record C055)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-06-a-22",
+          "topic": "POL-06",
+          "concept": "liberal",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Protecting and improving the environment is a DPSP addressed to the State.\nReason (R): Article 48A was added to Part IV by the 86th Amendment (2002).\n\nகூற்று (Assertion - A): சுற்றுச்சூழலைப் பாதுகாத்து மேம்படுத்துவது அரசுக்கான ஒரு DPSP ஆகும்.\nகாரணம் (Reason - R): Article 48A, 86வது திருத்தம் (2002) மூலம் Part IV-ல் சேர்க்கப்பட்டது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 2,
+          "explanation": "A is true: Article 48A is a directive to the State. R is false: 48A was added by the 42nd Amendment (1976). The only change the 86th Amendment made in Part IV was in Article 45.\n\nA சரி: Article 48A அரசுக்கான நெறிமுறை. R தவறு: 48A-ஐச் சேர்த்தது 42வது திருத்தம் (1976). 86வது திருத்தம் Part IV-ல் செய்த மாற்றம் Article 45-ல் மட்டும்.",
+          "source_ref": "POL-06 lesson pack L04, Art 48A; L05, All 4 Amendments table (record C060, P0015)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-06-a-23",
+          "topic": "POL-06",
+          "concept": "amendments",
+          "qtype": "standard",
+          "question": "Which four provisions did the 42nd Amendment (1976) add to, or rewrite in, the DPSPs?\n\n42வது திருத்தம் (1976) DPSP-ல் சேர்த்த அல்லது மாற்றி எழுதிய நான்கு விதிகள் எவை?",
+          "options": [
+            "38(2), 43B, 45, 48A",
+            "39A, 43A, 43B, 48A",
+            "39(f), 39A, 43A, 48A",
+            "39(f), 39A, 45, 48A"
+          ],
+          "correct": 2,
+          "explanation": "The four changes of the 42nd Amendment: 39(f) (rewritten), 39A, 43A, 48A. Article 43B belongs to the 97th Amendment, the change in Article 45 to the 86th Amendment, and 38(2) to the 44th Amendment; the sets in which they are mixed are wrong.\n\n42வது திருத்தத்தின் நான்கு மாற்றங்கள்: 39(f) (மாற்றி எழுதப்பட்டது), 39A, 43A, 48A. Article 43B, 97வது திருத்தத்துக்கும், Article 45 மாற்றம் 86வது திருத்தத்துக்கும், 38(2) என்பது 44வது திருத்தத்துக்கும் உரியவை; அவை கலந்த தொகுப்புகள் தவறு.",
+          "source_ref": "POL-06 lesson pack L05, All 4 Amendments table (record P0015)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q3"
+        },
+        {
+          "id": "POL-06-a-24",
+          "topic": "POL-06",
+          "concept": "amendments",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. The 42nd Amendment (1976) made four changes in the DPSPs.\n2. The 44th Amendment (1978) changed the subject matter of Article 45.\n3. The 97th Amendment (2011) added Article 43B.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. 42வது திருத்தம் (1976) DPSP-ல் நான்கு மாற்றங்களைச் செய்தது.\n2. 44வது திருத்தம் (1978) Article 45-ன் பொருளை மாற்றியது.\n3. 97வது திருத்தம் (2011) Article 43B-ஐச் சேர்த்தது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+            "1 and 3 only / 1 மற்றும் 3 மட்டும்"
+          ],
+          "correct": 3,
+          "explanation": "Statements 1 and 3 are correct. Statement 2 is wrong: all that the 44th Amendment did was to add Article 38(2). It was the 86th Amendment (2002) that changed Article 45 into one for children below the age of 6.\n\nகூற்று 1, 3 சரி. கூற்று 2 தவறு: 44வது திருத்தம் செய்தது Article 38(2)-ஐச் சேர்த்தது மட்டும். Article 45-ஐ 6 வயதுக்குக் கீழ் உள்ள குழந்தைகளுக்கானதாக மாற்றியது 86வது திருத்தம் (2002).",
+          "source_ref": "POL-06 lesson pack L05, All 4 Amendments table (record P0015)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-06-a-25",
+          "topic": "POL-06",
+          "concept": "amendments",
+          "qtype": "tricky",
+          "question": "Which of the following amendments made no change in Part IV (DPSP)?\n\nபின்வரும் திருத்தங்களில், Part IV-ல் (DPSP) எந்த மாற்றமும் செய்யாதது எது?",
+          "options": [
+            "44th Amendment / 44வது திருத்தம்",
+            "73rd Amendment / 73வது திருத்தம்",
+            "86th Amendment / 86வது திருத்தம்",
+            "97th Amendment / 97வது திருத்தம்"
+          ],
+          "correct": 1,
+          "explanation": "Only four amendments changed the DPSPs: 42, 44, 86 and 97. The 73rd Amendment implemented the directive of Article 40 (panchayats); but it did not change any Article of Part IV. Adding it to the list because it is connected with the DPSPs is the trap.\n\nDPSP-ஐ மாற்றிய திருத்தங்கள் நான்கே: 42, 44, 86, 97. 73வது திருத்தம் Article 40-ன் நெறிமுறையை (பஞ்சாயத்துகள்) நடைமுறைப்படுத்தியது; ஆனால் Part IV-ன் எந்தச் சரத்தையும் அது மாற்றவில்லை. DPSP-உடன் தொடர்புடையது என்பதால் அதையும் பட்டியலில் சேர்ப்பதே பொறி.",
+          "source_ref": "POL-06 lesson pack L05, All 4 Amendments table; L03, Art 40 → 73rd Amendment",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-06-a-26",
+          "topic": "POL-06",
+          "concept": "amendments",
+          "qtype": "application",
+          "question": "A student writes: \"The 86th Amendment (2002) added a new Article to Part IV.\" Is this correct?\n\n\"86வது திருத்தம் (2002) Part IV-ல் ஒரு புதிய சரத்தைச் சேர்த்தது\" என்று ஒரு மாணவர் எழுதுகிறார். இது சரியா?",
+          "options": [
+            "Correct; it added Article 43B / சரி; அது Article 43B-ஐச் சேர்த்தது",
+            "Correct; it added Article 48A / சரி; அது Article 48A-ஐச் சேர்த்தது",
+            "Wrong; it added only Article 38(2) / தவறு; அது Article 38(2)-ஐ மட்டும் சேர்த்தது",
+            "Wrong; it changed the subject matter of Article 45, which already existed / தவறு; ஏற்கெனவே இருந்த Article 45-ன் பொருளை அது மாற்றியது"
+          ],
+          "correct": 3,
+          "explanation": "The 86th Amendment did not add any new Article to Part IV; it changed Article 45 into one on the care and education of children below the age of 6. Article 38(2) is an addition of the 44th Amendment; so that answer is also wrong.\n\n86வது திருத்தம் Part IV-ல் புதிய சரத்து எதையும் சேர்க்கவில்லை; Article 45-ஐ 6 வயதுக்குக் கீழ் உள்ள குழந்தைகளின் பராமரிப்பு, கல்வி பற்றியதாக மாற்றியது. Article 38(2) என்பது 44வது திருத்தத்தின் சேர்க்கை; அதனால் அந்த விடையும் தவறு.",
+          "source_ref": "POL-06 lesson pack L05, All 4 Amendments table – 86th Amendment (record P0015)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-06-a-27",
+          "topic": "POL-06",
+          "concept": "fr_vs_dpsp",
+          "qtype": "standard",
+          "question": "Which judgment declared that the harmony and balance between the fundamental rights and the DPSPs is a Basic Feature of the Constitution?\n\nஅடிப்படை உரிமைகளுக்கும் DPSP-களுக்கும் இடையிலான இணக்கமும் சமநிலையும் அரசியலமைப்பின் Basic Feature என்று அறிவித்த தீர்ப்பு எது?",
+          "options": [
+            "Minerva Mills (1980)",
+            "Champakam Dorairajan (1951)",
+            "Golaknath (1967)",
+            "Kesavananda Bharati (1973)"
+          ],
+          "correct": 0,
+          "explanation": "In the Minerva Mills (1980) case, the Court held that the balance between Part III and Part IV is a Basic Feature (\"the two wheels of a chariot\"). What was held in Champakam (1951) is that the fundamental rights prevail if there is a conflict; that is not a doctrine of harmony.\n\nMinerva Mills (1980) வழக்கில், Part III-க்கும் Part IV-க்கும் இடையிலான சமநிலை Basic Feature என்று நீதிமன்றம் கூறியது (\"தேரின் இரு சக்கரங்கள்\"). Champakam (1951) வழக்கில் கூறப்பட்டது, முரண்பாடு வந்தால் அடிப்படை உரிமைகளே மேலோங்கும் என்பது; அது இணக்கக் கோட்பாடு அல்ல.",
+          "source_ref": "POL-06 lesson pack L05, FR vs DPSP Judicial Evolution – Minerva Mills (record P0015)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q13"
+        },
+        {
+          "id": "POL-06-a-28",
+          "topic": "POL-06",
+          "concept": "fr_vs_dpsp",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Champakam Dorairajan (1951): in case of conflict, the fundamental rights prevail over the DPSPs.\n2. Golaknath (1967): Parliament cannot amend the fundamental rights in order to implement the DPSPs.\n3. Kesavananda Bharati (1973): the first part of Article 31C, which gives priority to Article 39(b), (c), was struck down.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Champakam Dorairajan (1951): முரண்பாடு ஏற்பட்டால் DPSP-களை விட அடிப்படை உரிமைகளே மேலோங்கும்.\n2. Golaknath (1967): DPSP-களை நிறைவேற்றுவதற்காக அடிப்படை உரிமைகளை Parliament திருத்த முடியாது.\n3. Kesavananda Bharati (1973): Article 39(b), (c)-க்கு முன்னுரிமை தரும் Article 31C-ன் முதல் பகுதி ரத்து செய்யப்பட்டது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+            "1 only / 1 மட்டும்",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3"
+          ],
+          "correct": 0,
+          "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: in the Kesavananda case the first part of Article 31C was upheld; only the part that barred judicial review was struck down. Changing 'upheld' into 'struck down' is the trap.\n\nகூற்று 1, 2 சரி. கூற்று 3 தவறு: Kesavananda வழக்கில் Article 31C-ன் முதல் பகுதி உறுதி செய்யப்பட்டது; ரத்து செய்யப்பட்டது நீதிமன்ற ஆய்வைத் தடுத்த பகுதி மட்டும். உறுதி செய்ததை ரத்து என்று மாற்றுவதே பொறி.",
+          "source_ref": "POL-06 lesson pack L05, FR vs DPSP Judicial Evolution (record P0015)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-06-a-29",
+          "topic": "POL-06",
+          "concept": "fr_vs_dpsp",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): In the Minerva Mills (1980) case, the Supreme Court struck down the provision of the 42nd Amendment that gave all the DPSPs primacy over the fundamental rights.\nReason (R): The harmony and balance between Part III and Part IV is a Basic Feature of the Constitution.\n\nகூற்று (Assertion - A): எல்லா DPSP-களுக்கும் அடிப்படை உரிமைகளை விட மேலாண்மை அளித்த 42வது திருத்தத்தின் விதியை Minerva Mills (1980) வழக்கில் உச்ச நீதிமன்றம் ரத்து செய்தது.\nகாரணம் (Reason - R): Part III-க்கும் Part IV-க்கும் இடையிலான இணக்கமும் சமநிலையும் அரசியலமைப்பின் Basic Feature ஆகும்.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true, and R is the reason for A. That provision was struck down precisely because giving total primacy to all the DPSPs would upset that balance.\n\nஇரண்டும் சரி; R தான் A-க்கான காரணம். எல்லா DPSP-களுக்கும் முழு மேலாண்மை தருவது அந்தச் சமநிலையைக் குலைக்கும் என்பதால்தான் அந்த விதி ரத்து செய்யப்பட்டது.",
+          "source_ref": "POL-06 lesson pack L05, FR vs DPSP Judicial Evolution – Minerva Mills (record P0015)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-06-a-30",
+          "topic": "POL-06",
+          "concept": "fr_vs_dpsp",
+          "qtype": "standard",
+          "question": "Who criticised the DPSPs as \"no better than New Year's resolutions, which are broken on the second of January\"?\n\nDPSP-களை \"ஜனவரி இரண்டாம் நாளே மீறப்படும் புத்தாண்டுத் தீர்மானங்களை விடச் சிறந்தவை அல்ல\" என்று விமர்சித்தவர் யார்?",
+          "options": [
+            "K. C. Wheare",
+            "Sir Ivor Jennings",
+            "Nasiruddin",
+            "K. Santhanam"
+          ],
+          "correct": 2,
+          "explanation": "This criticism is Nasiruddin's. K. C. Wheare called them a \"manifesto of aims and aspirations\"; Ivor Jennings said that they have no consistent philosophy. Since all three are critics, mismatching the remarks is an easy mistake.\n\nஇந்த விமர்சனம் Nasiruddin உடையது. K. C. Wheare அவற்றை \"manifesto of aims and aspirations\" என்றார்; Ivor Jennings அவற்றுக்கு நிலையான தத்துவம் இல்லை என்றார். மூவரும் விமர்சகர்கள் என்பதால் கூற்றுகளை மாற்றிப் பொருத்துவது எளிதான தவறு.",
+          "source_ref": "POL-06 lesson pack Bonus Deep-Dive – 5 Extra Scholar & Critic Quotes",
+          "label": "practice",
+          "origin": "new"
+        }
+      ]
+    }
+  ]
+}

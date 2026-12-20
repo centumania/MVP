@@ -1,0 +1,866 @@
+{
+  "code": "POL-11",
+  "title": "Council of Ministers",
+  "paper": "p2",
+  "language": "ta",
+  "video_file": "POL-11-Council-of-Ministers-Masterclass-V2-1080p.mp4",
+  "video_seconds": 2044,
+  "parts": [
+    {
+      "key": "POL-11-a",
+      "title": "மத்திய அமைச்சரவை (Union Council of Ministers) மற்றும் Cabinet: Articles 74, 75, 77, 88, 352 clause 3",
+      "start_s": 0,
+      "end_s": 2044,
+      "concepts": [
+        {
+          "key": "art74",
+          "title": "Article 74: aid and advise, Shamsher Singh (1974), 42வது / 44வது திருத்தங்கள், Article 74 clause 2 மற்றும் Bommai (1994)",
+          "start_s": 0,
+          "end_s": 233
+        },
+        {
+          "key": "art75",
+          "title": "Article 75 நியமனம், MP அல்லாத அமைச்சருக்கு 6 மாத விதி (S. R. Chaudhuri 2001), Article 88 உரிமைகள்",
+          "start_s": 233,
+          "end_s": 442
+        },
+        {
+          "key": "amend91",
+          "title": "91வது திருத்தம் 2003: Lok Sabha-வின் 15% உச்சவரம்பு, Tenth Schedule தடை",
+          "start_s": 442,
+          "end_s": 634
+        },
+        {
+          "key": "collective",
+          "title": "Collective Responsibility (Article 75 clause 3), No-Confidence vs Censure Motion, மூன்று ராஜினாமாக்கள்",
+          "start_s": 634,
+          "end_s": 804
+        },
+        {
+          "key": "individual_legal",
+          "title": "Individual Responsibility (Article 75 clause 2), Legal Responsibility இல்லை, Caretaker Government (1971)",
+          "start_s": 804,
+          "end_s": 983
+        },
+        {
+          "key": "art77",
+          "title": "Article 77: Conduct of Business of the Government of India",
+          "start_s": 983,
+          "end_s": 1121
+        },
+        {
+          "key": "tiers",
+          "title": "மூன்றடுக்கு அமைச்சர்கள் மற்றும் துணைப் பிரதமர்கள் (Deputy Prime Ministers)",
+          "start_s": 1121,
+          "end_s": 1314
+        },
+        {
+          "key": "cabinet_vs_com",
+          "title": "Council of Ministers vs Cabinet, Article 352 clause 3, ஆறு அறிஞர் மேற்கோள்கள்",
+          "start_s": 1314,
+          "end_s": 1509
+        },
+        {
+          "key": "committees",
+          "title": "Kitchen Cabinet மற்றும் 8 Standing Cabinet Committees",
+          "start_s": 1509,
+          "end_s": 1712
+        }
+      ],
+      "questions": [
+        {
+          "id": "POL-11-a-01",
+          "topic": "POL-11",
+          "concept": "art74",
+          "qtype": "standard",
+          "question": "Which Constitutional Amendment enabled the President to send the advice of the Council of Ministers back for reconsideration, once only?\n\nCouncil of Ministers அளிக்கும் ஆலோசனையை President ஒரே ஒரு முறை மறுபரிசீலனைக்குத் திருப்பி அனுப்ப வழி செய்த அரசியலமைப்புத் திருத்தம் எது?",
+          "options": [
+            "42nd Amendment (1976) / 42வது திருத்தம் (1976)",
+            "44th Amendment (1978) / 44வது திருத்தம் (1978)",
+            "24th Amendment / 24வது திருத்தம்",
+            "91st Amendment (2003) / 91வது திருத்தம் (2003)"
+          ],
+          "correct": 1,
+          "explanation": "The 44th Amendment (1978) added a proviso to Article 74 enabling the President to send the advice back once for reconsideration; after reconsideration the President must act on it. The 42nd Amendment did something different: it made the advice binding.\n\n44வது திருத்தம் (1978) Article 74-ல் ஒரு proviso சேர்த்து, ஆலோசனையை ஒருமுறை மறுபரிசீலனைக்கு அனுப்ப President-க்கு வழி செய்தது; மறுபரிசீலனைக்குப் பின் அவர் அதன்படியே நடக்க வேண்டும். 42வது திருத்தம் செய்தது வேறு: ஆலோசனையைக் கட்டாயமாக்கியது.",
+          "source_ref": "POL-11 lesson pack, Lesson 1 (POL-11-L01), Article 74(1) (44th Amendment Act, 1978)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q5"
+        },
+        {
+          "id": "POL-11-a-02",
+          "topic": "POL-11",
+          "concept": "art74",
+          "qtype": "statement",
+          "question": "Consider the following statements about the amendments relating to Article 74:\n1. The 42nd Amendment (1976) made the advice of the Council of Ministers binding on the President.\n2. The 44th Amendment (1978) allowed the President to return that advice any number of times.\nWhich of the statements given above is/are correct?\n\nArticle 74 தொடர்பான திருத்தங்கள் பற்றிய கூற்றுகளைக் கவனிக்க:\n1. 42வது திருத்தம் (1976), Council of Ministers-ன் ஆலோசனையை President-க்குக் கட்டாயமாக்கியது.\n2. 44வது திருத்தம் (1978), அந்த ஆலோசனையை President எத்தனை முறை வேண்டுமானாலும் திருப்பி அனுப்ப அனுமதித்தது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct. Statement 2 is wrong: the 44th Amendment allows the advice to be sent back for reconsideration only once; if it comes back, the President must act on it. Changing \"once\" into \"any number of times\" is the trap.\n\nகூற்று 1 சரி. கூற்று 2 தவறு: 44வது திருத்தம் அனுமதிப்பது ஒரே ஒரு முறை மறுபரிசீலனைக்கு அனுப்புவதை மட்டுமே; மறுபடி வந்தால் President அதன்படி நடந்தே ஆக வேண்டும். \"ஒரு முறை\" என்பதை \"எத்தனை முறையும்\" என மாற்றுவதே பொறி.",
+          "source_ref": "POL-11 lesson pack, Lesson 1 (POL-11-L01), Article 74(1) (42nd மற்றும் 44th Amendment Acts)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-11-a-03",
+          "topic": "POL-11",
+          "concept": "art74",
+          "qtype": "tricky",
+          "question": "According to the S. R. Bommai (1994) judgment, what can a court examine in relation to the advice given by the Ministers to the President?\n\nS. R. Bommai (1994) தீர்ப்பின்படி, அமைச்சர்கள் President-க்கு அளித்த ஆலோசனை தொடர்பாக நீதிமன்றம் எதை ஆய்வு செய்யலாம்?",
+          "options": [
+            "The content of the advice, in full / ஆலோசனையின் உள்ளடக்கத்தை முழுமையாக",
+            "Both the advice and the material on which it is based / ஆலோசனை, அதன் அடிப்படை material இரண்டையும்",
+            "Only the material on which the advice was based / ஆலோசனைக்கு அடிப்படையாக அமைந்த material-ஐ மட்டும்",
+            "Nothing can be examined / எதையும் ஆய்வு செய்ய முடியாது"
+          ],
+          "correct": 2,
+          "explanation": "Under Article 74 clause 2, a court cannot inquire into what advice was given. But the Bommai judgment clarified that the material on which that advice was based can be examined for judicial review. \"Nothing can be looked at\" is the mistake of someone who has read only clause 2.\n\nArticle 74 clause 2 படி என்ன ஆலோசனை அளிக்கப்பட்டது என்பதை நீதிமன்றம் விசாரிக்க முடியாது. ஆனால் அந்த ஆலோசனைக்கு அடிப்படையான material-ஐ judicial review-க்காக ஆய்வு செய்யலாம் என்று Bommai தீர்ப்பு தெளிவுபடுத்தியது. \"எதையும் பார்க்க முடியாது\" என்பது clause 2-ஐ மட்டும் படித்தவர் செய்யும் தவறு.",
+          "source_ref": "POL-11 lesson pack, Lesson 1 (POL-11-L01), Article 74(2); POL-11 lesson pack, Deep Classroom & Storytelling Expansion Pack 1 (S. R. Bommai 1994)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q6"
+        },
+        {
+          "id": "POL-11-a-04",
+          "topic": "POL-11",
+          "concept": "art74",
+          "qtype": "standard",
+          "question": "In which case did a 7-judge bench hold that \"the satisfaction of the President or the Governor is not his personal satisfaction; it is the satisfaction of the Council of Ministers\"?\n\n\"President அல்லது Governor-ன் திருப்தி (satisfaction) என்பது அவரது தனிப்பட்ட திருப்தி அல்ல; அது Council of Ministers-ன் திருப்தியே\" என்று 7 நீதிபதிகள் அமர்வு தீர்ப்பளித்த வழக்கு எது?",
+          "options": [
+            "Shamsher Singh v. State of Punjab (1974)",
+            "S. R. Bommai v. Union of India (1994)",
+            "U. N. R. Rao v. Indira Gandhi (1971)",
+            "S. R. Chaudhuri v. State of Punjab (2001)"
+          ],
+          "correct": 0,
+          "explanation": "This is the judgment in the Shamsher Singh (1974) case. U. N. R. Rao (1971) is the Caretaker Government judgment, which held that the Council of Ministers must continue even after the Lok Sabha is dissolved; the two are confused because both relate to Article 74.\n\nஇது Shamsher Singh (1974) வழக்கின் தீர்ப்பு. U. N. R. Rao (1971) என்பது Lok Sabha கலைக்கப்பட்ட பின்னும் Council of Ministers தொடர வேண்டும் என்ற Caretaker Government தீர்ப்பு; இரண்டும் Article 74 தொடர்பானவை என்பதால் குழம்பும்.",
+          "source_ref": "POL-11 lesson pack, Deep Classroom & Storytelling Expansion Pack 1 (Landmark Supreme Court Cases)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-11-a-05",
+          "topic": "POL-11",
+          "concept": "art74",
+          "qtype": "conceptual",
+          "question": "Which of the following is correct regarding Article 74 clause 1?\n\nArticle 74 clause 1 குறித்துப் பின்வருவனவற்றில் எது சரி?",
+          "options": [
+            "The President may act independently, without depending on the Council of Ministers / President, Council of Ministers-ஐச் சாராமல் தனித்துச் செயல்படலாம்",
+            "The President heads the Council of Ministers / Council of Ministers-க்குத் தலைமை தாங்குபவர் President",
+            "The advice of the Council of Ministers is given to Parliament / Council of Ministers-ன் ஆலோசனை Parliament-க்கு வழங்கப்படுகிறது",
+            "The Council of Ministers headed by the Prime Minister aids and advises the President, who acts in accordance with that advice / பிரதமர் தலைமையிலான Council of Ministers, President-க்கு உதவி மற்றும் ஆலோசனை வழங்கும்; அவர் அந்த ஆலோசனைப்படி செயல்படுவார்"
+          ],
+          "correct": 3,
+          "explanation": "Article 74 clause 1: there shall be a Council of Ministers headed by the Prime Minister to aid and advise the President; the President acts in accordance with that advice. That the President may act independently is the direct opposite of this Article.\n\nArticle 74 clause 1: President-க்கு உதவி, ஆலோசனை (aid and advise) வழங்கப் பிரதமர் தலைமையில் ஒரு Council of Ministers இருக்க வேண்டும்; President அந்த ஆலோசனைப்படி செயல்படுவார். President தனித்துச் செயல்படலாம் என்பது இந்த Article-க்கு நேர் எதிரானது.",
+          "source_ref": "POL-11 lesson pack, Lesson 1 (POL-11-L01), Article 74(1)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-11-a-06",
+          "topic": "POL-11",
+          "concept": "art74",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): In the exercise of the President's functions, the President must act in accordance with the advice of the Council of Ministers.\nReason (R): The 44th Amendment (1978) enabled the President to send that advice back once for reconsideration.\n\nகூற்று (Assertion - A): President தம் பணிகளைச் செய்யும்போது Council of Ministers-ன் ஆலோசனைப்படி செயல்பட வேண்டும்.\nகாரணம் (Reason - R): 44வது திருத்தம் (1978), அந்த ஆலோசனையை ஒருமுறை மறுபரிசீலனைக்குத் திருப்பி அனுப்ப President-க்கு வழி செய்தது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both are true. But the 44th Amendment is not the reason the advice is binding; it was the 42nd Amendment (1976) that made it binding in express words. What the 44th Amendment added was only the option of a one-time reconsideration.\n\nஇரண்டும் சரி. ஆனால் ஆலோசனை கட்டாயம் என்பதற்கான காரணம் 44வது திருத்தம் அல்ல; அதை எழுத்துப்பூர்வமாகக் கட்டாயமாக்கியது 42வது திருத்தம் (1976). 44வது திருத்தம் சேர்த்தது ஒருமுறை மறுபரிசீலனை என்ற வாய்ப்பை மட்டுமே.",
+          "source_ref": "POL-11 lesson pack, Lesson 1 (POL-11-L01), Article 74(1) (42nd மற்றும் 44th Amendment Acts)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-11-a-07",
+          "topic": "POL-11",
+          "concept": "art75",
+          "qtype": "statement",
+          "question": "Consider the following statements about the appointment of Ministers:\n1. A person who is not a member of either House of Parliament can never be appointed a Minister.\n2. Ministers other than the Prime Minister are appointed by the President on the advice of the Prime Minister.\nWhich of the statements given above is/are correct?\n\nஅமைச்சர்களின் நியமனம் பற்றிய கூற்றுகளைக் கவனிக்க:\n1. Parliament-ன் எந்த அவையிலும் உறுப்பினராக இல்லாத ஒருவரை அமைச்சராக நியமிக்கவே முடியாது.\n2. பிரதமர் அல்லாத மற்ற அமைச்சர்களை, பிரதமரின் ஆலோசனைப்படி President நியமிக்கிறார்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 1,
+          "explanation": "Statement 1 is wrong: a person who is not an MP can also be appointed a Minister, but only for 6 months, within which the person must become a member. Statement 2 is correct: it is the President who appoints the Ministers, but only on the advice of the Prime Minister.\n\nகூற்று 1 தவறு: MP அல்லாதவரையும் அமைச்சராக நியமிக்கலாம்; ஆனால் அது 6 மாதத்துக்கு மட்டுமே, அதற்குள் அவர் உறுப்பினராக வேண்டும். கூற்று 2 சரி: அமைச்சர்களை நியமிப்பவர் President; ஆனால் பிரதமரின் ஆலோசனைப்படி மட்டுமே.",
+          "source_ref": "POL-11 lesson pack, Deep Classroom & Storytelling Expansion Pack 1 (S. R. Chaudhuri 2001: 6-month non-legislator Minister); POL-11 lesson pack, Practice Assessment Bank Q12 (President appoints on PM's advice)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-11-a-08",
+          "topic": "POL-11",
+          "concept": "art75",
+          "qtype": "application",
+          "question": "A person who is not an MP is appointed a Minister and resigns before the 6 months are over. Can that person be appointed a Minister again for the next 6 months without winning an election?\n\nMP அல்லாத ஒருவர் அமைச்சராக நியமிக்கப்பட்டு, 6 மாதம் முடிவதற்கு முன் ராஜினாமா செய்கிறார். தேர்தலில் வெற்றி பெறாமலேயே அவரை மறுபடியும் அடுத்த 6 மாதத்துக்கு அமைச்சராக நியமிக்கலாமா?",
+          "options": [
+            "Yes; every appointment brings a fresh 6 months / நியமிக்கலாம்; ஒவ்வொரு நியமனத்துக்கும் புதிய 6 மாதம் கிடைக்கும்",
+            "No; the S. R. Chaudhuri (2001) judgment closed this route / நியமிக்க முடியாது; S. R. Chaudhuri (2001) தீர்ப்பு இந்த வழியை அடைத்துவிட்டது",
+            "Yes, with the special permission of the President / President-ன் சிறப்பு அனுமதி இருந்தால் நியமிக்கலாம்",
+            "Yes, if the Lok Sabha passes a resolution / Lok Sabha தீர்மானம் நிறைவேற்றினால் நியமிக்கலாம்"
+          ],
+          "correct": 1,
+          "explanation": "According to the judgment in S. R. Chaudhuri v. State of Punjab (2001), a person cannot resign without getting elected and then be appointed again for 6 months. \"A fresh 6 months for every appointment\" is precisely the loophole that judgment closed.\n\nS. R. Chaudhuri v. State of Punjab (2001) தீர்ப்பின்படி, தேர்ந்தெடுக்கப்படாமலேயே ராஜினாமா செய்து மீண்டும் 6 மாதத்துக்கு நியமிக்கப்பட முடியாது. \"ஒவ்வொரு நியமனத்துக்கும் புதிய 6 மாதம்\" என்பதுதான் அந்தத் தீர்ப்பு மூடிய ஓட்டை.",
+          "source_ref": "POL-11 lesson pack, Deep Classroom & Storytelling Expansion Pack 1 (S. R. Chaudhuri v. State of Punjab, 2001)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-11-a-09",
+          "topic": "POL-11",
+          "concept": "art75",
+          "qtype": "application",
+          "question": "A Union Minister who is a member of the Rajya Sabha wishes to take part in a debate in the Lok Sabha. What is the Minister's position under Article 88?\n\nRajya Sabha உறுப்பினரான ஒரு மத்திய அமைச்சர் Lok Sabha-வில் நடக்கும் விவாதத்தில் பங்கேற்க விரும்புகிறார். Article 88 படி அவரது நிலை என்ன?",
+          "options": [
+            "Can both speak and vote in the Lok Sabha / Lok Sabha-வில் பேசவும் வாக்களிக்கவும் முடியும்",
+            "Cannot enter the Lok Sabha at all / Lok Sabha-வுக்குள் நுழையவே முடியாது",
+            "Can speak and take part in the debate in the Lok Sabha, but can vote only in the Rajya Sabha / Lok Sabha-வில் பேசலாம், விவாதத்தில் பங்கேற்கலாம்; ஆனால் வாக்களிக்க முடிவது Rajya Sabha-வில் மட்டும்",
+            "Can vote in the Lok Sabha, but cannot speak / Lok Sabha-வில் வாக்களிக்கலாம்; ஆனால் பேச முடியாது"
+          ],
+          "correct": 2,
+          "explanation": "Under Article 88, a Minister can speak and take part in the proceedings of both Houses, but can vote only in the House of which the Minister is a member. The mistake here is stretching the right to speak into a right to vote as well.\n\nArticle 88 படி ஓர் அமைச்சர் இரு அவைகளிலும் பேசலாம், நடவடிக்கைகளில் பங்கேற்கலாம்; ஆனால் வாக்களிக்க முடிவது தான் உறுப்பினராக உள்ள அவையில் மட்டும். பேசும் உரிமையை வாக்குரிமையாகவும் நீட்டிப்பதே இங்குள்ள தவறு.",
+          "source_ref": "POL-11 lesson pack, Practice Assessment Bank Q9 (Art 88)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q9"
+        },
+        {
+          "id": "POL-11-a-10",
+          "topic": "POL-11",
+          "concept": "art75",
+          "qtype": "application",
+          "question": "A person who is not an MP is a Minister under the 6-month rule. Before becoming a member, what is that person's right in Parliament?\n\nMP அல்லாத ஒருவர் 6 மாத விதியின் கீழ் அமைச்சராக உள்ளார். உறுப்பினராவதற்கு முன் Parliament-ல் அவரது உரிமை எது?",
+          "options": [
+            "Can speak in both Houses, but cannot vote in either House / இரு அவைகளிலும் பேசலாம்; ஆனால் எந்த அவையிலும் வாக்களிக்க முடியாது",
+            "Can vote in the Lok Sabha only / Lok Sabha-வில் மட்டும் வாக்களிக்கலாம்",
+            "Can both speak and vote in both Houses / இரு அவைகளிலும் பேசவும் வாக்களிக்கவும் முடியும்",
+            "Can neither speak nor vote in either House / எந்த அவையிலும் பேசவோ வாக்களிக்கவோ முடியாது"
+          ],
+          "correct": 0,
+          "explanation": "As a Minister, the person can speak in both Houses (Article 88). But since the right to vote exists only in the House of which one is a member, a Minister who is a member of neither House has no vote anywhere.\n\nஅமைச்சர் என்ற முறையில் அவர் இரு அவைகளிலும் பேசலாம் (Article 88). ஆனால் வாக்குரிமை தான் உறுப்பினராக உள்ள அவையில் மட்டுமே என்பதால், எந்த அவையிலும் உறுப்பினராக இல்லாத அவருக்கு எங்கும் வாக்கு இல்லை.",
+          "source_ref": "POL-11 lesson pack, Practice Assessment Bank Q9 (Art 88); POL-11 lesson pack, Deep Classroom & Storytelling Expansion Pack 1 (S. R. Chaudhuri 2001: non-legislator Minister)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-11-a-11",
+          "topic": "POL-11",
+          "concept": "amend91",
+          "qtype": "standard",
+          "question": "Which Constitutional Amendment imposed a 15% ceiling on the total number of Union Ministers, including the Prime Minister?\n\nபிரதமர் உட்பட மத்திய அமைச்சர்களின் மொத்த எண்ணிக்கைக்கு 15% உச்சவரம்பு விதித்த அரசியலமைப்புத் திருத்தம் எது?",
+          "options": [
+            "42nd Amendment / 42வது திருத்தம்",
+            "44th Amendment / 44வது திருத்தம்",
+            "86th Amendment / 86வது திருத்தம்",
+            "91st Amendment (2003) / 91வது திருத்தம் (2003)"
+          ],
+          "correct": 3,
+          "explanation": "The 91st Amendment (2003) brought in this ceiling by adding clause 1A to Article 75. The 42nd and 44th Amendments are connected with the advice provision of Article 74, not with the number of Ministers.\n\n91வது திருத்தம் (2003) Article 75-ல் clause 1A-ஐச் சேர்த்து இந்த உச்சவரம்பைக் கொண்டு வந்தது. 42, 44வது திருத்தங்கள் Article 74-ன் ஆலோசனை விதியோடு தொடர்புடையவை; அமைச்சர்களின் எண்ணிக்கையோடு அல்ல.",
+          "source_ref": "POL-11 lesson pack, Lesson 2 (POL-11-L02), 91st Constitutional Amendment Act, 2003 (Art 75(1A))",
+          "label": "practice",
+          "origin": "rewritten:LP-Q2"
+        },
+        {
+          "id": "POL-11-a-12",
+          "topic": "POL-11",
+          "concept": "amend91",
+          "qtype": "standard",
+          "question": "The 15% ceiling on Union Ministers is calculated on the total strength of which body?\n\nமத்திய அமைச்சர்களுக்கான 15% உச்சவரம்பு எதன் மொத்த பலத்தின் அடிப்படையில் கணக்கிடப்படுகிறது?",
+          "options": [
+            "Lok Sabha",
+            "Rajya Sabha",
+            "Both Houses of Parliament taken together / Parliament-ன் இரு அவைகளும் சேர்த்து",
+            "The number of MPs of the ruling party / ஆளும் கட்சியின் MP-க்கள் எண்ணிக்கை"
+          ],
+          "correct": 0,
+          "explanation": "The 15% is calculated only on the total strength of the Lok Sabha. Changing it to \"the total members of Parliament\" is the trap that appears in the exam.\n\n15% என்பது Lok Sabha-வின் மொத்த பலத்தில் மட்டுமே கணக்கிடப்படுகிறது. \"Parliament-ன் மொத்த உறுப்பினர்கள்\" என்று மாற்றிக் கொடுப்பதே தேர்வில் வரும் பொறி.",
+          "source_ref": "POL-11 lesson pack, Lesson 2 (POL-11-L02), 91st Constitutional Amendment Act, 2003 (Art 75(1A))",
+          "label": "practice",
+          "origin": "rewritten:LP-Q3"
+        },
+        {
+          "id": "POL-11-a-13",
+          "topic": "POL-11",
+          "concept": "amend91",
+          "qtype": "application",
+          "question": "If the total strength of the Lok Sabha is 543, what is the maximum number of Ministers the Union Council of Ministers can have under Article 75 clause 1A?\n\nLok Sabha-வின் மொத்த பலம் 543 என்றால், Article 75 clause 1A படி மத்திய அமைச்சரவையில் அதிகபட்சம் எத்தனை அமைச்சர்கள் இருக்கலாம்?",
+          "options": [
+            "81, excluding the Prime Minister / பிரதமர் தவிர 81 பேர்",
+            "118 / 118 பேர்",
+            "81, including the Prime Minister / பிரதமர் உட்பட 81 பேர்",
+            "54 / 54 பேர்"
+          ],
+          "correct": 2,
+          "explanation": "15% of 543 = 81.45; so a maximum of 81 Ministers, including the Prime Minister. Keeping the Prime Minister outside this count is wrong: the ceiling includes the Prime Minister. 118 is the wrong figure obtained by counting both Houses together.\n\n543-ல் 15% = 81.45; எனவே பிரதமர் உட்பட அதிகபட்சம் 81 அமைச்சர்கள். பிரதமரை இந்தக் கணக்குக்கு வெளியே வைப்பது தவறு: உச்சவரம்பில் பிரதமரும் அடக்கம். 118 என்பது இரு அவைகளையும் சேர்த்துக் கணக்கிட்டால் வரும் தவறான எண்.",
+          "source_ref": "POL-11 lesson pack, Lesson 2 (POL-11-L02), 91st Constitutional Amendment Act, 2003 (Art 75(1A))",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-11-a-14",
+          "topic": "POL-11",
+          "concept": "amend91",
+          "qtype": "standard",
+          "question": "Which provision bars an MP disqualified under the Tenth Schedule (anti-defection) from being appointed a Minister?\n\nTenth Schedule (கட்சித் தாவல் தடை) கீழ் தகுதி நீக்கம் செய்யப்பட்ட MP அமைச்சராக நியமிக்கப்படுவதைத் தடுக்கும் விதி எது?",
+          "options": [
+            "Article 74 clause 2",
+            "Article 75 clause 1B",
+            "Article 77",
+            "Article 75 clause 3"
+          ],
+          "correct": 1,
+          "explanation": "Article 75 clause 1B, added by the 91st Amendment (2003), bars an MP disqualified for defection from becoming a Minister. Article 75 clause 3 is about collective responsibility to the Lok Sabha.\n\n91வது திருத்தம் (2003) சேர்த்த Article 75 clause 1B, கட்சித் தாவலுக்காகத் தகுதி நீக்கப்பட்ட MP அமைச்சராவதைத் தடுக்கிறது. Article 75 clause 3 என்பது Lok Sabha-வுக்கான கூட்டுப் பொறுப்பு பற்றியது.",
+          "source_ref": "POL-11 lesson pack, Lesson 2 (POL-11-L02), 91st Constitutional Amendment Act, 2003 (Art 75(1B))",
+          "label": "practice",
+          "origin": "rewritten:LP-Q10"
+        },
+        {
+          "id": "POL-11-a-15",
+          "topic": "POL-11",
+          "concept": "amend91",
+          "qtype": "statement",
+          "question": "Consider the following statements about the 91st Amendment (2003):\n1. The Prime Minister is not counted when the 15% ceiling is calculated.\n2. An MP disqualified under the Tenth Schedule is also disqualified from being appointed a Minister.\nWhich of the statements given above is/are correct?\n\n91வது திருத்தம் (2003) பற்றிய கூற்றுகளைக் கவனிக்க:\n1. 15% உச்சவரம்பைக் கணக்கிடும்போது பிரதமர் சேர்க்கப்படுவதில்லை.\n2. Tenth Schedule கீழ் தகுதி நீக்கம் செய்யப்பட்ட MP அமைச்சராக நியமிக்கப்படவும் தகுதியற்றவர்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 1,
+          "explanation": "Statement 1 is wrong: the ceiling is on the total number of Ministers, including the Prime Minister. Statement 2 is correct: this is Article 75 clause 1B. Adding the words \"excluding the Prime Minister\" is the usual twist.\n\nகூற்று 1 தவறு: உச்சவரம்பு பிரதமர் உட்பட மொத்த அமைச்சர்களுக்கானது. கூற்று 2 சரி: இது Article 75 clause 1B. \"பிரதமர் தவிர\" என்ற சொல்லைச் சேர்ப்பதே வழக்கமான திருகல்.",
+          "source_ref": "POL-11 lesson pack, Lesson 2 (POL-11-L02), 91st Constitutional Amendment Act, 2003 (Art 75(1A), 75(1B))",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-11-a-16",
+          "topic": "POL-11",
+          "concept": "collective",
+          "qtype": "standard",
+          "question": "Under Article 75 clause 3, to whom is the Union Council of Ministers collectively responsible?\n\nArticle 75 clause 3 படி மத்திய Council of Ministers கூட்டாக யாருக்குப் பொறுப்புடையது?",
+          "options": [
+            "Parliament (both Houses) / Parliament (இரு அவைகளுக்கும்)",
+            "President",
+            "Lok Sabha",
+            "Rajya Sabha"
+          ],
+          "correct": 2,
+          "explanation": "The Council of Ministers is collectively responsible only to the Lok Sabha. The option \"to Parliament\" looks right, but it is wrong because there is no collective responsibility to the Rajya Sabha.\n\nCouncil of Ministers கூட்டாகப் பொறுப்புடையது Lok Sabha-வுக்கு மட்டுமே. \"Parliament-க்கு\" என்ற விருப்பம் சரி போலத் தோன்றும்; ஆனால் Rajya Sabha-வுக்குக் கூட்டுப் பொறுப்பு இல்லை என்பதால் அது தவறு.",
+          "source_ref": "POL-11 lesson pack, Lesson 2 (POL-11-L02), Collective Responsibility (Art 75(3))",
+          "label": "practice",
+          "origin": "rewritten:LP-Q1"
+        },
+        {
+          "id": "POL-11-a-17",
+          "topic": "POL-11",
+          "concept": "collective",
+          "qtype": "statement",
+          "question": "Consider the following statements about the No-Confidence Motion:\n1. If it is passed, it is enough that only the Ministers who are members of the Lok Sabha resign; the Ministers from the Rajya Sabha may continue.\n2. It can be moved only in the Lok Sabha; the support of 50 MPs is needed for it to be admitted.\nWhich of the statements given above is/are correct?\n\nNo-Confidence Motion பற்றிய கூற்றுகளைக் கவனிக்க:\n1. அது நிறைவேறினால் Lok Sabha உறுப்பினர்களான அமைச்சர்கள் மட்டும் ராஜினாமா செய்தால் போதும்; Rajya Sabha-விலிருந்து வந்த அமைச்சர்கள் தொடரலாம்.\n2. அதை Lok Sabha-வில் மட்டுமே கொண்டு வர முடியும்; அனுமதிக்கப்பட 50 MP-க்களின் ஆதரவு தேவை.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 1,
+          "explanation": "Statement 2 is correct. Statement 1 is wrong: if the motion is passed, all the Ministers, including those from the Rajya Sabha, must resign; that is what collective responsibility means.\n\nகூற்று 2 சரி. கூற்று 1 தவறு: தீர்மானம் நிறைவேறினால் Rajya Sabha அமைச்சர்கள் உட்பட அனைத்து அமைச்சர்களும் ராஜினாமா செய்ய வேண்டும்; அதுதான் கூட்டுப் பொறுப்பு.",
+          "source_ref": "POL-11 lesson pack, Lesson 2 (POL-11-L02), Collective Responsibility (Art 75(3)); POL-11 lesson pack, Deep Classroom & Storytelling Expansion Pack 3 (No-Confidence Motion vs Censure Motion)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q14"
+        },
+        {
+          "id": "POL-11-a-18",
+          "topic": "POL-11",
+          "concept": "collective",
+          "qtype": "tricky",
+          "question": "Which of the following is correct regarding a Censure Motion?\n\nCensure Motion (கண்டனத் தீர்மானம்) குறித்துப் பின்வருவனவற்றில் எது சரி?",
+          "options": [
+            "The reasons for it need not be stated / அதற்கான காரணங்களைக் குறிப்பிடத் தேவையில்லை",
+            "It can be moved only against the entire Council of Ministers / அதை முழு Council of Ministers-க்கு எதிராக மட்டுமே கொண்டு வர முடியும்",
+            "If it is passed, the Council of Ministers must resign / அது நிறைவேறினால் Council of Ministers கட்டாயம் ராஜினாமா செய்ய வேண்டும்",
+            "It must state specific reasons or charges / அதில் குறிப்பிட்ட காரணங்களை அல்லது குற்றச்சாட்டுகளைக் கூற வேண்டும்"
+          ],
+          "correct": 3,
+          "explanation": "A Censure Motion must state specific reasons; it can be moved against an individual Minister, a group of Ministers or the entire Council of Ministers; and even if it is passed, resignation is not compulsory. The other three options are features of the No-Confidence Motion.\n\nCensure Motion-ல் குறிப்பிட்ட காரணங்களைச் சொல்ல வேண்டும்; அது தனி அமைச்சர், அமைச்சர்கள் குழு அல்லது முழு அமைச்சரவைக்கு எதிராக வரலாம்; நிறைவேறினாலும் ராஜினாமா கட்டாயமில்லை. மற்ற மூன்று விருப்பங்களும் No-Confidence Motion-ன் அம்சங்கள்.",
+          "source_ref": "POL-11 lesson pack, Deep Classroom & Storytelling Expansion Pack 3 (No-Confidence Motion vs Censure Motion)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-11-a-19",
+          "topic": "POL-11",
+          "concept": "collective",
+          "qtype": "standard",
+          "question": "Which Law Minister resigned from the Nehru Cabinet in 1951 over differences relating to the Hindu Code Bill?\n\n1951-ல் Hindu Code Bill தொடர்பான கருத்து வேறுபாட்டால் நேரு அமைச்சரவையிலிருந்து ராஜினாமா செய்த சட்ட அமைச்சர் யார்?",
+          "options": [
+            "Dr. B. R. Ambedkar / டாக்டர் பி. ஆர். அம்பேத்கர்",
+            "C. D. Deshmukh / C. D. தேஷ்முக்",
+            "Arif Mohammad Khan / ஆரிப் முகமது கான்",
+            "Morarji Desai / மொரார்ஜி தேசாய்"
+          ],
+          "correct": 0,
+          "explanation": "Dr. Ambedkar resigned as Law Minister in 1951 over the Hindu Code Bill issue. C. D. Deshmukh (1956) resigned over the States Reorganisation / Bombay policy; he was the Finance Minister.\n\nடாக்டர் அம்பேத்கர் 1951-ல் Hindu Code Bill விவகாரத்தில் சட்ட அமைச்சர் பதவியை ராஜினாமா செய்தார். C. D. தேஷ்முக் (1956) ராஜினாமா செய்தது States Reorganisation / Bombay கொள்கை தொடர்பாக; அவர் நிதியமைச்சர்.",
+          "source_ref": "POL-11 lesson pack, Deep Classroom & Storytelling Expansion Pack 2 (Three Classic Historical Resignations)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-11-a-20",
+          "topic": "POL-11",
+          "concept": "collective",
+          "qtype": "statement",
+          "question": "Consider the following statements about resignations that upheld the convention of collective responsibility:\n1. C. D. Deshmukh (1956) resigned as Finance Minister because he did not agree with the States Reorganisation / Bombay policy.\n2. Arif Mohammad Khan (1986) resigned in opposition to the Hindu Code Bill.\nWhich of the statements given above is/are correct?\n\nகூட்டுப் பொறுப்பு மரபைக் காத்த ராஜினாமாக்கள் பற்றிய கூற்றுகளைக் கவனிக்க:\n1. C. D. தேஷ்முக் (1956), States Reorganisation / Bombay கொள்கையில் உடன்பாடு இல்லாததால் நிதியமைச்சர் பதவியை ராஜினாமா செய்தார்.\n2. ஆரிப் முகமது கான் (1986), Hindu Code Bill-ஐ எதிர்த்து ராஜினாமா செய்தார்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct. Statement 2 is wrong: Arif Mohammad Khan resigned in 1986 in opposition to the Muslim Women (Protection of Rights on Divorce) Bill, which came after the Shah Bano judgment. The one who resigned over the Hindu Code Bill was Ambedkar (1951).\n\nகூற்று 1 சரி. கூற்று 2 தவறு: ஆரிப் முகமது கான் 1986-ல் ராஜினாமா செய்தது, Shah Bano தீர்ப்புக்குப் பின் வந்த Muslim Women (Protection of Rights on Divorce) Bill-ஐ எதிர்த்து. Hindu Code Bill-க்காக ராஜினாமா செய்தவர் அம்பேத்கர் (1951).",
+          "source_ref": "POL-11 lesson pack, Deep Classroom & Storytelling Expansion Pack 2 (Three Classic Historical Resignations)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-11-a-21",
+          "topic": "POL-11",
+          "concept": "collective",
+          "qtype": "conceptual",
+          "question": "What is meant by \"swim and sink together\", the phrase used to explain collective responsibility?\n\nகூட்டுப் பொறுப்பை விளக்கும் \"swim and sink together\" என்பதன் பொருள் என்ன?",
+          "options": [
+            "Each Minister is answerable to the Lok Sabha only for his or her own department / ஒவ்வொரு அமைச்சரும் தன் துறைக்கு மட்டுமே Lok Sabha-வுக்குப் பதில் சொல்ல வேண்டும்",
+            "The Council of Ministers stands as one team on the confidence of the Lok Sabha; if that confidence is lost, all must go out of office together / அமைச்சரவை ஒரே அணியாக Lok Sabha-வின் நம்பிக்கையில் நிற்கிறது; நம்பிக்கை இழந்தால் அனைவரும் சேர்ந்தே பதவி விலக வேண்டும்",
+            "Only the Prime Minister is responsible to the Lok Sabha; the others are responsible to the Prime Minister / பிரதமர் மட்டுமே Lok Sabha-வுக்குப் பொறுப்பு; மற்றவர்கள் பிரதமருக்குப் பொறுப்பு",
+            "Rajya Sabha Ministers are responsible to the Rajya Sabha, and Lok Sabha Ministers to the Lok Sabha / Rajya Sabha அமைச்சர்கள் Rajya Sabha-வுக்கும், Lok Sabha அமைச்சர்கள் Lok Sabha-வுக்கும் பொறுப்பு"
+          ],
+          "correct": 1,
+          "explanation": "In collective responsibility the Council of Ministers is one team: if a No-Confidence Motion is passed, everyone, including the Rajya Sabha Ministers, must resign. \"Each one only for his or her own department\" is an idea opposed to collective responsibility.\n\nகூட்டுப் பொறுப்பில் அமைச்சரவை ஒரே அணி: No-Confidence Motion நிறைவேறினால் Rajya Sabha அமைச்சர்கள் உட்பட அனைவரும் ராஜினாமா செய்ய வேண்டும். \"ஒவ்வொருவரும் தன் துறைக்கு மட்டும்\" என்பது கூட்டுப் பொறுப்புக்கு எதிரான கருத்து.",
+          "source_ref": "POL-11 lesson pack, Lesson 2 (POL-11-L02), Collective Responsibility (Art 75(3))",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-11-a-22",
+          "topic": "POL-11",
+          "concept": "collective",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): If a No-Confidence Motion is passed in the Lok Sabha, the Ministers from the Rajya Sabha must also resign.\nReason (R): Under Article 75 clause 3, the Council of Ministers as a whole is collectively responsible to the Lok Sabha.\n\nகூற்று (Assertion - A): Lok Sabha-வில் No-Confidence Motion நிறைவேறினால் Rajya Sabha-விலிருந்து வந்த அமைச்சர்களும் ராஜினாமா செய்ய வேண்டும்.\nகாரணம் (Reason - R): Article 75 clause 3 படி Council of Ministers முழுவதும் கூட்டாக Lok Sabha-வுக்குப் பொறுப்புடையது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true, and R is the reason for A. It is because the responsibility is not individual but collective, for the Council of Ministers as a whole, that even a Minister who is not a member of the Lok Sabha has to go out of office.\n\nஇரண்டும் சரி; R என்பதே A-க்கான காரணம். பொறுப்பு தனித்தனியாக அல்ல, அமைச்சரவை முழுவதற்கும் கூட்டாக இருப்பதால்தான், Lok Sabha-வின் உறுப்பினராக இல்லாத அமைச்சரும் பதவி விலக வேண்டியுள்ளது.",
+          "source_ref": "POL-11 lesson pack, Lesson 2 (POL-11-L02), Collective Responsibility (Art 75(3))",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-11-a-23",
+          "topic": "POL-11",
+          "concept": "individual_legal",
+          "qtype": "conceptual",
+          "question": "Under Article 75 clause 2, Ministers hold office \"during the pleasure of the President\". What does this mean in practice?\n\nArticle 75 clause 2 படி அமைச்சர்கள் \"President-ன் விருப்பம் உள்ளவரை\" பதவியில் இருப்பார்கள். இதன் நடைமுறைப் பொருள் என்ன?",
+          "options": [
+            "The President may remove any Minister at will / President தம் விருப்பப்படி எந்த அமைச்சரையும் நீக்கலாம்",
+            "A Minister is removed if the Lok Sabha Speaker recommends it / Lok Sabha Speaker பரிந்துரைத்தால் அமைச்சர் நீக்கப்படுவார்",
+            "The President may remove a Minister on the advice of the Prime Minister / பிரதமரின் ஆலோசனையின் பேரில் President ஓர் அமைச்சரை நீக்கலாம்",
+            "A Minister can be removed only if the Supreme Court so orders / Supreme Court உத்தரவிட்டால் மட்டுமே அமைச்சரை நீக்க முடியும்"
+          ],
+          "correct": 2,
+          "explanation": "Individual Responsibility is to the President; but in practice the President removes a Minister only on the advice of the Prime Minister. Reading the words literally, to mean that the President may remove a Minister on the President's own, is wrong.\n\nIndividual Responsibility என்பது President-க்கு; ஆனால் நடைமுறையில் பிரதமரின் ஆலோசனைப்படியே President ஓர் அமைச்சரை நீக்குகிறார். President தாமாக நீக்கலாம் என்று சொல்லை நேரடியாகப் பொருள் கொள்வது தவறு.",
+          "source_ref": "POL-11 lesson pack, Lesson 2 (POL-11-L02), Individual Responsibility (Art 75(2))",
+          "label": "practice",
+          "origin": "rewritten:LP-Q7"
+        },
+        {
+          "id": "POL-11-a-24",
+          "topic": "POL-11",
+          "concept": "individual_legal",
+          "qtype": "standard",
+          "question": "Which kind of responsibility exists in Britain but not for Ministers in India?\n\nபிரிட்டனில் உள்ள, ஆனால் இந்திய அமைச்சர்களுக்கு இல்லாத பொறுப்பு வகை எது?",
+          "options": [
+            "Collective Responsibility",
+            "Individual Responsibility",
+            "Responsibility to the Lok Sabha / Lok Sabha-வுக்கான பொறுப்பு",
+            "Legal Responsibility"
+          ],
+          "correct": 3,
+          "explanation": "India has both Collective and Individual Responsibility; but there is no system of Legal Responsibility of a Minister. The mark of this is that an order of the President does not need a Minister's countersignature.\n\nஇந்தியாவில் Collective, Individual Responsibility இரண்டும் உண்டு; ஆனால் அமைச்சரின் Legal Responsibility முறை இல்லை. President-ன் உத்தரவுக்கு அமைச்சரின் countersignature தேவையில்லை என்பதே இதன் அடையாளம்.",
+          "source_ref": "POL-11 lesson pack, Lesson 2 (POL-11-L02), No Legal Responsibility",
+          "label": "practice",
+          "origin": "rewritten:LP-Q11"
+        },
+        {
+          "id": "POL-11-a-25",
+          "topic": "POL-11",
+          "concept": "individual_legal",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): There is no system of Legal Responsibility for Ministers in India.\nReason (R): In India, the orders of the President do not require the countersignature of a Minister.\n\nகூற்று (Assertion - A): இந்தியாவில் அமைச்சர்களுக்கு Legal Responsibility முறை இல்லை.\nகாரணம் (Reason - R): இந்தியாவில் President-ன் உத்தரவுகளுக்கு ஓர் அமைச்சரின் countersignature (இணைக் கையெழுத்து) தேவையில்லை.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true, and R is the explanation of A. In Britain a Minister becomes legally responsible precisely because the Minister countersigns; in India, since there is no such requirement at all, there is no Legal Responsibility either.\n\nஇரண்டும் சரி; R என்பதே A-க்கான விளக்கம். பிரிட்டனில் அமைச்சர் countersign செய்வதால்தான் அவர் சட்டப்படி பொறுப்பாகிறார்; இந்தியாவில் அந்தத் தேவையே இல்லாததால் Legal Responsibility-யும் இல்லை.",
+          "source_ref": "POL-11 lesson pack, Lesson 2 (POL-11-L02), No Legal Responsibility",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-11-a-26",
+          "topic": "POL-11",
+          "concept": "individual_legal",
+          "qtype": "standard",
+          "question": "In which case was it held that the Council of Ministers must continue as a Caretaker Government even after the Lok Sabha is dissolved?\n\nLok Sabha கலைக்கப்பட்ட பின்னும் Council of Ministers ஒரு Caretaker Government-ஆகத் தொடர வேண்டும் என்று தீர்ப்பளிக்கப்பட்ட வழக்கு எது?",
+          "options": [
+            "Shamsher Singh v. State of Punjab (1974)",
+            "U. N. R. Rao v. Indira Gandhi (1971)",
+            "K. M. Sharma v. Devi Lal (1990)",
+            "S. R. Bommai v. Union of India (1994)"
+          ],
+          "correct": 1,
+          "explanation": "U. N. R. Rao (1971): the words \"There shall be a Council of Ministers\" in Article 74 clause 1 are mandatory; so the Council of Ministers must continue even after the Lok Sabha is dissolved. The Shamsher Singh (1974) judgment is about the \"satisfaction\" of the President.\n\nU. N. R. Rao (1971): Article 74 clause 1-ல் உள்ள \"There shall be a Council of Ministers\" என்பது கட்டாயமானது; எனவே Lok Sabha கலைக்கப்பட்ட பின்னும் அமைச்சரவை தொடர வேண்டும். Shamsher Singh (1974) தீர்ப்பு President-ன் \"திருப்தி\" பற்றியது.",
+          "source_ref": "POL-11 lesson pack, Deep Classroom & Storytelling Expansion Pack 1 (U. N. R. Rao v. Indira Gandhi, 1971)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-11-a-27",
+          "topic": "POL-11",
+          "concept": "art77",
+          "qtype": "standard",
+          "question": "Under Article 77, in whose name is all executive action of the Government of India taken?\n\nArticle 77 படி இந்திய அரசின் அனைத்து நிர்வாக நடவடிக்கைகளும் (executive action) யார் பெயரால் எடுக்கப்படுகின்றன?",
+          "options": [
+            "President",
+            "Prime Minister / பிரதமர்",
+            "Cabinet Secretary",
+            "Council of Ministers"
+          ],
+          "correct": 0,
+          "explanation": "Under Article 77, all executive action is taken in the name of the President. Although the real decision is taken by the Council of Ministers headed by the Prime Minister, formally it is expressed in the name of the President.\n\nArticle 77 படி அனைத்து executive action-உம் President-ன் பெயரால் எடுக்கப்படுகின்றன. உண்மையான முடிவை எடுப்பது பிரதமர் தலைமையிலான அமைச்சரவை என்றாலும், முறைப்படி அது President-ன் பெயரில்தான் வெளிப்படுகிறது.",
+          "source_ref": "POL-11 lesson pack, Lesson 2 (POL-11-L02), Article 77",
+          "label": "practice",
+          "origin": "rewritten:LP-Q8"
+        },
+        {
+          "id": "POL-11-a-28",
+          "topic": "POL-11",
+          "concept": "art77",
+          "qtype": "statement",
+          "question": "Consider the following statements about Article 77:\n1. All executive action of the Government of India is taken in the name of the Prime Minister.\n2. The rules for the more convenient transaction of the business of the Government are made by the President.\nWhich of the statements given above is/are correct?\n\nArticle 77 பற்றிய கூற்றுகளைக் கவனிக்க:\n1. இந்திய அரசின் executive action அனைத்தும் பிரதமரின் பெயரால் எடுக்கப்படுகின்றன.\n2. அரசின் பணிகளை வசதியாக நடத்துவதற்கான விதிகளை வகுப்பவர் President.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 1,
+          "explanation": "Statement 1 is wrong: executive action is taken in the name of the President. Statement 2 is correct: the President makes the rules for the convenient transaction of Government business.\n\nகூற்று 1 தவறு: executive action எடுக்கப்படுவது President-ன் பெயரால். கூற்று 2 சரி: Government business-ஐ வசதியாக நடத்துவதற்கான விதிகளை President வகுக்கிறார்.",
+          "source_ref": "POL-11 lesson pack, Lesson 2 (POL-11-L02), Article 77",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-11-a-29",
+          "topic": "POL-11",
+          "concept": "tiers",
+          "qtype": "tricky",
+          "question": "Which of the following categories of Ministers never attend Cabinet meetings?\n\nபின்வரும் அமைச்சர் வகைகளில் Cabinet கூட்டங்களில் ஒருபோதும் பங்கேற்காதவர்கள் யார்?",
+          "options": [
+            "Cabinet Ministers",
+            "Ministers of State with Independent Charge / Independent Charge கொண்ட Ministers of State",
+            "Deputy Ministers",
+            "Ministers of State attached to a Cabinet Minister / Cabinet Minister-உடன் இணைக்கப்பட்ட Ministers of State"
+          ],
+          "correct": 2,
+          "explanation": "Deputy Ministers never attend Cabinet meetings. Ministers of State attend only when invited; so \"never\" does not apply to them.\n\nDeputy Ministers ஒருபோதும் Cabinet கூட்டங்களில் பங்கேற்பதில்லை. Ministers of State அழைக்கப்படும்போது மட்டும் பங்கேற்கின்றனர்; எனவே \"ஒருபோதும் இல்லை\" என்பது அவர்களுக்குப் பொருந்தாது.",
+          "source_ref": "POL-11 lesson pack, Lesson 1 (POL-11-L01), Three-Tier Ministerial Hierarchy",
+          "label": "practice",
+          "origin": "rewritten:LP-Q13"
+        },
+        {
+          "id": "POL-11-a-30",
+          "topic": "POL-11",
+          "concept": "tiers",
+          "qtype": "conceptual",
+          "question": "On what basis are Ministers divided into three tiers: Cabinet Ministers, Ministers of State and Deputy Ministers?\n\nஅமைச்சர்களை Cabinet Ministers, Ministers of State, Deputy Ministers என மூன்று அடுக்குகளாகப் பிரிப்பது எதன் அடிப்படையில்?",
+          "options": [
+            "Article 74",
+            "Article 75",
+            "Transaction of Business Rules, 1961",
+            "Parliamentary convention / Parliamentary convention (பாராளுமன்ற மரபு)"
+          ],
+          "correct": 3,
+          "explanation": "This three-tier division is not written in the Constitution; it is based on parliamentary convention. Although Articles 74 and 75 speak of the Council of Ministers, they do not mention these three categories.\n\nஇந்த மூன்றடுக்குப் பிரிவு அரசியலமைப்பில் எழுதப்படவில்லை; இது parliamentary convention அடிப்படையிலானது. Article 74, 75 ஆகியவை Council of Ministers பற்றிப் பேசினாலும், இந்த மூன்று வகைகளைக் குறிப்பிடவில்லை.",
+          "source_ref": "POL-11 lesson pack, Lesson 1 (POL-11-L01), Three-Tier Ministerial Hierarchy (By Parliamentary Convention)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-11-a-31",
+          "topic": "POL-11",
+          "concept": "tiers",
+          "qtype": "standard",
+          "question": "Who was the first Deputy Prime Minister of India?\n\nஇந்தியாவின் முதல் துணைப் பிரதமர் (Deputy Prime Minister) யார்?",
+          "options": [
+            "Morarji Desai / மொரார்ஜி தேசாய்",
+            "Sardar Vallabhbhai Patel / சர்தார் வல்லபபாய் படேல்",
+            "Chaudhary Charan Singh / சவுத்ரி சரண் சிங்",
+            "L. K. Advani / L. K. அத்வானி"
+          ],
+          "correct": 1,
+          "explanation": "Sardar Vallabhbhai Patel (1947–1950) was the first Deputy Prime Minister. Morarji Desai (1967–1969) was the second; L. K. Advani (2002–2004) is the last on the list.\n\nசர்தார் வல்லபபாய் படேல் (1947–1950) முதல் துணைப் பிரதமர். மொரார்ஜி தேசாய் (1967–1969) இரண்டாவது; L. K. அத்வானி (2002–2004) பட்டியலில் கடைசி.",
+          "source_ref": "POL-11 lesson pack, Deep Classroom & Storytelling Expansion Pack 4 (All 7 Deputy Prime Ministers of India)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-11-a-32",
+          "topic": "POL-11",
+          "concept": "tiers",
+          "qtype": "tricky",
+          "question": "Which two persons were Deputy Prime Ministers at the same time in 1979?\n\n1979-ல் ஒரே நேரத்தில் துணைப் பிரதமர்களாக இருந்த இருவர் யார்?",
+          "options": [
+            "Charan Singh and Jagjivan Ram / சரண் சிங் மற்றும் ஜெகஜீவன் ராம்",
+            "Morarji Desai and Charan Singh / மொரார்ஜி தேசாய் மற்றும் சரண் சிங்",
+            "Y. B. Chavan and Devi Lal / Y. B. சவான் மற்றும் தேவி லால்",
+            "Sardar Patel and Morarji Desai / சர்தார் படேல் மற்றும் மொரார்ஜி தேசாய்"
+          ],
+          "correct": 0,
+          "explanation": "In 1979, Charan Singh and Jagjivan Ram were both Deputy Prime Ministers at the same time. Y. B. Chavan (1979–1980) and Devi Lal (1989–1991) held the post separately, at different times.\n\n1979-ல் சரண் சிங், ஜெகஜீவன் ராம் இருவரும் ஒரே நேரத்தில் துணைப் பிரதமர்களாக இருந்தனர். Y. B. சவான் (1979–1980), தேவி லால் (1989–1991) ஆகியோர் வெவ்வேறு காலங்களில் தனித்தனியாக அந்தப் பதவியில் இருந்தவர்கள்.",
+          "source_ref": "POL-11 lesson pack, Deep Classroom & Storytelling Expansion Pack 4 (All 7 Deputy Prime Ministers of India)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-11-a-33",
+          "topic": "POL-11",
+          "concept": "tiers",
+          "qtype": "statement",
+          "question": "Consider the following statements about the office of Deputy Prime Minister:\n1. It is an office mentioned in the Constitution.\n2. In K. M. Sharma v. Devi Lal (1990), it was held that \"Deputy Prime Minister\" is only a descriptive title and confers no additional power beyond that of a Union Minister.\nWhich of the statements given above is/are correct?\n\nதுணைப் பிரதமர் (Deputy Prime Minister) பதவி பற்றிய கூற்றுகளைக் கவனிக்க:\n1. இது அரசியலமைப்பில் குறிப்பிடப்பட்டுள்ள பதவி.\n2. K. M. Sharma v. Devi Lal (1990) வழக்கில், \"Deputy Prime Minister\" என்பது விவரிக்கும் பெயர் மட்டுமே; அது ஒரு மத்திய அமைச்சருக்கு மேலான கூடுதல் அதிகாரம் எதையும் தராது என்று தீர்ப்பளிக்கப்பட்டது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 1,
+          "explanation": "Statement 1 is wrong: the office of Deputy Prime Minister is an extra-constitutional office, not found in the Constitution. Statement 2 is correct: that judgment upheld the validity of Devi Lal's oath.\n\nகூற்று 1 தவறு: துணைப் பிரதமர் பதவி அரசியலமைப்பில் இல்லாத extra-constitutional பதவி. கூற்று 2 சரி: தேவி லாலின் பதவிப்பிரமாணம் செல்லும் என்று அந்தத் தீர்ப்பு உறுதி செய்தது.",
+          "source_ref": "POL-11 lesson pack, Deep Classroom & Storytelling Expansion Pack 4 (Extra-Constitutional Post); POL-11 lesson pack, Deep Classroom & Storytelling Expansion Pack 1 (K. M. Sharma v. Devi Lal, 1990)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-11-a-34",
+          "topic": "POL-11",
+          "concept": "cabinet_vs_com",
+          "qtype": "standard",
+          "question": "Which is the only Article of the Indian Constitution in which the word \"Cabinet\" appears?\n\nஇந்திய அரசியலமைப்பில் \"Cabinet\" என்ற சொல் இடம்பெறும் ஒரே Article எது?",
+          "options": [
+            "Article 74",
+            "Article 75",
+            "Article 78",
+            "Article 352 clause 3"
+          ],
+          "correct": 3,
+          "explanation": "The word \"Cabinet\" is found only in Article 352 clause 3. Articles 74 and 75 speak of the Council of Ministers; the word Cabinet does not occur in them at all. Answering 74 or 75 in a hurry is the trap the lesson warns about.\n\n\"Cabinet\" என்ற சொல் Article 352 clause 3-ல் மட்டுமே உள்ளது. Article 74, 75 ஆகியவை பேசுவது Council of Ministers பற்றி; அவற்றில் Cabinet என்ற சொல்லே இல்லை. அவசரப்பட்டு 74 அல்லது 75 என்று விடையளிப்பதே பாடம் எச்சரிக்கும் பொறி.",
+          "source_ref": "POL-11 lesson pack, Lesson 1 (POL-11-L01), HIGH-FREQUENCY TRAP — Where Does the Word \"Cabinet\" Appear",
+          "label": "practice",
+          "origin": "rewritten:LP-Q4"
+        },
+        {
+          "id": "POL-11-a-35",
+          "topic": "POL-11",
+          "concept": "cabinet_vs_com",
+          "qtype": "statement",
+          "question": "Consider the following statements about the word \"Cabinet\":\n1. It was present in Article 74 in the original Constitution of 1950 itself.\n2. It was inserted in Article 352 clause 3 by the 44th Amendment (1978).\n3. That provision is that the written recommendation of the Cabinet is required to proclaim a National Emergency.\nWhich of the statements given above is/are correct?\n\n\"Cabinet\" என்ற சொல் பற்றிய கூற்றுகளைக் கவனிக்க:\n1. அது 1950 மூல அரசியலமைப்பிலேயே Article 74-ல் இடம்பெற்றிருந்தது.\n2. அதை Article 352 clause 3-ல் சேர்த்தது 44வது திருத்தம் (1978).\n3. National Emergency அறிவிக்க Cabinet-ன் எழுத்துப்பூர்வ பரிந்துரை தேவை என்பதே அந்த விதி.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+            "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3"
+          ],
+          "correct": 1,
+          "explanation": "Statements 2 and 3 are correct. Statement 1 is wrong: the word Cabinet did not occur at all in the original Constitution; Article 74 speaks only of the Council of Ministers.\n\nகூற்று 2, 3 சரி. கூற்று 1 தவறு: மூல அரசியலமைப்பில் Cabinet என்ற சொல்லே இல்லை; Article 74 பேசுவது Council of Ministers பற்றி மட்டுமே.",
+          "source_ref": "POL-11 lesson pack, Lesson 1 (POL-11-L01), HIGH-FREQUENCY TRAP — Where Does the Word \"Cabinet\" Appear",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-11-a-36",
+          "topic": "POL-11",
+          "concept": "cabinet_vs_com",
+          "qtype": "conceptual",
+          "question": "Which is correct about the relationship between the Council of Ministers and the Cabinet?\n\nCouncil of Ministers, Cabinet ஆகியவற்றுக்கு இடையிலான உறவு குறித்து எது சரி?",
+          "options": [
+            "The Cabinet is a small inner circle within the Council of Ministers / Cabinet என்பது Council of Ministers-க்குள் உள்ள சிறிய உள்வட்டம்",
+            "The Cabinet is a larger body than the Council of Ministers / Cabinet என்பது Council of Ministers-ஐ விடப் பெரிய அமைப்பு",
+            "Only Cabinet Ministers are part of the Council of Ministers / Council of Ministers-ல் Cabinet Ministers மட்டுமே இடம்பெறுகின்றனர்",
+            "They are two names for the same body / இரண்டும் ஒரே அமைப்பின் இரு பெயர்கள்"
+          ],
+          "correct": 0,
+          "explanation": "The Council of Ministers is the larger body; the Cabinet is the small inner circle within it, made up of Cabinet Ministers only. Because both are called \"அமைச்சரவை\" in Tamil, it is a mistake to think they are the same.\n\nCouncil of Ministers என்பது பெரிய அமைப்பு; Cabinet என்பது அதற்குள் உள்ள, Cabinet Ministers மட்டும் கொண்ட சிறிய உள்வட்டம். தமிழில் இரண்டையும் \"அமைச்சரவை\" என்று சொல்வதால் ஒன்றே என்று நினைப்பது தவறு.",
+          "source_ref": "POL-11 lesson pack, Lesson 2 (POL-11-L02), Council of Ministers vs Cabinet Comparison (Size)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-11-a-37",
+          "topic": "POL-11",
+          "concept": "cabinet_vs_com",
+          "qtype": "standard",
+          "question": "Who described the Cabinet as \"a hyphen that joins, a buckle that fastens\" the executive and the legislative departments?\n\nCabinet-ஐ \"நிர்வாகத் துறையையும் சட்டமன்றத் துறையையும் இணைக்கும் hyphen, பிணைக்கும் buckle\" என்று வர்ணித்தவர் யார்?",
+          "options": [
+            "Ramsay Muir",
+            "Lowell",
+            "Walter Bagehot",
+            "Gladstone"
+          ],
+          "correct": 2,
+          "explanation": "This is Walter Bagehot's description. Ramsay Muir called the Cabinet the \"steering wheel of the ship of the state\"; Gladstone called it the \"solar orb\".\n\nஇது Walter Bagehot-ன் வர்ணனை. Ramsay Muir, Cabinet-ஐ \"steering wheel of the ship of the state\" என்றார்; Gladstone \"solar orb\" என்றார்.",
+          "source_ref": "POL-11 lesson pack, Deep Classroom & Storytelling Expansion Pack 5 (Six Iconic Scholar Descriptions of the Cabinet)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-11-a-38",
+          "topic": "POL-11",
+          "concept": "cabinet_vs_com",
+          "qtype": "tricky",
+          "question": "Who described the Cabinet as the \"Keystone of the political arch\"?\n\nCabinet-ஐ \"Keystone of the political arch\" (அரசியல் வளைவின் அடித்தளக் கல்) என்று வர்ணித்தவர் யார்?",
+          "options": [
+            "Sir John Marriott",
+            "Lowell",
+            "Sir Ernest Barker",
+            "Ramsay Muir"
+          ],
+          "correct": 1,
+          "explanation": "This is Lowell's description. Marriott called the Cabinet the \"pivot around which the whole political machinery revolves\"; Barker called it the \"magnet of policy\". Guessing another name the moment one hears the word \"Keystone\" is the trap.\n\nஇது Lowell-ன் வர்ணனை. Marriott, Cabinet-ஐ \"pivot around which the whole political machinery revolves\" என்றார்; Barker \"magnet of policy\" என்றார். \"Keystone\" என்ற சொல்லைக் கேட்டவுடன் வேறு பெயரை ஊகிப்பதே பொறி.",
+          "source_ref": "POL-11 lesson pack, Deep Classroom & Storytelling Expansion Pack 5 (Six Iconic Scholar Descriptions of the Cabinet)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-11-a-39",
+          "topic": "POL-11",
+          "concept": "cabinet_vs_com",
+          "qtype": "statement",
+          "question": "Consider the following descriptions of the Cabinet by scholars:\n1. Sir Ernest Barker — \"Magnet of policy\".\n2. Gladstone — \"Solar orb around which the other bodies revolve\".\n3. Sir John Marriott — \"Steering wheel of the ship of the state\".\nWhich of the above is/are correctly matched?\n\nCabinet பற்றிய அறிஞர் வர்ணனைகளைக் கவனிக்க:\n1. Sir Ernest Barker — \"Magnet of policy\".\n2. Gladstone — \"Solar orb around which the other bodies revolve\".\n3. Sir John Marriott — \"Steering wheel of the ship of the state\".\nமேற்கண்டவற்றில் சரியாகப் பொருத்தப்பட்டவை எவை?",
+          "options": [
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+            "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3"
+          ],
+          "correct": 0,
+          "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: it was Ramsay Muir who said \"Steering wheel of the ship of the state\"; what Marriott said was \"pivot around which the whole political machinery revolves\".\n\nகூற்று 1, 2 சரி. கூற்று 3 தவறு: \"Steering wheel of the ship of the state\" என்றவர் Ramsay Muir; Marriott சொன்னது \"pivot around which the whole political machinery revolves\".",
+          "source_ref": "POL-11 lesson pack, Deep Classroom & Storytelling Expansion Pack 5 (Six Iconic Scholar Descriptions of the Cabinet)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-11-a-40",
+          "topic": "POL-11",
+          "concept": "cabinet_vs_com",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The word \"Cabinet\" appears in the Constitution only in Article 352 clause 3.\nReason (R): The Council of Ministers has been in Articles 74 and 75 since the original Constitution of 1950.\n\nகூற்று (Assertion - A): \"Cabinet\" என்ற சொல் அரசியலமைப்பில் Article 352 clause 3-ல் மட்டுமே இடம்பெறுகிறது.\nகாரணம் (Reason - R): Council of Ministers என்பது 1950 மூல அரசியலமைப்பிலேயே Article 74, 75-ல் இடம்பெற்றுள்ளது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both are true. But the fact that the Council of Ministers was in the original Constitution is not the reason why the word Cabinet is found in only one place. That word came in because the 44th Amendment (1978) inserted it in Article 352 clause 3.\n\nஇரண்டும் சரி. ஆனால் Council of Ministers மூல அரசியலமைப்பில் இருந்தது என்பது, Cabinet என்ற சொல் ஒரே ஓர் இடத்தில் மட்டும் இருப்பதற்கான காரணம் அல்ல. அந்தச் சொல் வந்தது 44வது திருத்தம் (1978) அதை Article 352 clause 3-ல் சேர்த்ததால்.",
+          "source_ref": "POL-11 lesson pack, Lesson 2 (POL-11-L02), Council of Ministers vs Cabinet Comparison (Constitutional Mention)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-11-a-41",
+          "topic": "POL-11",
+          "concept": "committees",
+          "qtype": "conceptual",
+          "question": "What is the \"Kitchen Cabinet\" (Inner Cabinet)?\n\n\"Kitchen Cabinet\" (Inner Cabinet) என்பது என்ன?",
+          "options": [
+            "A constitutional body set up under Article 74 / Article 74 கீழ் அமைக்கப்படும் அரசியலமைப்பு அமைப்பு",
+            "A Standing Cabinet Committee set up under the Transaction of Business Rules / Transaction of Business Rules கீழ் அமைக்கப்படும் Standing Cabinet Committee",
+            "A Standing Committee of Parliament / Parliament-ன் நிலைக்குழு",
+            "An informal, extra-constitutional group of the Prime Minister and his or her closest confidants / பிரதமரும் அவருக்கு மிக நெருக்கமான நம்பிக்கைக்குரியவர்களும் கொண்ட முறைசாரா, extra-constitutional குழு"
+          ],
+          "correct": 3,
+          "explanation": "The Kitchen Cabinet is an informal group of the Prime Minister and a few of his or her most trusted people; it has no place in the Constitution or in the rules. Cabinet Committees are set up under the rules, so it must not be confused with them.\n\nKitchen Cabinet என்பது பிரதமரும் அவருக்கு மிக நம்பிக்கையான சிலரும் கொண்ட முறைசாரா குழு; அரசியலமைப்பிலோ விதிகளிலோ அதற்கு இடமில்லை. Cabinet Committees விதிகளின் கீழ் அமைக்கப்படுபவை என்பதால் அவற்றோடு இதைக் குழப்பக்கூடாது.",
+          "source_ref": "POL-11 lesson pack, Practice Assessment Bank Q15 (Kitchen Cabinet)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q15"
+        },
+        {
+          "id": "POL-11-a-42",
+          "topic": "POL-11",
+          "concept": "committees",
+          "qtype": "tricky",
+          "question": "Which of the following Standing Cabinet Committees is not chaired by the Prime Minister?\n\nபின்வரும் Standing Cabinet Committees-ல் பிரதமர் தலைவராக இல்லாத குழு எது?",
+          "options": [
+            "Political Affairs Committee",
+            "Appointments Committee of the Cabinet (ACC)",
+            "Parliamentary Affairs Committee",
+            "Cabinet Committee on Security (CCS)"
+          ],
+          "correct": 2,
+          "explanation": "Of the 8 Standing Cabinet Committees, only two, the Parliamentary Affairs Committee and the Accommodation Committee, are not chaired by the Prime Minister. The common belief that \"the Prime Minister chairs every Cabinet Committee\" is the trap.\n\n8 Standing Cabinet Committees-ல் Parliamentary Affairs Committee, Accommodation Committee ஆகிய இரண்டுக்கு மட்டும் பிரதமர் தலைவர் அல்ல. \"எல்லா Cabinet Committee-க்கும் பிரதமரே தலைவர்\" என்ற பொதுவான நம்பிக்கைதான் பொறி.",
+          "source_ref": "POL-11 lesson pack, Deep Classroom & Storytelling Expansion Pack 6 (All 8 Standing Cabinet Committees)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-11-a-43",
+          "topic": "POL-11",
+          "concept": "committees",
+          "qtype": "standard",
+          "question": "Which Cabinet Committee is called the \"Super-Cabinet\"?\n\n\"Super-Cabinet\" என்று அழைக்கப்படும் Cabinet Committee எது?",
+          "options": [
+            "Political Affairs Committee",
+            "Economic Affairs Committee",
+            "Cabinet Committee on Security (CCS)",
+            "Appointments Committee of the Cabinet (ACC)"
+          ],
+          "correct": 0,
+          "explanation": "It is the Political Affairs Committee that is called the \"Super-Cabinet\"; it is chaired by the Prime Minister. Because the CCS takes security decisions it may seem to be the most powerful, but this name does not belong to it.\n\nPolitical Affairs Committee-தான் \"Super-Cabinet\" என்று அழைக்கப்படுகிறது; அதன் தலைவர் பிரதமர். CCS பாதுகாப்பு முடிவுகளை எடுப்பதால் அதுவே வலிமையானது என்று தோன்றும்; ஆனால் இந்தப் பெயர் அதற்குரியது அல்ல.",
+          "source_ref": "POL-11 lesson pack, Deep Classroom & Storytelling Expansion Pack 6 (All 8 Standing Cabinet Committees)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-11-a-44",
+          "topic": "POL-11",
+          "concept": "committees",
+          "qtype": "statement",
+          "question": "Consider the following statements about Standing Cabinet Committees:\n1. They are bodies mentioned in the Constitution.\n2. The two committees on Investment and Growth and on Employment and Skill Development were added in 2019.\nWhich of the statements given above is/are correct?\n\nStanding Cabinet Committees பற்றிய கூற்றுகளைக் கவனிக்க:\n1. அவை அரசியலமைப்பில் குறிப்பிடப்பட்டுள்ள அமைப்புகள்.\n2. Investment and Growth, Employment and Skill Development ஆகிய இரு குழுக்களும் 2019-ல் சேர்க்கப்பட்டன.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 1,
+          "explanation": "Statement 1 is wrong: Cabinet Committees are extra-constitutional; they are set up under the Transaction of Business Rules, 1961. Statement 2 is correct: these two committees were added in 2019; both are chaired by the Prime Minister.\n\nகூற்று 1 தவறு: Cabinet Committees என்பவை extra-constitutional; அவை Transaction of Business Rules, 1961 கீழ் அமைக்கப்படுகின்றன. கூற்று 2 சரி: இந்த இரு குழுக்களும் 2019-ல் சேர்க்கப்பட்டவை; இரண்டுக்கும் பிரதமரே தலைவர்.",
+          "source_ref": "POL-11 lesson pack, Deep Classroom & Storytelling Expansion Pack 6 (All 8 Standing Cabinet Committees)",
+          "label": "practice",
+          "origin": "new"
+        }
+      ]
+    }
+  ]
+}

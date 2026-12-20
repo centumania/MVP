@@ -1,0 +1,468 @@
+{
+  "date": "2026-12-22",
+  "covers": {
+    "p2": [
+      "POL-01",
+      "POL-02",
+      "POL-03",
+      "POL-04"
+    ],
+    "p1": [
+      "R01",
+      "R02",
+      "EN01"
+    ]
+  },
+  "questions": [
+    {
+      "id": "1222-P2-01",
+      "paper": "p2",
+      "topic": "POL-01",
+      "qtype": "statement",
+      "question": "Consider the following statements about the committees of the Constituent Assembly:\n1. The States Committee, which negotiated with the princely states, was chaired by Jawaharlal Nehru.\n2. The Steering Committee was chaired by K. M. Munshi.\n3. The Provincial Constitution Committee was chaired by Sardar Vallabhbhai Patel.\nWhich of the statements given above is/are correct?\n\nஅரசியலமைப்பு நிர்ணய சபையின் குழுக்கள் பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. சுதேச சமஸ்தானங்களுடன் பேச்சுவார்த்தை நடத்திய States Committee-க்குத் தலைமை தாங்கியவர் ஜவஹர்லால் நேரு.\n2. Steering Committee-க்குத் தலைமை தாங்கியவர் கே. எம். முன்ஷி.\n3. Provincial Constitution Committee-க்குத் தலைமை தாங்கியவர் சர்தார் வல்லபாய் படேல்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+      "options": [
+        "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+        "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+        "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+        "1, 2 and 3 / 1, 2 மற்றும் 3"
+      ],
+      "correct": 1,
+      "explanation": "Statements 1 and 3 are correct. Statement 2 is wrong: the Chairman of the Steering Committee was Dr. Rajendra Prasad; K. M. Munshi chaired the Order of Business Committee. Because the word 'province' comes up, swapping the States Committee (Nehru) and the Provincial Constitution Committee (Patel) is also a usual trap.\n\nகூற்று 1, 3 சரி. கூற்று 2 தவறு: Steering Committee-க்குத் தலைவர் டாக்டர் ராஜேந்திர பிரசாத்; கே. எம். முன்ஷி தலைமை தாங்கியது Order of Business Committee. 'மாகாணம்' என்று வருவதால் States Committee-யையும் (நேரு) Provincial Constitution Committee-யையும் (படேல்) மாற்றிப் போடுவதும் வழக்கமான பொறி.",
+      "source_ref": "POL-01 lesson pack, Lesson 3 Layer 1 (8 Major Committees table); Deep-Dive Supplement §2; record P0004",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1222-P2-02",
+      "paper": "p2",
+      "topic": "POL-01",
+      "qtype": "assertion_reason",
+      "question": "Assertion (A): After 1947, the Constituent Assembly got the power to repeal or alter any British law.\nReason (R): The Indian Independence Act, 1947 made the Assembly a fully sovereign body.\n\nகூற்று (Assertion - A): 1947-க்குப் பிறகு அரசியலமைப்பு நிர்ணய சபைக்கு எந்தப் பிரிட்டிஷ் சட்டத்தையும் ரத்து செய்யவோ மாற்றவோ அதிகாரம் கிடைத்தது.\nகாரணம் (Reason - R): Indian Independence Act, 1947 சபையை முழு இறையாண்மை கொண்ட (fully sovereign) அமைப்பாக மாற்றியது.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+        "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+        "A is true, but R is false. / A சரி; ஆனால் R தவறு.",
+        "A is false, but R is true. / A தவறு; ஆனால் R சரி."
+      ],
+      "correct": 0,
+      "explanation": "Both A and R are true, and R is the reason for A. The Assembly, which had worked under the British plan until then, became fully sovereign through the Indian Independence Act, 1947, and that is why it got the power to repeal British laws. The mistake here is to treat the two as separate, unconnected facts.\n\nA, R இரண்டும் சரி; R தான் A-க்கான காரணம். அதுவரை பிரிட்டிஷ் திட்டத்தின் கீழ் இயங்கிய சபை, Indian Independence Act, 1947 மூலம் முழு இறையாண்மை பெற்றதால்தான் பிரிட்டிஷ் சட்டங்களை ரத்து செய்யும் அதிகாரம் வந்தது. இரண்டையும் தொடர்பில்லாத தனித்தனி உண்மைகளாக நினைப்பதுதான் இங்குள்ள தவறு.",
+      "source_ref": "POL-01 lesson pack, Lesson 2 Layer 2 (Dual Role After the Indian Independence Act, 1947); record P0003",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1222-P2-03",
+      "paper": "p2",
+      "topic": "POL-01",
+      "qtype": "statement",
+      "question": "Consider the following statements:\n1. The Constituent Assembly adopted the National Flag on 22 July 1947, before independence.\n2. The Assembly ratified India's membership of the Commonwealth in May 1949.\n3. At the last sitting of the Assembly on 24 January 1950, 284 members signed the Constitution.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. அரசியலமைப்பு நிர்ணய சபை 22 ஜூலை 1947 அன்று, சுதந்திரத்துக்கு முன்பே, தேசியக் கொடியை ஏற்றது.\n2. இந்தியா காமன்வெல்த்தில் (Commonwealth) உறுப்பினராக இருப்பதை சபை மே 1949-ல் உறுதி செய்தது.\n3. 24 ஜனவரி 1950 அன்று நடந்த சபையின் கடைசிக் கூட்டத்தில் 284 உறுப்பினர்கள் அரசியலமைப்பில் கையெழுத்திட்டனர்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+      "options": [
+        "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+        "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+        "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+        "1, 2 and 3 / 1, 2 மற்றும் 3"
+      ],
+      "correct": 3,
+      "explanation": "All three statements are correct. The National Flag was adopted 24 days before independence (22 July 1947); Commonwealth membership was ratified in May 1949; the signing took place not on 26 January but at the last sitting on 24 January 1950. The trap here is to think the flag was adopted after independence.\n\nமூன்று கூற்றுகளும் சரி. தேசியக் கொடி சுதந்திரத்துக்கு 24 நாட்கள் முன்பே (22 ஜூலை 1947) ஏற்கப்பட்டது; காமன்வெல்த் உறுப்பினர் நிலை மே 1949-ல் உறுதியானது; கையெழுத்து நடந்தது 26 ஜனவரி அல்ல, 24 ஜனவரி 1950 கடைசிக் கூட்டத்தில். கொடி ஏற்பு சுதந்திரத்துக்குப் பின் என்று நினைப்பதுதான் இங்குள்ள பொறி.",
+      "source_ref": "POL-01 lesson pack, Lesson 4 Layer 1 (Verified Master Timeline 1947–1950); record P0005",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1222-P2-04",
+      "paper": "p2",
+      "topic": "POL-01",
+      "qtype": "statement",
+      "question": "Consider the following statements about the features of the Constitution and the sources they were taken from:\n1. The concept of Procedure Established by Law was taken from the Constitution of the USA.\n2. The concept of Rule of Law was taken from Britain (UK).\n3. The procedure for amendment of the Constitution and the method of election of members of the Rajya Sabha were taken from South Africa.\nWhich of the statements given above is/are correct?\n\nஅரசியலமைப்பின் அம்சங்களும் அவை பெறப்பட்ட மூலங்களும் பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Procedure Established by Law என்ற கருத்து அமெரிக்க (USA) அரசியலமைப்பிலிருந்து பெறப்பட்டது.\n2. Rule of Law என்ற கருத்து பிரிட்டனிலிருந்து (UK) பெறப்பட்டது.\n3. அரசியலமைப்புத் திருத்த முறையும் மாநிலங்களவை உறுப்பினர்கள் தேர்தல் முறையும் தென் ஆப்பிரிக்காவிலிருந்து பெறப்பட்டவை.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+      "options": [
+        "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+        "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+        "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+        "1, 2 and 3 / 1, 2 மற்றும் 3"
+      ],
+      "correct": 1,
+      "explanation": "Statements 2 and 3 are correct. Statement 1 is wrong: Procedure Established by Law was taken from Japan; what is linked with the USA is Due Process of Law. The trap here is swapping the pair Rule of Law (UK) and Procedure Established by Law (Japan).\n\nகூற்று 2, 3 சரி. கூற்று 1 தவறு: Procedure Established by Law பெறப்பட்டது ஜப்பானிலிருந்து; அமெரிக்காவுடன் தொடர்புடையது Due Process of Law. Rule of Law (UK), Procedure Established by Law (Japan) என்ற இணையை மாற்றிப் போடுவதுதான் இங்குள்ள பொறி.",
+      "source_ref": "POL-01 lesson pack, Lesson 6 (Sources of the Indian Constitution Matrix: UK, South Africa, Japan rows); record P0007",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1222-P2-05",
+      "paper": "p2",
+      "topic": "POL-01",
+      "qtype": "assertion_reason",
+      "question": "Assertion (A): Sir B. N. Rau, the Constitutional Advisor, was not a member of the Drafting Committee.\nReason (R): In the Drafting Committee, N. Madhava Rau took the place of B. L. Mitter.\n\nகூற்று (Assertion - A): அரசியலமைப்பு ஆலோசகர் (Constitutional Advisor) சர் பி. என். ராவ், வரைவுக்குழுவின் (Drafting Committee) உறுப்பினர் அல்ல.\nகாரணம் (Reason - R): வரைவுக்குழுவில் பி. எல். மித்தருக்குப் பதிலாக என். மாதவ ராவ் இடம்பெற்றார்.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+        "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+        "A is true, but R is false. / A சரி; ஆனால் R தவறு.",
+        "A is false, but R is true. / A தவறு; ஆனால் R சரி."
+      ],
+      "correct": 1,
+      "explanation": "Both A and R are true, but R is not the explanation of A. B. N. Rau was a legal expert who was not even a member of the Assembly and was appointed as its advisor; the person who replaced Mitter was a different man, N. Madhava Rau. The trap here is to take the two for one person because the names are alike, and so accept R as the explanation.\n\nA, R இரண்டும் சரி, ஆனால் R என்பது A-க்கான விளக்கம் அல்ல. பி. என். ராவ் சபையின் உறுப்பினரே அல்லாத சட்ட நிபுணர், ஆலோசகராக நியமிக்கப்பட்டவர்; மித்தருக்குப் பதிலாக வந்தவர் வேறொருவரான என். மாதவ ராவ். பெயர் ஒற்றுமையால் இருவரையும் ஒருவராக நினைத்து R-ஐ விளக்கமாக ஏற்பதுதான் இங்குள்ள பொறி.",
+      "source_ref": "POL-01 lesson pack, Lesson 2 Layer 2 (Confusion Shield); Lesson 3 Layer 2 (Drafting Committee members); records P0003, P0004",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1222-P2-06",
+      "paper": "p2",
+      "topic": "POL-02",
+      "qtype": "statement",
+      "question": "Consider the following statements about Supreme Court judgments on the Preamble:\n1. In the Berubari Union case (1960), the opinion was that the Preamble is not a part of the Constitution.\n2. In the LIC of India case (1995), it was reaffirmed that the Preamble is an integral part of the Constitution.\n3. The S. R. Bommai case (1994) was the first to overturn the Berubari opinion and declare the Preamble a part of the Constitution.\nWhich of the statements given above is/are correct?\n\nPreamble தொடர்பான உச்ச நீதிமன்றத் தீர்ப்புகள் பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Berubari Union வழக்கில் (1960), Preamble அரசியலமைப்பின் பகுதி அல்ல என்று கருத்துத் தெரிவிக்கப்பட்டது.\n2. LIC of India வழக்கில் (1995), Preamble அரசியலமைப்பின் பிரிக்க முடியாத பகுதி என்று மீண்டும் உறுதி செய்யப்பட்டது.\n3. Berubari கருத்தை மாற்றி, Preamble அரசியலமைப்பின் பகுதி என்று முதன்முதலில் அறிவித்தது S. R. Bommai வழக்கு (1994).\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+      "options": [
+        "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+        "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+        "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+        "1, 2 and 3 / 1, 2 மற்றும் 3"
+      ],
+      "correct": 0,
+      "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: it was the Kesavananda Bharati case (1973) that overturned the Berubari opinion and declared the Preamble a part of the Constitution. The S. R. Bommai case (1994) affirmed secularism and federalism as part of the Basic Structure.\n\nகூற்று 1, 2 சரி. கூற்று 3 தவறு: Berubari கருத்தை மாற்றி Preamble-ஐ அரசியலமைப்பின் பகுதி என்று அறிவித்தது Kesavananda Bharati வழக்கு (1973). S. R. Bommai (1994) வழக்கு மதச்சார்பின்மை, கூட்டாட்சி ஆகியவற்றை Basic Structure என்று உறுதி செய்தது.",
+      "source_ref": "POL-02 lesson pack, Lesson 2 Layer 1 (Evolution of Supreme Court Judgments 1960–2024); record P0008",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1222-P2-07",
+      "paper": "p2",
+      "topic": "POL-02",
+      "qtype": "statement",
+      "question": "Consider the following statements:\n1. Jean Bodin is called the 'Father of Modern Sovereignty Theory'.\n2. The absence of any foreign control is called Internal Sovereignty.\n3. Even before the 42nd Amendment, the Supreme Court said in 1974 that secularism is implicit in Articles 25–28.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Jean Bodin 'நவீன இறையாண்மைக் கோட்பாட்டின் தந்தை' (Father of Modern Sovereignty Theory) என்று அழைக்கப்படுகிறார்.\n2. எந்த வெளிநாட்டுக் கட்டுப்பாடும் இல்லாத நிலை உள்நாட்டு இறையாண்மை (Internal Sovereignty) எனப்படும்.\n3. 42வது திருத்தத்துக்கு முன்பே, 1974-ல் உச்ச நீதிமன்றம் Articles 25–28-ல் மதச்சார்பின்மை மறைமுகமாக உள்ளது என்று கூறியது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+      "options": [
+        "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+        "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+        "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+        "1, 2 and 3 / 1, 2 மற்றும் 3"
+      ],
+      "correct": 1,
+      "explanation": "Statements 1 and 3 are correct. Statement 2 is wrong: the absence of foreign control is External Sovereignty; Internal Sovereignty is the supreme power to make and enforce laws within the country. The trap here is swapping the meanings of the two kinds.\n\nகூற்று 1, 3 சரி. கூற்று 2 தவறு: வெளிநாட்டுக் கட்டுப்பாடு இல்லாத நிலை வெளிநாட்டு இறையாண்மை (External Sovereignty); நாட்டுக்குள் சட்டம் இயற்றி நடைமுறைப்படுத்தும் உச்ச அதிகாரமே உள்நாட்டு இறையாண்மை. இரண்டு வகைகளின் பொருளை மாற்றிப் போடுவதுதான் இங்குள்ள பொறி.",
+      "source_ref": "POL-02 lesson pack, Classroom Parity Deep-Dive Supplement 2 (Jean Bodin; Internal and External Sovereignty) and 4 (1974 Supreme Court observation); record C001",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1222-P2-08",
+      "paper": "p2",
+      "topic": "POL-02",
+      "qtype": "assertion_reason",
+      "question": "Assertion (A): The Avadi session of the Congress, held at Chennai in 1955 under the presidency of U. N. Dhebar, adopted the resolution on a 'Socialistic Pattern of Society'.\nReason (R): The word 'Socialist' was added to the Preamble by the 42nd Constitutional Amendment in 1976.\n\nகூற்று (Assertion - A): 1955-ல் சென்னையில் யு. என். தேபர் தலைமையில் நடந்த ஆவடி காங்கிரஸ் மாநாடு 'Socialistic Pattern of Society' என்ற தீர்மானத்தை ஏற்றது.\nகாரணம் (Reason - R): 'Socialist' என்ற சொல் 1976-ல் 42வது அரசியலமைப்புத் திருத்தத்தால் Preamble-ல் சேர்க்கப்பட்டது.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+        "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+        "A is true, but R is false. / A சரி; ஆனால் R தவறு.",
+        "A is false, but R is true. / A தவறு; ஆனால் R சரி."
+      ],
+      "correct": 1,
+      "explanation": "Both A and R are true, but R is not the explanation of A. The Avadi resolution came in 1955; the word 'Socialist' entered the Preamble 21 years later, in 1976. A later event cannot be the cause of an earlier one.\n\nA, R இரண்டும் சரி, ஆனால் R என்பது A-க்கான விளக்கம் அல்ல. ஆவடி தீர்மானம் 1955-ல் வந்தது; 'Socialist' சொல் Preamble-ல் சேர்ந்தது 21 ஆண்டுகள் கழித்து 1976-ல். பின்னால் நடந்த நிகழ்வு முன்னால் நடந்ததற்குக் காரணமாக இருக்க முடியாது.",
+      "source_ref": "POL-02 lesson pack, Classroom Parity Deep-Dive Supplement 3 (1955 Avadi Session); Lesson 2 Layer 3 (42nd Amendment, 1976); record C001",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1222-P2-09",
+      "paper": "p2",
+      "topic": "POL-02",
+      "qtype": "assertion_reason",
+      "question": "Assertion (A): The Preamble secures three kinds of Justice: social, economic and political.\nReason (R): The ideal of Justice in the Preamble was taken from the French Revolution of 1789.\n\nகூற்று (Assertion - A): Preamble சமூக, பொருளாதார, அரசியல் என்ற மூன்று வகை நீதியை (Justice) உறுதி செய்கிறது.\nகாரணம் (Reason - R): Preamble-ல் உள்ள நீதி (Justice) என்ற குறிக்கோள் 1789 பிரெஞ்சுப் புரட்சியிலிருந்து பெறப்பட்டது.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+        "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+        "A is true, but R is false. / A சரி; ஆனால் R தவறு.",
+        "A is false, but R is true. / A தவறு; ஆனால் R சரி."
+      ],
+      "correct": 2,
+      "explanation": "A is true and R is false. Justice in the Preamble is of three kinds: social, economic and political. But the ideal of Justice came from the Russian Revolution of 1917; only Liberty, Equality and Fraternity came from the French Revolution of 1789.\n\nA சரி, R தவறு. Preamble-ல் நீதி மூன்று வகை: சமூக, பொருளாதார, அரசியல். ஆனால் நீதி என்ற குறிக்கோள் வந்தது 1917 ரஷ்யப் புரட்சியிலிருந்து; 1789 பிரெஞ்சுப் புரட்சியிலிருந்து வந்தவை Liberty, Equality, Fraternity மட்டுமே.",
+      "source_ref": "POL-02 lesson pack, Lesson 1 Layer 2 item 3 (Four Objectives JLEF and their sources); record C001",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1222-P2-10",
+      "paper": "p2",
+      "topic": "POL-03",
+      "qtype": "statement",
+      "question": "Consider the following statements about Articles 2, 3 and 4:\n1. After the 18th Amendment (1966), the President must refer an Article 3 Bill relating to a Union Territory also to its legislature for its views.\n2. Article 2 empowers Parliament to admit into the Union, or establish new States in, territories that are not part of the Union of India.\n3. A law made under Article 2 or 3 is not deemed to be an amendment of the Constitution under Article 368.\nWhich of the statements given above is/are correct?\n\nArticles 2, 3, 4 பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. 18வது திருத்தத்துக்குப் (1966) பிறகு, ஒரு Union Territory தொடர்பான Article 3 மசோதாவையும் குடியரசுத் தலைவர் அதன் சட்டமன்றத்தின் கருத்துக்கு அனுப்ப வேண்டும்.\n2. இந்திய ஒன்றியத்தின் பகுதியாக இல்லாத பகுதிகளை ஒன்றியத்தில் சேர்க்கவோ அவற்றில் புதிய மாநிலங்களை அமைக்கவோ Article 2 பாராளுமன்றத்துக்கு அதிகாரம் தருகிறது.\n3. Article 2 அல்லது 3-ன் கீழ் இயற்றப்படும் சட்டம், Article 368-ன் கீழான அரசியலமைப்புத் திருத்தமாகக் கருதப்படுவதில்லை.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+      "options": [
+        "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+        "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+        "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+        "1, 2 and 3 / 1, 2 மற்றும் 3"
+      ],
+      "correct": 1,
+      "explanation": "Statements 2 and 3 are correct. Statement 1 is wrong: the 18th Amendment clarified that the word 'State' in Article 3 includes a Union Territory, but the condition that the views of the legislature must be sought does not apply to a Union Territory. Under Article 4, such laws are passed by a simple majority.\n\nகூற்று 2, 3 சரி. கூற்று 1 தவறு: 18வது திருத்தம் Article 3-ல் உள்ள 'State' என்ற சொல்லில் Union Territory-யும் அடங்கும் என்று தெளிவுபடுத்தியது; ஆனால் சட்டமன்றத்தின் கருத்தைக் கேட்க வேண்டும் என்ற நிபந்தனை Union Territory-க்குப் பொருந்தாது. Article 4-ன்படி இத்தகைய சட்டங்கள் சாதாரணப் பெரும்பான்மையில் நிறைவேறுகின்றன.",
+      "source_ref": "POL-03 lesson pack, Lesson 2 (Article 2) and Lesson 3 (Article 3, 18th Amendment 1966; Article 4); records C003, C005, C006",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1222-P2-11",
+      "paper": "p2",
+      "topic": "POL-03",
+      "qtype": "statement",
+      "question": "Consider the following statements about the chronology of the formation of States:\n1. In November 2000, Chhattisgarh was carved out of Madhya Pradesh and Jharkhand out of Bihar.\n2. In 1972, Mizoram, Arunachal Pradesh and Goa became full States.\n3. On 2 June 2014, Telangana was separated from Andhra Pradesh and became a separate State.\nWhich of the statements given above is/are correct?\n\nமாநிலங்கள் உருவான காலவரிசை பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. நவம்பர் 2000-ல் மத்தியப் பிரதேசத்திலிருந்து சத்தீஸ்கரும், பீகாரிலிருந்து ஜார்க்கண்டும் பிரிக்கப்பட்டன.\n2. 1972-ல் மிசோரம், அருணாச்சலப் பிரதேசம், கோவா ஆகியவை முழு மாநிலங்களாயின.\n3. 2 ஜூன் 2014 அன்று ஆந்திரப் பிரதேசத்திலிருந்து தெலுங்கானா பிரிந்து தனி மாநிலமானது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+      "options": [
+        "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+        "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+        "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+        "1, 2 and 3 / 1, 2 மற்றும் 3"
+      ],
+      "correct": 2,
+      "explanation": "Statements 1 and 3 are correct. Statement 2 is wrong: Mizoram, Arunachal Pradesh and Goa became full States in 1987; the ones that became States in 1972 were Manipur, Tripura and Meghalaya. The trap here is swapping the two sets of 'three States in one year' in the North-East.\n\nகூற்று 1, 3 சரி. கூற்று 2 தவறு: மிசோரம், அருணாச்சலப் பிரதேசம், கோவா முழு மாநிலங்களானது 1987-ல்; 1972-ல் மாநிலங்களானவை மணிப்பூர், திரிபுரா, மேகாலயா. வடகிழக்கில் 'ஒரே ஆண்டில் மூன்று மாநிலங்கள்' என்ற இரண்டு தொகுப்புகளை மாற்றிப் போடுவதுதான் இங்குள்ள பொறி.",
+      "source_ref": "POL-03 lesson pack, Lesson 4 Layer 2 (Verified Chronology of States & UTs 1956–2020); record P0010",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1222-P2-12",
+      "paper": "p2",
+      "topic": "POL-03",
+      "qtype": "assertion_reason",
+      "question": "Assertion (A): Article 1 describes India as a 'Union of States' and not as a 'Federation of States'.\nReason (R): The 7th Constitutional Amendment of 1956 abolished the Part A, B, C and D classification of States and created the system of States and Union Territories.\n\nகூற்று (Assertion - A): Article 1 இந்தியாவை 'Federation of States' என்று அல்லாமல் 'Union of States' என்று விவரிக்கிறது.\nகாரணம் (Reason - R): 1956-ன் 7வது அரசியலமைப்புத் திருத்தம் Part A, B, C, D மாநிலப் பிரிவுகளை நீக்கி, மாநிலங்கள் (States) மற்றும் யூனியன் பிரதேசங்கள் (Union Territories) என்ற அமைப்பை உருவாக்கியது.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+        "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+        "A is true, but R is false. / A சரி; ஆனால் R தவறு.",
+        "A is false, but R is true. / A தவறு; ஆனால் R சரி."
+      ],
+      "correct": 1,
+      "explanation": "Both A and R are true, but R is not the explanation of A. The phrase 'Union of States' has been there since 1950; the reasons Ambedkar gave for it are that the Indian federation is not the result of an agreement among the States, and that no State has the right to secede. The 7th Amendment later changed only the classification of States.\n\nA, R இரண்டும் சரி, ஆனால் R என்பது A-க்கான விளக்கம் அல்ல. 'Union of States' என்ற சொல் 1950 முதலே உள்ளது; அதற்கு அம்பேத்கர் தந்த காரணங்கள், இந்தியக் கூட்டாட்சி மாநிலங்களின் ஒப்பந்தத்தால் உருவானதல்ல என்பதும், எந்த மாநிலமும் பிரிந்து செல்ல உரிமை இல்லை என்பதும். 7வது திருத்தம் பின்னர் மாநில வகைப்பாட்டை மட்டுமே மாற்றியது.",
+      "source_ref": "POL-03 lesson pack, Lesson 1 (Article 1; Ambedkar's two reasons; 7th Amendment Act 1956); record C002",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1222-P2-13",
+      "paper": "p2",
+      "topic": "POL-04",
+      "qtype": "statement",
+      "question": "Consider the following statements about OCI (Overseas Citizen of India) cardholders:\n1. They cannot buy agricultural land or plantation land in India.\n2. The visa they get is valid for ten years only.\n3. They can contest an MP or MLA election.\nWhich of the statements given above is/are correct?\n\nOCI (Overseas Citizen of India) அட்டைதாரர்கள் பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. அவர்கள் இந்தியாவில் விவசாய நிலமோ தோட்ட நிலமோ (plantation land) வாங்க முடியாது.\n2. அவர்களுக்குக் கிடைக்கும் visa பத்து ஆண்டுகளுக்கு மட்டுமே செல்லும்.\n3. அவர்கள் MP அல்லது MLA தேர்தலில் போட்டியிடலாம்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+      "options": [
+        "1 only / 1 மட்டும்",
+        "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+        "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+        "1, 2 and 3 / 1, 2 மற்றும் 3"
+      ],
+      "correct": 0,
+      "explanation": "Only statement 1 is correct. Statement 2 is wrong: what OCI cardholders get is a lifelong multiple-entry, multi-purpose visa. Statement 3 is wrong: OCI cardholders have neither the right to vote nor the right to hold constitutional posts such as MP or MLA.\n\nகூற்று 1 மட்டுமே சரி. கூற்று 2 தவறு: OCI அட்டைதாரர்களுக்குக் கிடைப்பது வாழ்நாள் முழுவதற்குமான பல்நோக்கு visa (lifelong multiple-entry visa). கூற்று 3 தவறு: OCI அட்டைதாரர்களுக்கு வாக்குரிமையும் இல்லை, MP, MLA போன்ற அரசியலமைப்புப் பதவிகளை வகிக்கும் உரிமையும் இல்லை.",
+      "source_ref": "POL-04 lesson pack, Lesson 4 (OCI Exam Trap); record P0013",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1222-P2-14",
+      "paper": "p2",
+      "topic": "POL-04",
+      "qtype": "statement",
+      "question": "Consider the following statements about the Citizenship Act, 1955:\n1. If a citizen renounces citizenship (Renunciation), his minor children also lose citizenship; they can never get Indian citizenship again.\n2. To get citizenship by Naturalisation, a person must have lived in India for 11 of the preceding 14 years, and continuously for the 12 months immediately before the application.\n3. The conditions for Naturalisation may be relaxed for a person who has rendered distinguished service to science, philosophy, art, literature, world peace and the like.\nWhich of the statements given above is/are correct?\n\nCitizenship Act, 1955 பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. ஒரு குடிமகன் குடியுரிமையைத் துறந்தால் (Renunciation), அவரது மைனர் குழந்தைகளும் குடியுரிமையை இழப்பார்கள்; அவர்களால் மீண்டும் இந்தியக் குடியுரிமையைப் பெறவே முடியாது.\n2. Naturalisation மூலம் குடியுரிமை பெற, முந்தைய 14 ஆண்டுகளில் 11 ஆண்டுகளும், விண்ணப்பத்துக்கு உடனடி முன் 12 மாதங்கள் தொடர்ச்சியாகவும் இந்தியாவில் வசித்திருக்க வேண்டும்.\n3. அறிவியல், தத்துவம், கலை, இலக்கியம், உலக அமைதி போன்றவற்றில் சிறந்த சேவை செய்தவருக்கு Naturalisation நிபந்தனைகளைத் தளர்த்தலாம்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+      "options": [
+        "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+        "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+        "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+        "1, 2 and 3 / 1, 2 மற்றும் 3"
+      ],
+      "correct": 2,
+      "explanation": "Statements 2 and 3 are correct. Statement 1 is wrong: it is true that when a parent renounces citizenship the minor children also lose it; but such a child can resume Indian citizenship after reaching the age of 18. 'Lost for ever' is the trap here.\n\nகூற்று 2, 3 சரி. கூற்று 1 தவறு: பெற்றோர் குடியுரிமையைத் துறந்தால் மைனர் குழந்தைகளும் அதை இழப்பது உண்மை; ஆனால் அந்தக் குழந்தை 18 வயதை அடைந்த பிறகு இந்தியக் குடியுரிமையை மீண்டும் பெறலாம். 'எப்போதும் இழப்பு' என்பதுதான் இங்குள்ள பொறி.",
+      "source_ref": "POL-04 lesson pack, Lesson 3 (By Naturalisation, Section 6; Renunciation, Section 8); records P0011, P0012",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1222-P2-15",
+      "paper": "p2",
+      "topic": "POL-04",
+      "qtype": "assertion_reason",
+      "question": "Assertion (A): Since an OCI cardholder is treated as a citizen of India, he can vote in a Lok Sabha election.\nReason (R): OCI cardholders are exempt from registration with the local police station, however long they stay in India.\n\nகூற்று (Assertion - A): OCI அட்டைதாரர் இந்தியக் குடிமகனாகக் கருதப்படுவதால், மக்களவைத் தேர்தலில் வாக்களிக்கலாம்.\nகாரணம் (Reason - R): OCI அட்டைதாரர்களுக்கு, இந்தியாவில் எவ்வளவு காலம் தங்கினாலும், உள்ளூர் காவல் நிலையப் பதிவிலிருந்து விலக்கு உண்டு.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+        "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+        "A is true, but R is false. / A சரி; ஆனால் R தவறு.",
+        "A is false, but R is true. / A தவறு; ஆனால் R சரி."
+      ],
+      "correct": 3,
+      "explanation": "A is false and R is true. An OCI cardholder is not a citizen of India; he holds a foreign passport and has no right to vote. Exemption from registration with the local police station is one of the privileges an OCI gets; the trap here is to take him for a citizen because of that privilege.\n\nA தவறு, R சரி. OCI அட்டைதாரர் இந்தியக் குடிமகன் அல்ல, வெளிநாட்டுக் கடவுச்சீட்டு வைத்திருப்பவர், அவருக்கு வாக்குரிமை இல்லை. உள்ளூர் காவல் நிலையப் பதிவிலிருந்து விலக்கு என்பது OCI-க்குக் கிடைக்கும் சலுகைகளில் ஒன்று; அந்தச் சலுகையை வைத்து அவரைக் குடிமகனாக நினைப்பதுதான் இங்குள்ள பொறி.",
+      "source_ref": "POL-04 lesson pack, Lesson 4 (OCI Exam Trap); Classroom Parity Deep-Dive Supplement 5 (Specific OCI Privileges); record P0013",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1222-P1-01",
+      "paper": "p1",
+      "topic": "R01",
+      "qtype": "application",
+      "question": "Find the next term: 6, 11, 20, 33, 50, ?\n\nஅடுத்த உறுப்பைக் காண்க: 6, 11, 20, 33, 50, ?",
+      "options": [
+        "67",
+        "71",
+        "69",
+        "75"
+      ],
+      "correct": 1,
+      "explanation": "The gaps are 5, 9, 13 and 17, rising by 4 each time. So the next gap is 21, and the next term is 50 + 21 = 71. Repeating the last gap of 17 gives 67, which ignores the rising gaps.\n\nஇடைவெளிகள் 5, 9, 13, 17; ஒவ்வொரு முறையும் 4 கூடுகிறது. எனவே அடுத்த இடைவெளி 21; அடுத்த உறுப்பு 50 + 21 = 71. கடைசி இடைவெளியான 17-ஐயே மீண்டும் சேர்த்தால் 67 வரும்; அது இடைவெளிகள் கூடிக்கொண்டே போவதைக் கவனிக்காத தவறு.",
+      "source_ref": "R01 text course (courses/reasoning/levels/R01.md), Method Steps 1-2 (gaps of the gaps)",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1222-P1-02",
+      "paper": "p1",
+      "topic": "R01",
+      "qtype": "application",
+      "question": "One term in this series is wrong. Which one? 2, 4, 10, 29, 82, 244\n\nஇந்தத் தொடரில் ஓர் உறுப்பு தவறானது. அது எது? 2, 4, 10, 29, 82, 244",
+      "options": [
+        "10",
+        "82",
+        "29",
+        "244"
+      ],
+      "correct": 2,
+      "explanation": "The rule is \"multiply by 3, then subtract 2\": 2 × 3 − 2 = 4, 4 × 3 − 2 = 10, 10 × 3 − 2 = 28. The fourth term should be 28, not 29. Check: 28 × 3 − 2 = 82 and 82 × 3 − 2 = 244, so every later term fits once 28 is in place. 82 only looks wrong if you test the rule from 29.\n\nவிதி: \"3-ஆல் பெருக்கி, பிறகு 2-ஐக் கழி\": 2 × 3 − 2 = 4, 4 × 3 − 2 = 10, 10 × 3 − 2 = 28. நான்காவது உறுப்பு 29 அல்ல, 28 ஆக இருக்க வேண்டும். சரிபார்ப்பு: 28 × 3 − 2 = 82, 82 × 3 − 2 = 244; எனவே 28-ஐ வைத்தால் பின்வரும் எல்லா உறுப்புகளும் பொருந்துகின்றன. 29-லிருந்து விதியைச் சோதித்தால் மட்டுமே 82 தவறாகத் தோன்றும்.",
+      "source_ref": "R01 text course (courses/reasoning/levels/R01.md), Method Steps 3 and 5 (multiply then add; wrong term)",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1222-P1-03",
+      "paper": "p1",
+      "topic": "R01",
+      "qtype": "application",
+      "question": "Find the next term: 7, 30, 10, 26, 13, 22, 16, ?\n\nஅடுத்த உறுப்பைக் காண்க: 7, 30, 10, 26, 13, 22, 16, ?",
+      "options": [
+        "19",
+        "14",
+        "20",
+        "18"
+      ],
+      "correct": 3,
+      "explanation": "Split the series. The 1st, 3rd, 5th and 7th terms are 7, 10, 13, 16, rising by 3. The 2nd, 4th and 6th terms are 30, 26, 22, falling by 4. The missing term is the 8th, so it belongs to the second series: 22 − 4 = 18. 19 is the trap: it continues the wrong series (16 + 3).\n\nதொடரை இரண்டாகப் பிரிக்கவும். 1, 3, 5, 7-ஆம் உறுப்புகள் 7, 10, 13, 16; இவை 3 வீதம் கூடுகின்றன. 2, 4, 6-ஆம் உறுப்புகள் 30, 26, 22; இவை 4 வீதம் குறைகின்றன. விடுபட்டது 8-ஆம் உறுப்பு; எனவே அது இரண்டாவது தொடரைச் சேர்ந்தது: 22 − 4 = 18. 19 என்பது பொறி: அது தவறான தொடரைத் தொடர்கிறது (16 + 3).",
+      "source_ref": "R01 text course (courses/reasoning/levels/R01.md), Method Step 4 (two series woven together)",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1222-P1-04",
+      "paper": "p1",
+      "topic": "R01",
+      "qtype": "application",
+      "question": "Find the missing term: 3, 10, 29, ?, 127, 218\n\nவிடுபட்ட உறுப்பைக் காண்க: 3, 10, 29, ?, 127, 218",
+      "options": [
+        "66",
+        "64",
+        "65",
+        "68"
+      ],
+      "correct": 0,
+      "explanation": "Each term is a cube plus 2: 1 + 2 = 3, 8 + 2 = 10, 27 + 2 = 29. The fourth cube is 4 × 4 × 4 = 64, so the missing term is 64 + 2 = 66. Check: 125 + 2 = 127 and 216 + 2 = 218. 64 is the bare cube, without the 2 added.\n\nஒவ்வோர் உறுப்பும் ஒரு கன எண் (cube) + 2: 1 + 2 = 3, 8 + 2 = 10, 27 + 2 = 29. நான்காவது கன எண் 4 × 4 × 4 = 64; எனவே விடுபட்ட உறுப்பு 64 + 2 = 66. சரிபார்ப்பு: 125 + 2 = 127, 216 + 2 = 218. 64 என்பது 2 சேர்க்கப்படாத வெறும் கன எண்.",
+      "source_ref": "R01 text course (courses/reasoning/levels/R01.md), Method Step 2 and speed tip (squares and cubes)",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1222-P1-05",
+      "paper": "p1",
+      "topic": "R02",
+      "qtype": "application",
+      "question": "Find the next group: BFJ, CHM, DJP, ?\n\nஅடுத்த தொகுதியைக் காண்க: BFJ, CHM, DJP, ?",
+      "options": [
+        "EKS",
+        "ELT",
+        "ELS",
+        "FLS"
+      ],
+      "correct": 2,
+      "explanation": "Treat each place as its own series. First letters B, C, D rise by 1, so the next is E. Second letters F, H, J (6, 8, 10) rise by 2, so the next is 12, L. Third letters J, M, P (10, 13, 16) rise by 3, so the next is 19, S. The group is ELS. EKS moves the middle letter by 1 instead of 2.\n\nஒவ்வோர் இடத்தையும் தனித் தொடராகப் பாருங்கள். முதல் எழுத்துகள் B, C, D ஒன்று வீதம் கூடுகின்றன; எனவே அடுத்தது E. இரண்டாம் எழுத்துகள் F, H, J (6, 8, 10) இரண்டு வீதம் கூடுகின்றன; எனவே அடுத்தது 12, அதாவது L. மூன்றாம் எழுத்துகள் J, M, P (10, 13, 16) மூன்று வீதம் கூடுகின்றன; எனவே அடுத்தது 19, அதாவது S. தொகுதி ELS. EKS என்பதில் நடு எழுத்து 2-க்குப் பதிலாக 1 மட்டுமே நகர்த்தப்பட்டுள்ளது.",
+      "source_ref": "R02 text course (courses/reasoning/levels/R02.md), Method, letter-group series",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1222-P1-06",
+      "paper": "p1",
+      "topic": "R02",
+      "qtype": "application",
+      "question": "String: M 3 & R 8 # 5 K % 2 P 9 @ T 4. How many symbols are immediately preceded by a digit?\n\nவரிசை (String): M 3 & R 8 # 5 K % 2 P 9 @ T 4. எத்தனை குறியீடுகளுக்கு (symbols) உடனடி முன்னால் ஓர் எண் (digit) உள்ளது?",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "3"
+      ],
+      "correct": 3,
+      "explanation": "\"Preceded by\" means the element just to the left. The symbols are &, #, % and @. Before & is 3, a digit. Before # is 8, a digit. Before % is K, a letter. Before @ is 9, a digit. Three symbols fit. Counting symbols \"followed by\" a digit instead (# then 5, % then 2) gives 2, which is the trap.\n\n\"Preceded by\" என்றால் உடனடி இடப்பக்கத்தில் உள்ள உறுப்பு. குறியீடுகள் &, #, %, @. &-க்கு முன் 3, எண். #-க்கு முன் 8, எண். %-க்கு முன் K, எழுத்து. @-க்கு முன் 9, எண். மூன்று குறியீடுகள் பொருந்துகின்றன. மாறாக, பின்னால் எண் வரும் (\"followed by\") குறியீடுகளை எண்ணினால் (#-க்குப் பின் 5, %-க்குப் பின் 2) 2 வரும்; அதுதான் பொறி.",
+      "source_ref": "R02 text course (courses/reasoning/levels/R02.md), Method, counting in a mixed string (\"immediately preceded by\"; trap)",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1222-P1-07",
+      "paper": "p1",
+      "topic": "R02",
+      "qtype": "application",
+      "question": "String: M 3 & R 8 # 5 K % 2 P 9 @ T 4. Which element is third to the left of the element that is sixth from the right end?\n\nவரிசை (String): M 3 & R 8 # 5 K % 2 P 9 @ T 4. வலது முனையிலிருந்து ஆறாவதாக உள்ள உறுப்புக்கு இடப்பக்கம் மூன்றாவதாக உள்ள உறுப்பு எது?",
+      "options": [
+        "#",
+        "5",
+        "K",
+        "@"
+      ],
+      "correct": 1,
+      "explanation": "The string has 15 elements. Sixth from the right is (15 + 1 − 6) = 10th from the left, which is 2. Third to the left of the 10th place is the 7th place, which is 5. Moving three places to the right instead lands on the 13th place, @.\n\nவரிசையில் 15 உறுப்புகள் உள்ளன. வலதிலிருந்து ஆறாவது என்பது இடதிலிருந்து (15 + 1 − 6) = 10-ஆவது; அது 2. 10-ஆவது இடத்துக்கு இடப்பக்கம் மூன்றாவது என்பது 7-ஆவது இடம்; அது 5. மாறாக வலப்பக்கம் மூன்று இடம் நகர்ந்தால் 13-ஆவது இடமான @ வரும்.",
+      "source_ref": "R02 text course (courses/reasoning/levels/R02.md), Method, positions from both ends (N + 1 − k)",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1222-P1-08",
+      "paper": "p1",
+      "topic": "EN01",
+      "qtype": "application",
+      "question": "Read the passage and answer the question.\n\n\"In one district, the village libraries used to open only on weekday mornings, when most farmers and students were busy. Last year, a few of them began to open in the evenings as well. Within months, the number of visitors to those libraries nearly doubled, and most of the new readers were young people coming after school or work. The librarians say that longer hours alone did not do the trick: they also replaced old, torn books with new titles chosen by the readers themselves. Other libraries now plan to follow the same path, though some worry about paying staff for the extra hours.\"\n\nAccording to the passage, what else, besides longer hours, helped bring readers to the libraries?\n\n(பத்தியைப் படித்து வினாவுக்கு விடையளிக்கவும்.)",
+      "options": [
+        "Paying the staff more for extra hours",
+        "Classes held after school and work",
+        "New books chosen by the readers themselves",
+        "Opening on weekday mornings"
+      ],
+      "correct": 2,
+      "explanation": "The line is \"they also replaced old, torn books with new titles chosen by the readers themselves\". The word \"also\" marks it as the second cause next to longer hours. Paying staff is tempting because it is in the passage, but it is a worry for the future, not something that brought readers.\n\nவிடை தரும் வரி: \"they also replaced old, torn books with new titles chosen by the readers themselves\". \"also\" என்ற சொல், நீண்ட நேரத்துடன் சேர்ந்த இரண்டாவது காரணம் இது என்பதைக் காட்டுகிறது. ஊழியர்களுக்கு ஊதியம் கொடுப்பது பத்தியில் வருவதால் அது கவர்ச்சியான தவறான விடை; ஆனால் அது எதிர்காலம் பற்றிய கவலை, வாசகர்களைக் கொண்டு வந்த காரணம் அல்ல.",
+      "source_ref": "EN01 text course (courses/english/levels/EN01.md), Method Step 3 (find the line; detail question)",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1222-P1-09",
+      "paper": "p1",
+      "topic": "EN01",
+      "qtype": "application",
+      "question": "Read the passage and answer the question.\n\n\"In one district, the village libraries used to open only on weekday mornings, when most farmers and students were busy. Last year, a few of them began to open in the evenings as well. Within months, the number of visitors to those libraries nearly doubled, and most of the new readers were young people coming after school or work. The librarians say that longer hours alone did not do the trick: they also replaced old, torn books with new titles chosen by the readers themselves. Other libraries now plan to follow the same path, though some worry about paying staff for the extra hours.\"\n\nWhich of the following can be inferred from the passage?\n\n(பத்தியைப் படித்து வினாவுக்கு விடையளிக்கவும்.)",
+      "options": [
+        "Weekday morning hours did not suit many people who wanted to read.",
+        "All village libraries in the district now open in the evenings.",
+        "Opening in the evenings costs the libraries nothing extra.",
+        "Young people refuse to read old books."
+      ],
+      "correct": 0,
+      "explanation": "The passage says the libraries opened \"only on weekday mornings, when most farmers and students were busy\", and visitors nearly doubled once evening hours began. Those two lines force the inference that morning hours kept many readers away. \"All village libraries\" is the tempting wrong one: the passage says only \"a few of them\" opened in the evenings, and \"all\" is an extreme word.\n\nநூலகங்கள் \"only on weekday mornings, when most farmers and students were busy\" திறந்திருந்தன என்றும், மாலை நேரம் தொடங்கியதும் வருகையாளர் எண்ணிக்கை ஏறத்தாழ இரட்டிப்பானது என்றும் பத்தி சொல்கிறது. இந்த இரு வரிகளிலிருந்து, காலை நேரம் பல வாசகர்களைத் தடுத்தது என்ற முடிவு கட்டாயம் பெறப்படுகிறது. \"All village libraries\" என்பது கவர்ச்சியான தவறான விடை: பத்தி \"a few of them\" மட்டுமே மாலையில் திறந்தன என்கிறது; \"all\" என்பது மிகைச் சொல் (extreme word).",
+      "source_ref": "EN01 text course (courses/english/levels/EN01.md), Method Steps 5 and 8 (inference; extreme options)",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1222-P1-10",
+      "paper": "p1",
+      "topic": "EN01",
+      "qtype": "application",
+      "question": "Read the passage and answer the question.\n\n\"In one district, the village libraries used to open only on weekday mornings, when most farmers and students were busy. Last year, a few of them began to open in the evenings as well. Within months, the number of visitors to those libraries nearly doubled, and most of the new readers were young people coming after school or work. The librarians say that longer hours alone did not do the trick: they also replaced old, torn books with new titles chosen by the readers themselves. Other libraries now plan to follow the same path, though some worry about paying staff for the extra hours.\"\n\nWhich is the most suitable title for the passage?\n\n(பத்தியைப் படித்து வினாவுக்கு விடையளிக்கவும்.)",
+      "options": [
+        "Evening Hours Doubled Library Visitors",
+        "Better Hours and Better Books Bring Readers Back",
+        "Why Libraries Cannot Pay Their Staff",
+        "Farmers Have No Time to Read"
+      ],
+      "correct": 1,
+      "explanation": "The passage gives two causes, evening opening and new books chosen by readers, and the librarians say \"longer hours alone did not do the trick\". Only the title that names hours and books covers the whole passage. The title about evening hours alone is too narrow: it gives the very view the librarians reject.\n\nபத்தி இரண்டு காரணங்களைத் தருகிறது: மாலையில் திறப்பது, வாசகர்களே தேர்ந்தெடுத்த புதிய நூல்கள்; நூலகர்களும் \"longer hours alone did not do the trick\" என்கின்றனர். நேரம், நூல்கள் இரண்டையும் குறிப்பிடும் தலைப்பு மட்டுமே முழுப் பத்தியையும் உள்ளடக்குகிறது. மாலை நேரத்தை மட்டும் சொல்லும் தலைப்பு மிகக் குறுகியது: நூலகர்கள் மறுக்கும் கருத்தையே அது தருகிறது.",
+      "source_ref": "EN01 text course (courses/english/levels/EN01.md), Method Step 4 (main idea / title; too narrow)",
+      "label": "practice",
+      "origin": "new"
+    }
+  ]
+}

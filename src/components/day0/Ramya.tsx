@@ -42,8 +42,9 @@ function Tiles({ rows }: { rows: [string, string][] }) {
 }
 
 /** The strip at the top of a segment: which one, what it is worth, where the student stands. */
-function LevelBanner({ seg, rw, total, submitted, mastered, phase }: {
+function LevelBanner({ seg, rw, total, submitted, mastered, phase, arena }: {
   seg: SegmentView; rw?: RewardsView; total: number; submitted: number; mastered: boolean; phase: string
+  arena?: boolean   // a tournament class: the rank lives on the hub, so this screen shows points only
 }) {
   const i = rw ? rw.segments.findIndex((x) => x.key === seg.key) : -1
   const sx = i >= 0 ? rw!.segments[i] : undefined
@@ -52,11 +53,11 @@ function LevelBanner({ seg, rw, total, submitted, mastered, phase }: {
   const gained = i >= 0 ? rw!.climb.gained[i] : 0
   return (
     <div className="mt-3 rounded-xl border border-white/[0.08] bg-[#0B0E14] p-4 text-white sm:p-5">
-      <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#F59E0B]">Segment {pad2(seg.position)} / {pad2(total)} · {phase}</p>
+      <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#F59E0B]">{arena && total === 1 ? 'Class' : `${arena ? 'Part' : 'Segment'} ${pad2(seg.position)} / ${pad2(total)}`} · {phase}</p>
       <h2 className="mt-1.5 text-[20px] font-semibold leading-tight tracking-tight sm:text-[23px]">{seg.title}</h2>
       {rw && (
         <div className="mt-3">
-          <Tiles rows={[
+          <Tiles rows={arena ? [['Points', sx ? `${sx.earned}/${sx.max}` : '—']] : [
             ['Climb rank', `#${fmtN(rw.climb.rank)}`],
             [mastered ? 'Climbed' : 'Rank value', `▲ ${fmtN(mastered ? gained : Math.round(places * (STAR_SHARE[stake] ?? 0)))}`],
             ['Points', sx ? `${sx.earned}/${sx.max}` : '—'],
@@ -68,7 +69,7 @@ function LevelBanner({ seg, rw, total, submitted, mastered, phase }: {
 }
 
 /** Shown the moment a paper is graded: the session's numbers and the rank moving. */
-function LevelResult({ result, seg, rw, isLast, onNext }: { result: Result; seg: SegmentView; rw?: RewardsView; isLast: boolean; onNext: () => void }) {
+function LevelResult({ result, seg, rw, isLast, onNext, arena }: { result: Result; seg: SegmentView; rw?: RewardsView; isLast: boolean; onNext: () => void; arena?: boolean }) {
   const i = rw ? rw.segments.findIndex((x) => x.key === seg.key) : -1
   const a = result.attempt, fa = result.firstAttempt
   useEffect(() => { if (result.mastered) sfx.win(); else sfx.fail() }, [result.mastered])
@@ -84,10 +85,10 @@ function LevelResult({ result, seg, rw, isLast, onNext }: { result: Result; seg:
     return (
       <div className={shell} role="status">
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-slate-400">Session telemetry · segment {pad2(seg.position)} cleared</p>
+          <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-slate-400">{arena ? 'Class cleared · vault door open' : `Session telemetry · segment ${pad2(seg.position)} cleared`}</p>
           <TierPill n={stars} />
         </div>
-        {rw && (
+        {rw && !arena && (
           <div className="mt-5">
             <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-slate-500">Climb rank</p>
             <p className={`mt-1 text-[42px] font-semibold leading-none ${MONO}`}>#<CountUp from={rw.climb.rank + gained} to={rw.climb.rank} ms={1600} delay={300} /></p>
@@ -95,7 +96,7 @@ function LevelResult({ result, seg, rw, isLast, onNext }: { result: Result; seg:
           </div>
         )}
         <div className="mt-5"><Tiles rows={stats} /></div>
-        <PlayButton className="mt-5 w-full" onClick={onNext}>{isLast ? 'Open the Day 0 report →' : `Proceed to Segment ${pad2(seg.position + 1)} →`}</PlayButton>
+        <PlayButton className="mt-5 w-full" onClick={onNext}>{arena ? (isLast ? 'Back to the room →' : `Go to Part ${pad2(seg.position + 1)} →`) : isLast ? 'Open the Day 0 report →' : `Proceed to Segment ${pad2(seg.position + 1)} →`}</PlayButton>
       </div>
     )
   }
@@ -112,7 +113,7 @@ function LevelResult({ result, seg, rw, isLast, onNext }: { result: Result; seg:
   )
 }
 
-export interface RamyaState { minWatchPct: number; segments: SegmentView[]; rewards?: RewardsView }
+export interface RamyaState { watermark?: string[]; minWatchPct: number; segments: SegmentView[]; rewards?: RewardsView }
 type AttemptView = SegmentView['attempts'][number]
 interface PaperQ { id: string; qtype: string; label: string; q: string; options: { k: number; text: string }[] }
 interface Paper { submitted: false; attemptId: string; attemptNo: number; questions: PaperQ[]; secondsLeft: number; limitSeconds: number }
@@ -209,18 +210,18 @@ function XpBoard({ board }: { board: RewardsView['board'] }) {
 }
 
 /** The reward for one segment: what was earned in it, what is still open, and where that leaves the student. */
-function SegmentReward({ rw, segKey, mastered, isLast }: { rw: RewardsView; segKey: string; mastered: boolean; isLast: boolean }) {
+function SegmentReward({ rw, segKey, mastered, isLast, arena }: { rw: RewardsView; segKey: string; mastered: boolean; isLast: boolean; arena?: boolean }) {
   const sx = rw.segments.find((x) => x.key === segKey)
   if (!sx) return null
-  const done = rw.segments.filter((x) => x.lines.some((l) => l.label === 'Segment mastered' && l.earned)).length
+  const done = rw.segments.filter((x) => x.lines.some((l) => l.label === 'Class mastered' && l.earned)).length
   return (
     <Card className="mt-4" ivory={mastered}>
       <div className="flex flex-wrap items-end justify-between gap-2">
         <div>
-          <p className="text-[12px] font-bold uppercase tracking-wider text-gray-500">{mastered ? `Segment ${sx.position} — how you scored` : `Segment ${sx.position} — points to win`}</p>
+          <p className="text-[12px] font-bold uppercase tracking-wider text-gray-500">{arena ? (mastered ? 'This class: how you scored' : 'This class: points to win') : mastered ? `Segment ${sx.position} — how you scored` : `Segment ${sx.position} — points to win`}</p>
           <p className="mt-0.5 text-[22px] font-semibold tabular-nums text-gray-900">{mastered ? '+' : ''}{sx.earned} points <span className="text-[14px] font-bold text-gray-500">of {sx.max}</span></p>
         </div>
-        {mastered && <p className="text-[13px] font-bold text-emerald-800">{done} of {rw.segments.length} segments cleared{isLast ? '' : ` · ${rw.segments.length - done} to go`}</p>}
+        {mastered && !(arena && rw.segments.length === 1) && <p className="text-[13px] font-bold text-emerald-800">{done} of {rw.segments.length} segments cleared{isLast ? '' : ` · ${rw.segments.length - done} to go`}</p>}
       </div>
       <div className="mt-3"><Bar value={sx.earned} max={sx.max} label={`points earned in segment ${sx.position}`} /></div>
       <ul className="mt-3 space-y-1 text-[13px]">
@@ -235,8 +236,8 @@ function SegmentReward({ rw, segKey, mastered, isLast }: { rw: RewardsView; segK
         <>
           {rw.badges.some((b) => b.earned) && <div className="mt-4"><p className="mb-2 text-[12px] font-bold uppercase tracking-wider text-gray-500">Badges so far</p><BadgeRow badges={rw.badges} showLocked={false} /></div>}
           <p className="mt-3 text-[13px] text-gray-700">
-            Total today: <strong className="tabular-nums">{rw.xp} / {rw.maxXp} points</strong>
-            {rw.board.visible && rw.board.me ? <> · Rank <strong className="tabular-nums">{rw.board.me.rank}</strong> of {rw.board.participants} on the Day 0 leaderboard</> : null}
+            {arena ? 'Total for this class' : 'Total today'}: <strong className="tabular-nums">{rw.xp} / {rw.maxXp} points</strong>
+            {!arena && rw.board.visible && rw.board.me ? <> · Rank <strong className="tabular-nums">{rw.board.me.rank}</strong> of {rw.board.participants} on the Day 0 leaderboard</> : null}
           </p>
         </>
       )}
@@ -351,11 +352,12 @@ export function RamyaHome({ ramya, title, topic, firstName, onOpen, onReport, on
 // ── Monitor: the player ─────────────────────────────────────────────────────
 interface Span { from: number; to: number; rate: number; visible: boolean }
 interface PlayerEvent { type: string; from?: number; to?: number; rate?: number }
-interface Beat { ok?: boolean; completionPct: number; verifiedSeconds: number; backgroundSeconds: number; assessmentOpen: boolean; monitor?: SegmentView['monitor']; retry?: RetryGate | null }
+interface Beat { displaced?: boolean; error?: string; ok?: boolean; completionPct: number; verifiedSeconds: number; backgroundSeconds: number; assessmentOpen: boolean; monitor?: SegmentView['monitor']; retry?: RetryGate | null }
 const HEARTBEAT_MS = 10_000
 const RATES = [0.75, 1, 1.25, 1.5]
 
-function Player({ seg, jump, onBeat, cap, free }: {
+function Player({ seg, jump, onBeat, cap, free, mark }: {
+  mark?: string[]   // the student's own details, drawn over the video
   seg: SegmentView; jump: { s: number; n: number } | null; onBeat: (b: Beat) => void
   /** The class is verified without a gap up to here; until the whole class is verified nothing beyond it can be reached. */
   cap: number; free: boolean
@@ -364,6 +366,21 @@ function Player({ seg, jump, onBeat, cap, free }: {
   const capRef = useRef(cap)
   useEffect(() => { if (cap > capRef.current) capRef.current = cap }, [cap])
   const [held, setHeld] = useState(false)
+  const [displaced, setDisplaced] = useState('')
+  // The watermark moves to a new spot every few seconds, and playback stops if it is removed or hidden.
+  const markEl = useRef<HTMLDivElement>(null)
+  const [markAt, setMarkAt] = useState({ x: 8, y: 12 })
+  const hasMark = !!mark && mark.length > 0
+  useEffect(() => {
+    if (!hasMark) return
+    const id = window.setInterval(() => {
+      setMarkAt({ x: 4 + Math.random() * 60, y: 6 + Math.random() * 72 })
+      const el = markEl.current, v = video.current
+      const cs = el && el.isConnected ? getComputedStyle(el) : null
+      if (v && !v.paused && (!cs || cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) < 0.1)) v.pause()
+    }, 7000)
+    return () => window.clearInterval(id)
+  }, [hasMark])
   const box = useRef<HTMLDivElement>(null)
   const [fs, setFs] = useState(false)     // the browser's own full screen
   const [fill, setFill] = useState(false) // fallback: fill the window when the browser refuses full screen
@@ -434,6 +451,7 @@ function Player({ seg, jump, onBeat, cap, free }: {
     })
     x.busy = false
     if (r.ok && typeof r.data.completionPct === 'number') onBeat(r.data)
+    else if (r.status === 409 && r.data.displaced) { video.current?.pause(); setDisplaced(r.data.error ?? 'This account is playing somewhere else.') }
     else if (r.status === 0) { x.done.unshift(...spans); x.events.unshift(...events) } // offline: keep and resend
   }, [seg.key, onBeat])
 
@@ -446,6 +464,8 @@ function Player({ seg, jump, onBeat, cap, free }: {
       closeSpan()
       const visible = document.visibilityState === 'visible'
       x.events.push({ type: visible ? 'visible' : 'hidden', from: v?.currentTime })
+      // Time played while the page is hidden is never counted, so stop the class instead of letting it run unseen.
+      if (v && !visible && !v.paused) { v.pause(); return }
       if (v && !v.paused) x.span = { from: v.currentTime, to: v.currentTime, rate: v.playbackRate, visible }
     }
     document.addEventListener('visibilitychange', onVis)
@@ -519,7 +539,12 @@ function Player({ seg, jump, onBeat, cap, free }: {
   return (
     <div ref={box} className={fill ? `fixed z-[1000] flex flex-col bg-black ${sideways ? 'left-0 top-0' : 'inset-0'}` : fs ? 'flex h-full w-full flex-col bg-black' : ''}
       style={sideways ? { width: '100dvh', height: '100dvw', transform: 'rotate(90deg) translateY(-100%)', transformOrigin: 'top left' } : undefined}>
-      <div className={full ? 'flex min-h-0 flex-1 items-center bg-black' : 'overflow-hidden rounded-lg bg-black'}>
+      <div className={`relative select-none ${full ? 'flex min-h-0 flex-1 items-center bg-black' : 'overflow-hidden rounded-lg bg-black'}`} onDragStart={(e) => e.preventDefault()}>
+        {hasMark && (
+          <div ref={markEl} aria-hidden="true" className="pointer-events-none absolute z-10 font-mono text-[11px] font-semibold leading-tight text-white/45 transition-all duration-1000 [text-shadow:0_0_2px_rgba(0,0,0,0.9)] sm:text-[13px]" style={{ left: `${markAt.x}%`, top: `${markAt.y}%` }}>
+            {mark!.map((l) => <span key={l} className="block">{l}</span>)}
+          </div>
+        )}
         <video
           ref={video} src={seg.videoUrl} playsInline preload="metadata" className={full ? 'h-full w-full object-contain' : 'aspect-video w-full'} onClick={toggle} onDoubleClick={() => void toggleFull()}
           onLoadedMetadata={(e) => {
@@ -533,7 +558,7 @@ function Player({ seg, jump, onBeat, cap, free }: {
             const v = e.currentTarget
             if (!free && v.currentTime > capRef.current + 1.5) { v.currentTime = capRef.current; tr.current.lastT = capRef.current; setHeld(true) }
           }}
-          controlsList="nodownload noplaybackrate" disablePictureInPicture onContextMenu={(e) => e.preventDefault()}
+          controlsList="nodownload noplaybackrate noremoteplayback" disablePictureInPicture disableRemotePlayback draggable={false} onContextMenu={(e) => e.preventDefault()}
           onRateChange={(e) => { const v = e.currentTarget; if (v.playbackRate > 1.5) v.playbackRate = 1.5 }}
           onPlay={(e) => {
             const v = e.currentTarget
@@ -547,6 +572,7 @@ function Player({ seg, jump, onBeat, cap, free }: {
         />
       </div>
       {failed && <div className="mt-2"><Notice tone="error">This video could not be loaded.</Notice></div>}
+      {displaced && <div className="mt-2"><Notice tone="warn">{displaced}</Notice></div>}
       {!full && <p className="mt-2 text-[12px] text-gray-500">{free ? 'You have watched the whole class, so you can jump to any part.' : 'Skipping ahead is locked until you have watched the whole class once. Going back is always allowed.'}</p>}
       {held && !free && !full && <p className="mt-2 text-[12.5px] font-semibold text-amber-800" role="status">You can move back at any time, but forward only through what you have already watched. The whole class has to play before the questions open.</p>}
       <div className={`flex flex-wrap items-center gap-3 ${full ? 'bg-white px-3 py-2 pr-14' : 'mt-3'}`}>
@@ -678,7 +704,7 @@ function ReviewList({ rows }: { rows: ReviewRow[] }) {
             {r.chosen !== null ? ` — you chose: ${r.chosen}` : ''}
           </p>
           {r.answer !== undefined
-            ? <p className="mt-1 text-[13px] leading-relaxed text-gray-700">{!r.isCorrect && <><span className="font-bold">Answer:</span> {r.answer}. </>}{r.explanation}</p>
+            ? <p className="mt-1 whitespace-pre-line text-[13px] leading-relaxed text-gray-700">{!r.isCorrect && <><span className="font-bold">Answer:</span> {r.answer}. </>}{r.explanation}</p>
             : <p className="mt-1 text-[12.5px] text-gray-500">The answer and explanation open once you master this segment.</p>}
         </li>
       ))}
@@ -786,7 +812,9 @@ function Stage({ n, name, status, tone }: { n: string; name: string; status: str
 }
 
 // ── One segment ─────────────────────────────────────────────────────────────
-export function SegmentStep({ seg, minWatchPct, rewards, onBack, onChanged, onNext, isLast }: {
+export function SegmentStep({ seg, minWatchPct, rewards, onBack, onChanged, onNext, isLast, mark, arena }: {
+  arena?: boolean
+  mark?: string[]
   seg: SegmentView; minWatchPct: number; rewards?: RewardsView; onBack: () => void; onChanged: () => Promise<void>; onNext: () => void; isLast: boolean
 }) {
   const [beat, setBeat] = useState<Beat | null>(null)
@@ -846,7 +874,7 @@ export function SegmentStep({ seg, minWatchPct, rewards, onBack, onChanged, onNe
   if (paper) {
     return (
       <div>
-        <LevelBanner seg={seg} rw={rw} total={total} submitted={attempts.length} mastered={false} phase={`Questions · attempt ${paper.attemptNo}`} />
+        <LevelBanner arena={arena} seg={seg} rw={rw} total={total} submitted={attempts.length} mastered={false} phase={`Questions · attempt ${paper.attemptNo}`} />
         <p className="mb-4 mt-3 text-[13px] text-gray-600">Graded on the server, against the clock ({fmtDuration(paper.limitSeconds)} for this paper). {paper.attemptNo === 1 ? 'This is your first attempt — it stays on your record.' : 'A new paper; your first attempt stays on record.'}</p>
         <Assessment segKey={seg.key} paper={paper} onResult={(r) => { setPaper(null); setResult(r); setBeat((b) => (b ? { ...b, retry: undefined } : b)); void onChanged(); window.scrollTo({ top: 0 }) }} />
       </div>
@@ -855,24 +883,24 @@ export function SegmentStep({ seg, minWatchPct, rewards, onBack, onChanged, onNe
 
   return (
     <div>
-      <BackLink onClick={onBack} label="Back to the dashboard" />
-      <LevelBanner seg={seg} rw={rw} total={total} submitted={attempts.length} mastered={mastered}
+      <BackLink onClick={onBack} label={arena ? 'Back to the hub' : 'Back to the dashboard'} />
+      <LevelBanner arena={arena} seg={seg} rw={rw} total={total} submitted={attempts.length} mastered={mastered}
         phase={mastered ? 'Cleared' : retryHeld ? 'Re-watch, then retry' : canAssess ? 'Questions open' : 'Watch the class'} />
       <p className="mt-3 rounded-lg border border-white/[0.08] bg-[#131822] px-3.5 py-3 text-[14px] leading-relaxed text-[#F3F5F8]">
         <span className="mr-2 font-mono text-[11px] uppercase tracking-[0.14em] text-[#F59E0B]">Now</span>
-        {mastered ? 'This segment is cleared. Go on to the next one.'
+        {mastered ? (arena ? (isLast ? 'This class is cleared and its vault door is open. Go back to the room for the next door.' : 'This part is cleared. Go on to the next part.') : 'This segment is cleared. Go on to the next one.')
           : pct < minWatchPct ? `Watch the class to the end (${fmtClock(remainS)} left). The questions open after that.`
           : retryHeld ? 'Re-watch the parts you got wrong (listed in Step 2). Then you can try the questions again.'
-          : `Class watched. Start the ${seg.paperSize} questions in Step 2. All correct clears the segment.`}
+          : `Class watched. Start the ${seg.paperSize} questions in Step 2. All correct clears the ${arena ? 'class' : 'segment'}.`}
       </p>
 
-      {result && <LevelResult result={result} seg={seg} rw={rw} isLast={isLast} onNext={onNext} />}
+      {result && <LevelResult arena={arena} result={result} seg={seg} rw={rw} isLast={isLast} onNext={onNext} />}
 
-      {rw && mastered && <SegmentReward rw={rw} segKey={seg.key} mastered isLast={isLast} />}
+      {rw && mastered && <SegmentReward arena={arena} rw={rw} segKey={seg.key} mastered isLast={isLast} />}
 
       <div className="mt-6">
         <Stage n="01" name="Watch the class" tone={pct >= minWatchPct ? 'done' : 'live'} status={pct >= minWatchPct ? 'Done' : 'Watching'} />
-        <div className="mt-3"><Player seg={seg} jump={jump} onBeat={onBeat} cap={mon.watchedUntilS} free={pct >= minWatchPct} /></div>
+        <div className="mt-3"><Player seg={seg} jump={jump} onBeat={onBeat} cap={mon.watchedUntilS} free={pct >= minWatchPct} mark={mark} /></div>
         <div className="mt-3 h-[3px] overflow-hidden rounded-full bg-white/10" role="img" aria-label={`Class verified: ${pct}%`}>
           <div className={`h-full transition-[width] duration-500 ${pct >= minWatchPct ? 'bg-[#10B981]' : 'bg-[#F59E0B]'}`} style={{ width: `${pct}%` }} />
         </div>
@@ -909,7 +937,7 @@ export function SegmentStep({ seg, minWatchPct, rewards, onBack, onChanged, onNe
         {error && <div className="mt-3"><Notice tone="error">{error}</Notice></div>}
         <div className="mt-3">
           {mastered
-            ? <Notice tone="ok">Segment cleared. {isLast ? 'Your report card is ready.' : 'The next segment is unlocked.'} <button type="button" className="font-bold underline" onClick={onNext}>{isLast ? 'Open the report card' : 'Start the next segment'}</button></Notice>
+            ? <Notice tone="ok">{arena ? (isLast ? 'Class cleared. Its vault door is open.' : 'Part cleared. The next part is unlocked.') : `Segment cleared. ${isLast ? 'Your report card is ready.' : 'The next segment is unlocked.'}`} <button type="button" className="font-bold underline" onClick={onNext}>{arena ? (isLast ? 'Back to the room' : 'Start the next part') : isLast ? 'Open the report card' : 'Start the next segment'}</button></Notice>
             : canAssess && retryHeld && gate
               ? (
                 <div className="rounded-xl border border-[#B45309]/40 bg-white p-4">
@@ -950,14 +978,14 @@ export function SegmentStep({ seg, minWatchPct, rewards, onBack, onChanged, onNe
       <details className="mt-4 rounded-xl border border-white/[0.08] bg-[#131822] px-4 pb-1">
         <summary className="min-h-[48px] cursor-pointer py-3.5 text-[14px] font-semibold text-[#F3F5F8]">Details: what was recorded and how points are scored</summary>
         <div className="pb-3"><MonitorPanel seg={seg} live={beat} minWatchPct={minWatchPct} /></div>
-        {rw && !mastered && <div className="pb-3"><SegmentReward rw={rw} segKey={seg.key} mastered={false} isLast={isLast} /></div>}
+        {rw && !mastered && <div className="pb-3"><SegmentReward arena={arena} rw={rw} segKey={seg.key} mastered={false} isLast={isLast} /></div>}
       </details>
 
       <Card className="mt-4">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
             <p className="text-[14px] font-bold text-gray-900">Study resources</p>
-            <p className="text-[12.5px] text-gray-600">{seg.notes.map((n) => n.name).join(' · ')}{seg.pdfUrl ? '' : ' · No PDF for this segment yet'}</p>
+            <p className="text-[12.5px] text-gray-600">{seg.notes.map((n) => n.name).join(' · ')}{seg.pdfUrl ? '' : arena ? ' · No PDF for this class yet' : ' · No PDF for this segment yet'}</p>
           </div>
           <div className="flex gap-2">
             {seg.pdfUrl && <a href={seg.pdfUrl} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[44px] items-center rounded-xl px-4 text-[14px] font-bold text-gray-900 ring-1 ring-inset ring-gray-300">PDF</a>}

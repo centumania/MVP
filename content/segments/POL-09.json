@@ -1,0 +1,416 @@
+{
+  "code": "POL-09",
+  "title": "Vice President",
+  "paper": "p2",
+  "language": "ta",
+  "video_file": "POL-09-Vice-President-Masterclass-V2-1080p.mp4",
+  "video_seconds": 860,
+  "parts": [
+    {
+      "key": "POL-09-a",
+      "title": "துணைக் குடியரசுத் தலைவர் (Vice-President): Articles 63–71, தேர்தல், நீக்கம், Rajya Sabha Chairman, Acting President",
+      "start_s": 0,
+      "end_s": 860,
+      "concepts": [
+        {
+          "key": "election",
+          "title": "Article 63 (USA model), Article 66 Electoral College, 11வது திருத்தம் 1961, Article 71",
+          "start_s": 0,
+          "end_s": 135
+        },
+        {
+          "key": "terms",
+          "title": "தகுதிகள் (Article 66), பதவிக்காலம் (Article 67), Oath (Article 69), காலியிடம் (Article 68)",
+          "start_s": 135,
+          "end_s": 278
+        },
+        {
+          "key": "removal",
+          "title": "பதவி நீக்கம்: Article 67 clause b (Rajya Sabha மட்டும், Effective Majority, காரணம் இல்லை)",
+          "start_s": 278,
+          "end_s": 396
+        },
+        {
+          "key": "chairman_acting",
+          "title": "Rajya Sabha Chairman (Article 64), சம்பளம், Acting President (Article 65)",
+          "start_s": 396,
+          "end_s": 516
+        },
+        {
+          "key": "comparison",
+          "title": "President vs Vice-President ஒப்பீடு",
+          "start_s": 516,
+          "end_s": 641
+        },
+        {
+          "key": "statutes",
+          "title": "3 சட்டங்கள், ஓய்வூதியம், President ஆன 6 Vice-Presidents",
+          "start_s": 641,
+          "end_s": 731
+        }
+      ],
+      "questions": [
+        {
+          "id": "POL-09-a-01",
+          "topic": "POL-09",
+          "concept": "election",
+          "qtype": "standard",
+          "question": "The office of the Vice-President of India was created on the model of which country?\n\nஇந்தியத் துணைக் குடியரசுத் தலைவர் (Vice-President) பதவி எந்த நாட்டின் மாதிரியைப் பின்பற்றி உருவாக்கப்பட்டது?",
+          "options": [
+            "Britain / பிரிட்டன்",
+            "Canada / கனடா",
+            "USA / அமெரிக்கா (USA)",
+            "Ireland / அயர்லாந்து"
+          ],
+          "correct": 2,
+          "explanation": "The office of Vice-President created by Article 63 follows the model of the American Vice-President. Ireland is the attractive wrong answer: the features taken from there are different ones; the model for this office is America.\n\nArticle 63 உருவாக்கும் Vice-President பதவி அமெரிக்க Vice-President மாதிரியைப் பின்பற்றியது. அயர்லாந்து என்பது கவர்ச்சியான தவறு: அங்கிருந்து எடுக்கப்பட்டவை வேறு அம்சங்கள்; இந்தப் பதவியின் மாதிரி அமெரிக்காதான்.",
+          "source_ref": "POL-09 lesson pack, Lesson 1 (POL-09-L01), Art 63",
+          "label": "practice",
+          "origin": "rewritten:LP-Q1"
+        },
+        {
+          "id": "POL-09-a-02",
+          "topic": "POL-09",
+          "concept": "election",
+          "qtype": "statement",
+          "question": "Consider the following statements about the Electoral College for the election of the Vice-President (Article 66):\n1. All members, elected and nominated, of both Houses, the Lok Sabha and the Rajya Sabha, vote.\n2. The elected MLAs of the State Legislative Assemblies also vote in this election.\nWhich of the statements given above is/are correct?\n\nVice-President தேர்தலுக்கான Electoral College (Article 66) பற்றிய கூற்றுகளைக் கவனிக்க:\n1. Lok Sabha, Rajya Sabha ஆகிய இரு அவைகளின் Elected மற்றும் Nominated உறுப்பினர்கள் அனைவரும் வாக்களிக்கின்றனர்.\n2. மாநில சட்டமன்றங்களின் Elected MLAs-உம் இந்தத் தேர்தலில் வாக்களிக்கின்றனர்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct: in the election of the Vice-President, all members (elected and nominated) of both Houses of Parliament vote. Statement 2 is wrong: State MLAs vote only in the election of the President; they have no place in the election of the Vice-President. Interchanging these two is the usual trap.\n\nகூற்று 1 சரி: Vice-President தேர்தலில் Parliament-ன் இரு அவைகளின் எல்லா உறுப்பினர்களும் (Elected, Nominated) வாக்களிக்கின்றனர். கூற்று 2 தவறு: State MLAs வாக்களிப்பது President தேர்தலில் மட்டுமே; Vice-President தேர்தலில் அவர்களுக்கு இடமில்லை. இந்த இரண்டையும் மாற்றிப் போடுவதுதான் வழக்கமான பொறி.",
+          "source_ref": "POL-09 lesson pack, Lesson 1 (POL-09-L01), Election (Art 66) points 1–2",
+          "label": "practice",
+          "origin": "rewritten:LP-Q2"
+        },
+        {
+          "id": "POL-09-a-03",
+          "topic": "POL-09",
+          "concept": "election",
+          "qtype": "standard",
+          "question": "Which Constitutional Amendment removed the method of a joint sitting of Parliament that originally existed for electing the Vice-President?\n\nVice-President-ஐத் தேர்ந்தெடுக்க ஆரம்பத்தில் இருந்த Parliament கூட்டுக் கூட்ட (joint sitting) முறையை நீக்கிய அரசியலமைப்புத் திருத்தம் எது?",
+          "options": [
+            "11th Amendment (1961) / 11வது திருத்தம் (1961)",
+            "7th Amendment / 7வது திருத்தம்",
+            "42nd Amendment / 42வது திருத்தம்",
+            "70th Amendment / 70வது திருத்தம்"
+          ],
+          "correct": 0,
+          "explanation": "The Constitution (11th Amendment) Act, 1961 removed the requirement of a joint sitting and brought in the regular Electoral College method. As the 70th Amendment relates to the Electoral College for the election of the President, choosing it is an easy mistake to make.\n\n11வது அரசியலமைப்புத் திருத்தச் சட்டம், 1961 கூட்டுக் கூட்டத் தேவையை நீக்கி, வழக்கமான Electoral College முறையைக் கொண்டு வந்தது. 70வது திருத்தம் President தேர்தலின் Electoral College தொடர்பானது என்பதால் அதைத் தேர்வு செய்வது எளிதில் நடக்கும் தவறு.",
+          "source_ref": "POL-09 lesson pack, Lesson 1 (POL-09-L01), Election (Art 66) point 3",
+          "label": "practice",
+          "origin": "rewritten:LP-Q13"
+        },
+        {
+          "id": "POL-09-a-04",
+          "topic": "POL-09",
+          "concept": "election",
+          "qtype": "standard",
+          "question": "Who has the power to decide disputes relating to the election of the Vice-President?\n\nVice-President தேர்தல் தொடர்பான வழக்குகளைத் தீர்மானிக்கும் அதிகாரம் யாரிடம் உள்ளது?",
+          "options": [
+            "Election Commission of India / இந்தியத் தேர்தல் ஆணையம்",
+            "Rajya Sabha",
+            "Lok Sabha Speaker",
+            "Supreme Court (Article 71)"
+          ],
+          "correct": 3,
+          "explanation": "Under Article 71, disputes relating to the election of the President and the Vice-President are decided only by the Supreme Court. Although the Election Commission conducts the election, deciding an election dispute is not its function.\n\nArticle 71 படி President, Vice-President தேர்தல் வழக்குகளை Supreme Court மட்டுமே தீர்மானிக்கிறது. தேர்தலை நடத்துவது தேர்தல் ஆணையம் என்றாலும், தேர்தல் வழக்கைத் தீர்ப்பது அதன் பணி அல்ல.",
+          "source_ref": "POL-09 lesson pack, Lesson 1 (POL-09-L01), Election (Art 66) point 3 (Art 71)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q12"
+        },
+        {
+          "id": "POL-09-a-05",
+          "topic": "POL-09",
+          "concept": "terms",
+          "qtype": "conceptual",
+          "question": "A candidate for the office of Vice-President should be qualified for election as a member of which House of Parliament?\n\nVice-President பதவிக்குப் போட்டியிடுபவர் Parliament-ன் எந்த அவைக்கு உறுப்பினராகத் தேர்ந்தெடுக்கப்படும் தகுதி பெற்றிருக்க வேண்டும்?",
+          "options": [
+            "Lok Sabha",
+            "Rajya Sabha",
+            "Any State Legislative Assembly / ஏதேனும் ஒரு மாநில சட்டமன்றம்",
+            "Lok Sabha or Rajya Sabha — either one / Lok Sabha அல்லது Rajya Sabha — ஏதேனும் ஒன்று"
+          ],
+          "correct": 1,
+          "explanation": "Under Article 66, a candidate for Vice-President needs the qualification to be a member of the Rajya Sabha. Qualification for the Lok Sabha is the rule for the President; the trap is to ask the two with their places swapped.\n\nArticle 66 படி Vice-President வேட்பாளருக்கு Rajya Sabha உறுப்பினராகும் தகுதி வேண்டும். Lok Sabha தகுதி என்பது President-க்கான விதி; இரண்டையும் இடம் மாற்றிக் கேட்பதே பொறி.",
+          "source_ref": "POL-09 lesson pack, Lesson 1 (POL-09-L01), Qualifications (Art 66(3))",
+          "label": "practice",
+          "origin": "rewritten:LP-Q3"
+        },
+        {
+          "id": "POL-09-a-06",
+          "topic": "POL-09",
+          "concept": "terms",
+          "qtype": "standard",
+          "question": "Under Article 69, who administers the oath of office to the Vice-President?\n\nArticle 69 படி Vice-President-க்குப் பதவிப்பிரமாணம் செய்து வைப்பவர் யார்?",
+          "options": [
+            "Chief Justice of India (CJI) / இந்தியத் தலைமை நீதிபதி (CJI)",
+            "Prime Minister / பிரதமர்",
+            "The President or a person appointed by the President / குடியரசுத் தலைவர் (President) அல்லது அவர் நியமிக்கும் நபர்",
+            "Lok Sabha Speaker"
+          ],
+          "correct": 2,
+          "explanation": "The oath of the Vice-President is administered by the President (or a person appointed by the President). The CJI administers the oath to the President; applying that to the Vice-President as well is wrong.\n\nVice-President-க்கு President (அல்லது அவர் நியமிக்கும் நபர்) பதவிப்பிரமாணம் செய்து வைக்கிறார். CJI பதவிப்பிரமாணம் செய்து வைப்பது President-க்கு; அதை Vice-President-க்கும் பொருத்துவது தவறு.",
+          "source_ref": "POL-09 lesson pack, Lesson 1 (POL-09-L01), Oath (Art 69)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q10"
+        },
+        {
+          "id": "POL-09-a-07",
+          "topic": "POL-09",
+          "concept": "terms",
+          "qtype": "standard",
+          "question": "To whom should the Vice-President submit the letter of resignation?\n\nVice-President தன் ராஜினாமா கடிதத்தை யாரிடம் அளிக்க வேண்டும்?",
+          "options": [
+            "President / குடியரசுத் தலைவர் (President)",
+            "Chief Justice of India / இந்தியத் தலைமை நீதிபதி",
+            "Rajya Sabha Deputy Chairman",
+            "Prime Minister / பிரதமர்"
+          ],
+          "correct": 0,
+          "explanation": "Under Article 67, the Vice-President submits the resignation to the President. It is wrong to think that, being the Chairman of the Rajya Sabha, the Vice-President would submit it to the Deputy Chairman; that is not the rule for the office in the House.\n\nArticle 67 படி Vice-President தன் ராஜினாமாவை President-இடம் அளிக்கிறார். அவர் Rajya Sabha Chairman என்பதால் Deputy Chairman-இடம் அளிப்பார் என்று நினைப்பது தவறு; அது அவைப் பதவிக்கான விதி அல்ல.",
+          "source_ref": "POL-09 lesson pack, Lesson 1 (POL-09-L01), Term (Art 67)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q11"
+        },
+        {
+          "id": "POL-09-a-08",
+          "topic": "POL-09",
+          "concept": "terms",
+          "qtype": "tricky",
+          "question": "Which two persons served two full terms as Vice-President?\n\nஇரண்டு முழுப் பதவிக்காலங்கள் Vice-President-ஆகப் பணியாற்றிய இருவர் யார்?",
+          "options": [
+            "V. V. Giri and B. D. Jatti / V. V. கிரி மற்றும் B. D. ஜட்டி",
+            "Dr. Zakir Husain and R. Venkataraman / டாக்டர் ஜாகிர் உசேன் மற்றும் R. வெங்கட்ராமன்",
+            "Dr. Shankar Dayal Sharma and K. R. Narayanan / டாக்டர் சங்கர் தயாள் சர்மா மற்றும் K. R. நாராயணன்",
+            "Dr. S. Radhakrishnan and M. Hamid Ansari / டாக்டர் S. ராதாகிருஷ்ணன் மற்றும் M. ஹமீத் அன்சாரி"
+          ],
+          "correct": 3,
+          "explanation": "There is no limit on the re-election of a Vice-President; Dr. S. Radhakrishnan and M. Hamid Ansari both held office for two full terms. Those in the other options were indeed Vice-Presidents, but not for two full terms.\n\nVice-President மறுதேர்தலுக்கு வரம்பு இல்லை; டாக்டர் S. ராதாகிருஷ்ணன், M. ஹமீத் அன்சாரி இருவரும் இரண்டு முழு முறை பதவி வகித்தனர். மற்ற விருப்பங்களில் உள்ளவர்கள் Vice-President-ஆக இருந்தவர்களே, ஆனால் இரண்டு முழு முறை அல்ல.",
+          "source_ref": "POL-09 lesson pack, Lesson 1 (POL-09-L01), Term (Art 67)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q14"
+        },
+        {
+          "id": "POL-09-a-09",
+          "topic": "POL-09",
+          "concept": "terms",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): If the office of Vice-President falls vacant midway, Article 68 says only that the election to fill it should be held \"as soon as may be\".\nReason (R): Under Article 67, the term of office of the Vice-President is 5 years.\n\nகூற்று (Assertion - A): Vice-President பதவி இடையில் காலியானால், அதை நிரப்பத் தேர்தல் \"as soon as may be\" (கூடிய விரைவில்) நடத்தப்பட வேண்டும் என்றே Article 68 சொல்கிறது.\nகாரணம் (Reason - R): Article 67 படி Vice-President-ன் பதவிக்காலம் 5 ஆண்டுகள்.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both are correct facts. But the 5-year term is not the reason for the \"as soon as may be\" rule on vacancy; they are separate provisions. If the office of President falls vacant there is a mandatory limit of election within 6 months; what is to be remembered here is that there is no such limit for the Vice-President.\n\nஇரண்டும் சரியான உண்மைகள். ஆனால் 5 ஆண்டு பதவிக்காலம் என்பது \"கூடிய விரைவில்\" என்ற காலியிட விதிக்கான காரணம் அல்ல; அவை தனித்தனி விதிகள். President பதவி காலியானால் 6 மாதத்துக்குள் தேர்தல் என்ற கட்டாய வரம்பு உண்டு; Vice-President-க்கு அப்படியொரு வரம்பு இல்லை என்பதே இங்கு நினைவில் கொள்ள வேண்டியது.",
+          "source_ref": "POL-09 lesson pack, Lesson 1 (POL-09-L01), Vacancy (Art 68) மற்றும் Term (Art 67)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-09-a-10",
+          "topic": "POL-09",
+          "concept": "removal",
+          "qtype": "standard",
+          "question": "Under Article 67 clause b, where can the resolution to remove the Vice-President be introduced?\n\nArticle 67 clause b படி Vice-President-ஐப் பதவி நீக்கும் தீர்மானத்தை எங்கு அறிமுகப்படுத்த முடியும்?",
+          "options": [
+            "In either House of Parliament / Parliament-ன் எந்த அவையிலும்",
+            "Only in the Rajya Sabha / Rajya Sabha-வில் மட்டும்",
+            "Only in the Lok Sabha / Lok Sabha-வில் மட்டும்",
+            "Only in a joint sitting of both Houses / இரு அவைகளின் கூட்டுக் கூட்டத்தில் மட்டும்"
+          ],
+          "correct": 1,
+          "explanation": "The resolution to remove the Vice-President can be initiated only in the Rajya Sabha; the Lok Sabha only agrees to it. \"In either House\" is the rule for the impeachment of the President.\n\nVice-President நீக்கத் தீர்மானத்தை Rajya Sabha-வில் மட்டுமே தொடங்க முடியும்; Lok Sabha அதை ஏற்க மட்டுமே செய்கிறது. \"எந்த அவையிலும்\" என்பது President impeachment-க்கான விதி.",
+          "source_ref": "POL-09 lesson pack, Lesson 1 (POL-09-L01), Removal (Art 67(b))",
+          "label": "practice",
+          "origin": "rewritten:LP-Q4"
+        },
+        {
+          "id": "POL-09-a-11",
+          "topic": "POL-09",
+          "concept": "removal",
+          "qtype": "statement",
+          "question": "Consider the following statements about the removal of the Vice-President:\n1. In the Rajya Sabha the resolution must be passed by an Effective Majority (a majority of all the then members).\n2. The same Effective Majority is required in the Lok Sabha as well.\n3. At least 14 days' notice is mandatory to move the resolution.\nWhich of the statements given above is/are correct?\n\nVice-President பதவி நீக்கம் பற்றிய கூற்றுகளைக் கவனிக்க:\n1. Rajya Sabha-வில் தீர்மானம் Effective Majority-யுடன் (அப்போதுள்ள அனைத்து உறுப்பினர்களின் பெரும்பான்மை) நிறைவேற வேண்டும்.\n2. Lok Sabha-விலும் அதே Effective Majority தேவை.\n3. தீர்மானத்தைக் கொண்டு வரக் குறைந்தது 14 நாட்கள் முன்னறிவிப்பு கட்டாயம்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+            "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3"
+          ],
+          "correct": 2,
+          "explanation": "Statements 1 and 3 are correct. Statement 2 is wrong: it is enough if the Lok Sabha agrees to the resolution by a Simple Majority. Applying the Effective Majority of the Rajya Sabha to the Lok Sabha as well is the trap here.\n\nகூற்று 1, 3 சரி. கூற்று 2 தவறு: Lok Sabha அந்தத் தீர்மானத்தை Simple Majority-யில் ஏற்றால் போதும். Rajya Sabha-வுக்கான Effective Majority-யை Lok Sabha-வுக்கும் பொருத்துவதுதான் இங்குள்ள பொறி.",
+          "source_ref": "POL-09 lesson pack, Lesson 1 (POL-09-L01), Removal (Art 67(b))",
+          "label": "practice",
+          "origin": "rewritten:LP-Q5"
+        },
+        {
+          "id": "POL-09-a-12",
+          "topic": "POL-09",
+          "concept": "removal",
+          "qtype": "standard",
+          "question": "How many days' notice must be given before moving the resolution to remove the Vice-President?\n\nVice-President நீக்கத் தீர்மானத்தைக் கொண்டு வருவதற்கு முன் எத்தனை நாட்கள் முன்னறிவிப்பு (notice) தர வேண்டும்?",
+          "options": [
+            "7 days / 7 நாட்கள்",
+            "30 days / 30 நாட்கள்",
+            "60 days / 60 நாட்கள்",
+            "14 days / 14 நாட்கள்"
+          ],
+          "correct": 3,
+          "explanation": "Under Article 67 clause b, at least 14 days' notice is mandatory. 30 or 60 days are numbers that occur in other procedures; here it is 14 days.\n\nArticle 67 clause b படி குறைந்தது 14 நாட்கள் முன்னறிவிப்பு கட்டாயம். 30 அல்லது 60 நாட்கள் என்பவை வேறு நடைமுறைகளில் வரும் எண்கள்; இங்கு 14 நாட்கள்தான்.",
+          "source_ref": "POL-09 lesson pack, Lesson 1 (POL-09-L01), Removal (Art 67(b))",
+          "label": "practice",
+          "origin": "rewritten:LP-Q6"
+        },
+        {
+          "id": "POL-09-a-13",
+          "topic": "POL-09",
+          "concept": "removal",
+          "qtype": "tricky",
+          "question": "What does the Constitution mention as the ground for removing the Vice-President?\n\nVice-President-ஐப் பதவி நீக்குவதற்கான காரணமாக அரசியலமைப்பு எதைக் குறிப்பிடுகிறது?",
+          "options": [
+            "The Constitution does not mention any ground / எந்தக் காரணத்தையும் அரசியலமைப்பு குறிப்பிடவில்லை",
+            "Violation of the Constitution / அரசியலமைப்பை மீறுதல் (Violation of the Constitution)",
+            "Proved misbehaviour or incapacity / நிரூபிக்கப்பட்ட தவறான நடத்தை அல்லது திறமையின்மை",
+            "Losing the confidence of the Lok Sabha / Lok Sabha-வின் நம்பிக்கையை இழத்தல்"
+          ],
+          "correct": 0,
+          "explanation": "No ground is stated in the Constitution for the removal of the Vice-President. \"Violation of the Constitution\" is the ground for the impeachment of the President; applying it to the Vice-President as well is the usual mistake.\n\nVice-President நீக்கத்துக்கு அரசியலமைப்பில் எந்தக் காரணமும் சொல்லப்படவில்லை. \"Violation of the Constitution\" என்பது President impeachment-க்கான காரணம்; அதை Vice-President-க்கும் பொருத்துவது வழக்கமான தவறு.",
+          "source_ref": "POL-09 lesson pack, Lesson 1 (POL-09-L01), Removal (Art 67(b)); Lesson 2 Comparison Table (Constitutional Ground for Removal)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q7"
+        },
+        {
+          "id": "POL-09-a-14",
+          "topic": "POL-09",
+          "concept": "removal",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): There is no formal impeachment procedure for removing the Vice-President as there is for the President.\nReason (R): The resolution to remove the Vice-President can be introduced only in the Lok Sabha.\n\nகூற்று (Assertion - A): Vice-President-ஐ நீக்க President-க்கு உள்ளது போன்ற முறையான Impeachment நடைமுறை இல்லை.\nகாரணம் (Reason - R): Vice-President நீக்கத் தீர்மானத்தை Lok Sabha-வில் மட்டுமே அறிமுகப்படுத்த முடியும்.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 2,
+          "explanation": "A is true: there is no formal impeachment for the Vice-President. R is false: the resolution can be introduced only in the Rajya Sabha; the Lok Sabha agrees to it by a Simple Majority. Changing the name of the House is the twist here.\n\nA சரி: Vice-President-க்கு முறையான Impeachment கிடையாது. R தவறு: தீர்மானத்தை அறிமுகப்படுத்த முடிவது Rajya Sabha-வில் மட்டும்; Lok Sabha அதை Simple Majority-யில் ஏற்கிறது. அவையின் பெயரை மாற்றியதுதான் இங்குள்ள திருகல்.",
+          "source_ref": "POL-09 lesson pack, Lesson 1 (POL-09-L01), Removal (Art 67(b))",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-09-a-15",
+          "topic": "POL-09",
+          "concept": "chairman_acting",
+          "qtype": "standard",
+          "question": "Under Article 64, which office does the Vice-President hold ex officio?\n\nArticle 64 படி Vice-President பதவி வழியாக (ex officio) வகிக்கும் பதவி எது?",
+          "options": [
+            "Lok Sabha Speaker",
+            "Chairperson of NITI Aayog / NITI Aayog தலைவர்",
+            "Rajya Sabha Chairman",
+            "Chairperson of the Inter-State Council / Inter-State Council தலைவர்"
+          ],
+          "correct": 2,
+          "explanation": "Under Article 64, the Vice-President is the ex officio Chairman of the Rajya Sabha. The Vice-President is not a member of the Rajya Sabha and gives a casting vote only when the votes are equal. The Prime Minister is the Chairperson of NITI Aayog and of the Inter-State Council.\n\nArticle 64 படி Vice-President, Rajya Sabha-வின் ex officio Chairman. அவர் Rajya Sabha உறுப்பினர் அல்ல; வாக்குகள் சமமாகும்போது மட்டும் casting vote அளிக்கிறார். NITI Aayog, Inter-State Council ஆகியவற்றின் தலைவர் பிரதமர்.",
+          "source_ref": "POL-09 lesson pack, Lesson 2 (POL-09-L02), Art 64",
+          "label": "practice",
+          "origin": "rewritten:LP-Q8"
+        },
+        {
+          "id": "POL-09-a-16",
+          "topic": "POL-09",
+          "concept": "chairman_acting",
+          "qtype": "conceptual",
+          "question": "Which is correct about the monthly salary received by the Vice-President?\n\nVice-President பெறும் மாத ஊதியம் குறித்து எது சரி?",
+          "options": [
+            "The Constitution has fixed a separate salary for the office of Vice-President / Vice-President பதவிக்கென அரசியலமைப்பு தனியாக ஊதியம் நிர்ணயித்துள்ளது",
+            "Half of the President's salary is paid to the Vice-President / President ஊதியத்தில் பாதி அவருக்கு வழங்கப்படுகிறது",
+            "The Vice-President receives only the salary of an ordinary MP / சாதாரண MP-க்கான ஊதியத்தையே அவர் பெறுகிறார்",
+            "The Vice-President receives a salary as Chairman of the Rajya Sabha (Schedule 2) / Rajya Sabha Chairman என்ற முறையில் (Schedule 2) அவர் ஊதியம் பெறுகிறார்"
+          ],
+          "correct": 3,
+          "explanation": "The Constitution has not fixed any salary for the office of Vice-President; the Vice-President receives a salary under Schedule 2 as Chairman of the Rajya Sabha. To think there is \"a separate salary for the office\" is the salary trap the lesson warns about.\n\nVice-President பதவிக்கென அரசியலமைப்பு எந்த ஊதியத்தையும் நிர்ணயிக்கவில்லை; Rajya Sabha Chairman என்ற முறையில் Schedule 2 படியே அவர் ஊதியம் பெறுகிறார். \"பதவிக்கென தனி ஊதியம்\" என்று நினைப்பதுதான் பாடம் எச்சரிக்கும் salary trap.",
+          "source_ref": "POL-09 lesson pack, Lesson 2 (POL-09-L02), Salary Trap",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-09-a-17",
+          "topic": "POL-09",
+          "concept": "chairman_acting",
+          "qtype": "standard",
+          "question": "When the office of President falls vacant, for what maximum period can the Vice-President act as President (Acting President)?\n\nPresident பதவி காலியாகும்போது Vice-President அதிகபட்சம் எவ்வளவு காலம் Acting President-ஆகச் செயல்படலாம்?",
+          "options": [
+            "6 months / 6 மாதம்",
+            "For the whole of the remaining term / மீதமுள்ள பதவிக்காலம் முழுவதும்",
+            "1 year / 1 ஆண்டு",
+            "3 months / 3 மாதம்"
+          ],
+          "correct": 0,
+          "explanation": "Under Article 65, the Vice-President can be Acting President for a maximum of 6 months only. Becoming President for the whole of the remaining term is the American system; it is not so in India.\n\nArticle 65 படி Vice-President அதிகபட்சம் 6 மாதம் மட்டுமே Acting President-ஆக இருக்கலாம். மீதமுள்ள பதவிக்காலம் முழுவதும் President ஆவது அமெரிக்க முறை; இந்தியாவில் அப்படி இல்லை.",
+          "source_ref": "POL-09 lesson pack, Lesson 2 (POL-09-L02), Art 65",
+          "label": "practice",
+          "origin": "rewritten:LP-Q9"
+        },
+        {
+          "id": "POL-09-a-18",
+          "topic": "POL-09",
+          "concept": "chairman_acting",
+          "qtype": "application",
+          "question": "As the President has resigned, the Vice-President has taken charge as Acting President. If the Rajya Sabha meets during that period, who presides over the House?\n\nPresident ராஜினாமா செய்ததால் Vice-President, Acting President-ஆகப் பொறுப்பேற்றுள்ளார். அந்தக் காலத்தில் Rajya Sabha கூடினால் அவைக்குத் தலைமை தாங்குபவர் யார்?",
+          "options": [
+            "The Vice-President who is the Acting President / Acting President-ஆக உள்ள Vice-President தானே",
+            "Rajya Sabha Deputy Chairman",
+            "Lok Sabha Speaker",
+            "The senior-most member of the Rajya Sabha / Rajya Sabha-வின் மூத்த உறுப்பினர்"
+          ],
+          "correct": 1,
+          "explanation": "While acting as President, the Vice-President does not perform the duties of the Chairman of the Rajya Sabha; the Deputy Chairman conducts the House. It is wrong to think that both functions are performed at the same time.\n\nActing President-ஆக இருக்கும்போது Vice-President, Rajya Sabha Chairman பணிகளைச் செய்வதில்லை; Deputy Chairman அவையை நடத்துகிறார். இரு பணிகளையும் ஒரே நேரத்தில் செய்வார் என்று நினைப்பது தவறு.",
+          "source_ref": "POL-09 lesson pack, Lesson 2 (POL-09-L02), Art 65",
+          "label": "practice",
+          "origin": "rewritten:LP-Q15"
+        },
+        {
+          "id": "POL-09-a-19",
+          "topic": "POL-09",
+          "concept": "comparison",
+          "qtype": "statement",
+          "question": "Consider the following statements comparing the President and the Vice-President:\n1. Nominated MPs do not vote in the election of the President; they too vote in the election of the Vice-President.\n2. The nomination of the President needs 50 Proposers + 50 Seconders; the nomination of the Vice-President also needs the same number.\n3. The ground for the removal of the President is \"Violation of the Constitution\"; no ground is stated in the Constitution for the removal of the Vice-President.\nWhich of the statements given above is/are correct?\n\nPresident, Vice-President ஒப்பீடு பற்றிய கூற்றுகளைக் கவனிக்க:\n1. President தேர்தலில் Nominated MPs வாக்களிப்பதில்லை; Vice-President தேர்தலில் அவர்களும் வாக்களிக்கின்றனர்.\n2. President வேட்புமனுவுக்கு 50 Proposers + 50 Seconders; Vice-President வேட்புமனுவுக்கும் அதே எண்ணிக்கை தேவை.\n3. President நீக்கத்துக்கான காரணம் \"Violation of the Constitution\"; Vice-President நீக்கத்துக்கு அரசியலமைப்பில் காரணம் சொல்லப்படவில்லை.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3"
+          ],
+          "correct": 1,
+          "explanation": "Statements 1 and 3 are correct. Statement 2 is wrong: 20 Proposers + 20 Seconders are enough for the nomination of the Vice-President; 50 + 50 is only for the President.\n\nகூற்று 1, 3 சரி. கூற்று 2 தவறு: Vice-President வேட்புமனுவுக்கு 20 Proposers + 20 Seconders போதும்; 50 + 50 என்பது President-க்கு மட்டும்.",
+          "source_ref": "POL-09 lesson pack, Lesson 2 (POL-09-L02), President vs Vice-President Comparison Table; POL-09 lesson pack, Lesson 1 (POL-09-L01), Election (Art 66) point 3",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-09-a-20",
+          "topic": "POL-09",
+          "concept": "statutes",
+          "qtype": "tricky",
+          "question": "Who among the following does not figure in the list of those who were Vice-President and later became President?\n\nபின்வருவோரில் Vice-President-ஆக இருந்து பின்னர் President ஆனவர்களின் பட்டியலில் இடம்பெறாதவர் யார்?",
+          "options": [
+            "Dr. Zakir Husain / டாக்டர் ஜாகிர் உசேன்",
+            "R. Venkataraman / R. வெங்கட்ராமன்",
+            "M. Hamid Ansari / M. ஹமீத் அன்சாரி",
+            "K. R. Narayanan / K. R. நாராயணன்"
+          ],
+          "correct": 2,
+          "explanation": "The six who were Vice-President and became President: Dr. S. Radhakrishnan, Dr. Zakir Husain, V. V. Giri, R. Venkataraman, Dr. Shankar Dayal Sharma and K. R. Narayanan. Hamid Ansari was Vice-President for two full terms, but did not become President.\n\nVice-President-ஆக இருந்து President ஆன ஆறு பேர்: டாக்டர் S. ராதாகிருஷ்ணன், டாக்டர் ஜாகிர் உசேன், V. V. கிரி, R. வெங்கட்ராமன், டாக்டர் சங்கர் தயாள் சர்மா, K. R. நாராயணன். ஹமீத் அன்சாரி இரண்டு முழு முறை Vice-President-ஆக இருந்தவர்; ஆனால் President ஆகவில்லை.",
+          "source_ref": "POL-09 lesson pack, Bonus Deep-Dive (All 6 Vice-Presidents Who Later Became President)",
+          "label": "practice",
+          "origin": "new"
+        }
+      ]
+    }
+  ]
+}

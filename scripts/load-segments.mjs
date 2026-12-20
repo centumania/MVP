@@ -26,7 +26,7 @@ const must = async (fn) => { for (let i = 0; ; i++) { try { const r = await fn()
 function findVideo(code, file) {
   for (const subject of fs.readdirSync(LIBRARY, { withFileTypes: true }).filter((d) => d.isDirectory())) {
     const dir = path.join(LIBRARY, subject.name)
-    for (const topic of fs.readdirSync(dir, { withFileTypes: true }).filter((d) => d.isDirectory() && d.name.startsWith(code + '_'))) {
+    for (const topic of fs.readdirSync(dir, { withFileTypes: true }).filter((d) => d.isDirectory() && (d.name.startsWith(code + '_') || d.name.startsWith(code.replace(/[A-Z]$/, '') + '_')))) {
       const f = path.join(dir, topic.name, 'Videos', file)
       if (fs.existsSync(f)) return f
     }
@@ -46,7 +46,9 @@ for (const code of codes) {
     if (!src) { console.log(`SKIP ${code}: video file "${doc.video_file}" not found in the content library`); process.exitCode = 1; continue }
     fs.mkdirSync(path.dirname(local), { recursive: true }); fs.copyFileSync(src, local)
   }
-  const videoUrl = `/day0-local/${code.toLowerCase()}.mp4`
+  // A class already uploaded to the private bucket (scripts/upload-videos.mjs) keeps that address.
+  const { data: had } = await must(() => db.from('day0_segments').select('video_url').eq('lesson_group', code).limit(1))
+  const videoUrl = had?.[0]?.video_url?.startsWith('supabase://') ? had[0].video_url : `/day0-local/${code.toLowerCase()}.mp4`
 
   const segRows = doc.parts.map((p, i) => ({
     key: p.key, lesson_group: code, position: i + 1, lesson_code: code, title: p.title, summary: '',
@@ -55,6 +57,8 @@ for (const code of codes) {
     notes: [], updated_at: new Date().toISOString(),
   }))
   await must(() => db.from('day0_segments').upsert(segRows, { onConflict: 'key' }))
+  // A part that is no longer in the file (a lesson that used to be split) is removed, so the lesson is exactly what the file says.
+  await must(() => db.from('day0_segments').delete().eq('lesson_group', code).not('key', 'in', `(${segRows.map((r) => r.key).join(',')})`))
 
   const all = doc.parts.flatMap((p) => p.questions.map((q) => ({ p, q })))
   const { data: existing } = await must(() => db.from('day0_questions').select('id, source_code').in('source_code', all.map((x) => x.q.id)))

@@ -7,7 +7,8 @@
  */
 import { NextRequest, NextResponse } from 'next/server'
 import { buildRewards, buildSegmentViews } from '@/src/lib/day0/ramya-server'
-import { json } from '@/src/lib/day0/server'
+import { day0Db, json } from '@/src/lib/day0/server'
+import { watermarkFor } from '@/src/lib/video-links'
 import { recordLessonResult, requireLesson } from '@/src/lib/tournament/lesson'
 
 export const dynamic = 'force-dynamic'
@@ -21,8 +22,11 @@ export async function GET(request: NextRequest) {
   // A paper that timed out while the student was away is closed inside buildSegmentViews; keep the tournament in step.
   const segments = await buildSegmentViews(user.id, config, code)
   await recordLessonResult(user.id, code, Date.now())
+  // The student's own details, laid over the video so a recording can be traced to its account.
+  const { data: me } = await day0Db().from('profiles').select('name, phone, registration_number').eq('id', user.id).maybeSingle()
   return json({
     code, title: access.task.title, day: access.task.day_no, date: access.taskDate, course: access.course.key,
+    watermark: watermarkFor({ id: user.id, ...(me as { name?: string | null; phone?: string | null; registration_number?: string | null } | null ?? {}) }),
     minWatchPct: config.segmentMinWatchPct, segments, rewards: await buildRewards(user.id, config, code),
   })
 }

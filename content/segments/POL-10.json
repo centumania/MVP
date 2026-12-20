@@ -1,0 +1,410 @@
+{
+  "code": "POL-10",
+  "title": "Prime Minister",
+  "paper": "p2",
+  "language": "ta",
+  "video_file": "POL-10-Prime-Minister-Masterclass-V2-1080p.mp4",
+  "video_seconds": 887,
+  "parts": [
+    {
+      "key": "POL-10-a",
+      "title": "இந்தியப் பிரதமர் (Prime Minister): Article 75 நியமனம், பதவிக்காலம், Article 78 கடமைகள், Ex officio பதவிகள், மைல்கற்கள்",
+      "start_s": 0,
+      "end_s": 887,
+      "concepts": [
+        {
+          "key": "appointment",
+          "title": "De Facto executive, Article 75 clause 1 நியமனம், Lok Sabha / Rajya Sabha பிரதமர்கள், MP அல்லாதவருக்கு 6 மாத விதி",
+          "start_s": 0,
+          "end_s": 151
+        },
+        {
+          "key": "tenure",
+          "title": "குறைந்தபட்ச வயது (25 / 30), Oath (Schedule 3), பதவிக்காலம், அமைச்சரவைக் கலைப்பு விதி",
+          "start_s": 151,
+          "end_s": 262
+        },
+        {
+          "key": "duties",
+          "title": "பிரதமரின் அதிகாரங்கள் மற்றும் Article 78-ன் மூன்று கடமைகள்",
+          "start_s": 262,
+          "end_s": 377
+        },
+        {
+          "key": "exofficio",
+          "title": "Ex officio தலைவர் பதவிகள்: NITI Aayog, Inter-State Council, NDMA, NIC, CSIR",
+          "start_s": 377,
+          "end_s": 477
+        },
+        {
+          "key": "milestones",
+          "title": "பிரதமர்களின் வரலாற்று மைல்கற்கள் (நேரு முதல் 18வது Lok Sabha வரை)",
+          "start_s": 477,
+          "end_s": 609
+        }
+      ],
+      "questions": [
+        {
+          "id": "POL-10-a-01",
+          "topic": "POL-10",
+          "concept": "appointment",
+          "qtype": "standard",
+          "question": "Under Article 75 clause 1, how does the Prime Minister of India come to office?\n\nArticle 75 clause 1 படி இந்தியப் பிரதமர் எவ்வாறு பதவிக்கு வருகிறார்?",
+          "options": [
+            "Is directly elected by the people / மக்களால் நேரடியாகத் தேர்ந்தெடுக்கப்படுகிறார்",
+            "Is elected by a vote of the members of the Lok Sabha / Lok Sabha உறுப்பினர்களால் வாக்கெடுப்பில் தேர்ந்தெடுக்கப்படுகிறார்",
+            "Is elected by the Rajya Sabha / Rajya Sabha-வால் தேர்ந்தெடுக்கப்படுகிறார்",
+            "Is appointed by the President / குடியரசுத் தலைவரால் (President) நியமிக்கப்படுகிறார்"
+          ],
+          "correct": 3,
+          "explanation": "The Constitution does not lay down any detailed method for choosing the Prime Minister; Article 75 clause 1 says only that \"the Prime Minister shall be appointed by the President\". Appointing the leader of the majority party in the Lok Sabha is a convention; the House does not hold a vote to elect the Prime Minister.\n\nபிரதமரைத் தேர்ந்தெடுக்கும் விரிவான முறை எதையும் அரசியலமைப்பு சொல்லவில்லை; \"பிரதமரை President நியமிப்பார்\" என்று மட்டுமே Article 75 clause 1 சொல்கிறது. Lok Sabha பெரும்பான்மைக் கட்சித் தலைவரை நியமிப்பது மரபு; அவை வாக்கெடுப்பு நடத்தித் தேர்ந்தெடுப்பதில்லை.",
+          "source_ref": "POL-10 lesson pack, Lesson 1 (POL-10-L01), Appointment (Art 75(1))",
+          "label": "practice",
+          "origin": "rewritten:LP-Q1"
+        },
+        {
+          "id": "POL-10-a-02",
+          "topic": "POL-10",
+          "concept": "appointment",
+          "qtype": "statement",
+          "question": "Consider the following statements about the Prime Minister's membership of a House:\n1. As in Britain, in India too the Prime Minister must be a member only of the lower House, the Lok Sabha.\n2. Indira Gandhi (1966), H. D. Deve Gowda (1996), I. K. Gujral (1997) and Dr. Manmohan Singh (2004, 2009) became Prime Minister while being members of the Rajya Sabha.\nWhich of the statements given above is/are correct?\n\nபிரதமரின் அவை உறுப்பினர் தகுதி பற்றிய கூற்றுகளைக் கவனிக்க:\n1. பிரிட்டனைப் போலவே இந்தியாவிலும் பிரதமர் கீழவையான Lok Sabha-வின் உறுப்பினராக மட்டுமே இருக்க வேண்டும்.\n2. இந்திரா காந்தி (1966), H. D. தேவே கவுடா (1996), I. K. குஜ்ரால் (1997), டாக்டர் மன்மோகன் சிங் (2004, 2009) ஆகியோர் Rajya Sabha உறுப்பினர்களாக இருந்து பிரதமரானவர்கள்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 1,
+          "explanation": "Statement 1 is wrong: in Britain the Prime Minister must come from the House of Commons, but in India the Prime Minister may come from either the Lok Sabha or the Rajya Sabha. Statement 2 is correct: these are the four Rajya Sabha Prime Ministers the lesson mentions.\n\nகூற்று 1 தவறு: பிரிட்டனில் பிரதமர் House of Commons-லிருந்து வர வேண்டும்; ஆனால் இந்தியாவில் Lok Sabha அல்லது Rajya Sabha எதிலிருந்தும் வரலாம். கூற்று 2 சரி: பாடம் குறிப்பிடும் நான்கு Rajya Sabha பிரதமர்கள் இவர்களே.",
+          "source_ref": "POL-10 lesson pack, Lesson 1 (POL-10-L01), House Membership Trap (India vs UK)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q2"
+        },
+        {
+          "id": "POL-10-a-03",
+          "topic": "POL-10",
+          "concept": "appointment",
+          "qtype": "application",
+          "question": "A person who is not a member of either House of Parliament is appointed Prime Minister. What must that person do to continue in office?\n\nParliament-ன் எந்த அவையிலும் உறுப்பினராக இல்லாத ஒருவர் பிரதமராக நியமிக்கப்படுகிறார். அவர் பதவியில் நீடிக்க என்ன செய்ய வேண்டும்?",
+          "options": [
+            "Must become a member of the Lok Sabha within 3 months / 3 மாதத்துக்குள் Lok Sabha உறுப்பினராக வேண்டும்",
+            "Must become a member of the Lok Sabha or the Rajya Sabha within 6 months / 6 மாதத்துக்குள் Lok Sabha அல்லது Rajya Sabha உறுப்பினராக வேண்டும்",
+            "Must become a member of either House within 1 year / 1 ஆண்டுக்குள் ஏதேனும் ஒரு அவையின் உறுப்பினராக வேண்டும்",
+            "The appointment itself is invalid; a non-MP cannot be appointed / இந்த நியமனமே செல்லாது; MP அல்லாதவரை நியமிக்க முடியாது"
+          ],
+          "correct": 1,
+          "explanation": "Under Article 75 clause 5, a non-MP can also become Prime Minister, but must become a member of the Lok Sabha or the Rajya Sabha within 6 months. The Supreme Court affirmed this in S. P. Anand v. H. D. Deve Gowda. \"Cannot be appointed at all\" is a widespread wrong belief.\n\nArticle 75 clause 5 படி MP அல்லாதவரும் பிரதமராகலாம்; ஆனால் 6 மாதத்துக்குள் Lok Sabha அல்லது Rajya Sabha உறுப்பினராக வேண்டும். S. P. Anand v. H. D. Deve Gowda வழக்கில் Supreme Court இதை உறுதி செய்தது. \"நியமிக்கவே முடியாது\" என்பது பரவலான தவறான நம்பிக்கை.",
+          "source_ref": "POL-10 lesson pack, Lesson 1 (POL-10-L01), House Membership Trap (Art 75(5))",
+          "label": "practice",
+          "origin": "rewritten:LP-Q3"
+        },
+        {
+          "id": "POL-10-a-04",
+          "topic": "POL-10",
+          "concept": "appointment",
+          "qtype": "standard",
+          "question": "Who described the Prime Minister as the \"Keystone of the Cabinet arch\"?\n\nபிரதமரை \"Keystone of the Cabinet arch\" (அமைச்சரவை வளைவின் அடித்தளக் கல்) என்று வர்ணித்தவர் யார்?",
+          "options": [
+            "Lord Morley",
+            "Sir Ivor Jennings",
+            "H. J. Laski",
+            "Ramsay Muir"
+          ],
+          "correct": 0,
+          "explanation": "This description is Lord Morley's. Ivor Jennings described the Prime Minister as \"the sun around which the planets revolve\"; the trap is to swap these two quotations.\n\nஇந்த வர்ணனை Lord Morley-யுடையது. Ivor Jennings பிரதமரை \"கோள்கள் சுற்றி வரும் சூரியன்\" என்று வர்ணித்தார்; இந்த இரண்டு மேற்கோள்களையும் இடம் மாற்றுவதே பொறி.",
+          "source_ref": "POL-10 lesson pack, Lesson 1 (POL-10-L01), Real Executive (De Facto)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q12"
+        },
+        {
+          "id": "POL-10-a-05",
+          "topic": "POL-10",
+          "concept": "appointment",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): In India, a person who is a member of the Rajya Sabha can also be appointed Prime Minister.\nReason (R): In Britain, the Prime Minister must be a member of the House of Commons.\n\nகூற்று (Assertion - A): இந்தியாவில் Rajya Sabha உறுப்பினராக உள்ள ஒருவரும் பிரதமராக நியமிக்கப்படலாம்.\nகாரணம் (Reason - R): பிரிட்டனில் பிரதமர் House of Commons-ன் உறுப்பினராக இருக்க வேண்டும்.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both are correct facts. But the British rule is not the reason for the Indian practice; it is only a difference between India and Britain. That the Prime Minister in India may come from either House is a separate rule of Indian practice.\n\nஇரண்டும் சரியான உண்மைகள். ஆனால் பிரிட்டனின் விதி இந்திய நடைமுறைக்கான காரணம் அல்ல; அது இந்தியாவுக்கும் பிரிட்டனுக்கும் உள்ள வேறுபாடு மட்டுமே. இந்தியாவில் பிரதமர் எந்த அவையிலிருந்தும் வரலாம் என்பது இந்திய நடைமுறையின் தனி விதி.",
+          "source_ref": "POL-10 lesson pack, Lesson 1 (POL-10-L01), House Membership Trap (India vs UK)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-10-a-06",
+          "topic": "POL-10",
+          "concept": "tenure",
+          "qtype": "tricky",
+          "question": "What is the minimum age for a person who is a member of the Rajya Sabha to become Prime Minister?\n\nRajya Sabha உறுப்பினராக உள்ள ஒருவர் பிரதமராவதற்குக் குறைந்தபட்ச வயது என்ன?",
+          "options": [
+            "25 years / 25 வயது",
+            "35 years / 35 வயது",
+            "30 years / 30 வயது",
+            "21 years / 21 வயது"
+          ],
+          "correct": 2,
+          "explanation": "There is no separate age rule for the Prime Minister; the age limit of the House of which the Prime Minister is a member applies: 25 for a member of the Lok Sabha, 30 for a member of the Rajya Sabha. 35 years is the limit for the President and the Vice-President.\n\nபிரதமருக்கெனத் தனி வயது விதி இல்லை; அவர் உறுப்பினராக உள்ள அவையின் வயது வரம்பே பொருந்தும்: Lok Sabha உறுப்பினர் என்றால் 25, Rajya Sabha உறுப்பினர் என்றால் 30. 35 வயது என்பது President, Vice-President ஆகியோருக்கான வரம்பு.",
+          "source_ref": "POL-10 lesson pack, Lesson 1 (POL-10-L01), Minimum Age",
+          "label": "practice",
+          "origin": "rewritten:LP-Q4"
+        },
+        {
+          "id": "POL-10-a-07",
+          "topic": "POL-10",
+          "concept": "tenure",
+          "qtype": "statement",
+          "question": "Consider the following statements about the oath of the Prime Minister:\n1. The Oath of Office and Secrecy is administered to the Prime Minister by the President.\n2. The form of the Prime Minister's oath is in the Third Schedule of the Constitution.\nWhich of the statements given above is/are correct?\n\nபிரதமரின் பதவிப்பிரமாணம் பற்றிய கூற்றுகளைக் கவனிக்க:\n1. பிரதமருக்குப் பதவி மற்றும் ரகசியக் காப்புப் பிரமாணம் (Oath of Office and Secrecy) செய்து வைப்பவர் President.\n2. பிரதமரின் பதவிப்பிரமாண வடிவம் அரசியலமைப்பின் Third Schedule-ல் உள்ளது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 2,
+          "explanation": "Both statements are correct. The President administers the oath to the Prime Minister; its form is in Schedule 3. It should be remembered that the CJI administers the oath only to the President.\n\nஇரண்டு கூற்றுகளும் சரி. பிரதமருக்கு President பதவிப்பிரமாணம் செய்து வைக்கிறார்; அதன் வடிவம் Schedule 3-ல் உள்ளது. CJI பதவிப்பிரமாணம் செய்து வைப்பது President-க்கு மட்டுமே என்பதை நினைவில் கொள்ள வேண்டும்.",
+          "source_ref": "POL-10 lesson pack, Practice Assessment Bank Q8 (President, Schedule 3)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q8"
+        },
+        {
+          "id": "POL-10-a-08",
+          "topic": "POL-10",
+          "concept": "tenure",
+          "qtype": "conceptual",
+          "question": "What is the practical meaning of saying that the Prime Minister holds office \"during the pleasure of the President\"?\n\nபிரதமர் \"President-ன் விருப்பம் உள்ளவரை\" (during the pleasure of the President) பதவியில் இருப்பார் என்பதன் நடைமுறைப் பொருள் என்ன?",
+          "options": [
+            "The Prime Minister continues in office as long as there is majority support in the Lok Sabha / Lok Sabha-வில் பெரும்பான்மை ஆதரவு உள்ளவரை அவர் பதவியில் நீடிப்பார்",
+            "The President may remove the Prime Minister at any time the President wishes / President விரும்பும் எந்த நேரத்திலும் அவரை நீக்கலாம்",
+            "The Prime Minister remains in office for exactly 5 years / அவர் சரியாக 5 ஆண்டுகள் பதவியில் இருப்பார்",
+            "The Prime Minister continues in office as long as there is the confidence of the Rajya Sabha / Rajya Sabha-வின் நம்பிக்கை உள்ளவரை பதவியில் நீடிப்பார்"
+          ],
+          "correct": 0,
+          "explanation": "The term of the Prime Minister is not fixed; the meaning of \"the pleasure of the President\" is that the Prime Minister continues in office as long as there is a majority in the Lok Sabha. It is wrong to read the phrase literally to mean that the President may remove the Prime Minister at will.\n\nபிரதமரின் பதவிக்காலம் நிலையானது அல்ல; Lok Sabha பெரும்பான்மை உள்ளவரை அவர் பதவியில் நீடிக்கிறார் என்பதே \"President-ன் விருப்பம்\" என்பதன் பொருள். President தன் விருப்பப்படி நீக்கலாம் என்று சொல்லை நேரடியாகப் பொருள் கொள்வது தவறு.",
+          "source_ref": "POL-10 lesson pack, Lesson 1 (POL-10-L01), Term",
+          "label": "practice",
+          "origin": "rewritten:LP-Q13"
+        },
+        {
+          "id": "POL-10-a-09",
+          "topic": "POL-10",
+          "concept": "tenure",
+          "qtype": "conceptual",
+          "question": "What happens to the Council of Ministers if the Prime Minister resigns or dies?\n\nபிரதமர் ராஜினாமா செய்தாலோ இறந்தாலோ Council of Ministers-க்கு என்ன ஆகும்?",
+          "options": [
+            "The senior-most Cabinet Minister automatically becomes Prime Minister / மூத்த Cabinet அமைச்சர் தானாகவே பிரதமராகிவிடுவார்",
+            "Only a single vacancy arises; the other Ministers continue / ஒரே ஒரு காலியிடம் மட்டும் ஏற்படும்; மற்ற அமைச்சர்கள் தொடர்வார்கள்",
+            "The Lok Sabha is automatically dissolved / Lok Sabha தானாகவே கலைந்துவிடும்",
+            "The entire Council of Ministers is automatically dissolved / Council of Ministers முழுவதும் தானாகவே கலைந்துவிடும்"
+          ],
+          "correct": 3,
+          "explanation": "The resignation or death of the Prime Minister automatically dissolves the entire Council of Ministers. Only a single vacancy arises when an ordinary Minister leaves; what is dissolved is the Council of Ministers, not the Lok Sabha.\n\nபிரதமரின் ராஜினாமா அல்லது மரணம் Council of Ministers முழுவதையும் தானாகவே கலைத்துவிடும். ஒரு காலியிடம் மட்டும் ஏற்படுவது சாதாரண அமைச்சர் விலகும்போதுதான்; கலைவது அமைச்சரவை, Lok Sabha அல்ல.",
+          "source_ref": "POL-10 lesson pack, Lesson 1 (POL-10-L01), Term",
+          "label": "practice",
+          "origin": "rewritten:LP-Q6"
+        },
+        {
+          "id": "POL-10-a-10",
+          "topic": "POL-10",
+          "concept": "tenure",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The Constitution has fixed the term of office of the Prime Minister at 5 years.\nReason (R): The Prime Minister holds office during the pleasure of the President.\n\nகூற்று (Assertion - A): பிரதமரின் பதவிக்காலம் 5 ஆண்டுகள் என்று அரசியலமைப்பு நிலையாக நிர்ணயித்துள்ளது.\nகாரணம் (Reason - R): பிரதமர், President-ன் விருப்பம் உள்ளவரை (during the pleasure of the President) பதவி வகிக்கிறார்.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 3,
+          "explanation": "A is false: the term of the Prime Minister is not fixed. R is true: the Prime Minister is in office during the pleasure of the President, that is, as long as there is a majority in the Lok Sabha. The mistake is to take the 5-year term of the Lok Sabha as the term of the Prime Minister.\n\nA தவறு: பிரதமரின் பதவிக்காலம் நிலையாக நிர்ணயிக்கப்படவில்லை. R சரி: அவர் President-ன் விருப்பம் உள்ளவரை, அதாவது Lok Sabha பெரும்பான்மை உள்ளவரை பதவியில் இருக்கிறார். Lok Sabha-வின் 5 ஆண்டு காலத்தைப் பிரதமரின் பதவிக்காலமாக எடுத்துக்கொள்வதே தவறு.",
+          "source_ref": "POL-10 lesson pack, Lesson 1 (POL-10-L01), Term",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-10-a-11",
+          "topic": "POL-10",
+          "concept": "duties",
+          "qtype": "standard",
+          "question": "Which Article defines the constitutional duties of the Prime Minister towards the President, including furnishing the information the President calls for?\n\nPresident கேட்கும் தகவல்களை அளிப்பது உள்ளிட்ட, President-ஐ நோக்கிய பிரதமரின் அரசியலமைப்புக் கடமைகளை வரையறுக்கும் Article எது?",
+          "options": [
+            "Article 74",
+            "Article 75",
+            "Article 78",
+            "Article 77"
+          ],
+          "correct": 2,
+          "explanation": "Article 78 states three duties of the Prime Minister: to communicate decisions (Communicate), to furnish information (Furnish), and to submit an individual Minister's decision for the consideration of the Council of Ministers (Submit). Article 74 is about the Council of Ministers that aids and advises the President.\n\nArticle 78 பிரதமரின் மூன்று கடமைகளைச் சொல்கிறது: முடிவுகளைத் தெரிவித்தல் (Communicate), தகவல் அளித்தல் (Furnish), தனி அமைச்சர் முடிவை அமைச்சரவைப் பரிசீலனைக்கு வைத்தல் (Submit). Article 74 என்பது President-க்கு உதவி, ஆலோசனை வழங்கும் Council of Ministers பற்றியது.",
+          "source_ref": "POL-10 lesson pack, Lesson 2 (POL-10-L02), Article 78",
+          "label": "practice",
+          "origin": "rewritten:LP-Q5"
+        },
+        {
+          "id": "POL-10-a-12",
+          "topic": "POL-10",
+          "concept": "duties",
+          "qtype": "statement",
+          "question": "Consider the following statements about Article 78:\n1. This Article defines the duties of the Prime Minister towards the Lok Sabha.\n2. The Prime Minister must furnish the information the President calls for on the administration of the Union and on proposals for legislation.\n3. If the President so requires, the Prime Minister must submit for the consideration of the Council of Ministers a decision taken by an individual Minister without consideration by the Council of Ministers.\nWhich of the statements given above is/are correct?\n\nArticle 78 பற்றிய கூற்றுகளைக் கவனிக்க:\n1. இந்த Article, Lok Sabha-வை நோக்கிய பிரதமரின் கடமைகளை வரையறுக்கிறது.\n2. Union நிர்வாகம், சட்ட முன்மொழிவுகள் குறித்து President கேட்கும் தகவல்களைப் பிரதமர் அளிக்க வேண்டும்.\n3. President கோரினால், Council of Ministers பரிசீலிக்காமல் ஒரு தனி அமைச்சர் எடுத்த முடிவை அமைச்சரவையின் பரிசீலனைக்குப் பிரதமர் வைக்க வேண்டும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+            "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்"
+          ],
+          "correct": 3,
+          "explanation": "Statements 2 and 3 are correct. Statement 1 is wrong: what Article 78 states is the duties of the Prime Minister towards the President, not those towards the Lok Sabha.\n\nகூற்று 2, 3 சரி. கூற்று 1 தவறு: Article 78 சொல்வது President-ஐ நோக்கிய பிரதமரின் கடமைகளை, Lok Sabha-வை நோக்கியவற்றை அல்ல.",
+          "source_ref": "POL-10 lesson pack, Lesson 2 (POL-10-L02), Article 78 (Three Constitutional Duties)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-10-a-13",
+          "topic": "POL-10",
+          "concept": "duties",
+          "qtype": "standard",
+          "question": "Under which Article does the Prime Minister advise the President on the appointment of the other Ministers?\n\nமற்ற அமைச்சர்களின் நியமனம் குறித்துப் பிரதமர் President-க்கு ஆலோசனை வழங்குவது எந்த Article-ன் கீழ்?",
+          "options": [
+            "Article 74",
+            "Article 75 clause 1",
+            "Article 76",
+            "Article 78"
+          ],
+          "correct": 1,
+          "explanation": "Under Article 75 clause 1, the President appoints the Prime Minister; the other Ministers are appointed by the President on the advice of the Prime Minister. Article 78 is about the duties of giving information to the President, not about appointment.\n\nArticle 75 clause 1 படி பிரதமரை President நியமிக்கிறார்; மற்ற அமைச்சர்களைப் பிரதமரின் ஆலோசனைப்படி President நியமிக்கிறார். Article 78 என்பது President-க்குத் தகவல் தரும் கடமைகள் பற்றியது; நியமனம் பற்றியது அல்ல.",
+          "source_ref": "POL-10 lesson pack, Practice Assessment Bank Q15 (Art 75(1))",
+          "label": "practice",
+          "origin": "rewritten:LP-Q15"
+        },
+        {
+          "id": "POL-10-a-14",
+          "topic": "POL-10",
+          "concept": "exofficio",
+          "qtype": "standard",
+          "question": "Who is the ex officio Chairperson of both NITI Aayog and the Inter-State Council (Article 263)?\n\nNITI Aayog, Inter-State Council (Article 263) ஆகிய இரண்டுக்கும் பதவி வழித் தலைவர் (ex officio Chairperson) யார்?",
+          "options": [
+            "Prime Minister / பிரதமர்",
+            "President / குடியரசுத் தலைவர்",
+            "Finance Minister / நிதியமைச்சர்",
+            "Home Minister / உள்துறை அமைச்சர்"
+          ],
+          "correct": 0,
+          "explanation": "The Prime Minister is the ex officio Chairperson of both NITI Aayog and the Inter-State Council. It is wrong to think it is the Home Minister because the Inter-State Council relates to the States.\n\nNITI Aayog, Inter-State Council இரண்டுக்கும் பிரதமரே ex officio தலைவர். Inter-State Council மாநிலங்கள் தொடர்பானது என்பதால் உள்துறை அமைச்சர் என்று நினைப்பது தவறு.",
+          "source_ref": "POL-10 lesson pack, Lesson 2 (POL-10-L02), Ex-Officio Chairperson Of",
+          "label": "practice",
+          "origin": "rewritten:LP-Q7"
+        },
+        {
+          "id": "POL-10-a-15",
+          "topic": "POL-10",
+          "concept": "exofficio",
+          "qtype": "tricky",
+          "question": "Who is the ex officio Chairperson of the National Disaster Management Authority (NDMA)?\n\nNational Disaster Management Authority (NDMA)-ன் பதவி வழித் தலைவர் யார்?",
+          "options": [
+            "Home Minister / உள்துறை அமைச்சர்",
+            "President / குடியரசுத் தலைவர்",
+            "Defence Minister / பாதுகாப்பு அமைச்சர்",
+            "Prime Minister / பிரதமர்"
+          ],
+          "correct": 3,
+          "explanation": "The ex officio Chairperson of the NDMA is the Prime Minister. Answering \"Home Minister\" because disaster management is connected with the Ministry of Home Affairs is the trap the lesson warns about.\n\nNDMA-ன் ex officio தலைவர் பிரதமர். பேரிடர் மேலாண்மை உள்துறை அமைச்சகத்தோடு தொடர்புடையது என்பதால் உள்துறை அமைச்சர் என்று விடையளிப்பதுதான் பாடம் எச்சரிக்கும் பொறி.",
+          "source_ref": "POL-10 lesson pack, Lesson 2 (POL-10-L02), Ex-Officio Chairperson Of",
+          "label": "practice",
+          "origin": "rewritten:LP-Q14"
+        },
+        {
+          "id": "POL-10-a-16",
+          "topic": "POL-10",
+          "concept": "milestones",
+          "qtype": "standard",
+          "question": "Who was the first Prime Minister of India from South India?\n\nதென்னிந்தியாவிலிருந்து வந்த முதல் இந்தியப் பிரதமர் யார்?",
+          "options": [
+            "H. D. Deve Gowda / H. D. தேவே கவுடா",
+            "Morarji Desai / மொரார்ஜி தேசாய்",
+            "P. V. Narasimha Rao / P. V. நரசிம்ம ராவ்",
+            "Chaudhary Charan Singh / சவுத்ரி சரண் சிங்"
+          ],
+          "correct": 2,
+          "explanation": "P. V. Narasimha Rao (1991) was the first Prime Minister from South India. Deve Gowda is also from South India, but became Prime Minister in 1996, after Narasimha Rao.\n\nP. V. நரசிம்ம ராவ் (1991) தென்னிந்தியாவிலிருந்து வந்த முதல் பிரதமர். தேவே கவுடாவும் தென்னிந்தியர்தான்; ஆனால் அவர் பிரதமரானது 1996-ல், நரசிம்ம ராவுக்குப் பிறகு.",
+          "source_ref": "POL-10 lesson pack, Lesson 1 (POL-10-L01), Verified PM Historical Milestones",
+          "label": "practice",
+          "origin": "rewritten:LP-Q9"
+        },
+        {
+          "id": "POL-10-a-17",
+          "topic": "POL-10",
+          "concept": "milestones",
+          "qtype": "standard",
+          "question": "Who was Acting Prime Minister twice (1964, 1966)?\n\nஇரண்டு முறை (1964, 1966) தற்காலிகப் பிரதமராக (Acting Prime Minister) இருந்தவர் யார்?",
+          "options": [
+            "Lal Bahadur Shastri / லால் பகதூர் சாஸ்திரி",
+            "Gulzarilal Nanda / குல்சாரிலால் நந்தா",
+            "Morarji Desai / மொரார்ஜி தேசாய்",
+            "Chaudhary Charan Singh / சவுத்ரி சரண் சிங்"
+          ],
+          "correct": 1,
+          "explanation": "Gulzarilal Nanda was Acting Prime Minister twice, in 1964 and 1966; he was also the first Acting Prime Minister. Lal Bahadur Shastri was a full-time Prime Minister, not an Acting PM.\n\nகுல்சாரிலால் நந்தா 1964, 1966 ஆகிய இரு முறை Acting Prime Minister-ஆக இருந்தார்; அவரே முதல் Acting Prime Minister. லால் பகதூர் சாஸ்திரி முழுநேரப் பிரதமராக இருந்தவர்; Acting PM அல்ல.",
+          "source_ref": "POL-10 lesson pack, Lesson 1 (POL-10-L01), Verified PM Historical Milestones",
+          "label": "practice",
+          "origin": "rewritten:LP-Q10"
+        },
+        {
+          "id": "POL-10-a-18",
+          "topic": "POL-10",
+          "concept": "milestones",
+          "qtype": "tricky",
+          "question": "Who was the first non-Congress Prime Minister of India?\n\nகாங்கிரஸ் அல்லாத முதல் இந்தியப் பிரதமர் யார்?",
+          "options": [
+            "Morarji Desai (1977) / மொரார்ஜி தேசாய் (1977)",
+            "V. P. Singh / V. P. சிங்",
+            "Chaudhary Charan Singh / சவுத்ரி சரண் சிங்",
+            "Atal Bihari Vajpayee / அடல் பிஹாரி வாஜ்பாய்"
+          ],
+          "correct": 0,
+          "explanation": "Morarji Desai (1977) was the first non-Congress Prime Minister; he was also the oldest Prime Minister, taking office at the age of 81. Charan Singh came after him and is remembered for a different reason: as the Prime Minister who never faced Parliament even once.\n\nமொரார்ஜி தேசாய் (1977) காங்கிரஸ் அல்லாத முதல் பிரதமர்; 81 வயதில் பதவியேற்ற மிக மூத்த பிரதமரும் அவரே. சரண் சிங் அவருக்குப் பின் வந்தவர்; அவர் Parliament-ஐ ஒருமுறைகூடச் சந்திக்காத பிரதமர் என்ற வேறு காரணத்துக்காக நினைவில் கொள்ளப்படுகிறார்.",
+          "source_ref": "POL-10 lesson pack, Lesson 1 (POL-10-L01), Verified PM Historical Milestones",
+          "label": "practice",
+          "origin": "rewritten:LP-Q11"
+        },
+        {
+          "id": "POL-10-a-19",
+          "topic": "POL-10",
+          "concept": "milestones",
+          "qtype": "statement",
+          "question": "Consider the following statements about the Prime Ministers of India:\n1. The longest-serving Prime Minister was Jawaharlal Nehru.\n2. The youngest Prime Minister on taking office was Rajiv Gandhi (40 years).\n3. The Prime Minister who never faced Parliament even once was Morarji Desai.\nWhich of the statements given above is/are correct?\n\nஇந்தியப் பிரதமர்கள் பற்றிய கூற்றுகளைக் கவனிக்க:\n1. மிக அதிக காலம் பிரதமராக இருந்தவர் ஜவஹர்லால் நேரு.\n2. பதவியேற்றபோது மிக இளைய பிரதமர் ராஜீவ் காந்தி (40 வயது).\n3. Parliament-ஐ ஒருமுறைகூடச் சந்திக்காத பிரதமர் மொரார்ஜி தேசாய்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+            "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3"
+          ],
+          "correct": 0,
+          "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: the Prime Minister who never faced Parliament was Chaudhary Charan Singh; Morarji Desai was the first non-Congress Prime Minister. The names get swapped because the two were successive Prime Ministers.\n\nகூற்று 1, 2 சரி. கூற்று 3 தவறு: Parliament-ஐச் சந்திக்காத பிரதமர் சவுத்ரி சரண் சிங்; மொரார்ஜி தேசாய் காங்கிரஸ் அல்லாத முதல் பிரதமர். இருவரும் அடுத்தடுத்த பிரதமர்கள் என்பதால் பெயர்கள் மாறிவிடுகின்றன.",
+          "source_ref": "POL-10 lesson pack, Lesson 1 (POL-10-L01), Verified PM Historical Milestones",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-10-a-20",
+          "topic": "POL-10",
+          "concept": "milestones",
+          "qtype": "standard",
+          "question": "Who was the first Prime Minister of India to be born in independent India?\n\nசுதந்திர இந்தியாவில் பிறந்த முதல் இந்தியப் பிரதமர் யார்?",
+          "options": [
+            "Rajiv Gandhi / ராஜீவ் காந்தி",
+            "Dr. Manmohan Singh / டாக்டர் மன்மோகன் சிங்",
+            "Atal Bihari Vajpayee / அடல் பிஹாரி வாஜ்பாய்",
+            "Narendra Modi / நரேந்திர மோடி"
+          ],
+          "correct": 3,
+          "explanation": "Narendra Modi is the first Prime Minister born in independent India; in 2024 he took office for the third consecutive time, in the 18th Lok Sabha. One is tempted to choose Rajiv Gandhi because he was the youngest Prime Minister; but \"the youngest\" is a different milestone.\n\nநரேந்திர மோடி சுதந்திர இந்தியாவில் பிறந்த முதல் பிரதமர்; 2024-ல் 18வது Lok Sabha-வில் தொடர்ந்து மூன்றாவது முறையாகப் பதவியேற்றார். ராஜீவ் காந்தி மிக இளைய பிரதமர் என்பதால் அவரைத் தேர்வு செய்யத் தோன்றும்; ஆனால் \"மிக இளையவர்\" என்பது வேறு மைல்கல்.",
+          "source_ref": "POL-10 lesson pack, Lesson 1 (POL-10-L01), Verified PM Historical Milestones",
+          "label": "practice",
+          "origin": "new"
+        }
+      ]
+    }
+  ]
+}

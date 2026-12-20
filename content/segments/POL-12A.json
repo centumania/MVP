@@ -1,0 +1,860 @@
+{
+  "code": "POL-12A",
+  "title": "Parliament — Part 1",
+  "paper": "p2",
+  "language": "ta",
+  "video_file": "POL-12A-Parliament-Part1-Masterclass-V2-1080p.mp4",
+  "video_seconds": 2091,
+  "parts": [
+    {
+      "key": "POL-12A-a",
+      "title": "இந்தியப் பாராளுமன்றம் (Parliament) Part 1: அமைப்பு, உறுப்பினர்கள், Speaker, Leader of Opposition, Sessions, பெரும்பான்மைகள்",
+      "start_s": 0,
+      "end_s": 2091,
+      "concepts": [
+        {
+          "key": "structure_ls",
+          "title": "Article 79 (மூன்று அங்கங்கள்) மற்றும் Lok Sabha அமைப்பு: 104வது, 84வது, 61வது திருத்தங்கள், பதவிக்காலம்",
+          "start_s": 0,
+          "end_s": 253
+        },
+        {
+          "key": "rajya_sabha",
+          "title": "Rajya Sabha (Article 80, Fourth Schedule): அமைப்பு, நிரந்தர அவை, Articles 249 மற்றும் 312",
+          "start_s": 253,
+          "end_s": 470
+        },
+        {
+          "key": "membership",
+          "title": "MP தகுதிகள் (Article 84), Oath (Article 99), Article 104 அபராதம், 60 நாள் விதி",
+          "start_s": 470,
+          "end_s": 656
+        },
+        {
+          "key": "disqualification",
+          "title": "தகுதி நீக்கம்: Articles 102–103 vs Tenth Schedule, Party Whip",
+          "start_s": 656,
+          "end_s": 879
+        },
+        {
+          "key": "speaker",
+          "title": "Lok Sabha Speaker (Articles 93–96): Pro-tem Speaker, Oath, நீக்கம், அதிகாரங்கள்",
+          "start_s": 879,
+          "end_s": 1134
+        },
+        {
+          "key": "presiding_lop",
+          "title": "Rajya Sabha Chairman-ன் அதிகார வரம்பு மற்றும் Leader of Opposition (1977 சட்டம், 10% விதி)",
+          "start_s": 1134,
+          "end_s": 1397
+        },
+        {
+          "key": "sessions",
+          "title": "Sessions (Article 85), Adjournment / Prorogation / Dissolution, bills lapse விதிகள், Quorum (Article 100)",
+          "start_s": 1397,
+          "end_s": 1653
+        },
+        {
+          "key": "majorities",
+          "title": "நான்கு வகைப் பெரும்பான்மைகள்: Simple, Absolute, Effective, Special",
+          "start_s": 1653,
+          "end_s": 1895
+        }
+      ],
+      "questions": [
+        {
+          "id": "POL-12A-a-01",
+          "topic": "POL-12A",
+          "concept": "structure_ls",
+          "qtype": "tricky",
+          "question": "Under Article 79, what does the Parliament of India consist of?\n\nArticle 79 படி இந்தியப் பாராளுமன்றம் (Parliament) எவற்றைக் கொண்டது?",
+          "options": [
+            "Lok Sabha and Rajya Sabha only / Lok Sabha, Rajya Sabha மட்டும்",
+            "President, Vice-President, Lok Sabha, Rajya Sabha",
+            "President, Rajya Sabha, Lok Sabha",
+            "Prime Minister, Lok Sabha, Rajya Sabha / பிரதமர், Lok Sabha, Rajya Sabha"
+          ],
+          "correct": 2,
+          "explanation": "Parliament consists of three parts together: the President, the Rajya Sabha and the Lok Sabha. Although the President is not a member of either House, the President is an inseparable part of Parliament; so \"the two Houses only\" is wrong.\n\nParliament என்பது President, Rajya Sabha, Lok Sabha ஆகிய மூன்றும் சேர்ந்தது. President எந்த அவையிலும் உறுப்பினர் அல்ல என்றாலும் Parliament-ன் பிரிக்க முடியாத அங்கம்; அதனால் \"இரு அவைகள் மட்டும்\" என்பது தவறு.",
+          "source_ref": "POL-12 lesson pack, Unit 1 (Lessons 1–3), Art 79",
+          "label": "practice",
+          "origin": "rewritten:LP-Q1"
+        },
+        {
+          "id": "POL-12A-a-02",
+          "topic": "POL-12A",
+          "concept": "structure_ls",
+          "qtype": "standard",
+          "question": "What is the number of elected members in the Lok Sabha at present?\n\nதற்போது Lok Sabha-வில் தேர்ந்தெடுக்கப்பட்ட உறுப்பினர்களின் எண்ணிக்கை என்ன?",
+          "options": [
+            "543",
+            "545",
+            "550",
+            "552"
+          ],
+          "correct": 0,
+          "explanation": "The present elected strength is 543. 550 is the maximum strength (530 from the States + 20 from the Union Territories). 545 and 552 are old figures that included the 2 nominated Anglo-Indian seats; that nomination came to an end on 25 January 2020.\n\nதற்போதைய தேர்ந்தெடுக்கப்பட்ட பலம் 543. 550 என்பது அதிகபட்ச பலம் (530 மாநிலங்கள் + 20 Union Territories). 545, 552 ஆகியவை 2 Anglo-Indian நியமன இடங்களையும் சேர்த்த பழைய எண்கள்; அந்த நியமனம் 25 ஜனவரி 2020-ல் முடிவுக்கு வந்துவிட்டது.",
+          "source_ref": "POL-12 lesson pack, Unit 1 (Lessons 1–3), Lok Sabha (Arts 81–83); POL-12 lesson pack, GV Kaksha PDF Critical Error Corrections 1",
+          "label": "practice",
+          "origin": "rewritten:LP-Q2"
+        },
+        {
+          "id": "POL-12A-a-03",
+          "topic": "POL-12A",
+          "concept": "structure_ls",
+          "qtype": "statement",
+          "question": "Consider the following statements about the nominated Anglo-Indian seats in the Lok Sabha:\n1. Because of the 104th Amendment (2019), those 2 nominated seats came to an end on 25 January 2020.\n2. Those 2 seats were converted into seats for the Scheduled Castes.\nWhich of the statements given above is/are correct?\n\nLok Sabha-வின் Anglo-Indian நியமன இடங்கள் பற்றிய கூற்றுகளைக் கவனிக்க:\n1. 104வது திருத்தம் (2019) காரணமாக அந்த 2 நியமன இடங்கள் 25 ஜனவரி 2020-ல் முடிவுக்கு வந்தன.\n2. அந்த 2 இடங்களும் Scheduled Castes-க்கான இடங்களாக மாற்றப்பட்டன.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct. Statement 2 is wrong: those seats were not converted into SC seats; the nomination provision lapsed and came to an end. The lesson corrects \"converted to SC\" as an error found in old notes.\n\nகூற்று 1 சரி. கூற்று 2 தவறு: அந்த இடங்கள் SC இடங்களாக மாற்றப்படவில்லை; நியமன முறை காலாவதியாகி முடிவுக்கு வந்தது. \"SC-க்கு மாற்றப்பட்டது\" என்பது பழைய குறிப்புகளில் உள்ள தவறு என்று பாடம் திருத்துகிறது.",
+          "source_ref": "POL-12 lesson pack, GV Kaksha PDF Critical Error Corrections 1 (Lok Sabha Strength & Anglo-Indian Error)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12A-a-04",
+          "topic": "POL-12A",
+          "concept": "structure_ls",
+          "qtype": "standard",
+          "question": "Which Amendment froze the allocation of Lok Sabha seats on the basis of the 1971 Census until the first Census taken after 2026?\n\nLok Sabha இட ஒதுக்கீட்டை 1971 Census அடிப்படையில், 2026-க்குப் பின் நடக்கும் முதல் Census வரை உறைய வைத்த (freeze) திருத்தம் எது?",
+          "options": [
+            "42nd Amendment / 42வது திருத்தம்",
+            "84th Amendment (2001) / 84வது திருத்தம் (2001)",
+            "61st Amendment (1988) / 61வது திருத்தம் (1988)",
+            "104th Amendment (2019) / 104வது திருத்தம் (2019)"
+          ],
+          "correct": 1,
+          "explanation": "The 84th Amendment (2001) extended this freeze until the first Census taken after 2026. The 61st Amendment made the voting age 18; the 104th Amendment is connected with the Anglo-Indian nomination.\n\n84வது திருத்தம் (2001) இந்த உறைவை 2026-க்குப் பின் நடக்கும் முதல் Census வரை நீட்டித்தது. 61வது திருத்தம் வாக்குரிமை வயதை 18 ஆக்கியது; 104வது திருத்தம் Anglo-Indian நியமனத்தோடு தொடர்புடையது.",
+          "source_ref": "POL-12 lesson pack, Unit 1 (Lessons 1–3), Lok Sabha (Arts 81–83)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12A-a-05",
+          "topic": "POL-12A",
+          "concept": "structure_ls",
+          "qtype": "statement",
+          "question": "Consider the following statements about elections to the Lok Sabha:\n1. The voting age was lowered to 18 by the 44th Amendment.\n2. Members of the Lok Sabha are directly elected by the people under the First-Past-the-Post system.\nWhich of the statements given above is/are correct?\n\nLok Sabha தேர்தல் பற்றிய கூற்றுகளைக் கவனிக்க:\n1. வாக்குரிமை வயதை 18 ஆகக் குறைத்தது 44வது திருத்தம்.\n2. Lok Sabha உறுப்பினர்கள் First-Past-the-Post முறையில் மக்களால் நேரடியாகத் தேர்ந்தெடுக்கப்படுகின்றனர்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 1,
+          "explanation": "Statement 2 is correct. Statement 1 is wrong: it was the 61st Amendment (1988) that made the voting age 18. Swapping the amendment number is the twist here.\n\nகூற்று 2 சரி. கூற்று 1 தவறு: வாக்குரிமை வயதை 18 ஆக்கியது 61வது திருத்தம் (1988). திருத்த எண்ணை மாற்றிக் கொடுப்பதே இங்குள்ள திருகல்.",
+          "source_ref": "POL-12 lesson pack, Unit 1 (Lessons 1–3), Lok Sabha (Arts 81–83)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12A-a-06",
+          "topic": "POL-12A",
+          "concept": "structure_ls",
+          "qtype": "application",
+          "question": "The 5-year term of the Lok Sabha is about to end while a National Emergency is in operation. How can its term be extended?\n\nNational Emergency நடைமுறையில் இருக்கும்போது Lok Sabha-வின் 5 ஆண்டு காலம் முடியவிருக்கிறது. அதன் பதவிக்காலத்தை எவ்வாறு நீட்டிக்கலாம்?",
+          "options": [
+            "By 6 months at a time / ஒரு முறைக்கு 6 மாதம் வீதம்",
+            "By a further 5 years at one go / ஒரே முறையில் மேலும் 5 ஆண்டுகள்",
+            "It cannot be extended at all; an election must be held / நீட்டிக்கவே முடியாது; தேர்தல் நடத்தியே ஆக வேண்டும்",
+            "By 1 year at a time; it cannot continue beyond 6 months after the Emergency ends / ஒரு முறைக்கு 1 ஆண்டு வீதம்; Emergency முடிந்த பின் 6 மாதத்துக்கு மேல் நீடிக்காது"
+          ],
+          "correct": 3,
+          "explanation": "During a National Emergency the term of the Lok Sabha can be extended by 1 year at a time; after the Emergency ends it continues for a maximum of 6 months only. Interchanging the two figures, 1 year and 6 months, is the trap.\n\nNational Emergency காலத்தில் Lok Sabha-வின் காலத்தை ஒரு முறைக்கு 1 ஆண்டு வீதம் நீட்டிக்கலாம்; Emergency முடிந்த பின் அதிகபட்சம் 6 மாதம் மட்டுமே அது தொடரும். 1 ஆண்டு, 6 மாதம் என்ற இரு எண்களையும் இடம் மாற்றுவதே பொறி.",
+          "source_ref": "POL-12 lesson pack, Unit 1 (Lessons 1–3), Lok Sabha (Arts 81–83)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12A-a-07",
+          "topic": "POL-12A",
+          "concept": "structure_ls",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The President is a part of the Parliament of India.\nReason (R): The President is a member of the Lok Sabha.\n\nகூற்று (Assertion - A): President, இந்தியப் பாராளுமன்றத்தின் (Parliament) ஓர் அங்கம்.\nகாரணம் (Reason - R): President, Lok Sabha-வின் உறுப்பினர்.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 2,
+          "explanation": "A is true: under Article 79, Parliament consists of the President, the Rajya Sabha and the Lok Sabha. R is false: the President is not a member of either House; the President is a part of Parliament without being a member.\n\nA சரி: Article 79 படி Parliament என்பது President, Rajya Sabha, Lok Sabha. R தவறு: President எந்த அவையிலும் உறுப்பினர் அல்ல; உறுப்பினராக இல்லாமலேயே அவர் Parliament-ன் அங்கமாக இருக்கிறார்.",
+          "source_ref": "POL-12 lesson pack, Unit 1 (Lessons 1–3), Art 79",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12A-a-08",
+          "topic": "POL-12A",
+          "concept": "rajya_sabha",
+          "qtype": "statement",
+          "question": "Consider the following statements about the nominated members of the Rajya Sabha:\n1. The maximum strength of the Rajya Sabha is 250, of whom 12 are nominated by the President.\n2. They are nominated from the fields of literature, science, art and social service.\n3. This system of nomination was taken from the Constitution of the USA.\nWhich of the statements given above is/are correct?\n\nRajya Sabha நியமன உறுப்பினர்கள் பற்றிய கூற்றுகளைக் கவனிக்க:\n1. Rajya Sabha-வின் அதிகபட்ச பலம் 250; அதில் 12 பேரை President நியமிக்கிறார்.\n2. இலக்கியம், அறிவியல், கலை, சமூக சேவை ஆகிய துறைகளிலிருந்து அவர்கள் நியமிக்கப்படுகின்றனர்.\n3. இந்த நியமன முறை அமெரிக்க அரசியலமைப்பிலிருந்து எடுக்கப்பட்டது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+            "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3"
+          ],
+          "correct": 0,
+          "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: the system of nominating members to the Rajya Sabha was taken from Ireland, not from the USA.\n\nகூற்று 1, 2 சரி. கூற்று 3 தவறு: Rajya Sabha-வுக்கு உறுப்பினர்களை நியமிக்கும் முறை அயர்லாந்திலிருந்து எடுக்கப்பட்டது; அமெரிக்காவிலிருந்து அல்ல.",
+          "source_ref": "POL-12 lesson pack, Unit 1 (Lessons 1–3), Rajya Sabha (Art 80)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12A-a-09",
+          "topic": "POL-12A",
+          "concept": "rajya_sabha",
+          "qtype": "tricky",
+          "question": "Of the present Rajya Sabha strength of 245, how many are representatives of the Union Territories?\n\nதற்போதைய Rajya Sabha பலமான 245-ல் Union Territories-ன் பிரதிநிதிகள் எத்தனை பேர்?",
+          "options": [
+            "4",
+            "12",
+            "8",
+            "7"
+          ],
+          "correct": 2,
+          "explanation": "245 = 225 from the States + 8 from the Union Territories (Delhi 3, Puducherry 1, Jammu & Kashmir 4) + 12 nominated members. 4 is the old pre-2019 figure; 12 is the number of nominated members.\n\n245 = 225 மாநிலங்கள் + 8 Union Territories (Delhi 3, Puducherry 1, Jammu & Kashmir 4) + 12 நியமன உறுப்பினர்கள். 4 என்பது 2019-க்கு முந்தைய பழைய எண்; 12 என்பது நியமன உறுப்பினர்களின் எண்ணிக்கை.",
+          "source_ref": "POL-12 lesson pack, GV Kaksha PDF Critical Error Corrections 2 (Rajya Sabha Strength); POL-12 lesson pack, Unit 1 (Lessons 1–3), Rajya Sabha (Art 80)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12A-a-10",
+          "topic": "POL-12A",
+          "concept": "rajya_sabha",
+          "qtype": "tricky",
+          "question": "What fixes the term of office of a member of the Rajya Sabha at 6 years?\n\nRajya Sabha உறுப்பினரின் பதவிக்காலம் 6 ஆண்டுகள் என்று நிர்ணயித்திருப்பது எது?",
+          "options": [
+            "Article 83 of the Constitution / அரசியலமைப்பின் Article 83",
+            "Representation of the People Act, 1951",
+            "The Fourth Schedule of the Constitution / அரசியலமைப்பின் Fourth Schedule",
+            "Article 80 of the Constitution / அரசியலமைப்பின் Article 80"
+          ],
+          "correct": 1,
+          "explanation": "The 6-year term is not written in the Constitution; it was fixed by the Representation of the People Act, 1951. The Fourth Schedule deals only with the allocation of seats in the Rajya Sabha.\n\n6 ஆண்டு பதவிக்காலம் அரசியலமைப்பில் எழுதப்படவில்லை; அதை நிர்ணயித்தது Representation of the People Act, 1951. Fourth Schedule சொல்வது Rajya Sabha இட ஒதுக்கீட்டை மட்டுமே.",
+          "source_ref": "POL-12 lesson pack, Unit 1 (Lessons 1–3), Rajya Sabha (Art 80)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12A-a-11",
+          "topic": "POL-12A",
+          "concept": "rajya_sabha",
+          "qtype": "standard",
+          "question": "Which two Articles confer exclusive powers that belong to the Rajya Sabha alone?\n\nRajya Sabha-வுக்கு மட்டுமே உரிய பிரத்யேக அதிகாரங்களை (exclusive powers) வழங்கும் இரு Articles எவை?",
+          "options": [
+            "Articles 108 and 110 / Articles 108 மற்றும் 110",
+            "Articles 352 and 356 / Articles 352 மற்றும் 356",
+            "Articles 102 and 103 / Articles 102 மற்றும் 103",
+            "Articles 249 and 312 / Articles 249 மற்றும் 312"
+          ],
+          "correct": 3,
+          "explanation": "Article 249: a resolution empowering Parliament to legislate on a State List subject; Article 312: a resolution to create a new All-India Service. Articles 108 and 110 relate to the joint sitting and the Money Bill; in those the primacy lies with the Lok Sabha.\n\nArticle 249: State List-ல் சட்டம் இயற்ற Parliament-க்கு அதிகாரம் அளிக்கும் தீர்மானம்; Article 312: புதிய All-India Service உருவாக்கும் தீர்மானம். Articles 108, 110 ஆகியவை joint sitting, Money Bill தொடர்பானவை; அவற்றில் முன்னுரிமை Lok Sabha-வுக்கே.",
+          "source_ref": "POL-12 lesson pack, Unit 1 (Lessons 1–3), 2 Exclusive Powers of Rajya Sabha",
+          "label": "practice",
+          "origin": "rewritten:LP-Q3"
+        },
+        {
+          "id": "POL-12A-a-12",
+          "topic": "POL-12A",
+          "concept": "rajya_sabha",
+          "qtype": "standard",
+          "question": "In the Rajya Sabha, a permanent House, what fraction of the members retire every 2 years?\n\nநிரந்தர அவையான Rajya Sabha-வில் ஒவ்வொரு 2 ஆண்டுக்கும் எத்தனை பங்கு உறுப்பினர்கள் ஓய்வு பெறுகின்றனர்?",
+          "options": [
+            "One-third (1/3) / மூன்றில் ஒரு பங்கு (1/3)",
+            "One-half (1/2) / இரண்டில் ஒரு பங்கு (1/2)",
+            "One-fourth (1/4) / நான்கில் ஒரு பங்கு (1/4)",
+            "One-sixth (1/6) / ஆறில் ஒரு பங்கு (1/6)"
+          ],
+          "correct": 0,
+          "explanation": "The Rajya Sabha is never dissolved; 1/3 of its members retire every 2 years. Working it out as 1/6 from the 6-year term is wrong.\n\nRajya Sabha ஒருபோதும் கலைக்கப்படுவதில்லை; ஒவ்வொரு 2 ஆண்டுக்கும் 1/3 உறுப்பினர்கள் ஓய்வு பெறுகின்றனர். பதவிக்காலம் 6 ஆண்டு என்பதை வைத்து 1/6 என்று கணக்கிடுவது தவறு.",
+          "source_ref": "POL-12 lesson pack, Unit 1 (Lessons 1–3), Rajya Sabha (Art 80)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12A-a-13",
+          "topic": "POL-12A",
+          "concept": "rajya_sabha",
+          "qtype": "application",
+          "question": "A resolution under Article 312 to create a new All-India Service comes up in the Rajya Sabha. If 200 members are present and voting that day, what is the minimum number of votes needed for the resolution to pass?\n\nபுதிய All-India Service ஒன்றை உருவாக்க Article 312 கீழ் Rajya Sabha-வில் தீர்மானம் வருகிறது. அன்று 200 உறுப்பினர்கள் வந்து வாக்களித்தால், தீர்மானம் நிறைவேறக் குறைந்தபட்சம் எத்தனை வாக்குகள் தேவை?",
+          "options": [
+            "101",
+            "123",
+            "134",
+            "164"
+          ],
+          "correct": 2,
+          "explanation": "Article 312 (and Article 249 too) requires 2/3 of the members present and voting: 2/3 of 200 = 133.33; so 134 votes. 164 is 2/3 of the total strength of 245; the total strength does not come into the calculation here.\n\nArticle 312 (Article 249-ம்) கேட்பது வந்திருந்து வாக்களிப்போரில் 2/3: 200-ல் 2/3 = 133.33; எனவே 134 வாக்குகள். 164 என்பது மொத்த பலமான 245-ல் 2/3; இங்கு மொத்த பலம் கணக்கில் வராது.",
+          "source_ref": "POL-12 lesson pack, Unit 1 (Lessons 1–3), 2 Exclusive Powers of Rajya Sabha; POL-12 lesson pack, Unit 3 (Lessons 7–9), 4 Types of Majorities (Special Majority a)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12A-a-14",
+          "topic": "POL-12A",
+          "concept": "membership",
+          "qtype": "standard",
+          "question": "What is the minimum age to become a member of the Rajya Sabha?\n\nRajya Sabha உறுப்பினராவதற்கான குறைந்தபட்ச வயது என்ன?",
+          "options": [
+            "25 years / 25 வயது",
+            "30 years / 30 வயது",
+            "35 years / 35 வயது",
+            "21 years / 21 வயது"
+          ],
+          "correct": 1,
+          "explanation": "Under Article 84, it is 25 years for the Lok Sabha and 30 years for the Rajya Sabha. 35 years is the limit for the President and the Vice-President.\n\nArticle 84 படி Lok Sabha-வுக்கு 25 வயது, Rajya Sabha-வுக்கு 30 வயது. 35 வயது என்பது President, Vice-President ஆகியோருக்கான வரம்பு.",
+          "source_ref": "POL-12 lesson pack, Unit 2 (Lessons 4–6), Age (Art 84)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12A-a-15",
+          "topic": "POL-12A",
+          "concept": "membership",
+          "qtype": "standard",
+          "question": "What penalty does Article 104 impose on an MP who sits and votes in the House without taking the oath?\n\nபதவிப்பிரமாணம் எடுக்காமல் அவையில் அமர்ந்து வாக்களிக்கும் MP-க்கு Article 104 விதிக்கும் அபராதம் எவ்வளவு?",
+          "options": [
+            "₹100 per day / நாள் ஒன்றுக்கு ₹100",
+            "₹1,000 per day / நாள் ஒன்றுக்கு ₹1,000",
+            "₹5,000 per day / நாள் ஒன்றுக்கு ₹5,000",
+            "₹500 per day / நாள் ஒன்றுக்கு ₹500"
+          ],
+          "correct": 3,
+          "explanation": "Under Article 104, the penalty is ₹500 for each day on which the member so sits. It should also be remembered that the provision on the oath is Article 99, while the one on the penalty is Article 104.\n\nArticle 104 படி அவ்வாறு அமரும் ஒவ்வொரு நாளுக்கும் ₹500 அபராதம். பதவிப்பிரமாணம் பற்றிய விதி Article 99; அபராதம் பற்றியது Article 104 என்பதையும் சேர்த்து நினைவில் கொள்ள வேண்டும்.",
+          "source_ref": "POL-12 lesson pack, Unit 2 (Lessons 4–6), Oath (Art 99) மற்றும் penalty (Art 104)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12A-a-16",
+          "topic": "POL-12A",
+          "concept": "membership",
+          "qtype": "statement",
+          "question": "Consider the following statements about Article 101 clause 4 (absence from the House):\n1. The House may declare vacant the seat of an MP who is absent from its meetings for 60 days without the permission of the House.\n2. A period during which the House is prorogued, and a period during which it is adjourned for more than 4 consecutive days, are included in this count of 60 days.\nWhich of the statements given above is/are correct?\n\nArticle 101 clause 4 (அவைக்கு வராமை) பற்றிய கூற்றுகளைக் கவனிக்க:\n1. அவையின் அனுமதியின்றி 60 நாட்கள் கூட்டங்களுக்கு வராத MP-ன் இடத்தை அவை காலியென அறிவிக்கலாம்.\n2. அவை prorogue செய்யப்பட்ட காலமும், தொடர்ந்து 4 நாட்களுக்கு மேல் adjourn செய்யப்பட்ட காலமும் இந்த 60 நாள் கணக்கில் சேர்க்கப்படும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct. Statement 2 is wrong: the period of prorogation and the period of adjournment for more than 4 consecutive days are excluded from the count of 60 days. Changing \"excluded\" into \"included\" is the twist.\n\nகூற்று 1 சரி. கூற்று 2 தவறு: prorogation காலமும், தொடர்ந்து 4 நாட்களுக்கு மேலான adjournment காலமும் 60 நாள் கணக்கிலிருந்து விலக்கப்படுகின்றன. \"விலக்கப்படும்\" என்பதை \"சேர்க்கப்படும்\" என மாற்றியதே திருகல்.",
+          "source_ref": "POL-12 lesson pack, Unit 2 (Lessons 4–6), Absence Vacancy (Art 101(4))",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12A-a-17",
+          "topic": "POL-12A",
+          "concept": "disqualification",
+          "qtype": "tricky",
+          "question": "Who decide the disqualification of an MP (i) under Article 102 (e.g. Office of Profit) and (ii) under the Tenth Schedule (defection), respectively?\n\nஒரு MP-ன் தகுதி நீக்கத்தை (i) Article 102 கீழ் (எ.கா. Office of Profit), (ii) Tenth Schedule கீழ் (கட்சித் தாவல்) முடிவு செய்பவர்கள் முறையே யார்?",
+          "options": [
+            "The President, in accordance with the opinion of the Election Commission; the Presiding Officer of the House / Election Commission-ன் கருத்துப்படி President; அவையின் Presiding Officer",
+            "The Presiding Officer of the House; the President, in accordance with the opinion of the Election Commission / அவையின் Presiding Officer; Election Commission-ன் கருத்துப்படி President",
+            "Supreme Court; Election Commission",
+            "The Election Commission by itself; the President / Election Commission தானே; President"
+          ],
+          "correct": 0,
+          "explanation": "A disqualification under Article 102 is decided, as per Article 103, by the President after obtaining the opinion of the Election Commission; that opinion is binding on the President. A disqualification under the Tenth Schedule is decided by the Speaker or the Rajya Sabha Chairman. Interchanging the two is the usual trap.\n\nArticle 102 தகுதி நீக்கத்தை Article 103 படி Election Commission-ன் கருத்தைப் பெற்று President முடிவு செய்கிறார்; அந்தக் கருத்து அவரைக் கட்டுப்படுத்தும். Tenth Schedule தகுதி நீக்கத்தை Speaker அல்லது Rajya Sabha Chairman முடிவு செய்கிறார். இரண்டையும் இடம் மாற்றுவதே வழக்கமான பொறி.",
+          "source_ref": "POL-12 lesson pack, Unit 2 (Lessons 4–6), Disqualification Decision Trap (Art 103 vs 10th Schedule)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q4"
+        },
+        {
+          "id": "POL-12A-a-18",
+          "topic": "POL-12A",
+          "concept": "disqualification",
+          "qtype": "standard",
+          "question": "The 91st Amendment (2003) removed the 1/3 \"split\" exemption that was in the Tenth Schedule. A merger of what size alone is now exempt?\n\n91வது திருத்தம் (2003), Tenth Schedule-ல் இருந்த 1/3 \"split\" விலக்கை நீக்கிவிட்டது. இப்போது விலக்கு பெறுவது எந்த அளவிலான merger மட்டும்?",
+          "options": [
+            "A merger of 1/2 of the members / 1/2 உறுப்பினர்களின் merger",
+            "A merger of 3/4 of the members / 3/4 உறுப்பினர்களின் merger",
+            "A merger of 2/3 of the members / 2/3 உறுப்பினர்களின் merger",
+            "A merger of 1/3 of the members / 1/3 உறுப்பினர்களின் merger"
+          ],
+          "correct": 2,
+          "explanation": "Now there is an exemption only if 2/3 of the members of a party merge with another party (merger). 1/3 is the figure of the old \"split\" provision that was removed.\n\nஇப்போது ஒரு கட்சியின் 2/3 உறுப்பினர்கள் மற்றொரு கட்சியுடன் இணைந்தால் (merger) மட்டுமே விலக்கு. 1/3 என்பது நீக்கப்பட்ட பழைய \"split\" விதியின் எண்.",
+          "source_ref": "POL-12 lesson pack, Unit 2 (Lessons 4–6), Merger Exception (91st Amend, 2003)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q5"
+        },
+        {
+          "id": "POL-12A-a-19",
+          "topic": "POL-12A",
+          "concept": "disqualification",
+          "qtype": "application",
+          "question": "A person nominated to the Rajya Sabha by the President joins a political party in the 4th month after taking the seat. What is that person's position under the Tenth Schedule?\n\nPresident-ஆல் Rajya Sabha-வுக்கு நியமிக்கப்பட்ட ஒருவர் பதவியேற்ற 4வது மாதத்தில் ஓர் அரசியல் கட்சியில் சேருகிறார். Tenth Schedule படி அவரது நிலை என்ன?",
+          "options": [
+            "Incurs disqualification immediately / உடனடியாகத் தகுதி நீக்கத்துக்கு உள்ளாவார்",
+            "No disqualification; joining a party within 6 months is permitted / தகுதி நீக்கம் இல்லை; 6 மாதத்துக்குள் கட்சியில் சேர அனுமதி உண்டு",
+            "Escapes only if the permission of the President was obtained / President-ன் அனுமதி பெற்றிருந்தால் மட்டும் தப்பிக்கலாம்",
+            "The Election Commission will decide / Election Commission முடிவு செய்யும்"
+          ],
+          "correct": 1,
+          "explanation": "A nominated MP is disqualified only on joining a party after 6 months from taking the seat; joining within 6 months is allowed. An Independent MP does not have this concession: the member is disqualified on joining a party at any time.\n\nNominated MP பதவியேற்று 6 மாதத்துக்குப் பிறகு கட்சியில் சேர்ந்தால்தான் தகுதி நீக்கம்; 6 மாதத்துக்குள் சேரலாம். Independent MP-க்கு இந்தச் சலுகை இல்லை: அவர் எப்போது கட்சியில் சேர்ந்தாலும் தகுதி நீக்கம்.",
+          "source_ref": "POL-12 lesson pack, Unit 2 (Lessons 4–6), Anti-Defection Disqualification (Triggers)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12A-a-20",
+          "topic": "POL-12A",
+          "concept": "disqualification",
+          "qtype": "statement",
+          "question": "Consider the following statements about the Tenth Schedule (anti-defection):\n1. An MP elected as an Independent incurs disqualification on joining a political party.\n2. The decision of the Presiding Officer on disqualification is final; a court cannot review it.\nWhich of the statements given above is/are correct?\n\nTenth Schedule (கட்சித் தாவல் தடை) பற்றிய கூற்றுகளைக் கவனிக்க:\n1. சுயேச்சையாக (Independent) வென்ற MP ஓர் அரசியல் கட்சியில் சேர்ந்தால் தகுதி நீக்கத்துக்கு உள்ளாவார்.\n2. தகுதி நீக்கம் குறித்த Presiding Officer-ன் முடிவு இறுதியானது; அதை நீதிமன்றம் மறுஆய்வு செய்ய முடியாது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct. Statement 2 is wrong: according to the Kihoto Hollohan (1992) judgment, the decision of the Presiding Officer is subject to Judicial Review.\n\nகூற்று 1 சரி. கூற்று 2 தவறு: Kihoto Hollohan (1992) தீர்ப்பின்படி Presiding Officer-ன் முடிவு Judicial Review-க்கு உட்பட்டது.",
+          "source_ref": "POL-12 lesson pack, Unit 2 (Lessons 4–6), Anti-Defection Disqualification (Triggers; Kihoto Hollohan 1992)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12A-a-21",
+          "topic": "POL-12A",
+          "concept": "disqualification",
+          "qtype": "tricky",
+          "question": "Where is the office of Party Whip mentioned?\n\nParty Whip (கட்சி கொறடா) பதவி எதில் குறிப்பிடப்பட்டுள்ளது?",
+          "options": [
+            "Article 105 of the Constitution / அரசியலமைப்பின் Article 105",
+            "The Tenth Schedule of the Constitution / அரசியலமைப்பின் Tenth Schedule",
+            "The Rules of Procedure of the Houses of Parliament / Parliament-ன் அவை நடைமுறை விதிகள்",
+            "Neither in the Constitution nor in the Rules of the House; it is a parliamentary convention / அரசியலமைப்பிலோ அவை விதிகளிலோ இல்லை; அது parliamentary convention"
+          ],
+          "correct": 3,
+          "explanation": "The Whip is found neither in the Constitution nor in the Rules of the House; it is a parliamentary convention. Because defying the Whip can lead to disqualification under the Tenth Schedule, it is a mistake to think that the office itself is mentioned there.\n\nWhip என்பது அரசியலமைப்பிலும் இல்லை, அவை விதிகளிலும் இல்லை; அது ஒரு parliamentary convention. Whip-ஐ மீறினால் Tenth Schedule கீழ் தகுதி நீக்கம் வரலாம் என்பதால், அந்தப் பதவியே அங்கு குறிப்பிடப்பட்டுள்ளது என்று நினைப்பது தவறு.",
+          "source_ref": "POL-12 lesson pack, Unit 2 (Lessons 4–6), Party Whip",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12A-a-22",
+          "topic": "POL-12A",
+          "concept": "disqualification",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): An MP who votes in defiance of the party's 3-line Whip may incur disqualification under the Tenth Schedule.\nReason (R): The office of Party Whip is mentioned in the Constitution.\n\nகூற்று (Assertion - A): கட்சியின் 3-line Whip-ஐ மீறி வாக்களிக்கும் MP, Tenth Schedule கீழ் தகுதி நீக்கத்துக்கு உள்ளாகலாம்.\nகாரணம் (Reason - R): Party Whip என்ற பதவி அரசியலமைப்பில் குறிப்பிடப்பட்டுள்ளது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 2,
+          "explanation": "A is true: defying a 3-line Whip leads to disqualification under the Tenth Schedule. R is false: the office of Whip is found neither in the Constitution nor in the Rules of the House; it is only a parliamentary convention.\n\nA சரி: 3-line Whip-ஐ மீறுவது Tenth Schedule தகுதி நீக்கத்துக்கு வழிவகுக்கும். R தவறு: Whip பதவி அரசியலமைப்பிலும் இல்லை, அவை விதிகளிலும் இல்லை; அது parliamentary convention மட்டுமே.",
+          "source_ref": "POL-12 lesson pack, Unit 2 (Lessons 4–6), Party Whip",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12A-a-23",
+          "topic": "POL-12A",
+          "concept": "speaker",
+          "qtype": "standard",
+          "question": "Which is correct about the oath taken by the Lok Sabha Speaker on assuming office?\n\nLok Sabha Speaker பதவியேற்கும்போது எடுக்கும் பதவிப்பிரமாணம் குறித்து எது சரி?",
+          "options": [
+            "Takes a separate oath as Speaker before the President / President முன் Speaker-க்கான தனிப் பதவிப்பிரமாணம் எடுக்கிறார்",
+            "Takes a separate oath before the Chief Justice of India / இந்தியத் தலைமை நீதிபதி முன் தனிப் பதவிப்பிரமாணம் எடுக்கிறார்",
+            "There is no separate oath; only the one taken as an MP under Article 99 / தனிப் பதவிப்பிரமாணம் இல்லை; Article 99 கீழ் MP-யாக எடுத்ததே",
+            "Takes a separate oath as Speaker before the Pro-tem Speaker / Pro-tem Speaker முன் Speaker-க்கான தனிப் பதவிப்பிரமாணம் எடுக்கிறார்"
+          ],
+          "correct": 2,
+          "explanation": "There is no separate constitutional oath for the Speaker and the Deputy Speaker; there is only the oath taken as an MP under Article 99. The lesson corrects \"a separate oath before the President\" as an error found in old notes.\n\nSpeaker, Deputy Speaker ஆகியோருக்குத் தனி அரசியலமைப்புப் பதவிப்பிரமாணம் இல்லை; Article 99 கீழ் MP-யாக எடுத்த பதவிப்பிரமாணம் மட்டுமே. \"President முன் தனிப் பதவிப்பிரமாணம்\" என்பது பழைய குறிப்புகளில் உள்ள தவறு என்று பாடம் திருத்துகிறது.",
+          "source_ref": "POL-12 lesson pack, GV Kaksha PDF Critical Error Corrections 4 (Speaker Oath Error)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q10"
+        },
+        {
+          "id": "POL-12A-a-24",
+          "topic": "POL-12A",
+          "concept": "speaker",
+          "qtype": "conceptual",
+          "question": "What happens to the office of the Speaker when the Lok Sabha is dissolved?\n\nLok Sabha கலைக்கப்படும்போது Speaker-ன் பதவி என்ன ஆகும்?",
+          "options": [
+            "The office falls vacant as soon as the Lok Sabha is dissolved / Lok Sabha கலைந்தவுடனே பதவி காலியாகிவிடும்",
+            "The Speaker continues in office until immediately before the first meeting of the new Lok Sabha / புதிய Lok Sabha-வின் முதல் கூட்டத்துக்கு நேர் முன்பு வரை அவர் பதவியில் தொடர்வார்",
+            "The Speaker continues in office until a new Speaker is elected / புதிய Speaker தேர்ந்தெடுக்கப்படும் வரை அவர் பதவியில் தொடர்வார்",
+            "The Speaker can continue only if the President permits / President அனுமதித்தால் மட்டும் தொடரலாம்"
+          ],
+          "correct": 1,
+          "explanation": "Even when the Lok Sabha is dissolved, the Speaker does not lose office at once; the Speaker continues until immediately before the first meeting of the new Lok Sabha. \"Until a new Speaker is elected\" looks close, but that is not the limit the provision lays down.\n\nLok Sabha கலைக்கப்பட்டாலும் Speaker உடனே பதவி இழப்பதில்லை; புதிய Lok Sabha-வின் முதல் கூட்டத்துக்கு நேர் முன்பு வரை தொடர்கிறார். \"புதிய Speaker தேர்ந்தெடுக்கப்படும் வரை\" என்பது நெருக்கமாகத் தோன்றினாலும் விதி சொல்லும் எல்லை அதுவல்ல.",
+          "source_ref": "POL-12 lesson pack, Unit 3 (Lessons 7–9), Speaker of Lok Sabha (Arts 93–96)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q11"
+        },
+        {
+          "id": "POL-12A-a-25",
+          "topic": "POL-12A",
+          "concept": "speaker",
+          "qtype": "standard",
+          "question": "What majority is required to remove the Lok Sabha Speaker?\n\nLok Sabha Speaker-ஐப் பதவி நீக்கத் தேவையான பெரும்பான்மை எது?",
+          "options": [
+            "Simple Majority",
+            "2/3 of the total membership of the House / அவையின் மொத்த உறுப்பினர்களில் 2/3",
+            "2/3 of the members present and voting / வந்திருந்து வாக்களிப்போரில் 2/3",
+            "Effective Majority (a majority of all the then members) / Effective Majority (அப்போதுள்ள அனைத்து உறுப்பினர்களின் பெரும்பான்மை)"
+          ],
+          "correct": 3,
+          "explanation": "An Effective Majority of the Lok Sabha is needed to remove the Speaker; 14 days' notice is also mandatory. 2/3 of the total membership is the majority for the impeachment of the President.\n\nSpeaker-ஐ நீக்க Lok Sabha-வின் Effective Majority தேவை; 14 நாட்கள் முன்னறிவிப்பும் கட்டாயம். மொத்த உறுப்பினர்களில் 2/3 என்பது President impeachment-க்கான பெரும்பான்மை.",
+          "source_ref": "POL-12 lesson pack, Unit 3 (Lessons 7–9), Speaker of Lok Sabha (Arts 93–96)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q12"
+        },
+        {
+          "id": "POL-12A-a-26",
+          "topic": "POL-12A",
+          "concept": "speaker",
+          "qtype": "standard",
+          "question": "To whom does the Lok Sabha Speaker submit the letter of resignation?\n\nLok Sabha Speaker தன் ராஜினாமா கடிதத்தை யாரிடம் அளிக்கிறார்?",
+          "options": [
+            "Deputy Speaker",
+            "President",
+            "Prime Minister / பிரதமர்",
+            "Rajya Sabha Chairman"
+          ],
+          "correct": 0,
+          "explanation": "The Speaker submits the resignation to the Deputy Speaker; the Deputy Speaker submits the resignation to the Speaker. Thinking it goes to the President is an easy mistake to make.\n\nSpeaker தன் ராஜினாமாவை Deputy Speaker-இடம் அளிக்கிறார்; Deputy Speaker தன் ராஜினாமாவை Speaker-இடம் அளிக்கிறார். President-இடம் என்று நினைப்பது எளிதில் நடக்கும் தவறு.",
+          "source_ref": "POL-12 lesson pack, Unit 3 (Lessons 7–9), Speaker of Lok Sabha (Arts 93–96)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12A-a-27",
+          "topic": "POL-12A",
+          "concept": "speaker",
+          "qtype": "standard",
+          "question": "By convention, whom does the President appoint as Pro-tem Speaker?\n\nமரபுப்படி Pro-tem Speaker-ஆக President நியமிப்பது யாரை?",
+          "options": [
+            "The most senior member of the previous Lok Sabha / முந்தைய Lok Sabha-வின் மிக மூத்த உறுப்பினரை",
+            "The Speaker of the previous Lok Sabha / முந்தைய Lok Sabha-வின் Speaker-ஐ",
+            "The senior-most member of the newly elected Lok Sabha / புதிதாகத் தேர்ந்தெடுக்கப்பட்ட Lok Sabha-வின் senior-most உறுப்பினரை",
+            "The leader of the ruling party / ஆளும் கட்சியின் தலைவரை"
+          ],
+          "correct": 2,
+          "explanation": "The President appoints the senior-most member (the one who has been a member the greatest number of times) of the newly elected Lok Sabha. The lesson corrects \"the senior member of the previous Lok Sabha\" as an error found in old notes.\n\nபுதிதாகத் தேர்ந்தெடுக்கப்பட்ட Lok Sabha-வின் senior-most (அதிக முறை உறுப்பினராக இருந்த) உறுப்பினரையே President நியமிக்கிறார். \"முந்தைய Lok Sabha-வின் மூத்தவர்\" என்பது பழைய குறிப்புகளில் உள்ள தவறு என்று பாடம் திருத்துகிறது.",
+          "source_ref": "POL-12 lesson pack, GV Kaksha PDF Critical Error Corrections 3 (Pro-tem Speaker Error)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12A-a-28",
+          "topic": "POL-12A",
+          "concept": "speaker",
+          "qtype": "standard",
+          "question": "Whose decision is final on whether a Bill is a Money Bill or not?\n\nஒரு மசோதா Money Bill-ஆ இல்லையா என்பதில் யாருடைய முடிவு இறுதியானது?",
+          "options": [
+            "President",
+            "Lok Sabha Speaker",
+            "Finance Minister / நிதியமைச்சர்",
+            "Rajya Sabha Chairman"
+          ],
+          "correct": 1,
+          "explanation": "Under Article 110 clause 3, the certificate of the Lok Sabha Speaker on a Money Bill is final. The Rajya Sabha Chairman does not have this power.\n\nArticle 110 clause 3 படி Money Bill குறித்து Lok Sabha Speaker-ன் சான்றே இறுதியானது. Rajya Sabha Chairman-க்கு இந்த அதிகாரம் இல்லை.",
+          "source_ref": "POL-12 lesson pack, Unit 3 (Lessons 7–9), Speaker of Lok Sabha (Arts 93–96) (Art 110(3))",
+          "label": "practice",
+          "origin": "rewritten:LP-Q9"
+        },
+        {
+          "id": "POL-12A-a-29",
+          "topic": "POL-12A",
+          "concept": "speaker",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The Lok Sabha Speaker exercises a Casting Vote only when the votes are equal.\nReason (R): The Speaker is not a member of the Lok Sabha.\n\nகூற்று (Assertion - A): Lok Sabha Speaker வாக்குகள் சமமாகும்போது மட்டுமே Casting Vote அளிக்கிறார்.\nகாரணம் (Reason - R): Speaker, Lok Sabha-வின் உறுப்பினர் அல்ல.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 2,
+          "explanation": "A is true: the Speaker's Casting Vote is only for when there is a tie. R is false: the Speaker is elected by the House from among the members of the Lok Sabha. The presiding officer who is not a member of the House is the Rajya Sabha Chairman; the mistake is confusing the Speaker with the Chairman.\n\nA சரி: Speaker-ன் Casting Vote என்பது tie ஏற்படும்போது மட்டுமே. R தவறு: Speaker, Lok Sabha உறுப்பினர்களிடையே இருந்து அவையால் தேர்ந்தெடுக்கப்படுபவர். உறுப்பினராக இல்லாத அவைத் தலைவர் Rajya Sabha Chairman; அவரோடு குழப்புவதே தவறு.",
+          "source_ref": "POL-12 lesson pack, Unit 3 (Lessons 7–9), Speaker of Lok Sabha (Arts 93–96)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12A-a-30",
+          "topic": "POL-12A",
+          "concept": "presiding_lop",
+          "qtype": "tricky",
+          "question": "Which is correct about a joint sitting of Parliament (Article 108)?\n\nParliament-ன் கூட்டுக் கூட்டம் (joint sitting, Article 108) குறித்து எது சரி?",
+          "options": [
+            "The Lok Sabha Speaker presides; the Rajya Sabha Chairman never presides / Lok Sabha Speaker தலைமை தாங்குகிறார்; Rajya Sabha Chairman ஒருபோதும் தலைமை தாங்குவதில்லை",
+            "The Vice-President presides, as Rajya Sabha Chairman / Rajya Sabha Chairman என்ற முறையில் Vice-President தலைமை தாங்குகிறார்",
+            "The President presides / President தலைமை தாங்குகிறார்",
+            "The Speaker and the Rajya Sabha Chairman preside by turns / Speaker, Rajya Sabha Chairman இருவரும் மாறி மாறித் தலைமை தாங்குகின்றனர்"
+          ],
+          "correct": 0,
+          "explanation": "It is the Lok Sabha Speaker who presides over a joint sitting; the Rajya Sabha Chairman (Vice-President) never presides. Certifying a Money Bill and presiding over a joint sitting both belong to the Speaker alone. The President summons the sitting but does not preside.\n\nJoint sitting-க்கு Lok Sabha Speaker-தான் தலைமை; Rajya Sabha Chairman (Vice-President) ஒருபோதும் தலைமை தாங்குவதில்லை. Money Bill சான்று, joint sitting தலைமை ஆகிய இரண்டும் Speaker-க்கு மட்டுமே உரியவை. President கூட்டத்தைக் கூட்டுகிறார்; தலைமை தாங்குவதில்லை.",
+          "source_ref": "POL-12 lesson pack, Unit 3 (Lessons 7–9), Speaker of Lok Sabha (presides over Joint Sitting, Art 108); POL-12 lesson pack, Unit 4 (Lessons 10–12), Joint Sitting (Art 108)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q6"
+        },
+        {
+          "id": "POL-12A-a-31",
+          "topic": "POL-12A",
+          "concept": "presiding_lop",
+          "qtype": "standard",
+          "question": "In which year was the Act that gave statutory recognition to the office of Leader of Opposition enacted?\n\nLeader of Opposition (எதிர்க்கட்சித் தலைவர்) பதவிக்குச் சட்டப்பூர்வ அங்கீகாரம் வழங்கிய சட்டம் எந்த ஆண்டு இயற்றப்பட்டது?",
+          "options": [
+            "1969",
+            "1985",
+            "2003",
+            "1977"
+          ],
+          "correct": 3,
+          "explanation": "The Salary and Allowances of Leaders of Opposition in Parliament Act, 1977 gave this office statutory recognition and the status of a Cabinet Minister. 1985 and 2003 are the years of the amendments relating to anti-defection.\n\nSalary and Allowances of Leaders of Opposition in Parliament Act, 1977 இந்தப் பதவிக்குச் சட்டப்பூர்வ அங்கீகாரத்தையும் Cabinet Minister அந்தஸ்தையும் வழங்கியது. 1985, 2003 ஆகியவை கட்சித் தாவல் தடை தொடர்பான திருத்தங்களின் ஆண்டுகள்.",
+          "source_ref": "POL-12 lesson pack, Unit 3 (Lessons 7–9), Leader of Opposition",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12A-a-32",
+          "topic": "POL-12A",
+          "concept": "presiding_lop",
+          "qtype": "application",
+          "question": "In a Lok Sabha of 543 members, the largest opposition party has only 52 seats. By convention, will its leader get recognition as Leader of Opposition?\n\n543 உறுப்பினர்கள் கொண்ட Lok Sabha-வில் மிகப் பெரிய எதிர்க்கட்சிக்கு 52 இடங்கள் மட்டுமே உள்ளன. மரபுப்படி அதன் தலைவருக்கு Leader of Opposition அங்கீகாரம் கிடைக்குமா?",
+          "options": [
+            "Yes; being the largest opposition party is enough / கிடைக்கும்; மிகப் பெரிய எதிர்க்கட்சி என்பதே போதும்",
+            "Yes; having more than 50 seats is enough / கிடைக்கும்; 50 இடங்களுக்கு மேல் இருந்தால் போதும்",
+            "No; 10% of the seats of the House, that is 55, are needed / கிடைக்காது; அவையின் 10% இடங்கள், அதாவது 55 தேவை",
+            "No; 25% of the seats of the House are needed / கிடைக்காது; அவையின் 25% இடங்கள் தேவை"
+          ],
+          "correct": 2,
+          "explanation": "By convention, the opposition party must have at least 10% of the seats of the House: 55 in the Lok Sabha, 25 in the Rajya Sabha. 52 seats is below that threshold. Being \"the largest opposition party\" alone is not enough.\n\nமரபுப்படி எதிர்க்கட்சி அவையின் குறைந்தது 10% இடங்களைப் பெற்றிருக்க வேண்டும்: Lok Sabha-வில் 55, Rajya Sabha-வில் 25. 52 இடங்கள் அந்த வரம்புக்குக் கீழே. \"மிகப் பெரிய எதிர்க்கட்சி\" என்பது மட்டும் போதாது.",
+          "source_ref": "POL-12 lesson pack, Unit 3 (Lessons 7–9), Leader of Opposition",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12A-a-33",
+          "topic": "POL-12A",
+          "concept": "sessions",
+          "qtype": "standard",
+          "question": "Under Article 85, what is the maximum gap permitted between two sessions of Parliament?\n\nArticle 85 படி Parliament-ன் இரு கூட்டத்தொடர்களுக்கு (sessions) இடையே இருக்கக்கூடிய அதிகபட்ச இடைவெளி எவ்வளவு?",
+          "options": [
+            "3 months / 3 மாதம்",
+            "6 months / 6 மாதம்",
+            "4 months / 4 மாதம்",
+            "1 year / 1 ஆண்டு"
+          ],
+          "correct": 1,
+          "explanation": "There must not be a gap of more than 6 months between two sessions. Guessing 4 months because three sessions are usually held in a year is wrong; that is a convention, not the rule.\n\nஇரு sessions-க்கு இடையே 6 மாதத்துக்கு மேல் இடைவெளி இருக்கக்கூடாது. வழக்கமாக ஆண்டுக்கு மூன்று sessions நடப்பதால் 4 மாதம் என்று ஊகிப்பது தவறு; அது மரபு, விதி அல்ல.",
+          "source_ref": "POL-12 lesson pack, Unit 3 (Lessons 7–9), Sessions (Art 85)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q14"
+        },
+        {
+          "id": "POL-12A-a-34",
+          "topic": "POL-12A",
+          "concept": "sessions",
+          "qtype": "standard",
+          "question": "Who carries out Prorogation, which brings a session to an end?\n\nஒரு கூட்டத்தொடரை முடித்து வைக்கும் Prorogation-ஐச் செய்பவர் யார்?",
+          "options": [
+            "Lok Sabha Speaker",
+            "Prime Minister / பிரதமர்",
+            "Rajya Sabha Chairman",
+            "President"
+          ],
+          "correct": 3,
+          "explanation": "Prorogation (bringing a session to an end) is an act of the President. What the Speaker does is Adjournment, which suspends a sitting; interchanging these two is the trap.\n\nProrogation (session-ஐ முடித்து வைத்தல்) President-ன் செயல். ஒரு sitting-ஐ நிறுத்தி வைக்கும் Adjournment-ஐத்தான் Speaker செய்கிறார்; இவ்விரண்டையும் இடம் மாற்றுவதே பொறி.",
+          "source_ref": "POL-12 lesson pack, Unit 3 (Lessons 7–9), Sessions (Art 85)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12A-a-35",
+          "topic": "POL-12A",
+          "concept": "sessions",
+          "qtype": "statement",
+          "question": "Consider the following statements about the lapse of Bills:\n1. On Prorogation, pending Bills lapse.\n2. On the dissolution of the Lok Sabha, a Bill passed by the Lok Sabha and pending in the Rajya Sabha lapses.\n3. Even on the dissolution of the Lok Sabha, a Bill pending only in the Rajya Sabha does not lapse.\nWhich of the statements given above is/are correct?\n\nமசோதாக்கள் காலாவதியாதல் (lapse) பற்றிய கூற்றுகளைக் கவனிக்க:\n1. Prorogation நடந்தால் நிலுவையில் உள்ள மசோதாக்கள் காலாவதியாகிவிடும்.\n2. Lok Sabha கலைக்கப்பட்டால், Lok Sabha நிறைவேற்றி Rajya Sabha-வில் நிலுவையில் உள்ள மசோதா காலாவதியாகும்.\n3. Lok Sabha கலைக்கப்பட்டாலும், Rajya Sabha-வில் மட்டும் நிலுவையில் உள்ள மசோதா காலாவதியாகாது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+            "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3"
+          ],
+          "correct": 1,
+          "explanation": "Statements 2 and 3 are correct. Statement 1 is wrong: Bills do not lapse on Prorogation. Bills lapse only on the Dissolution of the Lok Sabha; and even then, those pending only in the Rajya Sabha survive.\n\nகூற்று 2, 3 சரி. கூற்று 1 தவறு: Prorogation-ஆல் மசோதாக்கள் காலாவதியாவதில்லை. மசோதாக்கள் காலாவதியாவது Lok Sabha-வின் Dissolution-ஆல்தான்; அதிலும் Rajya Sabha-வில் மட்டும் நிலுவையில் உள்ளவை தப்பிக்கும்.",
+          "source_ref": "POL-12 lesson pack, Unit 3 (Lessons 7–9), Sessions (Art 85) (Prorogation vs Dissolution)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12A-a-36",
+          "topic": "POL-12A",
+          "concept": "sessions",
+          "qtype": "standard",
+          "question": "Under Article 100, what is the Quorum (minimum attendance) required for a House of Parliament to hold a meeting?\n\nArticle 100 படி Parliament-ன் ஓர் அவை கூட்டம் நடத்தத் தேவையான Quorum (குறைந்தபட்ச வருகை) எவ்வளவு?",
+          "options": [
+            "1/10 of the total strength of the House / அவையின் மொத்த பலத்தில் 1/10",
+            "1/4 of the total strength of the House / அவையின் மொத்த பலத்தில் 1/4",
+            "1/3 of the total strength of the House / அவையின் மொத்த பலத்தில் 1/3",
+            "1/2 of the total strength of the House / அவையின் மொத்த பலத்தில் 1/2"
+          ],
+          "correct": 0,
+          "explanation": "The Quorum is 1/10 of the total strength of the House, including the Presiding Officer: 55 in the Lok Sabha, 25 in the Rajya Sabha. 1/2 is the measure for a majority, not the measure for holding a meeting.\n\nQuorum என்பது அவையின் மொத்த பலத்தில் 1/10, Presiding Officer உட்பட: Lok Sabha-வில் 55, Rajya Sabha-வில் 25. 1/2 என்பது பெரும்பான்மைக்கான அளவு; கூட்டம் நடத்துவதற்கான அளவு அல்ல.",
+          "source_ref": "POL-12 lesson pack, Unit 3 (Lessons 7–9), Quorum (Art 100)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q13"
+        },
+        {
+          "id": "POL-12A-a-37",
+          "topic": "POL-12A",
+          "concept": "sessions",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Parliament must meet at least twice a year.\nReason (R): Under Article 85, there must not be a gap of more than 6 months between two sessions.\n\nகூற்று (Assertion - A): Parliament ஆண்டுக்குக் குறைந்தது இரண்டு முறை கூடியாக வேண்டும்.\nகாரணம் (Reason - R): Article 85 படி இரு கூட்டத்தொடர்களுக்கு இடையே 6 மாதத்துக்கு மேல் இடைவெளி இருக்கக்கூடாது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true, and R is the reason for A. The Constitution does not directly say \"two sessions a year\"; that is derived from the 6-month limit on the gap. Three sessions (Budget, Monsoon, Winter) is a convention.\n\nஇரண்டும் சரி; R என்பதே A-க்கான காரணம். \"ஆண்டுக்கு இரண்டு sessions\" என்று அரசியலமைப்பு நேரடியாகச் சொல்லவில்லை; 6 மாத இடைவெளி வரம்பிலிருந்துதான் அது பெறப்படுகிறது. மூன்று sessions (Budget, Monsoon, Winter) என்பது மரபு.",
+          "source_ref": "POL-12 lesson pack, Unit 3 (Lessons 7–9), Sessions (Art 85)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12A-a-38",
+          "topic": "POL-12A",
+          "concept": "majorities",
+          "qtype": "application",
+          "question": "In a Lok Sabha of 543 members, 300 members are present and voting on an ordinary Bill. What is the minimum number of votes needed for a Simple Majority?\n\n543 உறுப்பினர்கள் கொண்ட Lok Sabha-வில் ஒரு சாதாரண மசோதா மீது 300 உறுப்பினர்கள் வந்து வாக்களிக்கின்றனர். Simple Majority-க்குக் குறைந்தபட்சம் எத்தனை வாக்குகள் தேவை?",
+          "options": [
+            "201",
+            "151",
+            "266",
+            "272"
+          ],
+          "correct": 1,
+          "explanation": "A Simple Majority is more than 50% of the members present and voting: more than half of 300 = 151. 272 is more than half of the total strength of 543, that is, the Absolute Majority; an ordinary Bill does not need it.\n\nSimple Majority என்பது வந்திருந்து வாக்களிப்போரில் 50%-க்கு மேல்: 300-ல் பாதிக்கு மேல் = 151. 272 என்பது மொத்த பலமான 543-ல் பாதிக்கு மேல், அதாவது Absolute Majority; சாதாரண மசோதாவுக்கு அது தேவையில்லை.",
+          "source_ref": "POL-12 lesson pack, Unit 3 (Lessons 7–9), 4 Types of Majorities (1. Simple Majority)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12A-a-39",
+          "topic": "POL-12A",
+          "concept": "majorities",
+          "qtype": "application",
+          "question": "In a Lok Sabha of 543 members, 13 seats are vacant. What is the minimum number of votes needed to pass a resolution for the removal of the Speaker?\n\n543 உறுப்பினர்கள் கொண்ட Lok Sabha-வில் 13 இடங்கள் காலியாக உள்ளன. Speaker-ஐ நீக்கும் தீர்மானம் நிறைவேறக் குறைந்தபட்சம் எத்தனை வாக்குகள் தேவை?",
+          "options": [
+            "272",
+            "265",
+            "354",
+            "266"
+          ],
+          "correct": 3,
+          "explanation": "The removal of the Speaker needs an Effective Majority: more than 50% of 530, the total strength minus the vacancies, that is 266. 272 is the Absolute Majority, calculated without deducting the vacancies.\n\nSpeaker நீக்கத்துக்கு Effective Majority: மொத்த பலத்திலிருந்து காலியிடங்களைக் கழித்த 530-ல் 50%-க்கு மேல், அதாவது 266. 272 என்பது காலியிடங்களைக் கழிக்காமல் கணக்கிடும் Absolute Majority.",
+          "source_ref": "POL-12 lesson pack, Unit 3 (Lessons 7–9), 4 Types of Majorities (3. Effective Majority)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12A-a-40",
+          "topic": "POL-12A",
+          "concept": "majorities",
+          "qtype": "tricky",
+          "question": "In which of the following is the Effective Majority not used?\n\nபின்வருவனவற்றில் Effective Majority பயன்படாதது எது?",
+          "options": [
+            "Removal of the Lok Sabha Speaker / Lok Sabha Speaker நீக்கம்",
+            "Removal of the Rajya Sabha Deputy Chairman / Rajya Sabha Deputy Chairman நீக்கம்",
+            "Impeachment of the President / President-ன் impeachment",
+            "Resolution in the Rajya Sabha for the removal of the Vice-President / Rajya Sabha-வில் Vice-President நீக்கத் தீர்மானம்"
+          ],
+          "correct": 2,
+          "explanation": "The Effective Majority is used for the removal of the Vice-President (in the Rajya Sabha), the Speaker, the Deputy Speaker and the Rajya Sabha Deputy Chairman. The impeachment of the President needs 2/3 of the total membership of the House (Article 61).\n\nEffective Majority பயன்படுவது Vice-President (Rajya Sabha-வில்), Speaker, Deputy Speaker, Rajya Sabha Deputy Chairman ஆகியோரின் நீக்கத்துக்கு. President impeachment-க்குத் தேவை அவையின் மொத்த உறுப்பினர்களில் 2/3 (Article 61).",
+          "source_ref": "POL-12 lesson pack, Unit 3 (Lessons 7–9), 4 Types of Majorities (3. Effective Majority; 4d. Art 61)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12A-a-41",
+          "topic": "POL-12A",
+          "concept": "majorities",
+          "qtype": "standard",
+          "question": "What majority is required to impeach the President under Article 61?\n\nArticle 61 கீழ் President-ஐ impeach செய்யத் தேவையான பெரும்பான்மை எது?",
+          "options": [
+            "2/3 of the total membership of the House / அவையின் மொத்த உறுப்பினர்களில் 2/3",
+            "2/3 of the members present and voting / வந்திருந்து வாக்களிப்போரில் 2/3",
+            "2/3 of the members present and voting, and more than 50% of the total strength / வந்திருந்து வாக்களிப்போரில் 2/3 மற்றும் மொத்த பலத்தில் 50%-க்கு மேல்",
+            "Effective Majority"
+          ],
+          "correct": 0,
+          "explanation": "The impeachment of the President needs 2/3 of the total membership of the House; this is the most difficult majority. \"2/3 of the members present and voting + more than 50% of the total strength\" is the majority for amendments under Article 368.\n\nPresident impeachment-க்கு அவையின் மொத்த உறுப்பினர்களில் 2/3 தேவை; இதுவே மிகக் கடினமான பெரும்பான்மை. \"வந்திருந்து வாக்களிப்போரில் 2/3 + மொத்த பலத்தில் 50%-க்கு மேல்\" என்பது Article 368 திருத்தங்களுக்கான பெரும்பான்மை.",
+          "source_ref": "POL-12 lesson pack, Unit 3 (Lessons 7–9), 4 Types of Majorities (4d. Art 61)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12A-a-42",
+          "topic": "POL-12A",
+          "concept": "majorities",
+          "qtype": "statement",
+          "question": "Consider the following statements about the Special Majority:\n1. A resolution under Article 249 requires 2/3 of the total membership of the House.\n2. An amendment of the Constitution under Article 368 requires 2/3 of the members present and voting, and more than 50% of the total strength of the House.\nWhich of the statements given above is/are correct?\n\nSpecial Majority பற்றிய கூற்றுகளைக் கவனிக்க:\n1. Article 249 தீர்மானத்துக்கு அவையின் மொத்த உறுப்பினர்களில் 2/3 தேவை.\n2. Article 368 கீழ் அரசியலமைப்புத் திருத்தத்துக்கு, வந்திருந்து வாக்களிப்போரில் 2/3 மற்றும் அவையின் மொத்த பலத்தில் 50%-க்கு மேல் தேவை.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 1,
+          "explanation": "Statement 2 is correct. Statement 1 is wrong: Article 249 (and Article 312 too) requires only 2/3 of the members present and voting. 2/3 of the total membership is the measure for impeachment under Article 61.\n\nகூற்று 2 சரி. கூற்று 1 தவறு: Article 249 (Article 312-ம்) கேட்பது வந்திருந்து வாக்களிப்போரில் 2/3 மட்டுமே. மொத்த உறுப்பினர்களில் 2/3 என்பது Article 61 impeachment-க்கான அளவு.",
+          "source_ref": "POL-12 lesson pack, Unit 3 (Lessons 7–9), 4 Types of Majorities (4. Special Majority a, b, d)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12A-a-43",
+          "topic": "POL-12A",
+          "concept": "majorities",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The removal of a Supreme Court judge requires a Special Majority of 2/3 of the members present and voting, and more than 50% of the total strength of the House.\nReason (R): The impeachment of the President requires 2/3 of the total membership of the House.\n\nகூற்று (Assertion - A): Supreme Court நீதிபதியை நீக்க, வந்திருந்து வாக்களிப்போரில் 2/3 மற்றும் அவையின் மொத்த பலத்தில் 50%-க்கு மேல் என்ற Special Majority தேவை.\nகாரணம் (Reason - R): President-ன் impeachment-க்கு அவையின் மொத்த உறுப்பினர்களில் 2/3 தேவை.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both are true facts; but one is not the reason for the other. They are two different kinds of Special Majority: the removal of judges follows the Article 368 kind; the impeachment of the President is a separate, still more difficult kind.\n\nஇரண்டும் சரியான உண்மைகள்; ஆனால் ஒன்று மற்றொன்றுக்கான காரணம் அல்ல. அவை Special Majority-யின் இரு வேறு வகைகள்: நீதிபதிகள் நீக்கம் Article 368 வகையைப் பின்பற்றுகிறது; President impeachment தனியான, இன்னும் கடினமான வகை.",
+          "source_ref": "POL-12 lesson pack, Unit 3 (Lessons 7–9), 4 Types of Majorities (4b மற்றும் 4d)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12A-a-44",
+          "topic": "POL-12A",
+          "concept": "majorities",
+          "qtype": "conceptual",
+          "question": "What majority is required for a No-Confidence Motion to be passed in the Lok Sabha?\n\nLok Sabha-வில் No-Confidence Motion நிறைவேறத் தேவையான பெரும்பான்மை எது?",
+          "options": [
+            "Absolute Majority",
+            "Effective Majority",
+            "Special Majority",
+            "Simple Majority"
+          ],
+          "correct": 3,
+          "explanation": "A Simple Majority is enough for a No-Confidence Motion: more than 50% of the members present and voting. It is a mistake to think that, because the motion brings down the government, it needs more than half of the total strength (Absolute Majority).\n\nNo-Confidence Motion-க்கு Simple Majority போதும்: வந்திருந்து வாக்களிப்போரில் 50%-க்கு மேல். அரசைக் கவிழ்க்கும் தீர்மானம் என்பதால் மொத்த பலத்தில் பாதிக்கு மேல் (Absolute Majority) வேண்டும் என்று நினைப்பது தவறு.",
+          "source_ref": "POL-12 lesson pack, Unit 3 (Lessons 7–9), 4 Types of Majorities (1. Simple Majority)",
+          "label": "practice",
+          "origin": "new"
+        }
+      ]
+    }
+  ]
+}

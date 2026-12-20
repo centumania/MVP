@@ -8,15 +8,70 @@
   "parts": [
     {
       "key": "POL-01-a",
-      "title": "கோரிக்கை முதல் வரைவுக்குழு வரை (1934 – 1949)",
+      "title": "Constituent Assembly",
       "start_s": 0,
-      "end_s": 993,
+      "end_s": 2000,
       "concepts": [
-        { "key": "demand", "title": "அரசியலமைப்பு நிர்ணய சபைக்கான கோரிக்கை (1934–1942) மற்றும் அமைச்சரவைத் தூதுக்குழு 1946", "start_s": 0, "end_s": 204 },
-        { "key": "composition", "title": "சபையின் அமைப்பு: 389 இடங்கள், மறைமுகத் தேர்தல், பிரிவினைக்குப் பின் 299, பெண் உறுப்பினர்கள்", "start_s": 204, "end_s": 434 },
-        { "key": "sittings", "title": "டிசம்பர் 1946 கூட்டங்கள், தலைமை, குறிக்கோள் தீர்மானம், இரட்டைப் பணி", "start_s": 434, "end_s": 665 },
-        { "key": "committees", "title": "முக்கியக் குழுக்களும் அவற்றின் தலைவர்களும்", "start_s": 665, "end_s": 780 },
-        { "key": "drafting", "title": "வரைவுக்குழு (29 ஆகஸ்ட் 1947) மற்றும் அரசியலமைப்பை உருவாக்க எடுத்த காலம்", "start_s": 780, "end_s": 993 }
+        {
+          "key": "demand",
+          "title": "அரசியலமைப்பு நிர்ணய சபைக்கான கோரிக்கை (1934–1942) மற்றும் அமைச்சரவைத் தூதுக்குழு 1946",
+          "start_s": 0,
+          "end_s": 204
+        },
+        {
+          "key": "composition",
+          "title": "சபையின் அமைப்பு: 389 இடங்கள், மறைமுகத் தேர்தல், பிரிவினைக்குப் பின் 299, பெண் உறுப்பினர்கள்",
+          "start_s": 204,
+          "end_s": 434
+        },
+        {
+          "key": "sittings",
+          "title": "டிசம்பர் 1946 கூட்டங்கள், தலைமை, குறிக்கோள் தீர்மானம், இரட்டைப் பணி",
+          "start_s": 434,
+          "end_s": 665
+        },
+        {
+          "key": "committees",
+          "title": "முக்கியக் குழுக்களும் அவற்றின் தலைவர்களும்",
+          "start_s": 665,
+          "end_s": 780
+        },
+        {
+          "key": "drafting",
+          "title": "வரைவுக்குழு (29 ஆகஸ்ட் 1947) மற்றும் அரசியலமைப்பை உருவாக்க எடுத்த காலம்",
+          "start_s": 780,
+          "end_s": 993
+        },
+        {
+          "key": "adoption",
+          "title": "26 நவம்பர் 1949 (ஏற்பு) – 26 ஜனவரி 1950 (நடைமுறை), Article 394, தேசியச் சின்னங்கள்",
+          "start_s": 993,
+          "end_s": 1172
+        },
+        {
+          "key": "parts",
+          "title": "பாகங்கள்: 22-லிருந்து 25 ஆனது எப்படி",
+          "start_s": 1172,
+          "end_s": 1372
+        },
+        {
+          "key": "schedules",
+          "title": "12 அட்டவணைகள் மற்றும் ஆறாவது அட்டவணை (AMTM)",
+          "start_s": 1372,
+          "end_s": 1550
+        },
+        {
+          "key": "features",
+          "title": "சிறப்பம்சங்களும் சபை மீதான விமர்சனங்களும்",
+          "start_s": 1550,
+          "end_s": 1693
+        },
+        {
+          "key": "sources",
+          "title": "அரசியலமைப்பின் மூலங்கள்: 1935 சட்டம் + 10 நாடுகள்",
+          "start_s": 1693,
+          "end_s": 1879
+        }
       ],
       "questions": [
         {
@@ -24,10 +79,15 @@
           "topic": "POL-01",
           "concept": "demand",
           "qtype": "standard",
-          "question": "இந்தியாவுக்கு ஓர் அரசியலமைப்பு நிர்ணய சபை (Constituent Assembly) வேண்டும் என்ற கருத்தை 1934-ல் முதன்முதலில் முன்வைத்தவர் யார்?",
-          "options": ["ஜவஹர்லால் நேரு", "எம். என். ராய்", "டாக்டர் பி. ஆர். அம்பேத்கர்", "சர் பி. என். ராவ்"],
+          "question": "Who first put forward, in 1934, the idea of a Constituent Assembly for India?\n\nஇந்தியாவுக்கு ஓர் அரசியலமைப்பு நிர்ணய சபை (Constituent Assembly) வேண்டும் என்ற கருத்தை 1934-ல் முதன்முதலில் முன்வைத்தவர் யார்?",
+          "options": [
+            "Jawaharlal Nehru / ஜவஹர்லால் நேரு",
+            "M. N. Roy / எம். என். ராய்",
+            "Dr. B. R. Ambedkar / டாக்டர் பி. ஆர். அம்பேத்கர்",
+            "Sir B. N. Rau / சர் பி. என். ராவ்"
+          ],
           "correct": 1,
-          "explanation": "1934-ல் எம். என். ராய் இந்தக் கருத்தை முதலில் முன்வைத்தார். நேரு 1938-ல்தான், வயதுவந்தோர் வாக்குரிமை மூலம் தேர்ந்தெடுக்கப்படும் சபையே அரசியலமைப்பை எழுத வேண்டும் என்று அறிவித்தார்; எனவே நேரு என்பது தவறான விடை.",
+          "explanation": "M. N. Roy first put forward this idea in 1934. Nehru declared only in 1938 that an Assembly elected by adult franchise should write the Constitution; so Nehru is the wrong answer.\n\n1934-ல் எம். என். ராய் இந்தக் கருத்தை முதலில் முன்வைத்தார். நேரு 1938-ல்தான், வயதுவந்தோர் வாக்குரிமை மூலம் தேர்ந்தெடுக்கப்படும் சபையே அரசியலமைப்பை எழுத வேண்டும் என்று அறிவித்தார்; எனவே நேரு என்பது தவறான விடை.",
           "source_ref": "POL-01 record P0001 (Key_Facts 1; claim P0001-C1)",
           "label": "practice",
           "origin": "rewritten:LP-Q1"
@@ -37,10 +97,15 @@
           "topic": "POL-01",
           "concept": "demand",
           "qtype": "statement",
-          "question": "பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. 1935-ல் இந்திய தேசிய காங்கிரஸ் அரசியலமைப்பு நிர்ணய சபையை அதிகாரப்பூர்வமாகக் கோரியது.\n2. 1940 ஆகஸ்ட் அறிக்கையில் (August Offer) பிரிட்டிஷ் அரசு இந்தக் கோரிக்கையைக் கொள்கையளவில் ஏற்றது.\n3. 1942 கிரிப்ஸ் தூதுக்குழுவின் திட்டத்தின் கீழ்தான் அரசியலமைப்பு நிர்ணய சபை அமைக்கப்பட்டது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
-          "options": ["1 மட்டும்", "2 மற்றும் 3 மட்டும்", "1 மற்றும் 2 மட்டும்", "1, 2 மற்றும் 3"],
+          "question": "Consider the following statements:\n1. In 1935 the Indian National Congress officially demanded a Constituent Assembly.\n2. In the August Offer of 1940 the British Government accepted this demand in principle.\n3. The Constituent Assembly was set up under the scheme of the Cripps Mission of 1942.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. 1935-ல் இந்திய தேசிய காங்கிரஸ் அரசியலமைப்பு நிர்ணய சபையை அதிகாரப்பூர்வமாகக் கோரியது.\n2. 1940 ஆகஸ்ட் அறிக்கையில் (August Offer) பிரிட்டிஷ் அரசு இந்தக் கோரிக்கையைக் கொள்கையளவில் ஏற்றது.\n3. 1942 கிரிப்ஸ் தூதுக்குழுவின் திட்டத்தின் கீழ்தான் அரசியலமைப்பு நிர்ணய சபை அமைக்கப்பட்டது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3"
+          ],
           "correct": 2,
-          "explanation": "கூற்று 1, 2 சரி. கூற்று 3 தவறு: 1942 கிரிப்ஸ் தூதுக்குழுவின் முன்மொழிவு நிராகரிக்கப்பட்டது; சபை அமைந்தது 1946 அமைச்சரவைத் தூதுக்குழுத் திட்டத்தின் (Cabinet Mission Plan) கீழ். 1942-ஐயும் 1946-ஐயும் மாற்றிப் போடுவதுதான் இங்குள்ள பொறி.",
+          "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: the proposal of the Cripps Mission of 1942 was rejected; the Assembly was set up under the Cabinet Mission Plan of 1946. Swapping 1942 and 1946 is the trap here.\n\nகூற்று 1, 2 சரி. கூற்று 3 தவறு: 1942 கிரிப்ஸ் தூதுக்குழுவின் முன்மொழிவு நிராகரிக்கப்பட்டது; சபை அமைந்தது 1946 அமைச்சரவைத் தூதுக்குழுத் திட்டத்தின் (Cabinet Mission Plan) கீழ். 1942-ஐயும் 1946-ஐயும் மாற்றிப் போடுவதுதான் இங்குள்ள பொறி.",
           "source_ref": "POL-01 record P0001 (Key_Facts 2–4; Exam_Trap)",
           "label": "practice",
           "origin": "new"
@@ -50,10 +115,15 @@
           "topic": "POL-01",
           "concept": "demand",
           "qtype": "standard",
-          "question": "1946-ல் இந்தியா வந்த அமைச்சரவைத் தூதுக்குழுவின் (Cabinet Mission) தலைவர் யார்?",
-          "options": ["லார்ட் பெதிக்-லாரன்ஸ்", "சர் ஸ்டாஃபோர்ட் கிரிப்ஸ்", "ஏ. வி. அலெக்சாண்டர்", "லார்ட் மவுண்ட்பேட்டன்"],
+          "question": "Who headed the Cabinet Mission that came to India in 1946?\n\n1946-ல் இந்தியா வந்த அமைச்சரவைத் தூதுக்குழுவின் (Cabinet Mission) தலைவர் யார்?",
+          "options": [
+            "Lord Pethick-Lawrence / லார்ட் பெதிக்-லாரன்ஸ்",
+            "Sir Stafford Cripps / சர் ஸ்டாஃபோர்ட் கிரிப்ஸ்",
+            "A. V. Alexander / ஏ. வி. அலெக்சாண்டர்",
+            "Lord Mountbatten / லார்ட் மவுண்ட்பேட்டன்"
+          ],
           "correct": 0,
-          "explanation": "மூன்று உறுப்பினர்கள் கொண்ட இந்தக் குழுவின் தலைவர் லார்ட் பெதிக்-லாரன்ஸ்; மற்ற இருவர் கிரிப்ஸ், அலெக்சாண்டர் (PCA). கிரிப்ஸ் இந்தக் குழுவில் உறுப்பினர் மட்டுமே, தலைவர் அல்ல.",
+          "explanation": "The head of this three-member Mission was Lord Pethick-Lawrence; the other two were Cripps and Alexander (PCA). Cripps was only a member of this Mission, not its head.\n\nமூன்று உறுப்பினர்கள் கொண்ட இந்தக் குழுவின் தலைவர் லார்ட் பெதிக்-லாரன்ஸ்; மற்ற இருவர் கிரிப்ஸ், அலெக்சாண்டர் (PCA). கிரிப்ஸ் இந்தக் குழுவில் உறுப்பினர் மட்டுமே, தலைவர் அல்ல.",
           "source_ref": "POL-01 record P0001 (Key_Facts 4; claim P0001-C2)",
           "label": "practice",
           "origin": "rewritten:LP-Q2"
@@ -63,15 +133,15 @@
           "topic": "POL-01",
           "concept": "demand",
           "qtype": "tricky",
-          "question": "சர் ஸ்டாஃபோர்ட் கிரிப்ஸ் பற்றிய சரியான கூற்று எது?",
+          "question": "Which of the following statements about Sir Stafford Cripps is correct?\n\nசர் ஸ்டாஃபோர்ட் கிரிப்ஸ் பற்றிய சரியான கூற்று எது?",
           "options": [
-            "1940 ஆகஸ்ட் அறிக்கையை வெளியிட்டவர் அவரே",
-            "1946 அமைச்சரவைத் தூதுக்குழுவின் தலைவராக இருந்தார்",
-            "1942-ல் மட்டுமே இந்தியா வந்தார்; 1946 குழுவில் அவர் இடம்பெறவில்லை",
-            "1942-ல் தம் பெயரிலான தூதுக்குழுவுடன் வந்தார்; 1946 அமைச்சரவைத் தூதுக்குழுவின் மூன்று உறுப்பினர்களில் ஒருவராகவும் இருந்தார்"
+            "It was Cripps who issued the August Offer of 1940 / 1940 ஆகஸ்ட் அறிக்கையை வெளியிட்டவர் அவரே",
+            "He was the head of the Cabinet Mission of 1946 / 1946 அமைச்சரவைத் தூதுக்குழுவின் தலைவராக இருந்தார்",
+            "He came to India only in 1942; he was not part of the 1946 Mission / 1942-ல் மட்டுமே இந்தியா வந்தார்; 1946 குழுவில் அவர் இடம்பெறவில்லை",
+            "He came in 1942 with the Mission named after him; he was also one of the three members of the Cabinet Mission of 1946 / 1942-ல் தம் பெயரிலான தூதுக்குழுவுடன் வந்தார்; 1946 அமைச்சரவைத் தூதுக்குழுவின் மூன்று உறுப்பினர்களில் ஒருவராகவும் இருந்தார்"
           ],
           "correct": 3,
-          "explanation": "கிரிப்ஸ் 1942-ல் கிரிப்ஸ் தூதுக்குழுவுடன் வந்தார்; அது தோல்வியடைந்தது. 1946-ல் பெதிக்-லாரன்ஸ் தலைமையிலான அமைச்சரவைத் தூதுக்குழுவில் மூவரில் ஒருவராக மீண்டும் வந்தார். 1946 குழுவின் தலைவர் அவர் அல்ல என்பதுதான் அடிக்கடி தவறவிடப்படும் இடம்.",
+          "explanation": "Cripps came in 1942 with the Cripps Mission; it failed. In 1946 he came again as one of the three members of the Cabinet Mission headed by Pethick-Lawrence. That he was not the head of the 1946 Mission is the point that is often missed.\n\nகிரிப்ஸ் 1942-ல் கிரிப்ஸ் தூதுக்குழுவுடன் வந்தார்; அது தோல்வியடைந்தது. 1946-ல் பெதிக்-லாரன்ஸ் தலைமையிலான அமைச்சரவைத் தூதுக்குழுவில் மூவரில் ஒருவராக மீண்டும் வந்தார். 1946 குழுவின் தலைவர் அவர் அல்ல என்பதுதான் அடிக்கடி தவறவிடப்படும் இடம்.",
           "source_ref": "POL-01 record P0001 (Memory: Confusion_Shield)",
           "label": "practice",
           "origin": "new"
@@ -81,10 +151,15 @@
           "topic": "POL-01",
           "concept": "composition",
           "qtype": "standard",
-          "question": "அரசியலமைப்பு நிர்ணய சபையின் தொடக்க மொத்த இடங்கள் 389. ஆளுநர் மாகாணங்கள் + தலைமை ஆணையர் மாகாணங்கள் + சுதேச சமஸ்தானங்கள் என்ற வரிசையில் இதன் சரியான பிரிவு எது?",
-          "options": ["293 + 3 + 93", "292 + 4 + 93", "296 + 4 + 89", "229 + 70 + 90"],
+          "question": "The initial total strength of the Constituent Assembly was 389 seats. Which is the correct break-up, in the order Governors' Provinces + Chief Commissioners' Provinces + Princely States?\n\nஅரசியலமைப்பு நிர்ணய சபையின் தொடக்க மொத்த இடங்கள் 389. ஆளுநர் மாகாணங்கள் + தலைமை ஆணையர் மாகாணங்கள் + சுதேச சமஸ்தானங்கள் என்ற வரிசையில் இதன் சரியான பிரிவு எது?",
+          "options": [
+            "293 + 3 + 93",
+            "292 + 4 + 93",
+            "296 + 4 + 89",
+            "229 + 70 + 90"
+          ],
           "correct": 1,
-          "explanation": "292 (ஆளுநர் மாகாணங்கள்) + 4 (தலைமை ஆணையர் மாகாணங்கள்) = 296 பிரிட்டிஷ் இந்திய இடங்கள்; அதனுடன் 93 சமஸ்தான இடங்கள் சேர்ந்து 389. '293 + 3' என்பது கூட்டுத்தொகை சரியாக வந்தாலும் தவறான பிரிவு.",
+          "explanation": "292 (Governors' Provinces) + 4 (Chief Commissioners' Provinces) = 296 British Indian seats; with the 93 seats of the Princely States, the total is 389. '293 + 3' gives the right sum but is the wrong break-up.\n\n292 (ஆளுநர் மாகாணங்கள்) + 4 (தலைமை ஆணையர் மாகாணங்கள்) = 296 பிரிட்டிஷ் இந்திய இடங்கள்; அதனுடன் 93 சமஸ்தான இடங்கள் சேர்ந்து 389. '293 + 3' என்பது கூட்டுத்தொகை சரியாக வந்தாலும் தவறான பிரிவு.",
           "source_ref": "POL-01 record P0002 (Core_Fact; claim P0002-C1)",
           "label": "practice",
           "origin": "rewritten:LP-Q3"
@@ -94,15 +169,15 @@
           "topic": "POL-01",
           "concept": "composition",
           "qtype": "conceptual",
-          "question": "அரசியலமைப்பு நிர்ணய சபை 'பகுதி தேர்ந்தெடுக்கப்பட்ட, பகுதி நியமிக்கப்பட்ட' அமைப்பு என்று ஏன் சொல்லப்படுகிறது?",
+          "question": "Why is the Constituent Assembly described as a 'partly elected and partly nominated' body?\n\nஅரசியலமைப்பு நிர்ணய சபை 'பகுதி தேர்ந்தெடுக்கப்பட்ட, பகுதி நியமிக்கப்பட்ட' அமைப்பு என்று ஏன் சொல்லப்படுகிறது?",
           "options": [
-            "பாதி உறுப்பினர்களை மக்கள் நேரடியாகத் தேர்ந்தெடுத்தனர்; மீதியை வைஸ்ராய் நியமித்தார்",
-            "காங்கிரஸ் உறுப்பினர்கள் தேர்ந்தெடுக்கப்பட்டனர்; முஸ்லிம் லீக் உறுப்பினர்கள் நியமிக்கப்பட்டனர்",
-            "பிரிட்டிஷ் இந்திய இடங்களுக்கு மாகாண சட்டமன்ற உறுப்பினர்கள் மறைமுகமாகத் தேர்ந்தெடுத்தனர்; சமஸ்தான இடங்களுக்கு சமஸ்தானத் தலைவர்கள் நியமித்தனர்",
-            "ஆண் உறுப்பினர்கள் தேர்ந்தெடுக்கப்பட்டனர்; பெண் உறுப்பினர்கள் நியமிக்கப்பட்டனர்"
+            "Half of the members were directly elected by the people; the rest were nominated by the Viceroy / பாதி உறுப்பினர்களை மக்கள் நேரடியாகத் தேர்ந்தெடுத்தனர்; மீதியை வைஸ்ராய் நியமித்தார்",
+            "The Congress members were elected; the Muslim League members were nominated / காங்கிரஸ் உறுப்பினர்கள் தேர்ந்தெடுக்கப்பட்டனர்; முஸ்லிம் லீக் உறுப்பினர்கள் நியமிக்கப்பட்டனர்",
+            "For the British Indian seats, the members of the provincial legislative assemblies elected indirectly; for the seats of the Princely States, the heads of the States nominated / பிரிட்டிஷ் இந்திய இடங்களுக்கு மாகாண சட்டமன்ற உறுப்பினர்கள் மறைமுகமாகத் தேர்ந்தெடுத்தனர்; சமஸ்தான இடங்களுக்கு சமஸ்தானத் தலைவர்கள் நியமித்தனர்",
+            "The men members were elected; the women members were nominated / ஆண் உறுப்பினர்கள் தேர்ந்தெடுக்கப்பட்டனர்; பெண் உறுப்பினர்கள் நியமிக்கப்பட்டனர்"
           ],
           "correct": 2,
-          "explanation": "பிரிட்டிஷ் இந்தியாவின் 296 இடங்கள் மாகாண சட்டமன்ற உறுப்பினர்களால் விகிதாசாரப் பிரதிநிதித்துவ (ஒற்றை மாற்று வாக்கு) முறையில் மறைமுகமாக நிரப்பப்பட்டன; 93 சமஸ்தான இடங்கள் நியமனம் மூலம். மக்கள் நேரடியாக வாக்களிக்கவில்லை, வைஸ்ராய் நியமிக்கவும் இல்லை.",
+          "explanation": "The 296 seats of British India were filled indirectly by the members of the provincial legislative assemblies under proportional representation (single transferable vote); the 93 seats of the Princely States were filled by nomination. The people did not vote directly, nor did the Viceroy nominate.\n\nபிரிட்டிஷ் இந்தியாவின் 296 இடங்கள் மாகாண சட்டமன்ற உறுப்பினர்களால் விகிதாசாரப் பிரதிநிதித்துவ (ஒற்றை மாற்று வாக்கு) முறையில் மறைமுகமாக நிரப்பப்பட்டன; 93 சமஸ்தான இடங்கள் நியமனம் மூலம். மக்கள் நேரடியாக வாக்களிக்கவில்லை, வைஸ்ராய் நியமிக்கவும் இல்லை.",
           "source_ref": "POL-01 record P0002 (Key_Facts 2–3; One_Line)",
           "label": "practice",
           "origin": "rewritten:LP-Q5"
@@ -112,15 +187,15 @@
           "topic": "POL-01",
           "concept": "composition",
           "qtype": "application",
-          "question": "ஒரு மாணவர் தன் குறிப்பில், 'நேரு 1938-ல் கோரியபடியே, அரசியலமைப்பு நிர்ணய சபை உறுப்பினர்களை மக்கள் வயதுவந்தோர் வாக்குரிமை மூலம் நேரடியாகத் தேர்ந்தெடுத்தனர்' என்று எழுதியுள்ளார். இதை எப்படித் திருத்த வேண்டும்?",
+          "question": "A student has written in the notes: 'As Nehru demanded in 1938, the people directly elected the members of the Constituent Assembly by adult franchise.' How should this be corrected?\n\nஒரு மாணவர் தன் குறிப்பில், 'நேரு 1938-ல் கோரியபடியே, அரசியலமைப்பு நிர்ணய சபை உறுப்பினர்களை மக்கள் வயதுவந்தோர் வாக்குரிமை மூலம் நேரடியாகத் தேர்ந்தெடுத்தனர்' என்று எழுதியுள்ளார். இதை எப்படித் திருத்த வேண்டும்?",
           "options": [
-            "நேரு 1938-ல் வயதுவந்தோர் வாக்குரிமையைக் கோரியது உண்மை; ஆனால் நடைமுறையில் மாகாண சட்டமன்ற உறுப்பினர்களே மறைமுகமாகத் தேர்ந்தெடுத்தனர்",
-            "திருத்தம் தேவையில்லை; குறிப்பு முழுவதும் சரி",
-            "நேரு அப்படி எதுவும் கோரவில்லை; ஆனால் தேர்தல் நேரடியாகவே நடந்தது",
-            "எல்லா உறுப்பினர்களும் பிரிட்டிஷ் அரசால் நியமிக்கப்பட்டனர் என்று மாற்ற வேண்டும்"
+            "It is true that Nehru demanded adult franchise in 1938; but in practice it was the members of the provincial legislative assemblies who elected indirectly / நேரு 1938-ல் வயதுவந்தோர் வாக்குரிமையைக் கோரியது உண்மை; ஆனால் நடைமுறையில் மாகாண சட்டமன்ற உறுப்பினர்களே மறைமுகமாகத் தேர்ந்தெடுத்தனர்",
+            "No correction is needed; the note is entirely correct / திருத்தம் தேவையில்லை; குறிப்பு முழுவதும் சரி",
+            "Nehru made no such demand; but the election was indeed direct / நேரு அப்படி எதுவும் கோரவில்லை; ஆனால் தேர்தல் நேரடியாகவே நடந்தது",
+            "It should be changed to say that all the members were nominated by the British Government / எல்லா உறுப்பினர்களும் பிரிட்டிஷ் அரசால் நியமிக்கப்பட்டனர் என்று மாற்ற வேண்டும்"
           ],
           "correct": 0,
-          "explanation": "1938-ல் நேரு, வயதுவந்தோர் வாக்குரிமையில் தேர்ந்தெடுக்கப்படும் சபையைக் கோரினார். ஆனால் 1946-ல் அமைந்த சபை, 1935 சட்டத்தின் வரையறுக்கப்பட்ட வாக்குரிமையில் தேர்வான மாகாண சட்டமன்ற உறுப்பினர்களால் மறைமுகமாகத் தேர்ந்தெடுக்கப்பட்டது. கோரிக்கையையும் நடைமுறையையும் ஒன்றாக நினைப்பதே தவறு.",
+          "explanation": "In 1938 Nehru demanded an Assembly elected by adult franchise. But the Assembly set up in 1946 was elected indirectly by the members of the provincial legislative assemblies, who had themselves been elected on the limited franchise of the 1935 Act. The mistake is to treat the demand and the practice as the same.\n\n1938-ல் நேரு, வயதுவந்தோர் வாக்குரிமையில் தேர்ந்தெடுக்கப்படும் சபையைக் கோரினார். ஆனால் 1946-ல் அமைந்த சபை, 1935 சட்டத்தின் வரையறுக்கப்பட்ட வாக்குரிமையில் தேர்வான மாகாண சட்டமன்ற உறுப்பினர்களால் மறைமுகமாகத் தேர்ந்தெடுக்கப்பட்டது. கோரிக்கையையும் நடைமுறையையும் ஒன்றாக நினைப்பதே தவறு.",
           "source_ref": "POL-01 record P0001 (Key_Facts 2); record P0002 (Exam_Trap)",
           "label": "practice",
           "origin": "new"
@@ -130,10 +205,15 @@
           "topic": "POL-01",
           "concept": "composition",
           "qtype": "statement",
-          "question": "பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. பிரிவினைக்குப் பிறகு இந்திய அரசியலமைப்பு நிர்ணய சபையின் பலம் 299 ஆனது.\n2. அந்த 299-ல் 229 பேர் சுதேச சமஸ்தானங்களிலிருந்தும் 70 பேர் மாகாணங்களிலிருந்தும் வந்தவர்கள்.\n3. ஜூலை–ஆகஸ்ட் 1946 தேர்தலில் காங்கிரஸ் 208 இடங்களையும் முஸ்லிம் லீக் 73 இடங்களையும் வென்றன.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
-          "options": ["1 மட்டும்", "1 மற்றும் 3 மட்டும்", "1 மற்றும் 2 மட்டும்", "1, 2 மற்றும் 3"],
+          "question": "Consider the following statements:\n1. After Partition the strength of the Constituent Assembly of India became 299.\n2. Of those 299, 229 came from the Princely States and 70 from the Provinces.\n3. In the elections of July–August 1946 the Congress won 208 seats and the Muslim League 73 seats.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. பிரிவினைக்குப் பிறகு இந்திய அரசியலமைப்பு நிர்ணய சபையின் பலம் 299 ஆனது.\n2. அந்த 299-ல் 229 பேர் சுதேச சமஸ்தானங்களிலிருந்தும் 70 பேர் மாகாணங்களிலிருந்தும் வந்தவர்கள்.\n3. ஜூலை–ஆகஸ்ட் 1946 தேர்தலில் காங்கிரஸ் 208 இடங்களையும் முஸ்லிம் லீக் 73 இடங்களையும் வென்றன.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3"
+          ],
           "correct": 1,
-          "explanation": "கூற்று 1, 3 சரி. கூற்று 2-ல் எண்கள் இடம் மாறியுள்ளன: 229 மாகாணங்களிலிருந்து, 70 சமஸ்தானங்களிலிருந்து. எண்கள் சரியாக இருந்தாலும் எது எதற்கு என்பதைக் கவனிக்க வேண்டும்.",
+          "explanation": "Statements 1 and 3 are correct. In statement 2 the numbers are interchanged: 229 from the Provinces, 70 from the Princely States. Even when the numbers are right, note which number belongs to which.\n\nகூற்று 1, 3 சரி. கூற்று 2-ல் எண்கள் இடம் மாறியுள்ளன: 229 மாகாணங்களிலிருந்து, 70 சமஸ்தானங்களிலிருந்து. எண்கள் சரியாக இருந்தாலும் எது எதற்கு என்பதைக் கவனிக்க வேண்டும்.",
           "source_ref": "POL-01 record P0002 (Core_Fact; Key_Facts 2; claim P0002-C2)",
           "label": "practice",
           "origin": "rewritten:LP-Q4"
@@ -143,10 +223,15 @@
           "topic": "POL-01",
           "concept": "composition",
           "qtype": "tricky",
-          "question": "பின்வருவோரில் அரசியலமைப்பு நிர்ணய சபையின் உறுப்பினராக இல்லாதவர் யார்?",
-          "options": ["டாக்டர் பி. ஆர். அம்பேத்கர்", "தாக்ஷாயணி வேலாயுதன்", "அல்லாடி கிருஷ்ணசாமி ஐயர்", "மகாத்மா காந்தி"],
+          "question": "Who among the following was NOT a member of the Constituent Assembly?\n\nபின்வருவோரில் அரசியலமைப்பு நிர்ணய சபையின் உறுப்பினராக இல்லாதவர் யார்?",
+          "options": [
+            "Dr. B. R. Ambedkar / டாக்டர் பி. ஆர். அம்பேத்கர்",
+            "Dakshayani Velayudhan / தாக்ஷாயணி வேலாயுதன்",
+            "Alladi Krishnaswami Ayyar / அல்லாடி கிருஷ்ணசாமி ஐயர்",
+            "Mahatma Gandhi / மகாத்மா காந்தி"
+          ],
           "correct": 3,
-          "explanation": "மகாத்மா காந்தி அரசியலமைப்பு நிர்ணய சபையின் உறுப்பினர் அல்ல. தாக்ஷாயணி வேலாயுதன் சபையின் 15 பெண் உறுப்பினர்களில் ஒருவர், ஒரே தலித் பெண் உறுப்பினர்; பெயர் அதிகம் கேள்விப்படாதது என்பதால் அவரைத் தேர்வு செய்வது தவறு.",
+          "explanation": "Mahatma Gandhi was not a member of the Constituent Assembly. Dakshayani Velayudhan was one of the 15 women members of the Assembly and its only Dalit woman member; choosing her because the name is less familiar is a mistake.\n\nமகாத்மா காந்தி அரசியலமைப்பு நிர்ணய சபையின் உறுப்பினர் அல்ல. தாக்ஷாயணி வேலாயுதன் சபையின் 15 பெண் உறுப்பினர்களில் ஒருவர், ஒரே தலித் பெண் உறுப்பினர்; பெயர் அதிகம் கேள்விப்படாதது என்பதால் அவரைத் தேர்வு செய்வது தவறு.",
           "source_ref": "POL-01 record P0002 (Key_Facts 4; Confusion_Shield)",
           "label": "practice",
           "origin": "rewritten:LP-Q12"
@@ -156,15 +241,15 @@
           "topic": "POL-01",
           "concept": "composition",
           "qtype": "assertion_reason",
-          "question": "கூற்று (Assertion - A): அரசியலமைப்பு நிர்ணய சபையின் உறுப்பினர்கள் மக்களால் நேரடியாகத் தேர்ந்தெடுக்கப்படவில்லை.\nகாரணம் (Reason - R): சபையின் இடங்கள் சுமார் 10 லட்சம் மக்கள்தொகைக்கு ஓர் இடம் என்ற விகிதத்தில் ஒதுக்கப்பட்டன.",
+          "question": "Assertion (A): The members of the Constituent Assembly were not directly elected by the people.\nReason (R): The seats of the Assembly were allotted in the ratio of one seat for roughly every 10 lakh (one million) of population.\n\nகூற்று (Assertion - A): அரசியலமைப்பு நிர்ணய சபையின் உறுப்பினர்கள் மக்களால் நேரடியாகத் தேர்ந்தெடுக்கப்படவில்லை.\nகாரணம் (Reason - R): சபையின் இடங்கள் சுமார் 10 லட்சம் மக்கள்தொகைக்கு ஓர் இடம் என்ற விகிதத்தில் ஒதுக்கப்பட்டன.",
           "options": [
-            "A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
-            "A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
-            "A சரி; R தவறு.",
-            "A தவறு; R சரி."
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
           ],
           "correct": 1,
-          "explanation": "இரண்டும் உண்மை. ஆனால் இட ஒதுக்கீட்டு விகிதம், தேர்தல் ஏன் மறைமுகமாக நடந்தது என்பதை விளக்காது; மறைமுகத் தேர்தலுக்குக் காரணம் மாகாண சட்டமன்ற உறுப்பினர்களே வாக்காளர்களாக இருந்தது. எனவே இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+          "explanation": "Both are true. But the ratio of seat allotment does not explain why the election was indirect; the reason for the indirect election was that the members of the provincial legislative assemblies were themselves the voters. So both are true, but R is not the correct explanation of A.\n\nஇரண்டும் உண்மை. ஆனால் இட ஒதுக்கீட்டு விகிதம், தேர்தல் ஏன் மறைமுகமாக நடந்தது என்பதை விளக்காது; மறைமுகத் தேர்தலுக்குக் காரணம் மாகாண சட்டமன்ற உறுப்பினர்களே வாக்காளர்களாக இருந்தது. எனவே இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
           "source_ref": "POL-01 record P0002 (Key_Facts 1–2; Exam_Trap)",
           "label": "practice",
           "origin": "new"
@@ -174,15 +259,15 @@
           "topic": "POL-01",
           "concept": "sittings",
           "qtype": "standard",
-          "question": "9 டிசம்பர் 1946 முதல் கூட்டத்தில் தற்காலிகத் தலைவராகத் தேர்ந்தெடுக்கப்பட்டவர் யார்? அது எந்த நாட்டின் மரபைப் பின்பற்றியது?",
+          "question": "Who was elected temporary President at the first meeting on 9 December 1946? Which country's practice did this follow?\n\n9 டிசம்பர் 1946 முதல் கூட்டத்தில் தற்காலிகத் தலைவராகத் தேர்ந்தெடுக்கப்பட்டவர் யார்? அது எந்த நாட்டின் மரபைப் பின்பற்றியது?",
           "options": [
-            "டாக்டர் ராஜேந்திர பிரசாத் — பிரிட்டன்",
-            "எச். சி. முகர்ஜி — அமெரிக்கா",
-            "டாக்டர் சச்சிதானந்த சின்ஹா — பிரான்ஸ்",
-            "ஜி. வி. மாவலங்கர் — கனடா"
+            "Dr. Rajendra Prasad — Britain / டாக்டர் ராஜேந்திர பிரசாத் — பிரிட்டன்",
+            "H. C. Mukherjee — USA / எச். சி. முகர்ஜி — அமெரிக்கா",
+            "Dr. Sachchidananda Sinha — France / டாக்டர் சச்சிதானந்த சின்ஹா — பிரான்ஸ்",
+            "G. V. Mavalankar — Canada / ஜி. வி. மாவலங்கர் — கனடா"
           ],
           "correct": 2,
-          "explanation": "சபையின் மிக மூத்த உறுப்பினரான டாக்டர் சச்சிதானந்த சின்ஹா, பிரெஞ்சு மரபைப் பின்பற்றி தற்காலிகத் தலைவரானார். ராஜேந்திர பிரசாத் 11 டிசம்பர் 1946-ல் நிரந்தரத் தலைவரானவர்; முதல் கூட்டத்தின் தலைவர் அல்ல.",
+          "explanation": "Dr. Sachchidananda Sinha, the oldest member of the Assembly, became the temporary President following the French practice. Rajendra Prasad became the permanent President on 11 December 1946; he was not the President of the first meeting.\n\nசபையின் மிக மூத்த உறுப்பினரான டாக்டர் சச்சிதானந்த சின்ஹா, பிரெஞ்சு மரபைப் பின்பற்றி தற்காலிகத் தலைவரானார். ராஜேந்திர பிரசாத் 11 டிசம்பர் 1946-ல் நிரந்தரத் தலைவரானவர்; முதல் கூட்டத்தின் தலைவர் அல்ல.",
           "source_ref": "POL-01 record P0003 (Key_Facts 1; claim P0003-C1)",
           "label": "practice",
           "origin": "rewritten:LP-Q6"
@@ -192,15 +277,15 @@
           "topic": "POL-01",
           "concept": "sittings",
           "qtype": "standard",
-          "question": "ஜவஹர்லால் நேரு குறிக்கோள் தீர்மானத்தை (Objectives Resolution) முன்மொழிந்த நாளும், அது ஒருமனதாக ஏற்கப்பட்ட நாளும் முறையே எவை?",
+          "question": "On which dates, respectively, did Jawaharlal Nehru move the Objectives Resolution and was it unanimously adopted?\n\nஜவஹர்லால் நேரு குறிக்கோள் தீர்மானத்தை (Objectives Resolution) முன்மொழிந்த நாளும், அது ஒருமனதாக ஏற்கப்பட்ட நாளும் முறையே எவை?",
           "options": [
-            "13 டிசம்பர் 1946; 22 ஜனவரி 1947",
-            "9 டிசம்பர் 1946; 13 டிசம்பர் 1946",
-            "11 டிசம்பர் 1946; 26 ஜனவரி 1947",
-            "13 டிசம்பர் 1946; 15 ஆகஸ்ட் 1947"
+            "13 December 1946; 22 January 1947 / 13 டிசம்பர் 1946; 22 ஜனவரி 1947",
+            "9 December 1946; 13 December 1946 / 9 டிசம்பர் 1946; 13 டிசம்பர் 1946",
+            "11 December 1946; 26 January 1947 / 11 டிசம்பர் 1946; 26 ஜனவரி 1947",
+            "13 December 1946; 15 August 1947 / 13 டிசம்பர் 1946; 15 ஆகஸ்ட் 1947"
           ],
           "correct": 0,
-          "explanation": "தீர்மானம் 13 டிசம்பர் 1946-ல் முன்மொழியப்பட்டு, 22 ஜனவரி 1947-ல் ஒருமனதாக ஏற்கப்பட்டது; அதன் திருத்தப்பட்ட வடிவமே முகவுரை. 9 டிசம்பர் என்பது முதல் கூட்ட நாள், தீர்மான நாள் அல்ல.",
+          "explanation": "The Resolution was moved on 13 December 1946 and unanimously adopted on 22 January 1947; its modified version is the Preamble. 9 December is the date of the first meeting, not of the Resolution.\n\nதீர்மானம் 13 டிசம்பர் 1946-ல் முன்மொழியப்பட்டு, 22 ஜனவரி 1947-ல் ஒருமனதாக ஏற்கப்பட்டது; அதன் திருத்தப்பட்ட வடிவமே முகவுரை. 9 டிசம்பர் என்பது முதல் கூட்ட நாள், தீர்மான நாள் அல்ல.",
           "source_ref": "POL-01 record P0003 (Key_Facts 3; claim P0003-C3)",
           "label": "practice",
           "origin": "rewritten:LP-Q8"
@@ -210,10 +295,15 @@
           "topic": "POL-01",
           "concept": "sittings",
           "qtype": "statement",
-          "question": "பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. 11 டிசம்பர் 1946-ல் டாக்டர் ராஜேந்திர பிரசாத் சபையின் நிரந்தரத் தலைவராகத் தேர்ந்தெடுக்கப்பட்டார்.\n2. சபைக்கு எச். சி. முகர்ஜி, வி. டி. கிருஷ்ணமாச்சாரி என இரண்டு துணைத் தலைவர்கள் இருந்தனர்.\n3. அரசியலமைப்பு ஆலோசகர் சர் பி. என். ராவ் சபையின் உறுப்பினராகவும் வரைவுக்குழு உறுப்பினராகவும் இருந்தார்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
-          "options": ["1 மட்டும்", "2 மற்றும் 3 மட்டும்", "1 மற்றும் 3 மட்டும்", "1 மற்றும் 2 மட்டும்"],
+          "question": "Consider the following statements:\n1. On 11 December 1946 Dr. Rajendra Prasad was elected permanent President of the Assembly.\n2. The Assembly had two Vice-Presidents, H. C. Mukherjee and V. T. Krishnamachari.\n3. The Constitutional Adviser, Sir B. N. Rau, was a member of the Assembly and also a member of the Drafting Committee.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. 11 டிசம்பர் 1946-ல் டாக்டர் ராஜேந்திர பிரசாத் சபையின் நிரந்தரத் தலைவராகத் தேர்ந்தெடுக்கப்பட்டார்.\n2. சபைக்கு எச். சி. முகர்ஜி, வி. டி. கிருஷ்ணமாச்சாரி என இரண்டு துணைத் தலைவர்கள் இருந்தனர்.\n3. அரசியலமைப்பு ஆலோசகர் சர் பி. என். ராவ் சபையின் உறுப்பினராகவும் வரைவுக்குழு உறுப்பினராகவும் இருந்தார்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+            "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்"
+          ],
           "correct": 3,
-          "explanation": "கூற்று 1, 2 சரி. கூற்று 3 தவறு: பி. என். ராவ் அரசியலமைப்பு ஆலோசகர் மட்டுமே; சபையின் உறுப்பினரும் அல்ல, வரைவுக்குழு உறுப்பினரும் அல்ல. வரைவுக்குழுவில் இருந்தவர் என். மாதவ ராவ்; பெயர் ஒற்றுமையே இங்குள்ள பொறி.",
+          "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: B. N. Rau was only the Constitutional Adviser; he was neither a member of the Assembly nor a member of the Drafting Committee. The one on the Drafting Committee was N. Madhava Rau; the similarity of the names is the trap here.\n\nகூற்று 1, 2 சரி. கூற்று 3 தவறு: பி. என். ராவ் அரசியலமைப்பு ஆலோசகர் மட்டுமே; சபையின் உறுப்பினரும் அல்ல, வரைவுக்குழு உறுப்பினரும் அல்ல. வரைவுக்குழுவில் இருந்தவர் என். மாதவ ராவ்; பெயர் ஒற்றுமையே இங்குள்ள பொறி.",
           "source_ref": "POL-01 record P0003 (Key_Facts 2; Exam_Trap; claim P0003-C2)",
           "label": "practice",
           "origin": "rewritten:LP-Q7"
@@ -223,10 +313,15 @@
           "topic": "POL-01",
           "concept": "sittings",
           "qtype": "application",
-          "question": "1948-ல் ஒரு நாள், அரசியலமைப்பு நிர்ணய சபை ஒரு சாதாரணச் சட்டத்தை இயற்றுவதற்காக டொமினியன் சட்டமன்றமாகக் (Dominion Legislature) கூடியது. அந்த அமர்வுக்குத் தலைமை தாங்கியவர் யார்?",
-          "options": ["டாக்டர் ராஜேந்திர பிரசாத்", "ஜி. வி. மாவலங்கர்", "ஜவஹர்லால் நேரு", "டாக்டர் பி. ஆர். அம்பேத்கர்"],
+          "question": "One day in 1948 the Constituent Assembly met as the Dominion Legislature to enact an ordinary law. Who presided over that sitting?\n\n1948-ல் ஒரு நாள், அரசியலமைப்பு நிர்ணய சபை ஒரு சாதாரணச் சட்டத்தை இயற்றுவதற்காக டொமினியன் சட்டமன்றமாகக் (Dominion Legislature) கூடியது. அந்த அமர்வுக்குத் தலைமை தாங்கியவர் யார்?",
+          "options": [
+            "Dr. Rajendra Prasad / டாக்டர் ராஜேந்திர பிரசாத்",
+            "G. V. Mavalankar / ஜி. வி. மாவலங்கர்",
+            "Jawaharlal Nehru / ஜவஹர்லால் நேரு",
+            "Dr. B. R. Ambedkar / டாக்டர் பி. ஆர். அம்பேத்கர்"
+          ],
           "correct": 1,
-          "explanation": "சபை சட்டமன்றமாகக் கூடும்போது தலைமை தாங்கியவர் ஜி. வி. மாவலங்கர். அரசியலமைப்பை உருவாக்கும் அமைப்பாகக் கூடும்போது மட்டுமே ராஜேந்திர பிரசாத் தலைமை தாங்கினார்; அதனால் அவர் இங்கு தவறான விடை.",
+          "explanation": "When the Assembly met as the legislature, G. V. Mavalankar presided. Rajendra Prasad presided only when it met as the constitution-making body; that is why he is the wrong answer here.\n\nசபை சட்டமன்றமாகக் கூடும்போது தலைமை தாங்கியவர் ஜி. வி. மாவலங்கர். அரசியலமைப்பை உருவாக்கும் அமைப்பாகக் கூடும்போது மட்டுமே ராஜேந்திர பிரசாத் தலைமை தாங்கினார்; அதனால் அவர் இங்கு தவறான விடை.",
           "source_ref": "POL-01 record P0003 (Key_Facts 4; Confusion_Shield)",
           "label": "practice",
           "origin": "rewritten:LP-Q9"
@@ -236,10 +331,15 @@
           "topic": "POL-01",
           "concept": "committees",
           "qtype": "standard",
-          "question": "தேசியக் கொடிக்கான தற்காலிகக் குழுவின் (Ad-hoc Committee on the National Flag) தலைவர் யார்?",
-          "options": ["டாக்டர் ராஜேந்திர பிரசாத்", "ஜே. பி. கிருபளானி", "ஜவஹர்லால் நேரு", "சர்தார் வல்லபாய் படேல்"],
+          "question": "Who was the Chairman of the Ad-hoc Committee on the National Flag?\n\nதேசியக் கொடிக்கான தற்காலிகக் குழுவின் (Ad-hoc Committee on the National Flag) தலைவர் யார்?",
+          "options": [
+            "Dr. Rajendra Prasad / டாக்டர் ராஜேந்திர பிரசாத்",
+            "J. B. Kripalani / ஜே. பி. கிருபளானி",
+            "Jawaharlal Nehru / ஜவஹர்லால் நேரு",
+            "Sardar Vallabhbhai Patel / சர்தார் வல்லபாய் படேல்"
+          ],
           "correct": 0,
-          "explanation": "இந்தக் குழுவின் தலைவர் டாக்டர் ராஜேந்திர பிரசாத். ஜே. பி. கிருபளானி தலைமை தாங்கியது அடிப்படை உரிமைகள் துணைக்குழுவுக்கு; கொடிக் குழுவுக்கு அல்ல.",
+          "explanation": "The Chairman of this Committee was Dr. Rajendra Prasad. J. B. Kripalani headed the Fundamental Rights Sub-Committee, not the Flag Committee.\n\nஇந்தக் குழுவின் தலைவர் டாக்டர் ராஜேந்திர பிரசாத். ஜே. பி. கிருபளானி தலைமை தாங்கியது அடிப்படை உரிமைகள் துணைக்குழுவுக்கு; கொடிக் குழுவுக்கு அல்ல.",
           "source_ref": "POL-01 record P0004 (Key_Facts 4; claim P0004-C3)",
           "label": "practice",
           "origin": "rewritten:LP-Q10"
@@ -249,15 +349,15 @@
           "topic": "POL-01",
           "concept": "committees",
           "qtype": "tricky",
-          "question": "குழு — தலைவர் என்ற பின்வரும் இணைகளில் தவறாகப் பொருத்தப்பட்டது எது?",
+          "question": "Which of the following pairs (Committee — Chairman) is wrongly matched?\n\nகுழு — தலைவர் என்ற பின்வரும் இணைகளில் தவறாகப் பொருத்தப்பட்டது எது?",
           "options": [
-            "ஒன்றிய அதிகாரக் குழு (Union Powers Committee) — ஜவஹர்லால் நேரு",
-            "மாகாண அரசியலமைப்புக் குழு (Provincial Constitution Committee) — சர்தார் படேல்",
-            "சமஸ்தானங்களுடன் பேச்சு நடத்திய States Committee — சர்தார் படேல்",
-            "வழிநடத்தும் குழு (Steering Committee) — டாக்டர் ராஜேந்திர பிரசாத்"
+            "Union Powers Committee — Jawaharlal Nehru / ஒன்றிய அதிகாரக் குழு (Union Powers Committee) — ஜவஹர்லால் நேரு",
+            "Provincial Constitution Committee — Sardar Patel / மாகாண அரசியலமைப்புக் குழு (Provincial Constitution Committee) — சர்தார் படேல்",
+            "States Committee, which negotiated with the Princely States — Sardar Patel / சமஸ்தானங்களுடன் பேச்சு நடத்திய States Committee — சர்தார் படேல்",
+            "Steering Committee — Dr. Rajendra Prasad / வழிநடத்தும் குழு (Steering Committee) — டாக்டர் ராஜேந்திர பிரசாத்"
           ],
           "correct": 2,
-          "explanation": "States Committee-யின் தலைவர் ஜவஹர்லால் நேரு, படேல் அல்ல. படேல் தலைமை தாங்கியது மாகாண அரசியலமைப்புக் குழுவுக்கும் ஆலோசனைக் குழுவுக்கும். 'மாகாணம்', 'States' இரண்டையும் ஒன்றாக நினைப்பதால் இந்தத் தவறு நேர்கிறது.",
+          "explanation": "The Chairman of the States Committee was Jawaharlal Nehru, not Patel. Patel headed the Provincial Constitution Committee and the Advisory Committee. This mistake happens when 'Provincial' and 'States' are taken to be the same.\n\nStates Committee-யின் தலைவர் ஜவஹர்லால் நேரு, படேல் அல்ல. படேல் தலைமை தாங்கியது மாகாண அரசியலமைப்புக் குழுவுக்கும் ஆலோசனைக் குழுவுக்கும். 'மாகாணம்', 'States' இரண்டையும் ஒன்றாக நினைப்பதால் இந்தத் தவறு நேர்கிறது.",
           "source_ref": "POL-01 record P0004 (Key_Facts 1); Lesson Pack, Lesson 3 Layer 1 table",
           "label": "practice",
           "origin": "new"
@@ -267,15 +367,15 @@
           "topic": "POL-01",
           "concept": "committees",
           "qtype": "conceptual",
-          "question": "அடிப்படை உரிமைகள் துணைக்குழு (ஜே. பி. கிருபளானி), சிறுபான்மையினர் துணைக்குழு (எச். சி. முகர்ஜி) ஆகியவை எந்தக் குழுவின் கீழ் செயல்பட்டன? அதன் தலைவர் யார்?",
+          "question": "Under which Committee did the Fundamental Rights Sub-Committee (J. B. Kripalani) and the Minorities Sub-Committee (H. C. Mukherjee) function? Who was its Chairman?\n\nஅடிப்படை உரிமைகள் துணைக்குழு (ஜே. பி. கிருபளானி), சிறுபான்மையினர் துணைக்குழு (எச். சி. முகர்ஜி) ஆகியவை எந்தக் குழுவின் கீழ் செயல்பட்டன? அதன் தலைவர் யார்?",
           "options": [
-            "வரைவுக்குழு — டாக்டர் அம்பேத்கர்",
-            "ஒன்றிய அரசியலமைப்புக் குழு — ஜவஹர்லால் நேரு",
-            "நடைமுறை விதிகள் குழு — டாக்டர் ராஜேந்திர பிரசாத்",
-            "அடிப்படை உரிமைகள், சிறுபான்மையினர், பழங்குடிப் பகுதிகள் குறித்த ஆலோசனைக் குழு — சர்தார் படேல்"
+            "Drafting Committee — Dr. Ambedkar / வரைவுக்குழு — டாக்டர் அம்பேத்கர்",
+            "Union Constitution Committee — Jawaharlal Nehru / ஒன்றிய அரசியலமைப்புக் குழு — ஜவஹர்லால் நேரு",
+            "Rules of Procedure Committee — Dr. Rajendra Prasad / நடைமுறை விதிகள் குழு — டாக்டர் ராஜேந்திர பிரசாத்",
+            "Advisory Committee on Fundamental Rights, Minorities and Tribal Areas — Sardar Patel / அடிப்படை உரிமைகள், சிறுபான்மையினர், பழங்குடிப் பகுதிகள் குறித்த ஆலோசனைக் குழு — சர்தார் படேல்"
           ],
           "correct": 3,
-          "explanation": "இரண்டு துணைக்குழுக்களும் சர்தார் படேல் தலைமையிலான ஆலோசனைக் குழுவின் (Advisory Committee) கீழ் இருந்தன. வரைவுக்குழு தனியான முக்கியக் குழு; அதன் கீழ் இந்தத் துணைக்குழுக்கள் இல்லை.",
+          "explanation": "Both sub-committees were under the Advisory Committee headed by Sardar Patel. The Drafting Committee was a separate major committee; these sub-committees were not under it.\n\nஇரண்டு துணைக்குழுக்களும் சர்தார் படேல் தலைமையிலான ஆலோசனைக் குழுவின் (Advisory Committee) கீழ் இருந்தன. வரைவுக்குழு தனியான முக்கியக் குழு; அதன் கீழ் இந்தத் துணைக்குழுக்கள் இல்லை.",
           "source_ref": "POL-01 record P0004 (Key_Facts 1–2)",
           "label": "practice",
           "origin": "new"
@@ -285,10 +385,15 @@
           "topic": "POL-01",
           "concept": "drafting",
           "qtype": "standard",
-          "question": "1948-ல் காலமான டி. பி. கைதானுக்குப் பதிலாக வரைவுக்குழுவில் இடம்பெற்றவர் யார்?",
-          "options": ["என். மாதவ ராவ்", "டி. டி. கிருஷ்ணமாச்சாரி", "சர் பி. என். ராவ்", "அல்லாடி கிருஷ்ணசாமி ஐயர்"],
+          "question": "Who took the place of D. P. Khaitan, who died in 1948, on the Drafting Committee?\n\n1948-ல் காலமான டி. பி. கைதானுக்குப் பதிலாக வரைவுக்குழுவில் இடம்பெற்றவர் யார்?",
+          "options": [
+            "N. Madhava Rau / என். மாதவ ராவ்",
+            "T. T. Krishnamachari / டி. டி. கிருஷ்ணமாச்சாரி",
+            "Sir B. N. Rau / சர் பி. என். ராவ்",
+            "Alladi Krishnaswami Ayyar / அல்லாடி கிருஷ்ணசாமி ஐயர்"
+          ],
           "correct": 1,
-          "explanation": "கைதானுக்குப் பதிலாக வந்தவர் டி. டி. கிருஷ்ணமாச்சாரி (K-க்கு K). என். மாதவ ராவ், உடல்நலக் குறைவால் விலகிய பி. எல். மிட்டருக்குப் பதிலாக வந்தவர் (M-க்கு M); இவ்விரண்டையும் மாற்றிப் போடக்கூடாது.",
+          "explanation": "The one who replaced Khaitan was T. T. Krishnamachari (K for K). N. Madhava Rau replaced B. L. Mitter, who resigned owing to ill health (M for M); the two should not be interchanged.\n\nகைதானுக்குப் பதிலாக வந்தவர் டி. டி. கிருஷ்ணமாச்சாரி (K-க்கு K). என். மாதவ ராவ், உடல்நலக் குறைவால் விலகிய பி. எல். மிட்டருக்குப் பதிலாக வந்தவர் (M-க்கு M); இவ்விரண்டையும் மாற்றிப் போடக்கூடாது.",
           "source_ref": "POL-01 record P0004 (Key_Facts 3; claim P0004-C2)",
           "label": "practice",
           "origin": "rewritten:LP-Q11"
@@ -298,10 +403,15 @@
           "topic": "POL-01",
           "concept": "drafting",
           "qtype": "statement",
-          "question": "வரைவுக்குழு (Drafting Committee) பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. இது 29 ஆகஸ்ட் 1947-ல் 7 உறுப்பினர்களுடன் அமைக்கப்பட்டது.\n2. சையத் முகமது சாதுல்லா இக்குழுவின் ஒரே முஸ்லிம் உறுப்பினர்.\n3. அல்லாடி கிருஷ்ணசாமி ஐயர், உடல்நலக் குறைவால் விலகிய பி. எல். மிட்டருக்குப் பதிலாக இக்குழுவில் சேர்ந்தவர்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
-          "options": ["1 மட்டும்", "2 மற்றும் 3 மட்டும்", "1 மற்றும் 2 மட்டும்", "1, 2 மற்றும் 3"],
+          "question": "Consider the following statements about the Drafting Committee:\n1. It was set up on 29 August 1947 with 7 members.\n2. Syed Mohammad Saadullah was the only Muslim member of this Committee.\n3. Alladi Krishnaswami Ayyar joined this Committee in place of B. L. Mitter, who resigned owing to ill health.\nWhich of the statements given above is/are correct?\n\nவரைவுக்குழு (Drafting Committee) பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. இது 29 ஆகஸ்ட் 1947-ல் 7 உறுப்பினர்களுடன் அமைக்கப்பட்டது.\n2. சையத் முகமது சாதுல்லா இக்குழுவின் ஒரே முஸ்லிம் உறுப்பினர்.\n3. அல்லாடி கிருஷ்ணசாமி ஐயர், உடல்நலக் குறைவால் விலகிய பி. எல். மிட்டருக்குப் பதிலாக இக்குழுவில் சேர்ந்தவர்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3"
+          ],
           "correct": 2,
-          "explanation": "கூற்று 1, 2 சரி. கூற்று 3 தவறு: மிட்டருக்குப் பதிலாக வந்தவர் என். மாதவ ராவ். அல்லாடி கிருஷ்ணசாமி ஐயர் குழு அமைக்கப்பட்டபோதே அதன் உறுப்பினர்.",
+          "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: the one who replaced Mitter was N. Madhava Rau. Alladi Krishnaswami Ayyar was a member of the Committee from the time it was set up.\n\nகூற்று 1, 2 சரி. கூற்று 3 தவறு: மிட்டருக்குப் பதிலாக வந்தவர் என். மாதவ ராவ். அல்லாடி கிருஷ்ணசாமி ஐயர் குழு அமைக்கப்பட்டபோதே அதன் உறுப்பினர்.",
           "source_ref": "POL-01 record P0004 (Key_Facts 3; claim P0004-C1); Lesson Pack, Deep-Dive Supplement §2",
           "label": "practice",
           "origin": "new"
@@ -311,15 +421,15 @@
           "topic": "POL-01",
           "concept": "drafting",
           "qtype": "standard",
-          "question": "அரசியலமைப்பை உருவாக்க எடுத்த காலம், சபையின் அமர்வுகள், கூடிய நாட்கள் ஆகியவற்றின் சரியான தொகுப்பு எது?",
+          "question": "Which is the correct set of the time taken to make the Constitution, the sessions of the Assembly and the days on which it sat?\n\nஅரசியலமைப்பை உருவாக்க எடுத்த காலம், சபையின் அமர்வுகள், கூடிய நாட்கள் ஆகியவற்றின் சரியான தொகுப்பு எது?",
           "options": [
-            "2 ஆண்டு 11 மாதம் 18 நாள்; 11 அமர்வுகள்; 165 நாட்கள்",
-            "2 ஆண்டு 11 மாதம் 18 நாள்; 10 அமர்வுகள்; 114 நாட்கள்",
-            "3 ஆண்டு 0 மாதம் 11 நாள்; 12 அமர்வுகள்; 141 நாட்கள்",
-            "2 ஆண்டு 10 மாதம் 18 நாள்; 11 அமர்வுகள்; 141 நாட்கள்"
+            "2 years 11 months 18 days; 11 sessions; 165 days / 2 ஆண்டு 11 மாதம் 18 நாள்; 11 அமர்வுகள்; 165 நாட்கள்",
+            "2 years 11 months 18 days; 10 sessions; 114 days / 2 ஆண்டு 11 மாதம் 18 நாள்; 10 அமர்வுகள்; 114 நாட்கள்",
+            "3 years 0 months 11 days; 12 sessions; 141 days / 3 ஆண்டு 0 மாதம் 11 நாள்; 12 அமர்வுகள்; 141 நாட்கள்",
+            "2 years 10 months 18 days; 11 sessions; 141 days / 2 ஆண்டு 10 மாதம் 18 நாள்; 11 அமர்வுகள்; 141 நாட்கள்"
           ],
           "correct": 0,
-          "explanation": "சபை 2 ஆண்டு 11 மாதம் 18 நாட்களில், 11 அமர்வுகளில், 165 நாட்கள் கூடியது. 114 என்பது அவற்றில் வரைவு அரசியலமைப்பை மட்டும் விவாதித்த நாட்கள்; மொத்த நாட்கள் அல்ல.",
+          "explanation": "The Assembly sat for 165 days, in 11 sessions, over 2 years 11 months 18 days. 114 is the number of those days spent only on the consideration of the Draft Constitution; it is not the total number of days.\n\nசபை 2 ஆண்டு 11 மாதம் 18 நாட்களில், 11 அமர்வுகளில், 165 நாட்கள் கூடியது. 114 என்பது அவற்றில் வரைவு அரசியலமைப்பை மட்டும் விவாதித்த நாட்கள்; மொத்த நாட்கள் அல்ல.",
           "source_ref": "POL-01 record P0005 (Core_Fact; claim P0005-C1)",
           "label": "practice",
           "origin": "rewritten:LP-Q16"
@@ -329,43 +439,33 @@
           "topic": "POL-01",
           "concept": "drafting",
           "qtype": "assertion_reason",
-          "question": "கூற்று (Assertion - A): டாக்டர் பி. ஆர். அம்பேத்கர் 'இந்திய அரசியலமைப்பின் தந்தை' என்று அழைக்கப்படுகிறார்.\nகாரணம் (Reason - R): அவர் அரசியலமைப்பு நிர்ணய சபையின் நிரந்தரத் தலைவராக இருந்தார்.",
+          "question": "Assertion (A): Dr. B. R. Ambedkar is called the 'Father of the Indian Constitution'.\nReason (R): Dr. Ambedkar was the permanent President of the Constituent Assembly.\n\nகூற்று (Assertion - A): டாக்டர் பி. ஆர். அம்பேத்கர் 'இந்திய அரசியலமைப்பின் தந்தை' என்று அழைக்கப்படுகிறார்.\nகாரணம் (Reason - R): அவர் அரசியலமைப்பு நிர்ணய சபையின் நிரந்தரத் தலைவராக இருந்தார்.",
           "options": [
-            "A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
-            "A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
-            "A சரி; R தவறு.",
-            "A தவறு; R சரி."
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
           ],
           "correct": 2,
-          "explanation": "A சரி. R தவறு: சபையின் நிரந்தரத் தலைவர் டாக்டர் ராஜேந்திர பிரசாத்; அம்பேத்கர் வரைவுக்குழுவின் தலைவர். 'சபைத் தலைவர்', 'வரைவுக்குழுத் தலைவர்' இரண்டையும் குழப்பினால் 'இரண்டும் சரி; R சரியான விளக்கம்' என்று தவறாக விடையளிக்க நேரும்.",
+          "explanation": "A is true. R is false: the permanent President of the Assembly was Dr. Rajendra Prasad; Ambedkar was the Chairman of the Drafting Committee. Confusing 'President of the Assembly' with 'Chairman of the Drafting Committee' leads to the wrong answer 'both are true and R is the correct explanation'.\n\nA சரி. R தவறு: சபையின் நிரந்தரத் தலைவர் டாக்டர் ராஜேந்திர பிரசாத்; அம்பேத்கர் வரைவுக்குழுவின் தலைவர். 'சபைத் தலைவர்', 'வரைவுக்குழுத் தலைவர்' இரண்டையும் குழப்பினால் 'இரண்டும் சரி; R சரியான விளக்கம்' என்று தவறாக விடையளிக்க நேரும்.",
           "source_ref": "POL-01 record P0004 (Core_Fact); record P0003 (Key_Facts 2); Lesson Pack, Lesson 3 Layer 2 table",
           "label": "practice",
           "origin": "new"
-        }
-      ]
-    },
-    {
-      "key": "POL-01-b",
-      "title": "ஏற்பு, நடைமுறை, பாகங்கள், அட்டவணைகள், மூலங்கள்",
-      "start_s": 993,
-      "end_s": 2000,
-      "concepts": [
-        { "key": "adoption", "title": "26 நவம்பர் 1949 (ஏற்பு) – 26 ஜனவரி 1950 (நடைமுறை), Article 394, தேசியச் சின்னங்கள்", "start_s": 993, "end_s": 1172 },
-        { "key": "parts", "title": "பாகங்கள்: 22-லிருந்து 25 ஆனது எப்படி", "start_s": 1172, "end_s": 1372 },
-        { "key": "schedules", "title": "12 அட்டவணைகள் மற்றும் ஆறாவது அட்டவணை (AMTM)", "start_s": 1372, "end_s": 1550 },
-        { "key": "features", "title": "சிறப்பம்சங்களும் சபை மீதான விமர்சனங்களும்", "start_s": 1550, "end_s": 1693 },
-        { "key": "sources", "title": "அரசியலமைப்பின் மூலங்கள்: 1935 சட்டம் + 10 நாடுகள்", "start_s": 1693, "end_s": 1879 }
-      ],
-      "questions": [
+        },
         {
           "id": "POL-01-b-01",
           "topic": "POL-01",
           "concept": "adoption",
           "qtype": "standard",
-          "question": "குடியுரிமை (Articles 5–9), தேர்தல் ஆணையம் (Article 324) உள்ளிட்ட 16 சரத்துகள் 26 நவம்பர் 1949 அன்றே நடைமுறைக்கு வந்தது எந்தச் சரத்தின்படி?",
-          "options": ["Article 393", "Article 394", "Article 395", "Article 368"],
+          "question": "Under which Article did 16 Articles, including those on citizenship (Articles 5–9) and the Election Commission (Article 324), come into force on 26 November 1949 itself?\n\nகுடியுரிமை (Articles 5–9), தேர்தல் ஆணையம் (Article 324) உள்ளிட்ட 16 சரத்துகள் 26 நவம்பர் 1949 அன்றே நடைமுறைக்கு வந்தது எந்தச் சரத்தின்படி?",
+          "options": [
+            "Article 393",
+            "Article 394",
+            "Article 395",
+            "Article 368"
+          ],
           "correct": 1,
-          "explanation": "Article 394-ன்படி 16 சரத்துகள் (394 உட்பட) உடனடியாக நடைமுறைக்கு வந்தன; மீதி 26 ஜனவரி 1950-ல். Article 393 என்பது குறுந்தலைப்பு (Short Title) மட்டுமே; அது உடனடியாக நடைமுறைக்கு வந்த சரத்துகளில் ஒன்று, ஆனால் அதற்கு அடிப்படையான சரத்து அல்ல.",
+          "explanation": "Under Article 394, 16 Articles (including 394) came into force at once; the rest on 26 January 1950. Article 393 is only the Short Title; it is one of the Articles that came into force at once, but it is not the Article that provides for this.\n\nArticle 394-ன்படி 16 சரத்துகள் (394 உட்பட) உடனடியாக நடைமுறைக்கு வந்தன; மீதி 26 ஜனவரி 1950-ல். Article 393 என்பது குறுந்தலைப்பு (Short Title) மட்டுமே; அது உடனடியாக நடைமுறைக்கு வந்த சரத்துகளில் ஒன்று, ஆனால் அதற்கு அடிப்படையான சரத்து அல்ல.",
           "source_ref": "POL-01 record P0005 (Key_Facts 2; claim P0005-C2)",
           "label": "practice",
           "origin": "rewritten:LP-Q15"
@@ -375,15 +475,15 @@
           "topic": "POL-01",
           "concept": "adoption",
           "qtype": "conceptual",
-          "question": "அரசியலமைப்பு 26 நவம்பர் 1949-ல் ஏற்கப்பட்டிருந்தும், அது முழுமையாக நடைமுறைக்கு வரும் நாளாக 26 ஜனவரி 1950 ஏன் தேர்ந்தெடுக்கப்பட்டது?",
+          "question": "Although the Constitution was adopted on 26 November 1949, why was 26 January 1950 chosen as the date on which it would come fully into force?\n\nஅரசியலமைப்பு 26 நவம்பர் 1949-ல் ஏற்கப்பட்டிருந்தும், அது முழுமையாக நடைமுறைக்கு வரும் நாளாக 26 ஜனவரி 1950 ஏன் தேர்ந்தெடுக்கப்பட்டது?",
           "options": [
-            "1942 வெள்ளையனே வெளியேறு இயக்கம் தொடங்கிய நாளை நினைவுகூர",
-            "அமைச்சரவைத் தூதுக்குழு இந்தியா வந்த நாள் என்பதால்",
-            "1930 ஜனவரி 26 அன்று கொண்டாடப்பட்ட முழு சுயராஜ்ய (Purna Swaraj) தினத்தை நினைவுகூர",
-            "குறிக்கோள் தீர்மானம் அன்றுதான் ஏற்கப்பட்டது என்பதால்"
+            "To commemorate the day on which the Quit India Movement of 1942 began / 1942 வெள்ளையனே வெளியேறு இயக்கம் தொடங்கிய நாளை நினைவுகூர",
+            "Because it was the day on which the Cabinet Mission arrived in India / அமைச்சரவைத் தூதுக்குழு இந்தியா வந்த நாள் என்பதால்",
+            "To commemorate Purna Swaraj Day, celebrated on 26 January 1930 / 1930 ஜனவரி 26 அன்று கொண்டாடப்பட்ட முழு சுயராஜ்ய (Purna Swaraj) தினத்தை நினைவுகூர",
+            "Because the Objectives Resolution was adopted on that day / குறிக்கோள் தீர்மானம் அன்றுதான் ஏற்கப்பட்டது என்பதால்"
           ],
           "correct": 2,
-          "explanation": "1929 டிசம்பர் லாகூர் காங்கிரஸ் மாநாட்டின் தீர்மானப்படி 26 ஜனவரி 1930 முழு சுயராஜ்ய தினமாகக் கொண்டாடப்பட்டது; அதை நினைவுகூரவே இந்த நாள் தேர்வானது. குறிக்கோள் தீர்மானம் ஏற்கப்பட்டது 22 ஜனவரி 1947; 26 ஜனவரி அல்ல.",
+          "explanation": "Following the resolution of the Lahore session of the Congress of December 1929, 26 January 1930 was celebrated as Purna Swaraj Day; this date was chosen to commemorate it. The Objectives Resolution was adopted on 22 January 1947, not on 26 January.\n\n1929 டிசம்பர் லாகூர் காங்கிரஸ் மாநாட்டின் தீர்மானப்படி 26 ஜனவரி 1930 முழு சுயராஜ்ய தினமாகக் கொண்டாடப்பட்டது; அதை நினைவுகூரவே இந்த நாள் தேர்வானது. குறிக்கோள் தீர்மானம் ஏற்கப்பட்டது 22 ஜனவரி 1947; 26 ஜனவரி அல்ல.",
           "source_ref": "POL-01 record P0005 (Key_Facts 1); Lesson Pack, Lesson 4 Layer 1",
           "label": "practice",
           "origin": "new"
@@ -393,10 +493,15 @@
           "topic": "POL-01",
           "concept": "adoption",
           "qtype": "statement",
-          "question": "பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. 26 நவம்பர் 1949 என்பது அரசியலமைப்பு ஏற்கப்பட்ட (Adoption) நாள்.\n2. அதே நாளில் அடிப்படை உரிமைகள் உட்பட அரசியலமைப்பின் எல்லா சரத்துகளும் நடைமுறைக்கு வந்தன.\n3. 26 ஜனவரி 1950 என்பது அரசியலமைப்பு நடைமுறைக்கு வந்த (Commencement) நாள்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
-          "options": ["1 மற்றும் 3 மட்டும்", "1 மற்றும் 2 மட்டும்", "2 மற்றும் 3 மட்டும்", "1, 2 மற்றும் 3"],
+          "question": "Consider the following statements:\n1. 26 November 1949 is the date of adoption of the Constitution.\n2. On the same day all the Articles of the Constitution, including the Fundamental Rights, came into force.\n3. 26 January 1950 is the date of commencement of the Constitution.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. 26 நவம்பர் 1949 என்பது அரசியலமைப்பு ஏற்கப்பட்ட (Adoption) நாள்.\n2. அதே நாளில் அடிப்படை உரிமைகள் உட்பட அரசியலமைப்பின் எல்லா சரத்துகளும் நடைமுறைக்கு வந்தன.\n3. 26 ஜனவரி 1950 என்பது அரசியலமைப்பு நடைமுறைக்கு வந்த (Commencement) நாள்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3"
+          ],
           "correct": 0,
-          "explanation": "கூற்று 1, 3 சரி. கூற்று 2 தவறு: 26 நவம்பர் 1949-ல் 16 சரத்துகள் மட்டுமே நடைமுறைக்கு வந்தன; அடிப்படை உரிமைகள் உள்ளிட்ட மீதி எல்லாம் 26 ஜனவரி 1950-ல்தான். 'சில' என்பதை 'எல்லா' என்று மாற்றியதே இங்குள்ள திரிபு.",
+          "explanation": "Statements 1 and 3 are correct. Statement 2 is wrong: on 26 November 1949 only 16 Articles came into force; all the rest, including the Fundamental Rights, came into force only on 26 January 1950. Changing 'some' into 'all' is the twist here.\n\nகூற்று 1, 3 சரி. கூற்று 2 தவறு: 26 நவம்பர் 1949-ல் 16 சரத்துகள் மட்டுமே நடைமுறைக்கு வந்தன; அடிப்படை உரிமைகள் உள்ளிட்ட மீதி எல்லாம் 26 ஜனவரி 1950-ல்தான். 'சில' என்பதை 'எல்லா' என்று மாற்றியதே இங்குள்ள திரிபு.",
           "source_ref": "POL-01 record P0005 (Exam_Trap); Lesson Pack, Lesson 4 Layer 2 table",
           "label": "practice",
           "origin": "new"
@@ -406,15 +511,15 @@
           "topic": "POL-01",
           "concept": "adoption",
           "qtype": "tricky",
-          "question": "24 ஜனவரி 1950 அன்று நடந்த சபையின் இறுதிக் கூட்டத்தில் நடைபெறாத நிகழ்வு எது?",
+          "question": "Which of the following did NOT take place at the final meeting of the Assembly held on 24 January 1950?\n\n24 ஜனவரி 1950 அன்று நடந்த சபையின் இறுதிக் கூட்டத்தில் நடைபெறாத நிகழ்வு எது?",
           "options": [
-            "தேசிய கீதமும் தேசியப் பாடலும் ஏற்கப்பட்டன",
-            "டாக்டர் ராஜேந்திர பிரசாத் முதல் குடியரசுத் தலைவராகத் தேர்ந்தெடுக்கப்பட்டார்",
-            "284 உறுப்பினர்கள் அரசியலமைப்பில் கையெழுத்திட்டனர்",
-            "தேசியக் கொடி ஏற்கப்பட்டது"
+            "The National Anthem and the National Song were adopted / தேசிய கீதமும் தேசியப் பாடலும் ஏற்கப்பட்டன",
+            "Dr. Rajendra Prasad was elected the first President of India / டாக்டர் ராஜேந்திர பிரசாத் முதல் குடியரசுத் தலைவராகத் தேர்ந்தெடுக்கப்பட்டார்",
+            "284 members signed the Constitution / 284 உறுப்பினர்கள் அரசியலமைப்பில் கையெழுத்திட்டனர்",
+            "The National Flag was adopted / தேசியக் கொடி ஏற்கப்பட்டது"
           ],
           "correct": 3,
-          "explanation": "தேசியக் கொடி ஏற்கப்பட்டது 22 ஜூலை 1947-ல், அதாவது சுதந்திரத்துக்கு முன்பே. மற்ற மூன்றும் 24 ஜனவரி 1950-ல் நடந்தவை. கொடி, கீதம், பாடல் மூன்றும் ஒரே நாளில் ஏற்கப்பட்டன என்று நினைப்பதே தவறு.",
+          "explanation": "The National Flag was adopted on 22 July 1947, that is, before Independence. The other three took place on 24 January 1950. The mistake is to think that the Flag, the Anthem and the Song were all adopted on the same day.\n\nதேசியக் கொடி ஏற்கப்பட்டது 22 ஜூலை 1947-ல், அதாவது சுதந்திரத்துக்கு முன்பே. மற்ற மூன்றும் 24 ஜனவரி 1950-ல் நடந்தவை. கொடி, கீதம், பாடல் மூன்றும் ஒரே நாளில் ஏற்கப்பட்டன என்று நினைப்பதே தவறு.",
           "source_ref": "POL-01 record P0005 (Key_Facts 1; Confusion_Shield)",
           "label": "practice",
           "origin": "rewritten:LP-Q14"
@@ -424,15 +529,15 @@
           "topic": "POL-01",
           "concept": "adoption",
           "qtype": "standard",
-          "question": "அசல் ஆங்கில அரசியலமைப்பைக் கையால் எழுதியவர் (Calligrapher) யார்? அரசியலமைப்பு நிர்ணய சபையின் சின்னம் (Seal) எது?",
+          "question": "Who was the calligrapher who handwrote the original Constitution in English? What was the seal (emblem) of the Constituent Assembly?\n\nஅசல் ஆங்கில அரசியலமைப்பைக் கையால் எழுதியவர் (Calligrapher) யார்? அரசியலமைப்பு நிர்ணய சபையின் சின்னம் (Seal) எது?",
           "options": [
-            "நந்தலால் போஸ் — அசோகச் சிங்கம்",
-            "பிரேம் பிஹாரி நரேன் ரைசாதா — யானை",
-            "எஸ். என். முகர்ஜி — தாமரை",
-            "வசந்த் கிரிஷன் வைத்யா — யானை"
+            "Nandalal Bose — Lion of Ashoka / நந்தலால் போஸ் — அசோகச் சிங்கம்",
+            "Prem Behari Narain Raizada — Elephant / பிரேம் பிஹாரி நரேன் ரைசாதா — யானை",
+            "S. N. Mukherjee — Lotus / எஸ். என். முகர்ஜி — தாமரை",
+            "Vasant Krishan Vaidya — Elephant / வசந்த் கிரிஷன் வைத்யா — யானை"
           ],
           "correct": 1,
-          "explanation": "ஆங்கிலப் பிரதியை எழுதியவர் பிரேம் பிஹாரி நரேன் ரைசாதா; சபையின் சின்னம் யானை. வசந்த் கிரிஷன் வைத்யா இந்திப் பிரதியை எழுதியவர்; சின்னம் சரியாக இருந்தாலும் அந்த இணை தவறு.",
+          "explanation": "The English copy was written by Prem Behari Narain Raizada; the seal of the Assembly was the elephant. Vasant Krishan Vaidya wrote the Hindi copy; although the seal is right, that pair is wrong.\n\nஆங்கிலப் பிரதியை எழுதியவர் பிரேம் பிஹாரி நரேன் ரைசாதா; சபையின் சின்னம் யானை. வசந்த் கிரிஷன் வைத்யா இந்திப் பிரதியை எழுதியவர்; சின்னம் சரியாக இருந்தாலும் அந்த இணை தவறு.",
           "source_ref": "POL-01 record P0005 (Key_Facts 3); Lesson Pack, Lesson 4 Layer 3",
           "label": "practice",
           "origin": "rewritten:LP-Q20"
@@ -442,15 +547,15 @@
           "topic": "POL-01",
           "concept": "adoption",
           "qtype": "assertion_reason",
-          "question": "கூற்று (Assertion - A): குடியுரிமை தொடர்பான Articles 5 முதல் 9 வரை 26 நவம்பர் 1949 அன்றே நடைமுறைக்கு வந்தன.\nகாரணம் (Reason - R): Article 394, குறிப்பிட்ட 16 சரத்துகள் உடனடியாகவும் மீதமுள்ளவை 26 ஜனவரி 1950-லும் நடைமுறைக்கு வரும் என்று கூறுகிறது.",
+          "question": "Assertion (A): Articles 5 to 9, relating to citizenship, came into force on 26 November 1949 itself.\nReason (R): Article 394 says that 16 specified Articles shall come into force at once and the remaining ones on 26 January 1950.\n\nகூற்று (Assertion - A): குடியுரிமை தொடர்பான Articles 5 முதல் 9 வரை 26 நவம்பர் 1949 அன்றே நடைமுறைக்கு வந்தன.\nகாரணம் (Reason - R): Article 394, குறிப்பிட்ட 16 சரத்துகள் உடனடியாகவும் மீதமுள்ளவை 26 ஜனவரி 1950-லும் நடைமுறைக்கு வரும் என்று கூறுகிறது.",
           "options": [
-            "A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
-            "A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
-            "A சரி; R தவறு.",
-            "A தவறு; R சரி."
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
           ],
           "correct": 0,
-          "explanation": "இரண்டும் சரி; Articles 5–9 அந்த 16 சரத்துகளில் அடங்குவதால்தான் அவை உடனடியாக நடைமுறைக்கு வந்தன. எனவே R என்பது A-க்கான நேரடி விளக்கம்; 'R சரியான விளக்கம் அல்ல' என்பது தவறு.",
+          "explanation": "Both are true; Articles 5–9 came into force at once precisely because they are among those 16 Articles. So R is the direct explanation of A; 'R is not the correct explanation' is wrong.\n\nஇரண்டும் சரி; Articles 5–9 அந்த 16 சரத்துகளில் அடங்குவதால்தான் அவை உடனடியாக நடைமுறைக்கு வந்தன. எனவே R என்பது A-க்கான நேரடி விளக்கம்; 'R சரியான விளக்கம் அல்ல' என்பது தவறு.",
           "source_ref": "POL-01 record P0005 (Key_Facts 2; claim P0005-C2)",
           "label": "practice",
           "origin": "new"
@@ -460,15 +565,15 @@
           "topic": "POL-01",
           "concept": "adoption",
           "qtype": "standard",
-          "question": "26 நவம்பர் 1949-ல் ஏற்கப்பட்ட அசல் அரசியலமைப்பில் முகவுரையுடன் எத்தனை சரத்துகள், பாகங்கள், அட்டவணைகள் இருந்தன?",
+          "question": "How many Articles, Parts and Schedules, along with the Preamble, did the original Constitution adopted on 26 November 1949 contain?\n\n26 நவம்பர் 1949-ல் ஏற்கப்பட்ட அசல் அரசியலமைப்பில் முகவுரையுடன் எத்தனை சரத்துகள், பாகங்கள், அட்டவணைகள் இருந்தன?",
           "options": [
-            "395 சரத்துகள், 25 பாகங்கள், 12 அட்டவணைகள்",
-            "395 சரத்துகள், 22 பாகங்கள், 12 அட்டவணைகள்",
-            "395 சரத்துகள், 22 பாகங்கள், 8 அட்டவணைகள்",
-            "470 சரத்துகள், 25 பாகங்கள், 8 அட்டவணைகள்"
+            "395 Articles, 25 Parts, 12 Schedules / 395 சரத்துகள், 25 பாகங்கள், 12 அட்டவணைகள்",
+            "395 Articles, 22 Parts, 12 Schedules / 395 சரத்துகள், 22 பாகங்கள், 12 அட்டவணைகள்",
+            "395 Articles, 22 Parts, 8 Schedules / 395 சரத்துகள், 22 பாகங்கள், 8 அட்டவணைகள்",
+            "470 Articles, 25 Parts, 8 Schedules / 470 சரத்துகள், 25 பாகங்கள், 8 அட்டவணைகள்"
           ],
           "correct": 2,
-          "explanation": "அசல் அரசியலமைப்பில் 395 சரத்துகள், 22 பாகங்கள், 8 அட்டவணைகள். 25 பாகங்கள், 12 அட்டவணைகள் என்பது பின்னாளில் திருத்தங்களால் வந்த இன்றைய நிலை.",
+          "explanation": "The original Constitution had 395 Articles, 22 Parts and 8 Schedules. 25 Parts and 12 Schedules is the present position, reached later through amendments.\n\nஅசல் அரசியலமைப்பில் 395 சரத்துகள், 22 பாகங்கள், 8 அட்டவணைகள். 25 பாகங்கள், 12 அட்டவணைகள் என்பது பின்னாளில் திருத்தங்களால் வந்த இன்றைய நிலை.",
           "source_ref": "POL-01 record P0005 (Core_Fact); record P0006 (Core_Fact)",
           "label": "practice",
           "origin": "new"
@@ -478,10 +583,15 @@
           "topic": "POL-01",
           "concept": "parts",
           "qtype": "standard",
-          "question": "1956-ஆம் ஆண்டின் 7-வது அரசியலமைப்புத் திருத்தத்தால் நீக்கப்பட்ட, Article 238-ஐக் கொண்டிருந்த பாகம் எது?",
-          "options": ["பாகம் IVA", "பாகம் VII", "பாகம் XIVA", "பாகம் IXB"],
+          "question": "Which Part, containing Article 238, was deleted by the 7th Constitutional Amendment of 1956?\n\n1956-ஆம் ஆண்டின் 7-வது அரசியலமைப்புத் திருத்தத்தால் நீக்கப்பட்ட, Article 238-ஐக் கொண்டிருந்த பாகம் எது?",
+          "options": [
+            "Part IVA / பாகம் IVA",
+            "Part VII / பாகம் VII",
+            "Part XIVA / பாகம் XIVA",
+            "Part IXB / பாகம் IXB"
+          ],
           "correct": 1,
-          "explanation": "Part B மாநிலங்கள் பற்றிய பாகம் VII (Article 238) 7-வது திருத்தத்தால் (1956) நீக்கப்பட்டது. மற்ற மூன்றும் நீக்கப்பட்டவை அல்ல; பின்னாளில் புதிதாகச் சேர்க்கப்பட்ட பாகங்கள்.",
+          "explanation": "Part VII (Article 238), dealing with the Part B States, was deleted by the 7th Amendment (1956). The other three were not deleted; they are Parts newly added later.\n\nPart B மாநிலங்கள் பற்றிய பாகம் VII (Article 238) 7-வது திருத்தத்தால் (1956) நீக்கப்பட்டது. மற்ற மூன்றும் நீக்கப்பட்டவை அல்ல; பின்னாளில் புதிதாகச் சேர்க்கப்பட்ட பாகங்கள்.",
           "source_ref": "POL-01 record P0006 (Key_Facts 1)",
           "label": "practice",
           "origin": "rewritten:LP-Q17"
@@ -491,10 +601,15 @@
           "topic": "POL-01",
           "concept": "parts",
           "qtype": "statement",
-          "question": "அரசியலமைப்பில் பின்னர் சேர்க்கப்பட்ட பாகங்கள் பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. பாகம் IVA (அடிப்படைக் கடமைகள்), பாகம் XIVA (தீர்ப்பாயங்கள்) இரண்டும் 42-வது திருத்தத்தால் (1976) சேர்க்கப்பட்டன.\n2. பாகம் IXA (நகராட்சிகள்) 73-வது திருத்தத்தால் சேர்க்கப்பட்டது.\n3. பாகம் IXB (கூட்டுறவுச் சங்கங்கள்) 97-வது திருத்தத்தால் (2011) சேர்க்கப்பட்டது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
-          "options": ["1 மட்டும்", "1 மற்றும் 2 மட்டும்", "1 மற்றும் 3 மட்டும்", "1, 2 மற்றும் 3"],
+          "question": "Consider the following statements about the Parts added to the Constitution later:\n1. Part IVA (Fundamental Duties) and Part XIVA (Tribunals) were both added by the 42nd Amendment (1976).\n2. Part IXA (Municipalities) was added by the 73rd Amendment.\n3. Part IXB (Co-operative Societies) was added by the 97th Amendment (2011).\nWhich of the statements given above is/are correct?\n\nஅரசியலமைப்பில் பின்னர் சேர்க்கப்பட்ட பாகங்கள் பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. பாகம் IVA (அடிப்படைக் கடமைகள்), பாகம் XIVA (தீர்ப்பாயங்கள்) இரண்டும் 42-வது திருத்தத்தால் (1976) சேர்க்கப்பட்டன.\n2. பாகம் IXA (நகராட்சிகள்) 73-வது திருத்தத்தால் சேர்க்கப்பட்டது.\n3. பாகம் IXB (கூட்டுறவுச் சங்கங்கள்) 97-வது திருத்தத்தால் (2011) சேர்க்கப்பட்டது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+            "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3"
+          ],
           "correct": 2,
-          "explanation": "கூற்று 1, 3 சரி. கூற்று 2 தவறு: நகராட்சிகள் பற்றிய பாகம் IXA சேர்க்கப்பட்டது 74-வது திருத்தத்தால் (1992). 73, 74 ஆகிய இரு எண்களை மாற்றிப் போடுவதே இங்குள்ள பொறி.",
+          "explanation": "Statements 1 and 3 are correct. Statement 2 is wrong: Part IXA on Municipalities was added by the 74th Amendment (1992). Swapping the two numbers 73 and 74 is the trap here.\n\nகூற்று 1, 3 சரி. கூற்று 2 தவறு: நகராட்சிகள் பற்றிய பாகம் IXA சேர்க்கப்பட்டது 74-வது திருத்தத்தால் (1992). 73, 74 ஆகிய இரு எண்களை மாற்றிப் போடுவதே இங்குள்ள பொறி.",
           "source_ref": "POL-01 record P0006 (Key_Facts 1)",
           "label": "practice",
           "origin": "new"
@@ -504,10 +619,15 @@
           "topic": "POL-01",
           "concept": "parts",
           "qtype": "tricky",
-          "question": "இன்று அரசியலமைப்பில் 25 பாகங்கள் உள்ளன. அப்படியானால் கடைசிப் பாகத்தின் எண் என்ன?",
-          "options": ["XXII", "XXV", "XXIV", "XXVI"],
+          "question": "The Constitution today has 25 Parts. What, then, is the number of the last Part?\n\nஇன்று அரசியலமைப்பில் 25 பாகங்கள் உள்ளன. அப்படியானால் கடைசிப் பாகத்தின் எண் என்ன?",
+          "options": [
+            "XXII",
+            "XXV",
+            "XXIV",
+            "XXVI"
+          ],
           "correct": 0,
-          "explanation": "புதிய பாகங்கள் IVA, IXA, IXB, XIVA என எழுத்து ஒட்டுடன் இடையில் சேர்க்கப்பட்டதால், கடைசிப் பாகத்தின் எண் இன்னும் XXII-தான். பாகங்களின் எண்ணிக்கை 25 என்பதால் கடைசி எண்ணும் XXV என்று நினைப்பது தவறு.",
+          "explanation": "Because the new Parts were inserted in between with letter suffixes, as IVA, IXA, IXB and XIVA, the number of the last Part is still XXII. It is a mistake to think that because there are 25 Parts the last number is also XXV.\n\nபுதிய பாகங்கள் IVA, IXA, IXB, XIVA என எழுத்து ஒட்டுடன் இடையில் சேர்க்கப்பட்டதால், கடைசிப் பாகத்தின் எண் இன்னும் XXII-தான். பாகங்களின் எண்ணிக்கை 25 என்பதால் கடைசி எண்ணும் XXV என்று நினைப்பது தவறு.",
           "source_ref": "POL-01 record P0006 (Exam_Trap); Lesson Pack, Lesson 5 Layer 1",
           "label": "practice",
           "origin": "new"
@@ -517,15 +637,15 @@
           "topic": "POL-01",
           "concept": "schedules",
           "qtype": "standard",
-          "question": "அரசியலமைப்பின் ஆறாவது அட்டவணை எந்த மாநிலங்களின் பழங்குடிப் பகுதிகளுக்குப் பொருந்தும்?",
+          "question": "To the tribal areas of which States does the Sixth Schedule of the Constitution apply?\n\nஅரசியலமைப்பின் ஆறாவது அட்டவணை எந்த மாநிலங்களின் பழங்குடிப் பகுதிகளுக்குப் பொருந்தும்?",
           "options": [
-            "அசாம், மேகாலயா, திரிபுரா, மிசோரம், அருணாச்சலப் பிரதேசம்",
-            "அசாம், மணிப்பூர், திரிபுரா, மிசோரம்",
-            "அசாம், நாகாலாந்து, மேகாலயா, மிசோரம்",
-            "அசாம், மேகாலயா, திரிபுரா, மிசோரம்"
+            "Assam, Meghalaya, Tripura, Mizoram, Arunachal Pradesh / அசாம், மேகாலயா, திரிபுரா, மிசோரம், அருணாச்சலப் பிரதேசம்",
+            "Assam, Manipur, Tripura, Mizoram / அசாம், மணிப்பூர், திரிபுரா, மிசோரம்",
+            "Assam, Nagaland, Meghalaya, Mizoram / அசாம், நாகாலாந்து, மேகாலயா, மிசோரம்",
+            "Assam, Meghalaya, Tripura, Mizoram / அசாம், மேகாலயா, திரிபுரா, மிசோரம்"
           ],
           "correct": 3,
-          "explanation": "ஆறாவது அட்டவணை அசாம், மேகாலயா, திரிபுரா, மிசோரம் (AMTM) ஆகிய நான்கு மாநிலங்களுக்கு மட்டுமே. அருணாச்சலப் பிரதேசம், மணிப்பூர், நாகாலாந்து ஆகியவை வடகிழக்கு மாநிலங்கள் என்றாலும் இதில் இல்லை.",
+          "explanation": "The Sixth Schedule applies only to the four States of Assam, Meghalaya, Tripura and Mizoram (AMTM). Arunachal Pradesh, Manipur and Nagaland, though north-eastern States, are not covered by it.\n\nஆறாவது அட்டவணை அசாம், மேகாலயா, திரிபுரா, மிசோரம் (AMTM) ஆகிய நான்கு மாநிலங்களுக்கு மட்டுமே. அருணாச்சலப் பிரதேசம், மணிப்பூர், நாகாலாந்து ஆகியவை வடகிழக்கு மாநிலங்கள் என்றாலும் இதில் இல்லை.",
           "source_ref": "POL-01 record P0006 (Key_Facts 3; claim P0006-C1)",
           "label": "practice",
           "origin": "rewritten:LP-Q18"
@@ -535,10 +655,15 @@
           "topic": "POL-01",
           "concept": "schedules",
           "qtype": "statement",
-          "question": "பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. ஒன்பதாவது அட்டவணை 1951-ஆம் ஆண்டின் முதல் திருத்தத்தால் சேர்க்கப்பட்டது.\n2. பத்தாவது அட்டவணை (கட்சித் தாவல் தடை) 1985-ஆம் ஆண்டின் 52-வது திருத்தத்தால் சேர்க்கப்பட்டது.\n3. பதினோராவது அட்டவணை 74-வது திருத்தத்தாலும், பன்னிரண்டாவது அட்டவணை 73-வது திருத்தத்தாலும் சேர்க்கப்பட்டன.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
-          "options": ["1 மட்டும்", "1 மற்றும் 2 மட்டும்", "2 மற்றும் 3 மட்டும்", "1, 2 மற்றும் 3"],
+          "question": "Consider the following statements:\n1. The Ninth Schedule was added by the First Amendment of 1951.\n2. The Tenth Schedule (anti-defection) was added by the 52nd Amendment of 1985.\n3. The Eleventh Schedule was added by the 74th Amendment and the Twelfth Schedule by the 73rd Amendment.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. ஒன்பதாவது அட்டவணை 1951-ஆம் ஆண்டின் முதல் திருத்தத்தால் சேர்க்கப்பட்டது.\n2. பத்தாவது அட்டவணை (கட்சித் தாவல் தடை) 1985-ஆம் ஆண்டின் 52-வது திருத்தத்தால் சேர்க்கப்பட்டது.\n3. பதினோராவது அட்டவணை 74-வது திருத்தத்தாலும், பன்னிரண்டாவது அட்டவணை 73-வது திருத்தத்தாலும் சேர்க்கப்பட்டன.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3"
+          ],
           "correct": 1,
-          "explanation": "கூற்று 1, 2 சரி. கூற்று 3-ல் திருத்த எண்கள் இடம் மாறியுள்ளன: பதினோராவது (பஞ்சாயத்துகள்) 73-வது திருத்தம்; பன்னிரண்டாவது (நகராட்சிகள்) 74-வது திருத்தம்.",
+          "explanation": "Statements 1 and 2 are correct. In statement 3 the amendment numbers are interchanged: the Eleventh (Panchayats) is the 73rd Amendment; the Twelfth (Municipalities) is the 74th Amendment.\n\nகூற்று 1, 2 சரி. கூற்று 3-ல் திருத்த எண்கள் இடம் மாறியுள்ளன: பதினோராவது (பஞ்சாயத்துகள்) 73-வது திருத்தம்; பன்னிரண்டாவது (நகராட்சிகள்) 74-வது திருத்தம்.",
           "source_ref": "POL-01 record P0006 (Key_Facts 2; claim P0006-C2)",
           "label": "practice",
           "origin": "new"
@@ -548,10 +673,15 @@
           "topic": "POL-01",
           "concept": "schedules",
           "qtype": "tricky",
-          "question": "பின்வருவோரில் யாருடைய பதவிப் பிரமாணம் மூன்றாவது அட்டவணையில் இடம்பெற்றுள்ளது?",
-          "options": ["குடியரசுத் தலைவர்", "துணைக் குடியரசுத் தலைவர்", "மாநில ஆளுநர்", "உச்ச நீதிமன்ற நீதிபதி"],
+          "question": "The oath of office of which of the following is contained in the Third Schedule?\n\nபின்வருவோரில் யாருடைய பதவிப் பிரமாணம் மூன்றாவது அட்டவணையில் இடம்பெற்றுள்ளது?",
+          "options": [
+            "President / குடியரசுத் தலைவர்",
+            "Vice-President / துணைக் குடியரசுத் தலைவர்",
+            "Governor of a State / மாநில ஆளுநர்",
+            "Judge of the Supreme Court / உச்ச நீதிமன்ற நீதிபதி"
+          ],
           "correct": 3,
-          "explanation": "மூன்றாவது அட்டவணையில் அமைச்சர்கள், நாடாளுமன்ற உறுப்பினர்கள், நீதிபதிகள், CAG ஆகியோரின் பிரமாணங்கள் உள்ளன. குடியரசுத் தலைவர் (Article 60), துணைக் குடியரசுத் தலைவர் (Article 69), ஆளுநர் (Article 159) ஆகியோரின் பிரமாணங்கள் அந்தந்தச் சரத்துகளிலேயே உள்ளன; அட்டவணையில் இல்லை.",
+          "explanation": "The Third Schedule contains the oaths of Ministers, Members of Parliament, Judges and the CAG. The oaths of the President (Article 60), the Vice-President (Article 69) and the Governor (Article 159) are in those Articles themselves; they are not in the Schedule.\n\nமூன்றாவது அட்டவணையில் அமைச்சர்கள், நாடாளுமன்ற உறுப்பினர்கள், நீதிபதிகள், CAG ஆகியோரின் பிரமாணங்கள் உள்ளன. குடியரசுத் தலைவர் (Article 60), துணைக் குடியரசுத் தலைவர் (Article 69), ஆளுநர் (Article 159) ஆகியோரின் பிரமாணங்கள் அந்தந்தச் சரத்துகளிலேயே உள்ளன; அட்டவணையில் இல்லை.",
           "source_ref": "POL-01 Lesson Pack, Lesson 5 Layer 2 table (Schedule 3 row)",
           "label": "practice",
           "origin": "new"
@@ -561,15 +691,15 @@
           "topic": "POL-01",
           "concept": "schedules",
           "qtype": "application",
-          "question": "ஒரு நகராட்சிக்கு ஒப்படைக்கக்கூடிய பணித் துறைகளின் பட்டியலை அரசியலமைப்பில் தேட வேண்டும். எந்த அட்டவணையைப் பார்க்க வேண்டும்? அதில் எத்தனை துறைகள் உள்ளன?",
+          "question": "The list of functional subjects that can be entrusted to a Municipality has to be looked up in the Constitution. Which Schedule should be consulted? How many subjects does it contain?\n\nஒரு நகராட்சிக்கு ஒப்படைக்கக்கூடிய பணித் துறைகளின் பட்டியலை அரசியலமைப்பில் தேட வேண்டும். எந்த அட்டவணையைப் பார்க்க வேண்டும்? அதில் எத்தனை துறைகள் உள்ளன?",
           "options": [
-            "பதினோராவது அட்டவணை — 29 துறைகள்",
-            "பதினோராவது அட்டவணை — 18 துறைகள்",
-            "பன்னிரண்டாவது அட்டவணை — 18 துறைகள்",
-            "பன்னிரண்டாவது அட்டவணை — 29 துறைகள்"
+            "Eleventh Schedule — 29 subjects / பதினோராவது அட்டவணை — 29 துறைகள்",
+            "Eleventh Schedule — 18 subjects / பதினோராவது அட்டவணை — 18 துறைகள்",
+            "Twelfth Schedule — 18 subjects / பன்னிரண்டாவது அட்டவணை — 18 துறைகள்",
+            "Twelfth Schedule — 29 subjects / பன்னிரண்டாவது அட்டவணை — 29 துறைகள்"
           ],
           "correct": 2,
-          "explanation": "நகராட்சிகளுக்கான பட்டியல் பன்னிரண்டாவது அட்டவணையில் உள்ளது; அதில் 18 துறைகள். 29 துறைகள் கொண்ட பதினோராவது அட்டவணை பஞ்சாயத்துகளுக்கானது.",
+          "explanation": "The list for Municipalities is in the Twelfth Schedule; it has 18 subjects. The Eleventh Schedule, with 29 subjects, is for Panchayats.\n\nநகராட்சிகளுக்கான பட்டியல் பன்னிரண்டாவது அட்டவணையில் உள்ளது; அதில் 18 துறைகள். 29 துறைகள் கொண்ட பதினோராவது அட்டவணை பஞ்சாயத்துகளுக்கானது.",
           "source_ref": "POL-01 record P0006 (Key_Facts 2)",
           "label": "practice",
           "origin": "new"
@@ -579,15 +709,15 @@
           "topic": "POL-01",
           "concept": "schedules",
           "qtype": "assertion_reason",
-          "question": "கூற்று (Assertion - A): 1950-ல் 8 அட்டவணைகளைக் கொண்டிருந்த அரசியலமைப்பில் இன்று 12 அட்டவணைகள் உள்ளன.\nகாரணம் (Reason - R): எட்டாவது அட்டவணையில் தொடக்கத்தில் 14 மொழிகள் இருந்தன; இன்று 22 மொழிகள் உள்ளன.",
+          "question": "Assertion (A): The Constitution, which had 8 Schedules in 1950, has 12 Schedules today.\nReason (R): The Eighth Schedule originally had 14 languages; today it has 22 languages.\n\nகூற்று (Assertion - A): 1950-ல் 8 அட்டவணைகளைக் கொண்டிருந்த அரசியலமைப்பில் இன்று 12 அட்டவணைகள் உள்ளன.\nகாரணம் (Reason - R): எட்டாவது அட்டவணையில் தொடக்கத்தில் 14 மொழிகள் இருந்தன; இன்று 22 மொழிகள் உள்ளன.",
           "options": [
-            "A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
-            "A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
-            "A சரி; R தவறு.",
-            "A தவறு; R சரி."
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
           ],
           "correct": 1,
-          "explanation": "இரண்டும் உண்மை. ஆனால் அட்டவணைகள் 8-லிருந்து 12 ஆனதற்குக் காரணம் 1, 52, 73, 74-வது திருத்தங்களால் 9 முதல் 12 வரையிலான அட்டவணைகள் சேர்க்கப்பட்டதே. மொழிகளின் எண்ணிக்கை கூடியது ஒரே அட்டவணைக்குள் நடந்த மாற்றம்; அது புதிய அட்டவணையை உருவாக்கவில்லை.",
+          "explanation": "Both are true. But the reason the Schedules rose from 8 to 12 is that the Ninth to Twelfth Schedules were added by the 1st, 52nd, 73rd and 74th Amendments. The increase in the number of languages was a change within a single Schedule; it did not create a new Schedule.\n\nஇரண்டும் உண்மை. ஆனால் அட்டவணைகள் 8-லிருந்து 12 ஆனதற்குக் காரணம் 1, 52, 73, 74-வது திருத்தங்களால் 9 முதல் 12 வரையிலான அட்டவணைகள் சேர்க்கப்பட்டதே. மொழிகளின் எண்ணிக்கை கூடியது ஒரே அட்டவணைக்குள் நடந்த மாற்றம்; அது புதிய அட்டவணையை உருவாக்கவில்லை.",
           "source_ref": "POL-01 record P0006 (Core_Fact); Lesson Pack, Lesson 5 Layer 2 table (Schedule 8 row)",
           "label": "practice",
           "origin": "new"
@@ -597,15 +727,15 @@
           "topic": "POL-01",
           "concept": "sources",
           "qtype": "standard",
-          "question": "அரசியலமைப்பின் அம்சம் — அது பெறப்பட்ட மூலம் என்ற பின்வரும் இணைகளில் தவறானது எது?",
+          "question": "Which of the following pairs (feature of the Constitution — source from which it was borrowed) is wrong?\n\nஅரசியலமைப்பின் அம்சம் — அது பெறப்பட்ட மூலம் என்ற பின்வரும் இணைகளில் தவறானது எது?",
           "options": [
-            "அவசரகாலத்தில் அடிப்படை உரிமைகள் நிறுத்திவைப்பு — வீமர் ஜெர்மனி",
-            "மாநிலங்களவை உறுப்பினர்கள் தேர்தல் — தென் ஆப்பிரிக்கா",
-            "மாநிலங்களவைக்கு உறுப்பினர்கள் நியமனம் — கனடா",
-            "சட்டத்தால் நிறுவப்பட்ட நடைமுறை (Procedure established by Law) — ஜப்பான்"
+            "Suspension of Fundamental Rights during Emergency — Weimar Germany / அவசரகாலத்தில் அடிப்படை உரிமைகள் நிறுத்திவைப்பு — வீமர் ஜெர்மனி",
+            "Election of members of the Rajya Sabha — South Africa / மாநிலங்களவை உறுப்பினர்கள் தேர்தல் — தென் ஆப்பிரிக்கா",
+            "Nomination of members to the Rajya Sabha — Canada / மாநிலங்களவைக்கு உறுப்பினர்கள் நியமனம் — கனடா",
+            "Procedure established by Law — Japan / சட்டத்தால் நிறுவப்பட்ட நடைமுறை (Procedure established by Law) — ஜப்பான்"
           ],
           "correct": 2,
-          "explanation": "மாநிலங்களவைக்கு உறுப்பினர்களை நியமிக்கும் முறை அயர்லாந்திலிருந்து பெறப்பட்டது; கனடாவிலிருந்து அல்ல. கனடாவிலிருந்து வந்தவை வலுவான மையம், எஞ்சிய அதிகாரங்கள், மத்திய அரசால் ஆளுநர் நியமனம், உச்ச நீதிமன்ற ஆலோசனை அதிகாரம்.",
+          "explanation": "The nomination of members to the Rajya Sabha was borrowed from Ireland, not from Canada. What came from Canada are the strong Centre, residuary powers, appointment of Governors by the Centre and the advisory jurisdiction of the Supreme Court.\n\nமாநிலங்களவைக்கு உறுப்பினர்களை நியமிக்கும் முறை அயர்லாந்திலிருந்து பெறப்பட்டது; கனடாவிலிருந்து அல்ல. கனடாவிலிருந்து வந்தவை வலுவான மையம், எஞ்சிய அதிகாரங்கள், மத்திய அரசால் ஆளுநர் நியமனம், உச்ச நீதிமன்ற ஆலோசனை அதிகாரம்.",
           "source_ref": "POL-01 record P0007 (Key_Facts 3–4; Exam_Trap)",
           "label": "practice",
           "origin": "rewritten:LP-Q19"
@@ -615,10 +745,15 @@
           "topic": "POL-01",
           "concept": "sources",
           "qtype": "statement",
-          "question": "பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. ஆளுநர் பதவி 1935 இந்திய அரசுச் சட்டத்திலிருந்து பெறப்பட்டது.\n2. மத்திய அரசால் மாநில ஆளுநர்களை நியமிக்கும் முறை கனடாவிலிருந்து பெறப்பட்டது.\n3. அவசரகாலத்தின்போது அடிப்படை உரிமைகளை நிறுத்திவைக்கும் முறை வீமர் ஜெர்மனியிலிருந்து பெறப்பட்டது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
-          "options": ["1 மட்டும்", "1 மற்றும் 2 மட்டும்", "2 மற்றும் 3 மட்டும்", "1, 2 மற்றும் 3"],
+          "question": "Consider the following statements:\n1. The office of Governor was borrowed from the Government of India Act, 1935.\n2. The appointment of State Governors by the Centre was borrowed from Canada.\n3. The suspension of Fundamental Rights during Emergency was borrowed from Weimar Germany.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. ஆளுநர் பதவி 1935 இந்திய அரசுச் சட்டத்திலிருந்து பெறப்பட்டது.\n2. மத்திய அரசால் மாநில ஆளுநர்களை நியமிக்கும் முறை கனடாவிலிருந்து பெறப்பட்டது.\n3. அவசரகாலத்தின்போது அடிப்படை உரிமைகளை நிறுத்திவைக்கும் முறை வீமர் ஜெர்மனியிலிருந்து பெறப்பட்டது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3"
+          ],
           "correct": 3,
-          "explanation": "மூன்றும் சரி. ஆளுநர் 'பதவி' 1935 சட்டத்திலிருந்து; ஆளுநரை மத்திய அரசு 'நியமிக்கும் முறை' கனடாவிலிருந்து என்பதால் கூற்று 1-ம் 2-ம் முரண்படவில்லை. அவசரகாலப் பிரிவுகள் 1935 சட்டத்திலிருந்து வந்தாலும், உரிமைகள் நிறுத்திவைப்பு மட்டும் ஜெர்மனியிலிருந்து.",
+          "explanation": "All three are correct. The 'office' of Governor is from the 1935 Act; the 'method of appointment' of the Governor by the Centre is from Canada, so statements 1 and 2 do not contradict each other. Although the Emergency provisions came from the 1935 Act, the suspension of rights alone is from Germany.\n\nமூன்றும் சரி. ஆளுநர் 'பதவி' 1935 சட்டத்திலிருந்து; ஆளுநரை மத்திய அரசு 'நியமிக்கும் முறை' கனடாவிலிருந்து என்பதால் கூற்று 1-ம் 2-ம் முரண்படவில்லை. அவசரகாலப் பிரிவுகள் 1935 சட்டத்திலிருந்து வந்தாலும், உரிமைகள் நிறுத்திவைப்பு மட்டும் ஜெர்மனியிலிருந்து.",
           "source_ref": "POL-01 record P0007 (Exam_Trap 1 and 3)",
           "label": "practice",
           "origin": "new"
@@ -628,10 +763,15 @@
           "topic": "POL-01",
           "concept": "sources",
           "qtype": "application",
-          "question": "ஒரு மசோதா குறித்து மக்களவைக்கும் மாநிலங்களவைக்கும் இடையே முட்டுக்கட்டை ஏற்பட்டதால், இரு அவைகளின் கூட்டு அமர்வு (Joint Sitting) கூட்டப்படுகிறது. இந்த ஏற்பாடு எந்த நாட்டின் அரசியலமைப்பிலிருந்து பெறப்பட்டது?",
-          "options": ["ஆஸ்திரேலியா", "பிரிட்டன்", "அமெரிக்கா", "அயர்லாந்து"],
+          "question": "Because of a deadlock between the Lok Sabha and the Rajya Sabha over a Bill, a Joint Sitting of the two Houses is summoned. From which country's Constitution was this provision borrowed?\n\nஒரு மசோதா குறித்து மக்களவைக்கும் மாநிலங்களவைக்கும் இடையே முட்டுக்கட்டை ஏற்பட்டதால், இரு அவைகளின் கூட்டு அமர்வு (Joint Sitting) கூட்டப்படுகிறது. இந்த ஏற்பாடு எந்த நாட்டின் அரசியலமைப்பிலிருந்து பெறப்பட்டது?",
+          "options": [
+            "Australia / ஆஸ்திரேலியா",
+            "Britain / பிரிட்டன்",
+            "USA / அமெரிக்கா",
+            "Ireland / அயர்லாந்து"
+          ],
           "correct": 0,
-          "explanation": "கூட்டு அமர்வு, பொதுப் பட்டியல், வாணிபச் சுதந்திரம் ஆகியவை ஆஸ்திரேலியாவிலிருந்து பெறப்பட்டவை. நாடாளுமன்ற ஆட்சி முறையும் ஈரவை முறையும் பிரிட்டனிலிருந்து வந்தவை என்பதால் பிரிட்டன் என்று விடையளிப்பது பொதுவான தவறு.",
+          "explanation": "The Joint Sitting, the Concurrent List and freedom of trade were borrowed from Australia. Because the parliamentary system of government and bicameralism came from Britain, answering 'Britain' is a common mistake.\n\nகூட்டு அமர்வு, பொதுப் பட்டியல், வாணிபச் சுதந்திரம் ஆகியவை ஆஸ்திரேலியாவிலிருந்து பெறப்பட்டவை. நாடாளுமன்ற ஆட்சி முறையும் ஈரவை முறையும் பிரிட்டனிலிருந்து வந்தவை என்பதால் பிரிட்டன் என்று விடையளிப்பது பொதுவான தவறு.",
           "source_ref": "POL-01 record P0007 (Key_Facts 4); Lesson Pack, Lesson 6 table (Australia row)",
           "label": "practice",
           "origin": "new"
@@ -641,15 +781,15 @@
           "topic": "POL-01",
           "concept": "sources",
           "qtype": "conceptual",
-          "question": "கூட்டாட்சித் திட்டம், ஆளுநர் பதவி, பொதுப் பணியாளர் தேர்வாணையங்கள், அவசரகாலப் பிரிவுகள் போன்ற அரசியலமைப்பின் கட்டமைப்புப் பகுதி பெரும்பாலும் எதிலிருந்து பெறப்பட்டது?",
+          "question": "From which source was the structural part of the Constitution, such as the federal scheme, the office of Governor, the Public Service Commissions and the Emergency provisions, largely borrowed?\n\nகூட்டாட்சித் திட்டம், ஆளுநர் பதவி, பொதுப் பணியாளர் தேர்வாணையங்கள், அவசரகாலப் பிரிவுகள் போன்ற அரசியலமைப்பின் கட்டமைப்புப் பகுதி பெரும்பாலும் எதிலிருந்து பெறப்பட்டது?",
           "options": [
-            "1935 இந்திய அரசுச் சட்டம் (Government of India Act, 1935)",
-            "பிரிட்டன் அரசியலமைப்பு",
-            "அமெரிக்க அரசியலமைப்பு",
-            "அயர்லாந்து அரசியலமைப்பு"
+            "Government of India Act, 1935 / 1935 இந்திய அரசுச் சட்டம் (Government of India Act, 1935)",
+            "Constitution of Britain / பிரிட்டன் அரசியலமைப்பு",
+            "Constitution of the USA / அமெரிக்க அரசியலமைப்பு",
+            "Constitution of Ireland / அயர்லாந்து அரசியலமைப்பு"
           ],
           "correct": 0,
-          "explanation": "அரசியலமைப்பின் கட்டமைப்புப் பகுதி பெரும்பாலும் 1935 சட்டத்திலிருந்து வந்தது. அமெரிக்கா (அடிப்படை உரிமைகள்), அயர்லாந்து (DPSP) ஆகியவை தத்துவப் பகுதிக்கும், பிரிட்டன் (நாடாளுமன்ற முறை) அரசியல் பகுதிக்கும் மூலங்கள்.",
+          "explanation": "The structural part of the Constitution came largely from the 1935 Act. The USA (Fundamental Rights) and Ireland (DPSP) are sources for the philosophical part, and Britain (parliamentary system) for the political part.\n\nஅரசியலமைப்பின் கட்டமைப்புப் பகுதி பெரும்பாலும் 1935 சட்டத்திலிருந்து வந்தது. அமெரிக்கா (அடிப்படை உரிமைகள்), அயர்லாந்து (DPSP) ஆகியவை தத்துவப் பகுதிக்கும், பிரிட்டன் (நாடாளுமன்ற முறை) அரசியல் பகுதிக்கும் மூலங்கள்.",
           "source_ref": "POL-01 record P0007 (Core_Fact; Key_Facts 1); Lesson Pack, Deep-Dive Supplement §4",
           "label": "practice",
           "origin": "new"
@@ -659,15 +799,15 @@
           "topic": "POL-01",
           "concept": "sources",
           "qtype": "assertion_reason",
-          "question": "கூற்று (Assertion - A): அடிப்படைக் கடமைகள் (Fundamental Duties) சோவியத் யூனியன் (USSR) அரசியலமைப்பிலிருந்து பெறப்பட்டவை.\nகாரணம் (Reason - R): அடிப்படை உரிமைகளும் (Fundamental Rights) சோவியத் யூனியன் அரசியலமைப்பிலிருந்தே பெறப்பட்டவை.",
+          "question": "Assertion (A): The Fundamental Duties were borrowed from the Constitution of the Soviet Union (USSR).\nReason (R): The Fundamental Rights were also borrowed from the Constitution of the Soviet Union.\n\nகூற்று (Assertion - A): அடிப்படைக் கடமைகள் (Fundamental Duties) சோவியத் யூனியன் (USSR) அரசியலமைப்பிலிருந்து பெறப்பட்டவை.\nகாரணம் (Reason - R): அடிப்படை உரிமைகளும் (Fundamental Rights) சோவியத் யூனியன் அரசியலமைப்பிலிருந்தே பெறப்பட்டவை.",
           "options": [
-            "A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
-            "A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
-            "A சரி; R தவறு.",
-            "A தவறு; R சரி."
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
           ],
           "correct": 2,
-          "explanation": "A சரி. R தவறு: அடிப்படை உரிமைகள் அமெரிக்க அரசியலமைப்பிலிருந்து பெறப்பட்டவை. 'கடமைகள் — USSR', 'உரிமைகள் — USA' என்ற இணையை மாற்றிப் போடுவதே இங்குள்ள பொறி.",
+          "explanation": "A is true. R is false: the Fundamental Rights were borrowed from the Constitution of the USA. Swapping the pairs 'Duties — USSR' and 'Rights — USA' is the trap here.\n\nA சரி. R தவறு: அடிப்படை உரிமைகள் அமெரிக்க அரசியலமைப்பிலிருந்து பெறப்பட்டவை. 'கடமைகள் — USSR', 'உரிமைகள் — USA' என்ற இணையை மாற்றிப் போடுவதே இங்குள்ள பொறி.",
           "source_ref": "POL-01 record P0007 (Key_Facts 2 and 4); Lesson Pack, Lesson 6 table (USA and USSR rows)",
           "label": "practice",
           "origin": "new"
@@ -677,10 +817,15 @@
           "topic": "POL-01",
           "concept": "features",
           "qtype": "standard",
-          "question": "ஒற்றையாட்சிச் சாய்வுள்ள இந்தியக் கூட்டாட்சி அமைப்பை 'Quasi-Federal' (அரையளவு கூட்டாட்சி) என்று வர்ணித்தவர் யார்?",
-          "options": ["சர் ஐவர் ஜென்னிங்ஸ்", "கே. சி. வியர்", "கிரான்வில் ஆஸ்டின்", "நசிருதீன் அகமது"],
+          "question": "Who described the Indian federal system, with its unitary bias, as 'Quasi-Federal'?\n\nஒற்றையாட்சிச் சாய்வுள்ள இந்தியக் கூட்டாட்சி அமைப்பை 'Quasi-Federal' (அரையளவு கூட்டாட்சி) என்று வர்ணித்தவர் யார்?",
+          "options": [
+            "Sir Ivor Jennings / சர் ஐவர் ஜென்னிங்ஸ்",
+            "K. C. Wheare / கே. சி. வியர்",
+            "Granville Austin / கிரான்வில் ஆஸ்டின்",
+            "Naziruddin Ahmad / நசிருதீன் அகமது"
+          ],
           "correct": 1,
-          "explanation": "'Quasi-Federal' என்றவர் கே. சி. வியர். ஐவர் ஜென்னிங்ஸ் இதே அமைப்பை 'வலுவான மையப்படுத்தும் போக்குடைய கூட்டாட்சி' என்று வேறு சொற்களில் வர்ணித்தார்; இரண்டையும் குழப்பக்கூடாது.",
+          "explanation": "It was K. C. Wheare who said 'Quasi-Federal'. Ivor Jennings described the same system in different words, as a 'federation with a strong centralising tendency'; the two should not be confused.\n\n'Quasi-Federal' என்றவர் கே. சி. வியர். ஐவர் ஜென்னிங்ஸ் இதே அமைப்பை 'வலுவான மையப்படுத்தும் போக்குடைய கூட்டாட்சி' என்று வேறு சொற்களில் வர்ணித்தார்; இரண்டையும் குழப்பக்கூடாது.",
           "source_ref": "POL-01 Lesson Pack, Deep-Dive Supplement §4 (Federal System with Unitary Bias)",
           "label": "practice",
           "origin": "new"
@@ -690,10 +835,15 @@
           "topic": "POL-01",
           "concept": "features",
           "qtype": "standard",
-          "question": "அரசியலமைப்பை உருவாக்க அதிக காலம் எடுத்ததை விமர்சித்து, வரைவுக்குழுவை (Drafting Committee) 'Drifting Committee' என்று கேலி செய்தவர் யார்?",
-          "options": ["வின்ஸ்டன் சர்ச்சில்", "லார்ட் சைமன்", "கிரான்வில் ஆஸ்டின்", "நசிருதீன் அகமது"],
+          "question": "Who, criticising the long time taken to make the Constitution, mocked the Drafting Committee as the 'Drifting Committee'?\n\nஅரசியலமைப்பை உருவாக்க அதிக காலம் எடுத்ததை விமர்சித்து, வரைவுக்குழுவை (Drafting Committee) 'Drifting Committee' என்று கேலி செய்தவர் யார்?",
+          "options": [
+            "Winston Churchill / வின்ஸ்டன் சர்ச்சில்",
+            "Lord Simon / லார்ட் சைமன்",
+            "Granville Austin / கிரான்வில் ஆஸ்டின்",
+            "Naziruddin Ahmad / நசிருதீன் அகமது"
+          ],
           "correct": 3,
-          "explanation": "'Drifting Committee' என்று கேலி செய்தவர் நசிருதீன் அகமது. கிரான்வில் ஆஸ்டினின் விமர்சனம் வேறு: சபையில் காங்கிரஸ் ஒரே கட்சியாக ஆதிக்கம் செலுத்தியது என்பது.",
+          "explanation": "It was Naziruddin Ahmad who mocked it as the 'Drifting Committee'. Granville Austin's criticism was different: that the Congress dominated the Assembly as a single party.\n\n'Drifting Committee' என்று கேலி செய்தவர் நசிருதீன் அகமது. கிரான்வில் ஆஸ்டினின் விமர்சனம் வேறு: சபையில் காங்கிரஸ் ஒரே கட்சியாக ஆதிக்கம் செலுத்தியது என்பது.",
           "source_ref": "POL-01 Lesson Pack, Deep-Dive Supplement §3 (criticisms 3 and 4)",
           "label": "practice",
           "origin": "new"
@@ -703,15 +853,15 @@
           "topic": "POL-01",
           "concept": "features",
           "qtype": "conceptual",
-          "question": "இந்திய அரசியலமைப்பு உலகின் மிக நீளமான எழுதப்பட்ட அரசியலமைப்பாக அமைந்ததற்கான காரணங்களில் சேராதது எது?",
+          "question": "Which of the following is NOT among the reasons why the Constitution of India became the lengthiest written Constitution in the world?\n\nஇந்திய அரசியலமைப்பு உலகின் மிக நீளமான எழுதப்பட்ட அரசியலமைப்பாக அமைந்ததற்கான காரணங்களில் சேராதது எது?",
           "options": [
-            "சபை உறுப்பினர்கள் மக்களால் நேரடியாகத் தேர்ந்தெடுக்கப்பட்டது",
-            "நாட்டின் புவியியல் பரப்பும் பன்முகத்தன்மையும்",
-            "விரிவான 1935 இந்திய அரசுச் சட்டத்தின் தாக்கம்",
-            "மத்திய அரசுக்கும் மாநிலங்களுக்கும் ஒரே அரசியலமைப்பு"
+            "The members of the Assembly being directly elected by the people / சபை உறுப்பினர்கள் மக்களால் நேரடியாகத் தேர்ந்தெடுக்கப்பட்டது",
+            "The geographical size and diversity of the country / நாட்டின் புவியியல் பரப்பும் பன்முகத்தன்மையும்",
+            "The influence of the detailed Government of India Act, 1935 / விரிவான 1935 இந்திய அரசுச் சட்டத்தின் தாக்கம்",
+            "A single Constitution for both the Centre and the States / மத்திய அரசுக்கும் மாநிலங்களுக்கும் ஒரே அரசியலமைப்பு"
           ],
           "correct": 0,
-          "explanation": "நீளத்துக்கான நான்கு காரணங்கள்: நாட்டின் பரப்பும் பன்முகத்தன்மையும், 1935 சட்டத்தின் தாக்கம், மத்திய–மாநிலங்களுக்கு ஒரே அரசியலமைப்பு, சபையில் சட்ட வல்லுநர்களின் ஆதிக்கம். சபை நேரடியாகத் தேர்ந்தெடுக்கப்படவே இல்லை; அது மறைமுகத் தேர்தலால் அமைந்தது.",
+          "explanation": "The four reasons for its length: the size and diversity of the country, the influence of the 1935 Act, a single Constitution for the Centre and the States, and the dominance of legal experts in the Assembly. The Assembly was never directly elected; it was formed by indirect election.\n\nநீளத்துக்கான நான்கு காரணங்கள்: நாட்டின் பரப்பும் பன்முகத்தன்மையும், 1935 சட்டத்தின் தாக்கம், மத்திய–மாநிலங்களுக்கு ஒரே அரசியலமைப்பு, சபையில் சட்ட வல்லுநர்களின் ஆதிக்கம். சபை நேரடியாகத் தேர்ந்தெடுக்கப்படவே இல்லை; அது மறைமுகத் தேர்தலால் அமைந்தது.",
           "source_ref": "POL-01 Lesson Pack, Deep-Dive Supplement §4 (4 causes) and §3 (criticism 1)",
           "label": "practice",
           "origin": "new"

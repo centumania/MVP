@@ -6,7 +6,7 @@
 
 INSERT INTO public.tournament_courses (key, title, kind, days) VALUES
   ('p1', 'Paper I Tournament', 'tests', 30),
-  ('p2', 'Paper II Tournament', 'segments', 35)
+  ('p2', 'Paper II Tournament', 'segments', 34)
 ON CONFLICT (key) DO UPDATE SET title = EXCLUDED.title, kind = EXCLUDED.kind, days = EXCLUDED.days, updated_at = now();
 
 DELETE FROM public.tournament_days WHERE course_key IN ('p1','p2');
@@ -72,10 +72,9 @@ INSERT INTO public.tournament_days (course_key, day_no, title, kind) VALUES
   ('p2', 29, 'Physics 1', 'study'),
   ('p2', 30, 'Physics 2 and statistics', 'study'),
   ('p2', 31, 'Statistics and degree maths', 'study'),
-  ('p2', 32, 'Mock 1', 'mock'),
-  ('p2', 33, 'Revision: science and one-liners', 'repair'),
-  ('p2', 34, 'Mock 2', 'mock'),
-  ('p2', 35, 'Mock 3', 'mock');
+  ('p2', 32, 'Mock 1 and revision: science and one-liners', 'mock'),
+  ('p2', 33, 'Mock 2', 'mock'),
+  ('p2', 34, 'Mock 3', 'mock');
 
 INSERT INTO public.tournament_tasks (course_key, day_no, position, kind, code, title, status, counts_as) VALUES
   ('p1', 1, 1, 'test', 'R01', 'Number Series — timed test', 'draft', 'task'),
@@ -296,7 +295,7 @@ INSERT INTO public.tournament_tasks (course_key, day_no, position, kind, code, t
   ('p2', 31, 6, 'science', 'MATH-02', 'Degree Maths 2', 'to_build', 'task'),
   ('p2', 31, 7, 'science', 'MATH-03', 'Degree Maths 3', 'to_build', 'task'),
   ('p2', 32, 1, 'mock', '', 'Full-length Paper II Mock 1 (100 questions, 2 hours)', 'to_build', 'mock'),
-  ('p2', 33, 1, 'science', 'SCI-REV', 'Science, Maths & Statistics full revision', 'to_build', 'task'),
-  ('p2', 33, 2, 'drill', '', 'Rapid one-liner sweep: Polity, Modern history, rivers and dams, environment', 'to_build', 'task'),
-  ('p2', 34, 1, 'mock', '', 'Full-length Paper II Mock 2 (100 questions, 2 hours)', 'to_build', 'mock'),
-  ('p2', 35, 1, 'mock', '', 'Full-length Paper II Mock 3 (100 questions, 2 hours)', 'to_build', 'mock');
+  ('p2', 32, 2, 'science', 'SCI-REV', 'Science, Maths & Statistics full revision', 'to_build', 'task'),
+  ('p2', 32, 3, 'drill', '', 'Rapid one-liner sweep: Polity, Modern history, rivers and dams, environment', 'to_build', 'task'),
+  ('p2', 33, 1, 'mock', '', 'Full-length Paper II Mock 2 (100 questions, 2 hours)', 'to_build', 'mock'),
+  ('p2', 34, 1, 'mock', '', 'Full-length Paper II Mock 3 (100 questions, 2 hours)', 'to_build', 'mock');

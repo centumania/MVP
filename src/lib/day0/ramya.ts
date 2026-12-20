@@ -25,6 +25,14 @@ export interface SegmentRow {
 // ── Monitor ─────────────────────────────────────────────────────────────────
 export const BUCKET_S = 5
 export const MAX_PING_GAP_S = 20   // wall time one heartbeat may account for
+/**
+ * A heartbeat that reaches the server late leaves real time unused, and the next one then
+ * looks too fast. Up to this many seconds of that unused time carry over, so a slow network
+ * does not leave unverified holes in a class that was played in full. It is capped, so a
+ * long pause buys nothing more than these few seconds.
+ */
+export const SLACK_CAP_S = 4
+export const SLACK_KEY = '_slack'
 export const MIN_RATE = 0.5
 export const MAX_RATE = 1.5
 /** The whole class must be verified before the questions open (owner's rule, 17 Dec 2026). */
@@ -144,8 +152,11 @@ export function creditHeartbeat(
   const lastMs = prev.last_ping_at ? Date.parse(prev.last_ping_at) : NaN
   const wallAvail = Number.isFinite(lastMs) ? Math.min(MAX_PING_GAP_S, Math.max(0, (nowMs - lastMs) / 1000)) : MAX_PING_GAP_S / 2
   const wallClaimed = spans.reduce((sum, s) => sum + (s.to - s.from) / s.rate, 0)
-  // 1 s tolerance for timer jitter; beyond that every span is scaled down.
-  const factor = wallClaimed > wallAvail + 1 ? (wallAvail + 1) / wallClaimed : 1
+  // 1 s tolerance for timer jitter, plus the time carried over from late heartbeats; beyond that every span is scaled down.
+  const slack = Math.min(SLACK_CAP_S, Math.max(0, Number(rateSeconds[SLACK_KEY] ?? 0)))
+  const allowed = wallAvail + 1 + slack
+  const factor = wallClaimed > allowed ? allowed / wallClaimed : 1
+  rateSeconds[SLACK_KEY] = Number.isFinite(lastMs) ? Math.round(Math.min(SLACK_CAP_S, Math.max(0, slack + wallAvail - wallClaimed * factor)) * 100) / 100 : 0
 
   let foreground = 0, background = 0
   const credited = spans.map((s) => {
@@ -446,10 +457,10 @@ export function buildFeedback(inp: MentorInput): Feedback {
     ? `Time ran out on attempt ${inp.attemptNo}. It is recorded as ${ev.correct} of ${ev.total}.`
     : ev.mastered
     ? inp.attemptNo === 1 ? `Mastered on your first attempt: ${ev.correct} of ${ev.total}.` : `Mastered on attempt ${inp.attemptNo}: ${ev.correct} of ${ev.total}.`
-    : `${ev.correct} of ${ev.total} correct on attempt ${inp.attemptNo}. This segment unlocks the next one at ${ev.total} of ${ev.total}.`
+    : `${ev.correct} of ${ev.total} correct on attempt ${inp.attemptNo}. This class is cleared at ${ev.total} of ${ev.total}.`
 
   let nextAction: string
-  if (ev.mastered) nextAction = 'This segment is complete. Your first attempt stays on your record.'
+  if (ev.mastered) nextAction = 'This class is complete. Your first attempt stays on your record.'
   else {
     const w = [...weak].sort((a, b) => b.timesWrong - a.timesWrong)[0]
     nextAction = `The retry opens only after you re-watch the parts you missed. Start with ${w.video.label} of the class (“${w.title}”), then open the “${w.notes}” note sheet.` +
