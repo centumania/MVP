@@ -1,19 +1,22 @@
 import type { Metadata } from 'next'
-import LandingV2 from '@/src/components/landing-v2/LandingV2'
-import LandingGate from '@/src/components/welcome/LandingGate'
+import { JetBrains_Mono, Noto_Sans_Tamil } from 'next/font/google'
+import TournamentLanding from '@/src/components/tournament/TournamentLanding'
 
 export const metadata: Metadata = {
-  title: 'Crack your government exam with daily discipline',
+  title: 'Puducherry UDC · The Tournament',
   description:
-    'Intensive daily preparation for India\'s competitive government exams — SSC (CGL, CHSL, MTS, CPO), RRB (NTPC, Group D), Banking and Tamil Nadu & Puducherry state exams. Daily timed tests, AI mentor coaching, a live leaderboard and a performance-linked refund guarantee. More exams coming soon. Winning is a habit.',
+    'CentuMania’s tournament for the Puducherry UDC exam. One room a day: watch each class in full, answer its questions, sit the 7 AM test, and climb the rank for the work you actually did.',
 }
 
-// First-time visitors are sent to /welcome (language gate + onboarding) by the
-// client guard; returning visitors see the landing. LandingV2 is unchanged.
+const mono = JetBrains_Mono({ subsets: ['latin'], variable: '--font-jb', display: 'swap' })
+const tamil = Noto_Sans_Tamil({ subsets: ['tamil'], variable: '--font-ta', display: 'swap', weight: ['400', '600'] })
+
+// The front page is the tournament's own landing (owner, 20 Dec 2026). The earlier
+// multi-exam landing (src/components/landing-v2) is no longer routed.
 export default function RootPage() {
   return (
-    <LandingGate>
-      <LandingV2 />
-    </LandingGate>
+    <div className={`${mono.variable} ${tamil.variable}`} style={{ ['--font-mono' as string]: 'var(--font-jb), ui-monospace, monospace' }}>
+      <TournamentLanding />
+    </div>
   )
 }
