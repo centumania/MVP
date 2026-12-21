@@ -74,6 +74,19 @@ if (!args.includes('--check')) {
     if (s.clean) rows = rows.map(s.clean)
     // Owner, 20 Dec 2026: the trial opens with Paper II only. Paper I stays hidden until its test screen exists.
     if (s.table === 'tournament_courses') rows = rows.map((r) => (r.key === 'p1' ? { ...r, is_published: false } : r))
+    // Tasks taken out of the schedule on dev are taken out of production too, but never one a student has a result on.
+    if (s.table === 'tournament_tasks') {
+      const keep = new Set(rows.map((r) => r.id))
+      const gone = (await all(prod, s.table)).filter((r) => !keep.has(r.id))
+      if (gone.length) {
+        const { count, error: e1 } = await prod.from('tournament_results').select('*', { count: 'exact', head: true }).in('task_id', gone.map((r) => r.id))
+        if (e1) throw new Error(`tournament_results: ${e1.message}`)
+        if (count) throw new Error(`${count} student result(s) sit on tasks removed from the schedule (${gone.map((r) => r.code).join(', ')}). Nothing deleted.`)
+        const { error: e2 } = await prod.from(s.table).delete().in('id', gone.map((r) => r.id))
+        if (e2) throw new Error(`${s.table}: ${e2.message}`)
+        console.log(`removed from production: ${gone.map((r) => r.course_key + ' ' + (r.code || r.title)).join(', ')}`)
+      }
+    }
     // A class that moves to another day or door would collide with the one still sitting there: park every row first.
     if (s.table === 'tournament_tasks') await put(s.table, rows.map((r) => ({ ...r, position: r.position + 1000 })), s.key)
     await put(s.table, rows, s.key)
