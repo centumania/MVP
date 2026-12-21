@@ -74,6 +74,8 @@ if (!args.includes('--check')) {
     if (s.clean) rows = rows.map(s.clean)
     // Owner, 20 Dec 2026: the trial opens with Paper II only. Paper I stays hidden until its test screen exists.
     if (s.table === 'tournament_courses') rows = rows.map((r) => (r.key === 'p1' ? { ...r, is_published: false } : r))
+    // A class that moves to another day or door would collide with the one still sitting there: park every row first.
+    if (s.table === 'tournament_tasks') await put(s.table, rows.map((r) => ({ ...r, position: r.position + 1000 })), s.key)
     await put(s.table, rows, s.key)
     console.log(`copied ${s.table}: ${rows.length}`)
   }
