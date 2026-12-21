@@ -84,10 +84,9 @@ function Hub({ c, state, onJoin, busy, note, onTask, onTab }: {
   const [pick, setPick] = useState(c.room)
   const [mission, setMission] = useState(false)
   const [avatar, setAvatar] = useState<'m' | 'f'>('m')
-  // The figure follows the player's sex, saved once on their account (asked at sign-up; older
-  // accounts are asked here once). A visitor who is not signed in may switch freely.
+  // The figure follows the player's sex, a field of the sign-up form. Nobody is asked in the hub: an older
+  // account with no sex on record gets the default figure and the small switch on it, and what they pick is kept.
   const [sex, setSex] = useState<'m' | 'f' | null | undefined>(undefined)   // undefined = not read yet
-  const [savingSex, setSavingSex] = useState(false)
   useEffect(() => {
     let off = false
     ;(async () => {
@@ -100,9 +99,8 @@ function Hub({ c, state, onJoin, busy, note, onTask, onTab }: {
     return () => { off = true }
   }, [])
   const fixSex = async (v: 'm' | 'f') => {
-    setSavingSex(true); setAvatar(v)
-    try { const { error } = await getSupabaseBrowserClient().auth.updateUser({ data: { sex: v } }); if (!error) setSex(v) } catch { /* asked again next visit */ }
-    setSavingSex(false)
+    setAvatar(v)
+    try { await getSupabaseBrowserClient().auth.updateUser({ data: { sex: v } }) } catch { /* the switch stays, so it can be set next visit */ }
   }
   const pickAvatar = (a: 'm' | 'f') => { setAvatar(a); try { localStorage.setItem('cm-avatar', a) } catch { /* private mode */ } }
   const shown = rooms.find((d) => d.dayNo === pick) ?? { dayNo: c.room, date: c.roomDate, tasks: c.tasks }
@@ -178,18 +176,7 @@ function Hub({ c, state, onJoin, busy, note, onTask, onTab }: {
               tasks={shown.tasks.map((t) => ({ id: t.id, code: t.code, title: t.title, open: t.open, state: roomLocked ? 'locked' : t.state }))}
               locked={roomLocked} lockedText={lockedText} nextDay={shown.dayNo < c.days ? shown.dayNo + 1 : null} onOpen={onTask}
               onExit={rooms.some((d) => d.dayNo === shown.dayNo + 1) ? () => setPick(shown.dayNo + 1) : undefined}
-              mission={mission} onEnter={() => setMission(true)} onLeave={() => setMission(false)} avatar={avatar} onAvatar={state.signedIn ? undefined : pickAvatar} />
-            {state.signedIn && sex === null && (
-              <div className={`${CARD} mt-3 p-3.5`} role="group" aria-label="Your player">
-                <p className="text-[14px] font-bold text-[#F3F5F8]">Set your player <span className="font-normal text-[#8B95A7]" style={TA}>· உங்கள் வீரர்</span></p>
-                <p className="mt-0.5 text-[12.5px] text-[#8B95A7]">Your figure in the arena follows this. It is asked once.</p>
-                <div className="mt-2.5 grid grid-cols-2 gap-2">
-                  {(['m', 'f'] as const).map((v) => (
-                    <button key={v} type="button" disabled={savingSex} onClick={() => fixSex(v)} className="rounded-lg border border-[#10b981]/60 px-3 py-3 text-[14px] font-semibold text-[#10b981] outline-none focus-visible:ring-2 focus-visible:ring-[#10b981] disabled:opacity-60">{v === 'm' ? 'Male · ஆண்' : 'Female · பெண்'}</button>
-                  ))}
-                </div>
-              </div>
-            )}
+              mission={mission} onEnter={() => setMission(true)} onLeave={() => setMission(false)} avatar={avatar} onAvatar={!state.signedIn ? pickAvatar : sex === null ? fixSex : undefined} />
             {note && <p className="mt-2 rounded-lg border border-[#f59e0b]/40 px-3 py-2 text-[13px] text-[#f59e0b]" role="status">{note}</p>}
             {!c.joined && (
               !state.signedIn ? (
