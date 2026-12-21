@@ -427,7 +427,21 @@ function Player({ seg, jump, onBeat, cap, free, mark }: {
   const [t, setT] = useState(seg.monitor.lastPositionS ?? seg.startS)
   const [playing, setPlaying] = useState(false)
   const [rate, setRate] = useState(1)
-  const [failed, setFailed] = useState(false)
+  const [failed, setFailed] = useState('')
+  // The link the player started with is kept for the whole sitting: a fresh one arrives with every
+  // refresh of the lesson, and swapping it in would restart the video under the student.
+  const [src, setSrc] = useState(seg.videoUrl)
+
+  const tries = useRef(0)
+  const reloadVideo = useCallback((manual: boolean) => {
+    const v = video.current; if (!v) return
+    if (manual) tries.current = 0
+    setFailed('')
+    const at = tr.current.lastT
+    const again = () => { v.removeEventListener('loadedmetadata', again); try { v.currentTime = at } catch { /* not seekable yet */ } }
+    v.addEventListener('loadedmetadata', again)
+    if (seg.videoUrl && seg.videoUrl !== src) setSrc(seg.videoUrl); else v.load()
+  }, [src, seg.videoUrl])
   const [muted, setMuted] = useState(false)
   const len = seg.endS - seg.startS
 
@@ -546,7 +560,7 @@ function Player({ seg, jump, onBeat, cap, free, mark }: {
           </div>
         )}
         <video
-          ref={video} src={seg.videoUrl} playsInline preload="metadata" className={full ? 'h-full w-full object-contain' : 'aspect-video w-full'} onClick={toggle} onDoubleClick={() => void toggleFull()}
+          ref={video} src={src} playsInline preload="metadata" className={full ? 'h-full w-full object-contain' : 'aspect-video w-full'} onClick={toggle} onDoubleClick={() => void toggleFull()}
           onLoadedMetadata={(e) => {
             const last = seg.monitor.lastPositionS && seg.monitor.lastPositionS < seg.endS - 2 ? seg.monitor.lastPositionS : seg.startS
             const start = free ? last : Math.max(seg.startS, Math.min(last, capRef.current))
@@ -568,10 +582,17 @@ function Player({ seg, jump, onBeat, cap, free, mark }: {
           }}
           onPause={(e) => { closeSpan(); tr.current.events.push({ type: 'pause', from: e.currentTarget.currentTime }); setPlaying(false); void flush() }}
           onVolumeChange={(e) => setMuted(e.currentTarget.muted || e.currentTarget.volume === 0)}
-          onError={() => setFailed(true)}
+          onError={(e) => {
+            // A dropped connection is retried three times from where the student was, then offered as a button.
+            const code = e.currentTarget.error?.code ?? 0
+            closeSpan(); setPlaying(false)
+            if (tries.current < 3) { tries.current += 1; window.setTimeout(() => reloadVideo(false), 1500 * tries.current) }
+            else setFailed(code === 2 ? 'The connection dropped while the video was loading.' : code === 3 || code === 4 ? 'This browser could not play the video.' : 'The video could not be loaded.')
+          }}
+          onPlaying={() => { tries.current = 0 }}
         />
       </div>
-      {failed && <div className="mt-2"><Notice tone="error">This video could not be loaded.</Notice></div>}
+      {failed && <div className="mt-2"><Notice tone="error">{failed} Your place is saved. <button type="button" onClick={() => reloadVideo(true)} className="ml-1 font-semibold underline">Try again · மீண்டும் முயற்சி</button></Notice></div>}
       {displaced && <div className="mt-2"><Notice tone="warn">{displaced}</Notice></div>}
       {!full && <p className="mt-2 text-[12px] text-gray-500">{free ? 'You have watched the whole class, so you can jump to any part.' : 'Skipping ahead is locked until you have watched the whole class once. Going back is always allowed.'}</p>}
       {held && !free && !full && <p className="mt-2 text-[12.5px] font-semibold text-amber-800" role="status">You can move back at any time, but forward only through what you have already watched. The whole class has to play before the questions open.</p>}

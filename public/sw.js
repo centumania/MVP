@@ -12,7 +12,7 @@
  * versioned set of truly static brand assets, and only as a fallback if the
  * network is unreachable (offline).
  */
-const CACHE = 'centumania-static-v1'
+const CACHE = 'centumania-static-v2'
 const STATIC_ASSETS = [
   '/favicon.svg',
   '/icons/icon-192.png',
@@ -36,6 +36,11 @@ self.addEventListener('activate', (event) => {
 self.addEventListener('fetch', (event) => {
   const { request } = event
   if (request.method !== 'GET') return // never intercept POST/PUT (payments, submissions, etc.)
+  // Class videos and anything else from another host are left to the browser. Handled here they are
+  // fetched under this worker's own connection rules, which refuse the video host, and the player
+  // then shows "could not be loaded". Partial (Range) requests are media too and are never touched.
+  if (new URL(request.url).origin !== self.location.origin) return
+  if (request.headers.has('range')) return
 
   const isStaticAsset = STATIC_ASSETS.some((path) => request.url.endsWith(path))
 
