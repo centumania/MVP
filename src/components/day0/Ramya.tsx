@@ -1006,7 +1006,7 @@ export function SegmentStep({ seg, minWatchPct, rewards, onBack, onChanged, onNe
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
             <p className="text-[14px] font-bold text-gray-900">Study resources</p>
-            <p className="text-[12.5px] text-gray-600">{seg.notes.map((n) => n.name).join(' · ')}{seg.pdfUrl ? '' : arena ? ' · No PDF for this class yet' : ' · No PDF for this segment yet'}</p>
+            <p className="text-[12.5px] text-gray-600">{seg.notes.map((n) => n.name).join(' · ')}</p>
           </div>
           <div className="flex gap-2">
             {seg.pdfUrl && <a href={seg.pdfUrl} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[44px] items-center rounded-xl px-4 text-[14px] font-bold text-gray-900 ring-1 ring-inset ring-gray-300">PDF</a>}
