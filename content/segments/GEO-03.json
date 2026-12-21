@@ -1,0 +1,427 @@
+{
+  "code": "GEO-03",
+  "title": "India — Location, Borders & Census",
+  "paper": "p2",
+  "language": "ta",
+  "video_file": "centumania-lesson-03-india-location-1080p.mp4",
+  "video_seconds": 901,
+  "parts": [
+    {
+      "key": "GEO-03-a",
+      "title": "இந்தியாவின் அமைவிடம், எல்லைப் புள்ளிகள், அண்டை நாடுகள், Census 2011 மற்றும் National Symbols",
+      "start_s": 0,
+      "end_s": 901,
+      "concepts": [
+        { "key": "location", "title": "இந்தியாவின் அமைவிடம்: latitude, longitude, பரப்பளவு, 7வது இடம், நீளம், அகலம், territorial waters", "start_s": 0, "end_s": 142 },
+        { "key": "extremes", "title": "நான்கு Extreme Points; 28 States + 8 UTs; பரப்பளவிலும் மக்கள் தொகையிலும் பெரிய, சிறிய மாநிலங்கள் மற்றும் UTs", "start_s": 142, "end_s": 242 },
+        { "key": "neighbours", "title": "7 நில அண்டை நாடுகள், எல்லை நீள வரிசை (BACHPAN MBA); கடல் அண்டை நாடுகள் Sri Lanka, Maldives", "start_s": 242, "end_s": 355 },
+        { "key": "borderstates", "title": "ஒவ்வொரு அண்டை நாட்டோடும் எல்லை பகிரும் இந்திய மாநிலங்கள் மற்றும் UTs", "start_s": 355, "end_s": 451 },
+        { "key": "census", "title": "Census 2011: மக்கள் தொகை, வளர்ச்சி விகிதம், Density, Sex Ratio, Literacy Rate", "start_s": 451, "end_s": 582 },
+        { "key": "symbols", "title": "National Symbols: கொடி, Emblem, Anthem, Song, Calendar, வனவிலங்கு சின்னங்கள், National River, National Game பற்றிய RTI விளக்கம்", "start_s": 582, "end_s": 758 }
+      ],
+      "questions": [
+        {
+          "id": "GEO-03-a-01",
+          "topic": "GEO-03",
+          "concept": "location",
+          "qtype": "standard",
+          "question": "By area, what is India's rank in the world, and what share of the world's land area does it cover?\n\nபரப்பளவில் இந்தியா உலகின் எத்தனையாவது பெரிய நாடு, உலக நிலப்பரப்பில் அதன் பங்கு எவ்வளவு?",
+          "options": ["6th; 2.4% / 6வது; 2.4%", "7th; 2.4% / 7வது; 2.4%", "7th; 7.5% / 7வது; 7.5%", "6th; 7.5% / 6வது; 7.5%"],
+          "correct": 1,
+          "explanation": "India's area is 3.287 million sq km, which is 2.4% of the world's land, and it is the 7th largest country. Six countries are ahead of it, which is why \"6th\" tempts: the six are the ones before India, so India itself is 7th.\n\nஇந்தியாவின் பரப்பளவு 3.287 million sq km; இது உலக நிலப்பரப்பில் 2.4%; இந்தியா 7வது பெரிய நாடு. இந்தியாவுக்கு முன் 6 நாடுகள் இருப்பதால் \"6வது\" என்பது கவர்ச்சியான தவறு: அந்த ஆறும் முன்னால் உள்ளவை, இந்தியா 7வது.",
+          "source_ref": "GEO-03 one-liner 2; script Block 001 (Location of India, Global Rank, Extent & Coastline)",
+          "label": "practice",
+          "origin": "rewritten:Q1"
+        },
+        {
+          "id": "GEO-03-a-02",
+          "topic": "GEO-03",
+          "concept": "location",
+          "qtype": "statement",
+          "question": "Consider the following statements about the extent of India:\n1. India's East–West width (3,214 km) is greater than its North–South length (2,933 km).\n2. The Indian mainland extends from 8°4' N to 37°6' N.\n3. When Great Nicobar Island is included, the southern limit reaches 6°45' N.\nWhich of the statements given above is/are correct?\n\nஇந்தியாவின் பரவல் பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. இந்தியாவின் கிழக்கு–மேற்கு அகலம் (3,214 km) அதன் வடக்கு–தெற்கு நீளத்தை (2,933 km) விட அதிகம்.\n2. இந்திய mainland 8°4' N முதல் 37°6' N வரை பரவியுள்ளது.\n3. Great Nicobar தீவையும் சேர்த்தால் தெற்கு எல்லை 6°45' N வரை நீளும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": ["1 only / 1 மட்டும்", "1 and 2 only / 1 மற்றும் 2 மட்டும்", "2 and 3 only / 2 மற்றும் 3 மட்டும்", "1, 2 and 3 / 1, 2 மற்றும் 3"],
+          "correct": 2,
+          "explanation": "Statements 2 and 3 are correct. Statement 1 swaps the two figures: North–South is 3,214 km and East–West is 2,933 km, so the North–South length is the greater one.\n\nகூற்று 2, 3 சரி. கூற்று 1-ல் இரண்டு எண்களும் இடம் மாறியுள்ளன: வடக்கு–தெற்கு 3,214 km, கிழக்கு–மேற்கு 2,933 km; அதிகமானது வடக்கு–தெற்கு நீளம்தான்.",
+          "source_ref": "GEO-03 one-liners 1 and 3; script Block 001",
+          "label": "practice",
+          "origin": "rewritten:Q1,Q2"
+        },
+        {
+          "id": "GEO-03-a-03",
+          "topic": "GEO-03",
+          "concept": "location",
+          "qtype": "conceptual",
+          "question": "There is a longitude difference of about 30° between Gujarat and Arunachal Pradesh. What is the result of this, as taught in the lesson?\n\nகுஜராத்துக்கும் அருணாச்சலப் பிரதேசத்துக்கும் இடையே சுமார் 30° longitude வித்தியாசம் உள்ளது. இதன் விளைவாகப் பாடத்தில் சொல்லப்பட்டது எது?",
+          "options": [
+            "The sun rises in Arunachal Pradesh about 2 hours after Jaisalmer / Jaisalmer-ஐ விட அருணாச்சலப் பிரதேசத்தில் சூரியன் சுமார் 2 மணி நேரம் பின்னால் உதிக்கும்",
+            "The sun rises in Arunachal Pradesh about 30 minutes before Jaisalmer / Jaisalmer-ஐ விட அருணாச்சலப் பிரதேசத்தில் சூரியன் சுமார் 30 நிமிடம் முன்னால் உதிக்கும்",
+            "The sun rises at the same time in both places / இரண்டு இடங்களிலும் சூரியன் ஒரே நேரத்தில் உதிக்கும்",
+            "The sun rises in Arunachal Pradesh about 2 hours before Jaisalmer / Jaisalmer-ஐ விட அருணாச்சலப் பிரதேசத்தில் சூரியன் சுமார் 2 மணி நேரம் முன்னால் உதிக்கும்"
+          ],
+          "correct": 3,
+          "explanation": "Arunachal Pradesh is in the east, so it sees the sun first: about 2 hours before Jaisalmer in Rajasthan, because of the roughly 30° spread in longitude. The option that keeps the 2 hours but puts Arunachal later has the direction reversed.\n\nஅருணாச்சலப் பிரதேசம் கிழக்கில் இருப்பதால் அங்குதான் சூரியன் முதலில் தெரியும்: சுமார் 30° longitude வித்தியாசத்தால் ராஜஸ்தானின் Jaisalmer-ஐ விட சுமார் 2 மணி நேரம் முன்னால். 2 மணி நேரம் என்று சொல்லி அருணாச்சலத்தைப் பின்னால் வைக்கும் விடை திசையை மாற்றிவிடுகிறது.",
+          "source_ref": "GEO-03 one-liner 3; script Block 001; fact register row 1",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "GEO-03-a-04",
+          "topic": "GEO-03",
+          "concept": "location",
+          "qtype": "standard",
+          "question": "Up to what distance from the coast do India's territorial waters extend?\n\nஇந்தியாவின் territorial waters கடற்கரையிலிருந்து எவ்வளவு தூரம் வரை நீள்கிறது?",
+          "options": ["12 kilometres / 12 கிலோமீட்டர்", "24 nautical miles / 24 நாட்டிகல் மைல்", "12 nautical miles / 12 நாட்டிகல் மைல்", "200 nautical miles / 200 நாட்டிகல் மைல்"],
+          "correct": 2,
+          "explanation": "The lesson gives the territorial water limit as 12 nautical miles from the coast. The unit is the trap: it is nautical miles, not kilometres.\n\nகடற்கரையிலிருந்து 12 நாட்டிகல் மைல் வரை territorial waters என்று பாடம் சொல்கிறது. அலகுதான் பொறி: நாட்டிகல் மைல், கிலோமீட்டர் அல்ல.",
+          "source_ref": "GEO-03 one-liner 4; script Block 001",
+          "label": "practice",
+          "origin": "rewritten:Q3"
+        },
+        {
+          "id": "GEO-03-a-05",
+          "topic": "GEO-03",
+          "concept": "extremes",
+          "qtype": "standard",
+          "question": "Match List I (Extreme point of India) with List II (Where it lies):\nA. Indira Col\nB. Indira Point\nC. Kibithu\nD. Guhar Moti\n1. Arunachal Pradesh\n2. Great Nicobar Island\n3. Ladakh\n4. Kutch district, Gujarat\n\nபட்டியல் I (இந்தியாவின் எல்லைப் புள்ளி)-ஐ பட்டியல் II (அமைந்துள்ள இடம்)-உடன் பொருத்துக:\nA. இந்திரா கோல் (Indira Col)\nB. Indira Point\nC. கிபித்து (Kibithu)\nD. குஹார் மோத்தி (Guhar Moti)\n1. அருணாச்சலப் பிரதேசம்\n2. Great Nicobar தீவு\n3. Ladakh\n4. கட்ச் மாவட்டம், குஜராத்",
+          "options": ["A-2, B-3, C-1, D-4", "A-3, B-2, C-4, D-1", "A-3, B-2, C-1, D-4", "A-3, B-1, C-2, D-4"],
+          "correct": 2,
+          "explanation": "North: Indira Col in Ladakh. South: Indira Point on Great Nicobar. East: Kibithu in Arunachal Pradesh. West: Guhar Moti in Kutch, Gujarat. The usual slip is to interchange Kibithu and Guhar Moti, the east and west points.\n\nவடக்கு: Ladakh-ல் இந்திரா கோல். தெற்கு: Great Nicobar-ல் Indira Point. கிழக்கு: அருணாச்சலப் பிரதேசத்தில் கிபித்து. மேற்கு: குஜராத்தின் கட்ச்சில் குஹார் மோத்தி. கிழக்கு, மேற்குப் புள்ளிகளான கிபித்து, குஹார் மோத்தியை இடம் மாற்றுவதுதான் வழக்கமான தவறு.",
+          "source_ref": "GEO-03 one-liner 5; script Block 002 (India Extreme Points & 28 States and 8 Union Territories)",
+          "label": "practice",
+          "origin": "rewritten:Q29"
+        },
+        {
+          "id": "GEO-03-a-06",
+          "topic": "GEO-03",
+          "concept": "extremes",
+          "qtype": "tricky",
+          "question": "Which is the southernmost point of the Indian mainland?\n\nஇந்திய mainland-ன் தெற்குக் கோடி எல்லை எது?",
+          "options": ["Indira Point / Indira Point", "Kanyakumari / கன்னியாகுமரி", "Guhar Moti / குஹார் மோத்தி", "Great Nicobar / Great Nicobar"],
+          "correct": 1,
+          "explanation": "On the mainland the southernmost point is Kanyakumari in Tamil Nadu (8°4' N). Indira Point is the southernmost point of India as a whole, but it is on Great Nicobar Island, not on the mainland; the word \"mainland\" decides the answer.\n\nmainland-ல் தெற்குக் கோடி தமிழ்நாட்டின் கன்னியாகுமரி (8°4' N). Indira Point இந்தியா முழுவதற்குமான தெற்குக் கோடி; ஆனால் அது Great Nicobar தீவில் உள்ளது, mainland-ல் அல்ல. \"mainland\" என்ற சொல்தான் விடையைத் தீர்மானிக்கிறது.",
+          "source_ref": "GEO-03 one-liner 5; script Block 002 and Block 008 (question 3)",
+          "label": "practice",
+          "origin": "rewritten:Q19"
+        },
+        {
+          "id": "GEO-03-a-07",
+          "topic": "GEO-03",
+          "concept": "extremes",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Among the Union Territories, Lakshadweep is the smallest both in area and in population.\nReason (R): Ladakh is the largest Union Territory by area.\n\nகூற்று (Assertion - A): Union Territories-ல் பரப்பளவிலும் மக்கள் தொகையிலும் மிகச்சிறியது Lakshadweep.\nகாரணம் (Reason - R): பரப்பளவில் மிகப்பெரிய Union Territory Ladakh.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்குச் சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்குச் சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி, ஆனால் R தவறு.",
+            "A is false, but R is true. / A தவறு, ஆனால் R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both are facts from the lesson: Lakshadweep is the smallest UT in area and the least populous UT, and Ladakh is the largest UT in area. But Ladakh being the largest does not explain why Lakshadweep is the smallest; they are two separate records.\n\nஇரண்டும் பாடத்தில் உள்ள உண்மைகள்: Lakshadweep பரப்பளவிலும் மக்கள் தொகையிலும் மிகச்சிறிய UT; Ladakh பரப்பளவில் மிகப்பெரிய UT. ஆனால் Ladakh பெரியது என்பது Lakshadweep ஏன் சிறியது என்பதை விளக்காது; இவை இரண்டு தனித் தகவல்கள்.",
+          "source_ref": "GEO-03 one-liners 7 and 8; script Block 002",
+          "label": "practice",
+          "origin": "rewritten:Q18"
+        },
+        {
+          "id": "GEO-03-a-08",
+          "topic": "GEO-03",
+          "concept": "extremes",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Goa is the smallest State of India by area.\n2. Sikkim is the least populous State of India.\n3. By area, Uttar Pradesh is the third largest State and Maharashtra the fourth.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. பரப்பளவில் இந்தியாவின் மிகச்சிறிய மாநிலம் Goa.\n2. மிகக் குறைந்த மக்கள் தொகை கொண்ட மாநிலம் Sikkim.\n3. பரப்பளவில் Uttar Pradesh மூன்றாவது பெரிய மாநிலம், Maharashtra நான்காவது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": ["1 and 2 only / 1 மற்றும் 2 மட்டும்", "2 and 3 only / 2 மற்றும் 3 மட்டும்", "1 and 3 only / 1 மற்றும் 3 மட்டும்", "1, 2 and 3 / 1, 2 மற்றும் 3"],
+          "correct": 0,
+          "explanation": "Statements 1 and 2 are correct. Statement 3 interchanges two States: by area the order is Rajasthan, Madhya Pradesh, Maharashtra, Uttar Pradesh, so Maharashtra is third and Uttar Pradesh fourth. Uttar Pradesh is first only in population.\n\nகூற்று 1, 2 சரி. கூற்று 3-ல் இரண்டு மாநிலங்கள் இடம் மாறியுள்ளன: பரப்பளவு வரிசை Rajasthan, Madhya Pradesh, Maharashtra, Uttar Pradesh; அதனால் Maharashtra மூன்றாவது, Uttar Pradesh நான்காவது. Uttar Pradesh முதலிடம் பெறுவது மக்கள் தொகையில் மட்டுமே.",
+          "source_ref": "GEO-03 one-liners 7 and 8; script Block 002",
+          "label": "practice",
+          "origin": "rewritten:Q5,Q28"
+        },
+        {
+          "id": "GEO-03-a-09",
+          "topic": "GEO-03",
+          "concept": "neighbours",
+          "qtype": "standard",
+          "question": "With which country does India share its longest international land border?\n\nஇந்தியாவின் மிக நீளமான international land border எந்த நாட்டுடன் உள்ளது?",
+          "options": ["Bangladesh / வங்கதேசம்", "China / சீனா", "Pakistan / பாகிஸ்தான்", "Nepal / நேபாளம்"],
+          "correct": 0,
+          "explanation": "The longest border is with Bangladesh, 4,096.7 km. China looks like the natural answer because it is the bigger country, but its border with India is 3,488 km, the second longest.\n\nமிக நீளமான எல்லை வங்கதேசத்துடன், 4,096.7 km. சீனா பெரிய நாடு என்பதால் அதுவே விடை என்று தோன்றும்; ஆனால் சீனாவுடனான எல்லை 3,488 km, இரண்டாவது இடம்தான்.",
+          "source_ref": "GEO-03 one-liner 9; script Block 003 (India 7 Land Neighbours) and Block 008 (question 2)",
+          "label": "practice",
+          "origin": "rewritten:Q6"
+        },
+        {
+          "id": "GEO-03-a-10",
+          "topic": "GEO-03",
+          "concept": "neighbours",
+          "qtype": "application",
+          "question": "The mnemonic \"BACHPAN MBA\" lists India's seven land neighbours from the longest border to the shortest. Going by it, arrange these four in order from the shortest border to the longest: Nepal, Pakistan, Bhutan, Myanmar.\n\n\"BACHPAN MBA\" என்ற mnemonic இந்தியாவின் 7 நில அண்டை நாடுகளை எல்லை நீளத்தில் அதிகத்திலிருந்து குறைவாக வரிசைப்படுத்துகிறது. அதன்படி இந்த நான்கையும் குறைந்த நீளத்திலிருந்து அதிக நீளத்துக்கு வரிசைப்படுத்துக: Nepal, Pakistan, Bhutan, Myanmar.",
+          "options": ["Bhutan, Nepal, Myanmar, Pakistan", "Myanmar, Bhutan, Nepal, Pakistan", "Bhutan, Myanmar, Pakistan, Nepal", "Bhutan, Myanmar, Nepal, Pakistan"],
+          "correct": 3,
+          "explanation": "The lengths are Bhutan 699 km, Myanmar 1,643 km, Nepal 1,751 km and Pakistan 3,323 km. Nepal and Myanmar are close, and that is the pair students interchange: Nepal's border is the longer of the two.\n\nநீளங்கள்: Bhutan 699 km, Myanmar 1,643 km, Nepal 1,751 km, Pakistan 3,323 km. Nepal, Myanmar இரண்டும் நெருக்கமான எண்கள்; மாணவர்கள் இடம் மாற்றுவது இந்த இணையைத்தான்: இரண்டில் Nepal எல்லையே நீளமானது.",
+          "source_ref": "GEO-03 one-liner 9; script Block 003",
+          "label": "practice",
+          "origin": "rewritten:Q36"
+        },
+        {
+          "id": "GEO-03-a-11",
+          "topic": "GEO-03",
+          "concept": "neighbours",
+          "qtype": "statement",
+          "question": "Consider the following statements about India's neighbours:\n1. India's shortest land border, 106 km, is with Afghanistan.\n2. India's border with Pakistan is longer than its border with China.\n3. Maldives lies to the south-east of India, below the Andaman and Nicobar Islands.\nWhich of the statements given above is/are correct?\n\nஇந்தியாவின் அண்டை நாடுகள் பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. இந்தியாவின் மிகச்சிறிய நில எல்லை, 106 km, Afghanistan-உடன் உள்ளது.\n2. Pakistan-உடனான இந்திய எல்லை China-உடனான எல்லையை விட நீளமானது.\n3. Maldives இந்தியாவின் தென்கிழக்கில், Andaman Nicobar தீவுகளுக்குக் கீழே அமைந்துள்ளது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": ["1 and 2 only / 1 மற்றும் 2 மட்டும்", "1 only / 1 மட்டும்", "1 and 3 only / 1 மற்றும் 3 மட்டும்", "2 and 3 only / 2 மற்றும் 3 மட்டும்"],
+          "correct": 1,
+          "explanation": "Only statement 1 is correct. China's border (3,488 km) is longer than Pakistan's (3,323 km), so statement 2 has the order reversed. Maldives lies to the south-west of India, below the Lakshadweep islands, not near the Andaman and Nicobar Islands.\n\nகூற்று 1 மட்டும் சரி. China எல்லை (3,488 km) Pakistan எல்லையை (3,323 km) விட நீளமானது; கூற்று 2 வரிசையை மாற்றிவிட்டது. Maldives இந்தியாவின் தென்மேற்கில், Lakshadweep தீவுகளுக்குக் கீழே உள்ளது; Andaman Nicobar அருகில் அல்ல.",
+          "source_ref": "GEO-03 one-liners 9 and 10; script Block 003",
+          "label": "practice",
+          "origin": "rewritten:Q6,Q8"
+        },
+        {
+          "id": "GEO-03-a-12",
+          "topic": "GEO-03",
+          "concept": "neighbours",
+          "qtype": "standard",
+          "question": "Which narrow stretch of sea separates India from Sri Lanka?\n\nஇந்தியாவையும் இலங்கையையும் பிரிக்கும் குறுகலான கடல் பகுதி எது?",
+          "options": ["Strait of Malacca / மலாக்கா ஜலசந்தி", "Gulf of Kutch / கட்ச் வளைகுடா", "Gulf of Khambhat / காம்பே வளைகுடா", "Palk Strait / பாக் ஜலசந்தி"],
+          "correct": 3,
+          "explanation": "India and Sri Lanka are separated by the Palk Strait, together with the Gulf of Mannar. The Gulf of Kutch and the Gulf of Khambhat are on the Gujarat coast, far from Sri Lanka.\n\nஇந்தியாவையும் இலங்கையையும் பிரிப்பது பாக் ஜலசந்தி (Palk Strait), அதனுடன் Gulf of Mannar. கட்ச் வளைகுடாவும் காம்பே வளைகுடாவும் குஜராத் கடற்கரையில் உள்ளவை; இலங்கைக்கு வெகு தொலைவு.",
+          "source_ref": "GEO-03 one-liner 10; script Block 003 and Block 008 (question 4)",
+          "label": "practice",
+          "origin": "rewritten:Q8"
+        },
+        {
+          "id": "GEO-03-a-13",
+          "topic": "GEO-03",
+          "concept": "borderstates",
+          "qtype": "standard",
+          "question": "How many Indian States and Union Territories share a border with Pakistan and with China respectively?\n\nPakistan-உடனும் China-உடனும் முறையே எத்தனை இந்திய மாநிலங்களும் Union Territories-உம் எல்லையைப் பகிர்கின்றன?",
+          "options": [
+            "Pakistan: 4 States + 1 UT; China: 3 States + 2 UTs",
+            "Pakistan: 3 States + 2 UTs; China: 4 States + 1 UT",
+            "Pakistan: 4 States + 2 UTs; China: 5 States + 1 UT",
+            "Pakistan: 3 States + 1 UT; China: 4 States + 2 UTs"
+          ],
+          "correct": 1,
+          "explanation": "Pakistan: Gujarat, Rajasthan and Punjab (3 States) with Jammu and Kashmir and Ladakh (2 UTs). China: Himachal Pradesh, Uttarakhand, Sikkim and Arunachal Pradesh (4 States) with Ladakh (1 UT). Jammu and Kashmir touches Pakistan but is not in the China list, which is why the UT counts differ.\n\nPakistan: Gujarat, Rajasthan, Punjab (3 மாநிலங்கள்), Jammu and Kashmir, Ladakh (2 UTs). China: Himachal Pradesh, Uttarakhand, Sikkim, Arunachal Pradesh (4 மாநிலங்கள்), Ladakh (1 UT). Jammu and Kashmir Pakistan பட்டியலில் உண்டு, China பட்டியலில் இல்லை; அதனால்தான் UT எண்ணிக்கை வேறுபடுகிறது.",
+          "source_ref": "GEO-03 one-liners 11 and 12; script Block 004 (Bordering Indian States and UTs); fact register row 3",
+          "label": "practice",
+          "origin": "rewritten:Q39"
+        },
+        {
+          "id": "GEO-03-a-14",
+          "topic": "GEO-03",
+          "concept": "borderstates",
+          "qtype": "tricky",
+          "question": "Which one of the following pairs of a neighbouring country and the Indian States/UTs bordering it is NOT correctly matched?\n\nஅண்டை நாடு மற்றும் அதனுடன் எல்லை பகிரும் இந்திய மாநிலங்கள்/UTs என்ற பின்வரும் இணைகளில் தவறாகப் பொருத்தப்பட்டது எது?",
+          "options": [
+            "Nepal: Uttarakhand, Uttar Pradesh, Bihar, West Bengal, Sikkim",
+            "Myanmar: Arunachal Pradesh, Nagaland, Manipur, Mizoram",
+            "China: Ladakh, Himachal Pradesh, Uttarakhand, Bihar, Arunachal Pradesh",
+            "Pakistan: Gujarat, Rajasthan, Punjab, Jammu and Kashmir, Ladakh"
+          ],
+          "correct": 2,
+          "explanation": "The China list should have Sikkim, not Bihar: Ladakh, Himachal Pradesh, Uttarakhand, Sikkim, Arunachal Pradesh. Bihar borders Nepal only. The other three lists are exactly as taught.\n\nChina பட்டியலில் Bihar அல்ல, Sikkim வர வேண்டும்: Ladakh, Himachal Pradesh, Uttarakhand, Sikkim, Arunachal Pradesh. Bihar எல்லை பகிர்வது Nepal-உடன் மட்டுமே. மற்ற மூன்று பட்டியல்களும் பாடத்தில் சொன்னபடியே உள்ளன.",
+          "source_ref": "GEO-03 one-liners 11, 12 and 13; script Block 004",
+          "label": "practice",
+          "origin": "rewritten:Q31"
+        },
+        {
+          "id": "GEO-03-a-15",
+          "topic": "GEO-03",
+          "concept": "borderstates",
+          "qtype": "application",
+          "question": "Which State shares a border with both Bangladesh and Bhutan, but not with Myanmar?\n\nBangladesh, Bhutan இரண்டுடனும் எல்லை பகிர்ந்து, Myanmar-உடன் எல்லை பகிராத மாநிலம் எது?",
+          "options": ["Mizoram / மிசோரம்", "Tripura / திரிபுரா", "Arunachal Pradesh / அருணாச்சலப் பிரதேசம்", "Assam / அசாம்"],
+          "correct": 3,
+          "explanation": "Assam is in the Bangladesh list (West Bengal, Assam, Meghalaya, Tripura, Mizoram) and in the Bhutan list (Sikkim, West Bengal, Assam, Arunachal Pradesh), and it is not among the four Myanmar States. Mizoram touches Bangladesh and Myanmar but not Bhutan; Arunachal Pradesh touches Bhutan and Myanmar but not Bangladesh.\n\nAssam, Bangladesh பட்டியலிலும் (West Bengal, Assam, Meghalaya, Tripura, Mizoram) Bhutan பட்டியலிலும் (Sikkim, West Bengal, Assam, Arunachal Pradesh) உள்ளது; Myanmar-ன் நான்கு மாநிலங்களில் இல்லை. Mizoram Bangladesh, Myanmar இரண்டையும் தொடும், Bhutan-ஐ அல்ல; Arunachal Pradesh Bhutan, Myanmar-ஐத் தொடும், Bangladesh-ஐ அல்ல.",
+          "source_ref": "GEO-03 one-liners 11 and 13; script Block 004",
+          "label": "practice",
+          "origin": "rewritten:Q38"
+        },
+        {
+          "id": "GEO-03-a-16",
+          "topic": "GEO-03",
+          "concept": "borderstates",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Sikkim is one of the Indian States that touch the borders of three foreign countries.\nReason (R): Sikkim shares its borders with Nepal, Bhutan and China.\n\nகூற்று (Assertion - A): மூன்று வெளிநாடுகளின் எல்லையைத் தொடும் இந்திய மாநிலங்களில் Sikkim ஒன்று.\nகாரணம் (Reason - R): Sikkim மாநிலம் Nepal, Bhutan, China ஆகிய நாடுகளுடன் எல்லையைப் பகிர்கிறது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்குச் சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்குச் சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி, ஆனால் R தவறு.",
+            "A is false, but R is true. / A தவறு, ஆனால் R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true, and R is exactly why A holds: Sikkim appears in the Nepal list, the Bhutan list and the China list, which makes three countries. West Bengal and Arunachal Pradesh are the other States named for touching three countries.\n\nஇரண்டும் சரி; A உண்மையாவதற்குக் காரணமே R: Sikkim, Nepal பட்டியலிலும் Bhutan பட்டியலிலும் China பட்டியலிலும் வருகிறது; மொத்தம் மூன்று நாடுகள். மூன்று நாடுகளைத் தொடும் மற்ற மாநிலங்களாகப் பாடம் சொல்வது West Bengal, Arunachal Pradesh.",
+          "source_ref": "GEO-03 one-liner 13; script Block 004",
+          "label": "practice",
+          "origin": "rewritten:Q25"
+        },
+        {
+          "id": "GEO-03-a-17",
+          "topic": "GEO-03",
+          "concept": "borderstates",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. The Union Territory of Ladakh shares borders with Pakistan, China and Afghanistan.\n2. Bhutan shares its border with four Indian States: Sikkim, West Bengal, Assam and Arunachal Pradesh.\n3. Tripura is surrounded by Bangladesh on three sides.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Ladakh Union Territory, Pakistan, China, Afghanistan ஆகிய மூன்றுடனும் எல்லையைப் பகிர்கிறது.\n2. Bhutan-உடன் எல்லை பகிரும் இந்திய மாநிலங்கள் நான்கு: Sikkim, West Bengal, Assam, Arunachal Pradesh.\n3. Tripura மூன்று பக்கமும் Bangladesh-ஆல் சூழப்பட்டுள்ளது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": ["1 only / 1 மட்டும்", "1 and 3 only / 1 மற்றும் 3 மட்டும்", "2 and 3 only / 2 மற்றும் 3 மட்டும்", "1, 2 and 3 / 1, 2 மற்றும் 3"],
+          "correct": 3,
+          "explanation": "All three are correct. Ladakh is in the Pakistan, China and Afghanistan lists (it is the only unit touching Afghanistan). Bhutan has four States, and Bihar is not one of them; Bihar borders Nepal. Tripura has Bangladesh on three sides.\n\nமூன்றும் சரி. Ladakh, Pakistan, China, Afghanistan மூன்று பட்டியல்களிலும் உள்ளது (Afghanistan-ஐத் தொடும் ஒரே பகுதி அதுதான்). Bhutan-க்கு நான்கு மாநிலங்கள்; அதில் Bihar இல்லை, Bihar எல்லை பகிர்வது Nepal-உடன். Tripura-வின் மூன்று பக்கமும் Bangladesh.",
+          "source_ref": "GEO-03 one-liners 11, 12 and 13; script Block 004",
+          "label": "practice",
+          "origin": "rewritten:Q7,Q9"
+        },
+        {
+          "id": "GEO-03-a-18",
+          "topic": "GEO-03",
+          "concept": "census",
+          "qtype": "application",
+          "question": "In Census 2011 the male literacy rate was 82.14% and the female literacy rate 65.46%. What was the gap between the two, and what was India's overall literacy rate?\n\nCensus 2011-ல் ஆண்கள் literacy rate 82.14%, பெண்கள் literacy rate 65.46%. இரண்டுக்கும் இடையிலான வித்தியாசம் எவ்வளவு, இந்தியாவின் மொத்த literacy rate எவ்வளவு?",
+          "options": [
+            "16.68 percentage points; 74.04%",
+            "14.68 percentage points; 74.04%",
+            "16.68 percentage points; 72.14%",
+            "18.68 percentage points; 75.04%"
+          ],
+          "correct": 0,
+          "explanation": "82.14 minus 65.46 is 16.68 percentage points, and the overall literacy rate was 74.04%. The overall figure is not simply the midpoint of the two rates, so it has to be remembered separately.\n\n82.14 கழித்தல் 65.46 = 16.68 percentage points; மொத்த literacy rate 74.04%. மொத்த விகிதம் இந்த இரண்டின் சரி நடுவான எண் அல்ல; அதைத் தனியாக நினைவில் வைக்க வேண்டும்.",
+          "source_ref": "GEO-03 one-liner 18; script Block 005 (Official Census 2011 Benchmarks); fact register row 5",
+          "label": "practice",
+          "origin": "rewritten:Q37"
+        },
+        {
+          "id": "GEO-03-a-19",
+          "topic": "GEO-03",
+          "concept": "census",
+          "qtype": "statement",
+          "question": "Consider the following statements about Census 2011:\n1. India's population was about 1.21 billion, which was 17.5% of the world's population.\n2. 68.8% of the population lived in urban areas and 31.2% in rural areas.\n3. The decadal growth rate for 2001–2011 was 17.7%.\nWhich of the statements given above is/are correct?\n\nCensus 2011 பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. இந்தியாவின் மக்கள் தொகை சுமார் 1.21 billion; இது உலக மக்கள் தொகையில் 17.5%.\n2. மக்கள் தொகையில் 68.8% நகர்ப்புறங்களிலும் 31.2% கிராமப்புறங்களிலும் வசித்தனர்.\n3. 2001–2011 Decadal Growth Rate 17.7%.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": ["1 and 2 only / 1 மற்றும் 2 மட்டும்", "2 and 3 only / 2 மற்றும் 3 மட்டும்", "1 and 3 only / 1 மற்றும் 3 மட்டும்", "1, 2 and 3 / 1, 2 மற்றும் 3"],
+          "correct": 2,
+          "explanation": "Statements 1 and 3 are correct. Statement 2 has rural and urban interchanged: 68.8% lived in rural areas and 31.2% in urban areas. The two percentages are right, so the slip is easy to miss.\n\nகூற்று 1, 3 சரி. கூற்று 2-ல் கிராமம், நகரம் இடம் மாறியுள்ளன: 68.8% கிராமப்புறம், 31.2% நகர்ப்புறம். இரண்டு சதவீதங்களும் சரியான எண்களாக இருப்பதால் இந்தத் தவறு எளிதில் கண்ணில் படாது.",
+          "source_ref": "GEO-03 one-liners 14 and 15; script Block 005",
+          "label": "practice",
+          "origin": "rewritten:Q10"
+        },
+        {
+          "id": "GEO-03-a-20",
+          "topic": "GEO-03",
+          "concept": "census",
+          "qtype": "tricky",
+          "question": "Which one of the following Census 2011 pairs is NOT correctly matched?\n\nCensus 2011 தொடர்பான பின்வரும் இணைகளில் தவறாகப் பொருத்தப்பட்டது எது?",
+          "options": [
+            "Highest population density among States: Bihar (1,106) / மாநிலங்களில் அதிக Density: Bihar (1,106)",
+            "Lowest literacy rate among States: Haryana (61.8%) / மாநிலங்களில் குறைந்த Literacy Rate: Haryana (61.8%)",
+            "Lowest sex ratio among States: Haryana (879) / மாநிலங்களில் குறைந்த Sex Ratio: Haryana (879)",
+            "Lowest population density among States: Arunachal Pradesh (17) / மாநிலங்களில் குறைந்த Density: Arunachal Pradesh (17)"
+          ],
+          "correct": 1,
+          "explanation": "The lowest literacy rate, 61.8%, belongs to Bihar, not Haryana. Haryana's record is the lowest sex ratio (879). Bihar holds two records in this lesson, highest density and lowest literacy, and that is what the question plays on.\n\nகுறைந்த literacy rate 61.8% Bihar-க்கு உரியது, Haryana-வுக்கு அல்ல. Haryana-வின் பதிவு குறைந்த Sex Ratio (879). இந்தப் பாடத்தில் Bihar-க்கு இரண்டு பதிவுகள்: அதிக Density, குறைந்த Literacy; கேள்வி அதை வைத்துத்தான் குழப்புகிறது.",
+          "source_ref": "GEO-03 one-liners 16, 17 and 18; script Block 005",
+          "label": "practice",
+          "origin": "rewritten:Q32"
+        },
+        {
+          "id": "GEO-03-a-21",
+          "topic": "GEO-03",
+          "concept": "census",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): In Census 2011, Kerala stood first among the States in both sex ratio (1,084) and literacy rate (94%).\nReason (R): In Census 2011, Kerala recorded the lowest population density among the States.\n\nகூற்று (Assertion - A): Census 2011-ல் Sex Ratio (1,084), Literacy Rate (94%) இரண்டிலும் மாநிலங்களில் Kerala முதலிடம் பெற்றது.\nகாரணம் (Reason - R): Census 2011-ல் மாநிலங்களில் மிகக் குறைந்த Population Density Kerala-வில் பதிவானது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்குச் சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்குச் சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி, ஆனால் R தவறு.",
+            "A is false, but R is true. / A தவறு, ஆனால் R சரி."
+          ],
+          "correct": 2,
+          "explanation": "A is true: Kerala had the highest sex ratio (1,084) and the highest literacy rate (94%). R is false: the lowest density among States was in Arunachal Pradesh, 17 persons per sq km. Kerala's two real records make a third one sound believable.\n\nA சரி: அதிக Sex Ratio (1,084), அதிக Literacy Rate (94%) இரண்டும் Kerala-வுக்கே. R தவறு: மாநிலங்களில் மிகக் குறைந்த Density Arunachal Pradesh-ல், ஒரு sq km-க்கு 17 பேர். Kerala-வுக்கு உண்மையில் இரண்டு பதிவுகள் இருப்பதால் மூன்றாவதும் நம்பும்படி தோன்றும்.",
+          "source_ref": "GEO-03 one-liners 16, 17 and 18; script Block 005",
+          "label": "practice",
+          "origin": "rewritten:Q27"
+        },
+        {
+          "id": "GEO-03-a-22",
+          "topic": "GEO-03",
+          "concept": "census",
+          "qtype": "standard",
+          "question": "According to Census 2011, what were India's sex ratio (females per 1,000 males) and population density (persons per sq km)?\n\nCensus 2011-ன்படி இந்தியாவின் Sex Ratio (1,000 ஆண்களுக்குப் பெண்கள்) மற்றும் Population Density (ஒரு sq km-க்கு) எவ்வளவு?",
+          "options": ["Sex ratio 982; density 382", "Sex ratio 943; density 328", "Sex ratio 943; density 382", "Sex ratio 934; density 382"],
+          "correct": 2,
+          "explanation": "The sex ratio was 943 females per 1,000 males and the density was 382 persons per sq km. Each wrong pair keeps one figure right and alters the other slightly (934 for 943, 328 for 382), which is how these numbers are usually misremembered.\n\nSex Ratio 1,000 ஆண்களுக்கு 943 பெண்கள்; Density ஒரு sq km-க்கு 382 பேர். தவறான விடைகள் ஒவ்வொன்றும் ஒரு எண்ணைச் சரியாக வைத்து மற்றதைச் சற்று மாற்றியுள்ளன (943-க்கு 934, 382-க்கு 328); இந்த எண்கள் பொதுவாக அப்படித்தான் தவறாக நினைவில் நிற்கும்.",
+          "source_ref": "GEO-03 one-liners 16 and 17; script Block 005 and Block 008 (question 6)",
+          "label": "practice",
+          "origin": "rewritten:Q12"
+        },
+        {
+          "id": "GEO-03-a-23",
+          "topic": "GEO-03",
+          "concept": "symbols",
+          "qtype": "standard",
+          "question": "Match List I with List II:\nA. Pingali Venkayya\nB. Udaya Kumar\nC. Mundaka Upanishad\nD. Bankim Chandra Chatterjee\n1. Indian Rupee symbol\n2. National Flag\n3. Vande Mataram\n4. Satyameva Jayate\n\nபட்டியல் I-ஐ பட்டியல் II-உடன் பொருத்துக:\nA. பிங்கலி வெங்கையா\nB. உதயகுமார்\nC. முண்டக உபநிஷத்\nD. பங்கிம் சந்திர சாட்டர்ஜி\n1. இந்திய ரூபாய் சின்னம்\n2. National Flag\n3. வந்தே மாதரம்\n4. சத்யமேவ ஜெயதே",
+          "options": ["A-1, B-2, C-4, D-3", "A-2, B-1, C-3, D-4", "A-2, B-4, C-1, D-3", "A-2, B-1, C-4, D-3"],
+          "correct": 3,
+          "explanation": "Pingali Venkayya designed the National Flag; Udaya Kumar of Tamil Nadu designed the rupee symbol; \"Satyameva Jayate\" is taken from the Mundaka Upanishad; Bankim Chandra Chatterjee wrote \"Vande Mataram\". The two designers, of the flag and of the rupee symbol, are the pair that gets interchanged.\n\nNational Flag-ஐ வடிவமைத்தவர் பிங்கலி வெங்கையா; ரூபாய் சின்னத்தை வடிவமைத்தவர் தமிழ்நாட்டின் உதயகுமார்; \"சத்யமேவ ஜெயதே\" முண்டக உபநிஷத்திலிருந்து எடுக்கப்பட்டது; \"வந்தே மாதரம்\" எழுதியவர் பங்கிம் சந்திர சாட்டர்ஜி. கொடி, ரூபாய் சின்னம் ஆகிய இரண்டின் வடிவமைப்பாளர்களைத்தான் இடம் மாற்றுவார்கள்.",
+          "source_ref": "GEO-03 one-liners 19, 20, 21 and 22; script Block 006 (National Symbols Part 1)",
+          "label": "practice",
+          "origin": "rewritten:Q33"
+        },
+        {
+          "id": "GEO-03-a-24",
+          "topic": "GEO-03",
+          "concept": "symbols",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. The National Emblem is adapted from the Lion Capital of Ashoka at Sanchi.\n2. The words \"Satyameva Jayate\" are taken from the Mundaka Upanishad.\n3. The National Song \"Vande Mataram\" was written by Rabindranath Tagore.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. National Emblem, சாஞ்சியில் உள்ள அசோகரின் சிங்கத் தூணிலிருந்து எடுக்கப்பட்டது.\n2. \"சத்யமேவ ஜெயதே\" என்ற வாசகம் முண்டக உபநிஷத்திலிருந்து எடுக்கப்பட்டது.\n3. National Song \"வந்தே மாதரம்\" எழுதியவர் ரவீந்திரநாத் தாகூர்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": ["2 only / 2 மட்டும்", "1 and 2 only / 1 மற்றும் 2 மட்டும்", "2 and 3 only / 2 மற்றும் 3 மட்டும்", "1, 2 and 3 / 1, 2 மற்றும் 3"],
+          "correct": 0,
+          "explanation": "Only statement 2 is correct. The Lion Capital of Ashoka is at Sarnath, not Sanchi. Tagore wrote the National Anthem \"Jana Gana Mana\"; the National Song \"Vande Mataram\" was written by Bankim Chandra Chatterjee.\n\nகூற்று 2 மட்டும் சரி. அசோகரின் சிங்கத் தூண் இருப்பது சாரநாத்தில், சாஞ்சியில் அல்ல. தாகூர் எழுதியது National Anthem \"ஜன கண மன\"; National Song \"வந்தே மாதரம்\" எழுதியவர் பங்கிம் சந்திர சாட்டர்ஜி.",
+          "source_ref": "GEO-03 one-liners 20 and 21; script Block 006",
+          "label": "practice",
+          "origin": "rewritten:Q13,Q14,Q23"
+        },
+        {
+          "id": "GEO-03-a-25",
+          "topic": "GEO-03",
+          "concept": "symbols",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Because India has won 8 Olympic gold medals in hockey, the Government of India has legally declared hockey the official National Game.\nReason (R): In a reply under the RTI Act, the Union Sports Ministry said that no particular game has been declared the National Game.\n\nகூற்று (Assertion - A): ஹாக்கியில் இந்தியா 8 Olympic தங்கப் பதக்கங்கள் வென்றதால், இந்திய அரசு ஹாக்கியைச் சட்டப்பூர்வமாக official National Game ஆக அறிவித்துள்ளது.\nகாரணம் (Reason - R): மத்திய விளையாட்டு அமைச்சகம் RTI பதிலில், எந்த ஒரு குறிப்பிட்ட விளையாட்டும் National Game ஆக அறிவிக்கப்படவில்லை என்று தெரிவித்தது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்குச் சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்குச் சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி, ஆனால் R தவறு.",
+            "A is false, but R is true. / A தவறு, ஆனால் R சரி."
+          ],
+          "correct": 3,
+          "explanation": "A is false and R is true. The 8 Olympic golds are real and hockey is celebrated for them, but the Sports Ministry's RTI reply says no game has been officially declared the National Game; all games are encouraged equally. The true medal count is what makes the false claim sound right.\n\nA தவறு, R சரி. 8 Olympic தங்கங்கள் உண்மை, ஹாக்கி அதற்காகக் கொண்டாடப்படுகிறது; ஆனால் விளையாட்டு அமைச்சகத்தின் RTI பதிலின்படி எந்த விளையாட்டும் official National Game ஆக அறிவிக்கப்படவில்லை, எல்லா விளையாட்டுகளும் சமமாக ஊக்குவிக்கப்படுகின்றன. பதக்க எண்ணிக்கை உண்மை என்பதால்தான் தவறான கூற்றும் சரி போலத் தோன்றுகிறது.",
+          "source_ref": "GEO-03 one-liner 26; script Block 007 (National Symbols Part 2); fact register row 6",
+          "label": "practice",
+          "origin": "rewritten:Q24"
+        },
+        {
+          "id": "GEO-03-a-26",
+          "topic": "GEO-03",
+          "concept": "symbols",
+          "qtype": "conceptual",
+          "question": "Which is India's National Heritage Animal?\n\nஇந்தியாவின் National Heritage Animal எது?",
+          "options": ["Royal Bengal Tiger / வங்காளப் புலி", "Indian Elephant / இந்திய யானை", "Ganges River Dolphin / கங்கை நதி டால்பின்", "Indian Peacock / மயில்"],
+          "correct": 1,
+          "explanation": "The National Heritage Animal is the Indian Elephant. The Royal Bengal Tiger is the National Animal, a different title; the Ganges River Dolphin is the National Aquatic Animal and the peacock the National Bird. \"Heritage Animal\" and \"National Animal\" are the two that get mixed up.\n\nNational Heritage Animal இந்திய யானை. Royal Bengal Tiger என்பது National Animal, அது வேறு பட்டம்; கங்கை நதி டால்பின் National Aquatic Animal, மயில் National Bird. \"Heritage Animal\", \"National Animal\" இரண்டையும்தான் குழப்பிக்கொள்வார்கள்.",
+          "source_ref": "GEO-03 one-liner 23; script Block 006 and Block 008 (question 7)",
+          "label": "practice",
+          "origin": "rewritten:Q30"
+        },
+        {
+          "id": "GEO-03-a-27",
+          "topic": "GEO-03",
+          "concept": "symbols",
+          "qtype": "standard",
+          "question": "Which is India's National Calendar, and when was it adopted?\n\nஇந்தியாவின் National Calendar எது, அது எப்போது ஏற்றுக்கொள்ளப்பட்டது?",
+          "options": [
+            "Vikram Samvat; 22 March 1957 / விக்ரம் சம்வத்; 22 March 1957",
+            "Saka Calendar; 26 January 1950 / சாகா காலண்டர்; 26 January 1950",
+            "Saka Calendar; 22 March 1957 / சாகா காலண்டர்; 22 March 1957",
+            "Vikram Samvat; 26 January 1950 / விக்ரம் சம்வத்; 26 January 1950"
+          ],
+          "correct": 2,
+          "explanation": "The National Calendar is the Saka Calendar, adopted on 22 March 1957. 26 January 1950 is the familiar Republic Day date, which is why it is tempting here, but the calendar was adopted seven years later.\n\nNational Calendar சாகா காலண்டர்; ஏற்றுக்கொள்ளப்பட்டது 1957 March 22. 1950 January 26 எல்லோருக்கும் பழக்கமான குடியரசு நாள் என்பதால் இங்கே கவர்ச்சியாகத் தோன்றும்; ஆனால் காலண்டர் ஏற்கப்பட்டது ஏழு ஆண்டுகள் கழித்து.",
+          "source_ref": "GEO-03 one-liner 22; script Block 006",
+          "label": "practice",
+          "origin": "rewritten:Q14"
+        }
+      ]
+    }
+  ]
+}

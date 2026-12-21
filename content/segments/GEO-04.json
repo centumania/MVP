@@ -1,0 +1,440 @@
+{
+  "code": "GEO-04",
+  "title": "Indian Islands, Himalayas, Passes, Tunnels and Peaks",
+  "paper": "p2",
+  "language": "ta",
+  "video_file": "centumania-lesson-04-islands-himalayas-1080p.mp4",
+  "video_seconds": 893,
+  "parts": [
+    {
+      "key": "GEO-04-a",
+      "title": "Indian Islands, Himalayas, Passes, Tunnels and Peaks",
+      "start_s": 0,
+      "end_s": 893,
+      "concepts": [
+        {
+          "key": "islands",
+          "title": "இந்தியத் தீவுகள்: Lakshadweep, Andaman and Nicobar, 7 Channels, மற்றும் 5 முக்கியத் தீவுகள்",
+          "start_s": 0,
+          "end_s": 133
+        },
+        {
+          "key": "formation",
+          "title": "இமயமலையின் தோற்றம் (Tethys Sea, Young Fold Mountains, Pamir Knot) மற்றும் 4 இணையான வரிசைகள்",
+          "start_s": 133,
+          "end_s": 246
+        },
+        {
+          "key": "himadri",
+          "title": "Trans Himalaya மற்றும் Greater Himalaya (ஹிமாத்ரி): தொடர்களும் சிகரங்களும்",
+          "start_s": 246,
+          "end_s": 373
+        },
+        {
+          "key": "lesser",
+          "title": "Lesser Himalaya (ஹிமாச்சல்), பள்ளத்தாக்குகள், மற்றும் Shivalik தொடரின் பிராந்தியப் பெயர்கள்",
+          "start_s": 373,
+          "end_s": 441
+        },
+        {
+          "key": "tunnels",
+          "title": "5 சாதனை சுரங்கப் பாதைகள் (Tunnels)",
+          "start_s": 441,
+          "end_s": 497
+        },
+        {
+          "key": "passes",
+          "title": "இமயமலைக் கணவாய்கள்: மேற்கிலிருந்து கிழக்காக, மாநிலம் வாரியாக",
+          "start_s": 497,
+          "end_s": 614
+        },
+        {
+          "key": "peaks",
+          "title": "தீபகற்ப இந்திய மலைகள் மற்றும் மாநிலம் வாரியாக மிக உயரமான சிகரங்கள்",
+          "start_s": 614,
+          "end_s": 758
+        }
+      ],
+      "questions": [
+        {
+          "id": "GEO-04-a-01",
+          "topic": "GEO-04",
+          "concept": "islands",
+          "qtype": "statement",
+          "question": "Consider the following statements about Lakshadweep:\n1. It has 36 coral islands, of which 10 are inhabited.\n2. Its capital is Kavaratti.\n3. Minicoy is its largest island.\nWhich of the statements given above is/are correct?\n\nLakshadweep பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. இங்கு 36 பவளத் தீவுகள் உள்ளன; அவற்றில் 10-ல் மக்கள் வசிக்கின்றனர்.\n2. இதன் தலைநகரம் கவரட்டி.\n3. இதன் மிகப்பெரிய தீவு மினிக்காய்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3"
+          ],
+          "correct": 1,
+          "explanation": "Statements 1 and 2 are correct: 36 coral islands, 10 inhabited, capital Kavaratti. Statement 3 is wrong because the largest island is Andrott; Minicoy is the southernmost island, and students mix up the two.\n\nகூற்று 1, 2 சரி: 36 பவளத் தீவுகள், 10-ல் மக்கள் வசிப்பு, தலைநகரம் கவரட்டி. கூற்று 3 தவறு; மிகப்பெரிய தீவு ஆண்ட்ரோட். மினிக்காய் என்பது தெற்குக் கோடியில் உள்ள தீவு; இந்த இரண்டையும்தான் மாணவர்கள் குழப்பிக்கொள்கிறார்கள்.",
+          "source_ref": "GEO-04 one-liner 1 (Lakshadweep Islands); narration block_001 (cues lakshadweep, kavaratti, andrott)",
+          "label": "practice",
+          "origin": "rewritten:T04-40Q-Q1"
+        },
+        {
+          "id": "GEO-04-a-02",
+          "topic": "GEO-04",
+          "concept": "islands",
+          "qtype": "standard",
+          "question": "Match List I (Marine Channel / Passage) with List II (Separated Islands):\nList I: A. 8 Degree Channel · B. 9 Degree Channel · C. 10 Degree Channel · D. Duncan Passage\nList II: 1. Andaman & Nicobar · 2. South Andaman & Little Andaman · 3. Minicoy & Maldives · 4. Minicoy & rest of Lakshadweep\n\nபட்டியல் I (கடல் கால்வாய் / பாஸேஜ்) உடன் பட்டியல் II (பிரிக்கும் தீவுகள்) பொருத்துக:\nபட்டியல் I: A. 8 Degree Channel · B. 9 Degree Channel · C. 10 Degree Channel · D. டங்கன் பாஸேஜ்\nபட்டியல் II: 1. Andaman மற்றும் Nicobar · 2. South Andaman மற்றும் Little Andaman · 3. மினிக்காய் மற்றும் Maldives · 4. மினிக்காய் மற்றும் மீதி Lakshadweep",
+          "options": [
+            "A-4, B-3, C-1, D-2",
+            "A-3, B-4, C-1, D-2",
+            "A-3, B-4, C-2, D-1",
+            "A-3, B-1, C-4, D-2"
+          ],
+          "correct": 1,
+          "explanation": "8 Degree separates Minicoy and Maldives; 9 Degree separates Minicoy and the rest of Lakshadweep; 10 Degree separates Andaman (Little Andaman) and Nicobar (Car Nicobar); Duncan Passage separates South Andaman and Little Andaman. The tempting wrong order swaps the last two: it is the 10 Degree Channel, not Duncan Passage, that divides the Andaman group from the Nicobar group.\n\n8 Degree: மினிக்காய் மற்றும் Maldives; 9 Degree: மினிக்காய் மற்றும் மீதி Lakshadweep; 10 Degree: Andaman (Little Andaman) மற்றும் Nicobar (Car Nicobar); டங்கன் பாஸேஜ்: South Andaman மற்றும் Little Andaman. கடைசி இரண்டையும் மாற்றிப் பொருத்துவதுதான் வழக்கமான தவறு: Andaman, Nicobar தீவுக் கூட்டங்களைப் பிரிப்பது 10 Degree Channel; டங்கன் பாஸேஜ் அல்ல.",
+          "source_ref": "GEO-04 one-liner 3 (All 7 Indian Ocean Channels); narration block_001 (cues ch8, ch9, ch10, duncan)",
+          "label": "practice",
+          "origin": "rewritten:T04-40Q-Q29"
+        },
+        {
+          "id": "GEO-04-a-03",
+          "topic": "GEO-04",
+          "concept": "islands",
+          "qtype": "statement",
+          "question": "Consider the following statements about the Andaman and Nicobar Islands:\n1. The capital, Sri Vijaya Puram (earlier Port Blair), is on South Andaman.\n2. Saddle Peak (732 m), the highest peak of the islands, is on South Andaman.\n3. Barren Island is India's only active volcano.\nWhich of the statements given above is/are correct?\n\nAndaman and Nicobar தீவுகள் பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. தலைநகரம் ஸ்ரீ விஜய புரம் (முன்பு Port Blair) South Andaman-ல் உள்ளது.\n2. இத்தீவுகளின் உயரமான சிகரமான Saddle Peak (732 meter) South Andaman-ல் உள்ளது.\n3. பாரன் தீவு இந்தியாவின் ஒரே active volcano ஆகும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+            "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3"
+          ],
+          "correct": 2,
+          "explanation": "Statements 1 and 3 are correct. Statement 2 is wrong only in the island: Saddle Peak is 732 m and is the highest peak, but it stands on North Andaman. The capital is on South Andaman, which is why the two get mixed up.\n\nகூற்று 1, 3 சரி. கூற்று 2-ல் தீவின் பெயர் மட்டும் தவறு: Saddle Peak 732 meter உயரமுள்ள மிக உயரமான சிகரம்தான்; ஆனால் அது North Andaman-ல் உள்ளது. தலைநகரம் South Andaman-ல் இருப்பதால்தான் இந்த இரண்டும் குழப்பப்படுகின்றன.",
+          "source_ref": "GEO-04 one-liner 2 (Andaman & Nicobar: N to S atlas) and one-liner 4 (Volcanoes); narration block_001 (cues srivijaya, saddle, barren)",
+          "label": "practice",
+          "origin": "rewritten:T04-40Q-Q3"
+        },
+        {
+          "id": "GEO-04-a-04",
+          "topic": "GEO-04",
+          "concept": "islands",
+          "qtype": "standard",
+          "question": "Match List I (Indian Island) with List II (Significance):\nList I: A. Barren Island · B. Majuli Island · C. Sriharikota · D. Abdul Kalam (Wheeler) Island\nList II: 1. World's largest river island (Assam) · 2. India's only active volcano (Andaman and Nicobar) · 3. Odisha missile test range · 4. Andhra Pradesh ISRO launch site\n\nபட்டியல் I (இந்தியத் தீவு) உடன் பட்டியல் II (சிறப்பு) பொருத்துக:\nபட்டியல் I: A. பாரன் தீவு · B. Majuli தீவு · C. Sriharikota · D. Abdul Kalam (Wheeler) Island\nபட்டியல் II: 1. உலகின் மிகப்பெரிய நதித் தீவு (Assam) · 2. இந்தியாவின் ஒரே active volcano (Andaman and Nicobar) · 3. Odisha ஏவுகணைச் சோதனைத் தளம் · 4. Andhra Pradesh ISRO ஏவுதளம்",
+          "options": [
+            "A-2, B-1, C-4, D-3",
+            "A-2, B-1, C-3, D-4",
+            "A-1, B-2, C-4, D-3",
+            "A-4, B-1, C-2, D-3"
+          ],
+          "correct": 0,
+          "explanation": "Barren Island is the active volcano, Majuli on the Brahmaputra in Assam is the river island, Sriharikota in Andhra Pradesh is the ISRO site, and Abdul Kalam Island in Odisha is the missile test range. The near-miss swaps the last two: Sriharikota is not in Odisha and Abdul Kalam Island is not the ISRO site.\n\nபாரன் தீவு: active volcano; Assam-ல் பிரம்மபுத்திராவில் உள்ள Majuli: நதித் தீவு; Andhra Pradesh-ன் Sriharikota: ISRO தளம்; Odisha-வின் Abdul Kalam Island: ஏவுகணைச் சோதனைத் தளம். கடைசி இரண்டையும் மாற்றுவதுதான் வழக்கமான தவறு: Sriharikota Odisha-வில் இல்லை; Abdul Kalam Island ISRO தளம் அல்ல.",
+          "source_ref": "GEO-04 one-liner 5 (Five Iconic Indian Islands) and one-liner 4; narration block_001 (cues barren, majuli, sriharikota, kalam)",
+          "label": "practice",
+          "origin": "rewritten:T04-40Q-Q31"
+        },
+        {
+          "id": "GEO-04-a-05",
+          "topic": "GEO-04",
+          "concept": "formation",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The Himalayas are called Young Fold Mountains.\nReason (R): They rose when the sedimentary rocks of the Tethys Sea were folded upward as the Indian plate moved north and collided with the Eurasian plate.\n\nகூற்று (Assertion - A): இமயமலை Young Fold Mountains என்று அழைக்கப்படுகிறது.\nகாரணம் (Reason - R): Indian plate வடக்கே நகர்ந்து Eurasian plate மீது மோதியபோது, இடையில் இருந்த Tethys Sea-யின் படிவப் பாறைகள் (sedimentary rocks) மேலே மடிந்து இமயமலையாக உயர்ந்தன.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true and R is the reason for A: the range was made by the folding of Tethys Sea sediments in the collision of the two plates, which is exactly why it is called a fold mountain, and it is still rising a little every year, which is why it is called young. Treating them as two unrelated facts misses that the lesson gives the folding as the cause of the name.\n\nஇரண்டும் சரி; R என்பதே A-க்கான காரணம். இரு plates மோதியதில் Tethys Sea-யின் படிவங்கள் மடிந்து உருவானதால்தான் இது fold mountain; இன்றும் ஒவ்வொரு வருடமும் மெதுவாக உயர்ந்துகொண்டிருப்பதால் young. இவை தொடர்பில்லாத இரு உண்மைகள் என்று எடுத்துக்கொள்வது தவறு; மடிப்பே இந்தப் பெயருக்குக் காரணம் என்று பாடம் சொல்கிறது.",
+          "source_ref": "GEO-04 one-liner 6 (Himalayan Origin & Pamir Knot); narration block_002 (cues tethys, collision, young_fold)",
+          "label": "practice",
+          "origin": "rewritten:T04-40Q-Q21"
+        },
+        {
+          "id": "GEO-04-a-06",
+          "topic": "GEO-04",
+          "concept": "formation",
+          "qtype": "standard",
+          "question": "Arrange the four parallel structural ranges of the Himalayas strictly from NORTH to SOUTH: Shivalik, Lesser Himalaya (Himachal), Trans-Himalaya, Greater Himalaya (Himadri).\n\nஇமயமலையின் நான்கு இணையான மலை வரிசைகளை வடக்கிலிருந்து தெற்காக சரியான வரிசையில் அடுக்குக: சிவாலிக், சிறிய இமயமலை (ஹிமாச்சல்), டிரான்ஸ் இமயமலை, பெரிய இமயமலை (ஹிமாத்ரி).",
+          "options": [
+            "Trans-Himalaya → Greater Himalaya (Himadri) → Lesser Himalaya (Himachal) → Shivalik / டிரான்ஸ் → ஹிமாத்ரி → ஹிமாச்சல் → சிவாலிக்",
+            "Greater Himalaya → Trans-Himalaya → Lesser Himalaya → Shivalik / ஹிமாத்ரி → டிரான்ஸ் → ஹிமாச்சல் → சிவாலிக்",
+            "Trans-Himalaya → Lesser Himalaya → Greater Himalaya → Shivalik / டிரான்ஸ் → ஹிமாச்சல் → ஹிமாத்ரி → சிவாலிக்",
+            "Shivalik → Lesser Himalaya → Greater Himalaya → Trans-Himalaya / சிவாலிக் → ஹிமாச்சல் → ஹிமாத்ரி → டிரான்ஸ்"
+          ],
+          "correct": 0,
+          "explanation": "From north to south the order is Trans Himalaya, Greater Himalaya (Himadri), Middle or Lesser Himalaya (Himachal), and Outer Himalaya (Shivalik) next to the northern plains. The order that starts with the Shivalik is the same list read from south to north, and the one that puts Himadri first forgets that the Trans Himalaya lies still farther north.\n\nவடக்கிலிருந்து தெற்காக: Trans Himalaya, Greater Himalaya (ஹிமாத்ரி), Middle அல்லது Lesser Himalaya (ஹிமாச்சல்), வட இந்தியச் சமவெளியை ஒட்டிய Outer Himalaya (சிவாலிக்). சிவாலிக்கில் தொடங்கும் வரிசை தெற்கிலிருந்து வடக்காகப் படித்த அதே பட்டியல்; ஹிமாத்ரியை முதலில் வைக்கும் வரிசை, Trans Himalaya அதற்கும் வடக்கே இருப்பதை மறந்துவிடுகிறது.",
+          "source_ref": "GEO-04 one-liner 7 (Four Parallel Himalayan Ranges, N to S); narration block_002 (cues r1_trans, r2_greater, r3_middle, r4_outer)",
+          "label": "practice",
+          "origin": "video_mcq:T04-40Q-Q35"
+        },
+        {
+          "id": "GEO-04-a-07",
+          "topic": "GEO-04",
+          "concept": "formation",
+          "qtype": "standard",
+          "question": "Which of the following is called the 'Roof of the World', from where the Himalayas and several other great mountain ranges of Asia branch out?\n\n'உலகத்தின் கூரை' (Roof of the World) என்று அழைக்கப்படுவது எது? இங்கிருந்துதான் இமயமலையும் ஆசியாவின் பல பெரிய மலைத்தொடர்களும் பிரிந்து செல்கின்றன.",
+          "options": [
+            "Karakoram Range / Karakoram தொடர்",
+            "Kailash Range / Kailash தொடர்",
+            "Purvanchal Hills / பூர்வாஞ்சல் மலைகள்",
+            "Pamir Knot / பாமீர் முடிச்சு (Pamir Knot)"
+          ],
+          "correct": 3,
+          "explanation": "The Pamir Knot in Central Asia is called the Roof of the World, and the Himalayas and other big Asian ranges branch out from it. Karakoram is tempting because it holds K2, but it is one of the ranges of the Trans Himalaya, not the knot they start from.\n\nமத்திய ஆசியாவில் உள்ள பாமீர் முடிச்சுதான் 'உலகத்தின் கூரை'; இமயமலையும் ஆசியாவின் பிற பெரிய தொடர்களும் இங்கிருந்தே பிரிகின்றன. K2 இருப்பதால் Karakoram சரியான விடை போலத் தோன்றும்; ஆனால் அது Trans Himalaya-வின் ஒரு தொடர் மட்டுமே, தொடர்கள் பிரியும் முடிச்சு அல்ல.",
+          "source_ref": "GEO-04 one-liner 6 (Himalayan Origin & Pamir Knot); narration block_002 (cue pamir)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "GEO-04-a-08",
+          "topic": "GEO-04",
+          "concept": "himadri",
+          "qtype": "standard",
+          "question": "Arrange these four towering northern peaks in STRICT DESCENDING order of elevation (tallest to shortest): Kanchenjunga, Nanda Devi, K2 (Godwin-Austen), Nanga Parbat.\n\nபின்வரும் நான்கு உயர்ந்த சிகரங்களை உயரத்தின் இறங்குவரிசையில் (மிக உயர்ந்ததிலிருந்து குறைவாக) அடுக்குக: கஞ்சன்ஜங்கா, நந்தா தேவி, K2 (காட்வின் ஆஸ்டின்), நங்க பர்வதம்.",
+          "options": [
+            "Kanchenjunga → K2 → Nanga Parbat → Nanda Devi / கஞ்சன்ஜங்கா → K2 → நங்க பர்வதம் → நந்தா தேவி",
+            "K2 → Kanchenjunga → Nanga Parbat → Nanda Devi / K2 → கஞ்சன்ஜங்கா → நங்க பர்வதம் → நந்தா தேவி",
+            "K2 → Nanga Parbat → Kanchenjunga → Nanda Devi / K2 → நங்க பர்வதம் → கஞ்சன்ஜங்கா → நந்தா தேவி",
+            "K2 → Kanchenjunga → Nanda Devi → Nanga Parbat / K2 → கஞ்சன்ஜங்கா → நந்தா தேவி → நங்க பர்வதம்"
+          ],
+          "correct": 1,
+          "explanation": "The heights taught are K2 8,611 m, Kanchenjunga 8,586 m, Nanga Parbat 8,126 m and Nanda Devi 7,816 m. Putting Kanchenjunga first is the common slip: it is the world's third-highest peak, while K2 is the second-highest. Nanda Devi is the only one of the four below 8,000 m, so it comes last.\n\nபாடத்தில் சொன்ன உயரங்கள்: K2 8,611 meter, கஞ்சன்ஜங்கா 8,586 meter, Nanga Parbat 8,126 meter, Nanda Devi 7,816 meter. கஞ்சன்ஜங்காவை முதலில் வைப்பதுதான் வழக்கமான தவறு: அது உலகின் மூன்றாவது உயரமான சிகரம்; K2 இரண்டாவது. நான்கில் 8,000 meter-க்குக் கீழ் இருப்பது Nanda Devi மட்டுமே; எனவே அது கடைசி.",
+          "source_ref": "GEO-04 one-liners 8, 9 and 10 (K2; Greater Himalaya peaks; Kanchenjunga); narration block_003 (cues k2, nanga, nanda, kanchen)",
+          "label": "practice",
+          "origin": "video_mcq:T04-40Q-Q37"
+        },
+        {
+          "id": "GEO-04-a-09",
+          "topic": "GEO-04",
+          "concept": "himadri",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. The official height of Mount Everest is 8,848.86 m.\n2. Mount Everest is called Sagarmatha in Tibet and Chomolungma in Nepal.\n3. At Namcha Barwa, at their eastern end, the Himalayas bend sharply southward like a hairpin.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Mount Everest-ன் official உயரம் 8,848.86 meter.\n2. Mount Everest-ஐ Tibet-ல் 'சாகர்மாதா' என்றும், Nepal-ல் 'சோமோலுங்மா' என்றும் அழைக்கிறார்கள்.\n3. கிழக்குக் கோடியில் Namcha Barwa சிகரத்தில் இமயமலை ஒரு கொண்டை ஊசி வளைவு போல் திடீரெனத் தெற்கே வளைகிறது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3"
+          ],
+          "correct": 1,
+          "explanation": "Statements 1 and 3 are correct. Statement 2 has the two names the wrong way round: Sagarmatha (goddess of the sky) is the name in Nepal, and Chomolungma (mother of the world) is the name in Tibet.\n\nகூற்று 1, 3 சரி. கூற்று 2-ல் இரு பெயர்களும் இடம் மாறியுள்ளன: 'சாகர்மாதா' (ஆகாயத்தின் தேவி) என்பது Nepal-ல் வழங்கும் பெயர்; 'சோமோலுங்மா' (உலகத்தின் தாய்) என்பது Tibet-ல் வழங்கும் பெயர்.",
+          "source_ref": "GEO-04 one-liners 9 and 10 (Greater Himalaya span; Mount Everest & Kanchenjunga); narration block_003 (cues everest_h, namcha)",
+          "label": "practice",
+          "origin": "rewritten:T04-40Q-Q6"
+        },
+        {
+          "id": "GEO-04-a-10",
+          "topic": "GEO-04",
+          "concept": "himadri",
+          "qtype": "tricky",
+          "question": "The lesson gives K2 (Godwin-Austen) as India's highest peak, but K2 stands in the Karakoram Range of the Trans Himalaya. Which peak does the lesson give as India's highest peak within the Himalayas?\n\nஇந்தியாவின் மிக உயரமான சிகரம் K2 (Godwin Austen) என்று பாடம் சொல்கிறது; ஆனால் K2 இருப்பது Trans Himalaya-வின் Karakoram தொடரில். அப்படியானால், இமயமலையில் இந்தியாவின் மிக உயரமான சிகரம் என்று பாடம் சொல்வது எது?",
+          "options": [
+            "Nanda Devi / நந்தா தேவி",
+            "Nanga Parbat / நங்க பர்வதம்",
+            "Kanchenjunga / கஞ்சன்ஜங்கா",
+            "Namcha Barwa / நாம்சா பர்வா"
+          ],
+          "correct": 2,
+          "explanation": "Kanchenjunga (8,586 m), on the Sikkim and Nepal border, is the world's third-highest peak and India's highest peak in the Himalayas. Nanga Parbat is tempting because it is also above 8,000 m, but at 8,126 m it is lower than Kanchenjunga; Nanda Devi and Namcha Barwa are both below 8,000 m.\n\nSikkim மற்றும் Nepal எல்லையில் உள்ள கஞ்சன்ஜங்கா (8,586 meter) உலகின் மூன்றாவது உயரமான சிகரம்; இமயமலையில் இந்தியாவின் மிக உயரமான சிகரம் இதுவே. Nanga Parbat-ம் 8,000 meter-க்கு மேல் இருப்பதால் சரியான விடை போலத் தோன்றும்; ஆனால் 8,126 meter என்பது கஞ்சன்ஜங்காவை விடக் குறைவு. Nanda Devi, Namcha Barwa இரண்டும் 8,000 meter-க்குக் கீழ்.",
+          "source_ref": "GEO-04 one-liners 8 and 10 (Trans-Himalaya & K2; Mount Everest & Kanchenjunga); narration block_003 (cues k2, kanchen)",
+          "label": "practice",
+          "origin": "rewritten:T04-40Q-Q18"
+        },
+        {
+          "id": "GEO-04-a-11",
+          "topic": "GEO-04",
+          "concept": "himadri",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Kanchenjunga is the third-highest peak in the world.\nReason (R): The name Kanchenjunga means 'Five Treasures of Snow'.\n\nகூற்று (Assertion - A): கஞ்சன்ஜங்கா உலகின் மூன்றாவது மிக உயரமான சிகரம்.\nகாரணம் (Reason - R): கஞ்சன்ஜங்கா என்ற பெயரின் அர்த்தம் 'பனியின் ஐந்து பொக்கிஷங்கள்' (Five Treasures of Snow).",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both are true: at 8,586 m Kanchenjunga ranks third after Everest and K2, and its name does mean Five Treasures of Snow. But the meaning of a name cannot explain a peak's rank by height, so R is a true fact that does not explain A.\n\nஇரண்டும் சரி: 8,586 meter உயரத்துடன் கஞ்சன்ஜங்கா Everest, K2-க்கு அடுத்து மூன்றாவது இடத்தில் உள்ளது; அதன் பெயரின் அர்த்தமும் 'பனியின் ஐந்து பொக்கிஷங்கள்'தான். ஆனால் ஒரு பெயரின் அர்த்தம், அந்தச் சிகரம் உயரத்தில் எத்தனையாவது என்பதை விளக்காது; எனவே R உண்மை, ஆனால் A-க்கான விளக்கம் அல்ல.",
+          "source_ref": "GEO-04 one-liner 10 (Mount Everest & Kanchenjunga); narration block_003 (cue kanchen)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "GEO-04-a-12",
+          "topic": "GEO-04",
+          "concept": "lesser",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. The Kashmir, Kullu, Kangra and Kathmandu valleys lie between the Greater Himalaya and the Lesser Himalaya.\n2. Dafla, Miri, Abor and Mishmi Hills are the regional names of the Shivalik in Uttarakhand.\n3. Pir Panjal is the longest range of the Lesser Himalaya.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Kashmir, Kullu, Kangra மற்றும் Kathmandu பள்ளத்தாக்குகள் Greater Himalaya-வுக்கும் Lesser Himalaya-வுக்கும் நடுவில் அமைந்துள்ளன.\n2. Dafla, Miri, Abor, Mishmi Hills என்பவை Uttarakhand-ல் Shivalik தொடரின் பிராந்தியப் பெயர்கள்.\n3. பிர் பஞ்சால் தொடர்தான் Lesser Himalaya-வின் மிக நீளமான தொடர்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3",
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+            "1 and 3 only / 1 மற்றும் 3 மட்டும்"
+          ],
+          "correct": 3,
+          "explanation": "Statements 1 and 3 are correct. Statement 2 is wrong only in the State: Dafla, Miri, Abor and Mishmi are the Shivalik's names in Arunachal Pradesh, while in Uttarakhand the Shivalik is called Dhang and Dundwa.\n\nகூற்று 1, 3 சரி. கூற்று 2-ல் மாநிலம் மட்டும் தவறு: Dafla, Miri, Abor, Mishmi என்பவை Arunachal Pradesh-ல் Shivalik-ன் பெயர்கள்; Uttarakhand-ல் Shivalik-க்கு Dhang மற்றும் Dundwa என்று பெயர்.",
+          "source_ref": "GEO-04 one-liners 11 and 12 (Lesser Himalaya & Valleys; Shivaliks & Purvanchal Hills); narration block_004 (cues pir_panjal, valleys, regional)",
+          "label": "practice",
+          "origin": "rewritten:T04-40Q-Q9"
+        },
+        {
+          "id": "GEO-04-a-13",
+          "topic": "GEO-04",
+          "concept": "tunnels",
+          "qtype": "tricky",
+          "question": "Identify the INCORRECTLY matched Indian Record Tunnel — Specification pair:\n\nபின்வரும் சாதனை சுரங்கப் பாதை — விவர இணைகளில் தவறானதைக் கண்டறிக:",
+          "options": [
+            "Tunnel T-50 (USBRL, J&K) — 12.77 km, India's longest railway tunnel / சுரங்கம் T-50 — 12.77 கி.மீ, நீளமான ரயில் சுரங்கம்",
+            "Jawahar (Banihal) Tunnel — 9.28 km, India's longest road tunnel / ஜவஹர் (பனிஹால்) சுரங்கம் — 9.28 கி.மீ, நீளமான சாலை சுரங்கம்",
+            "Pir Panjal Railway Tunnel (J&K) — 11.21 km / பிர் பஞ்சால் ரயில் சுரங்கம் — 11.21 கி.மீ",
+            "Atal Tunnel (Rohtang, HP) — 9.02 km, world's longest highway tunnel above 10,000 ft / அடல் சுரங்கம் — 9.02 கி.மீ"
+          ],
+          "correct": 1,
+          "explanation": "The Jawahar (Banihal) Tunnel linking Jammu and Srinagar is only 2.85 km long. The 9.28 km tunnel that is India's longest road tunnel is the Dr. Syama Prasad Mookerjee (Chenani Nashri) Tunnel on NH 44. The other three pairs are as the lesson gives them; the Atal Tunnel pair looks suspicious because 9.02 km is close to 9.28 km, but its record is for highway tunnels above 10,000 feet.\n\nJammu மற்றும் Srinagar-ஐ இணைக்கும் Jawahar (Banihal) Tunnel-ன் நீளம் 2.85 kilometer மட்டுமே. 9.28 kilometer நீளமுள்ள, இந்தியாவின் மிக நீளமான சாலை சுரங்கம் NH 44-ல் உள்ள Dr. Syama Prasad Mookerjee (Chenani Nashri) Tunnel. மற்ற மூன்று இணைகளும் பாடத்தில் சொன்னபடியே உள்ளன; 9.02, 9.28-க்கு நெருக்கமாக இருப்பதால் Atal Tunnel இணை தவறு போலத் தோன்றும்; ஆனால் அதன் சாதனை 10,000 அடிக்கு மேல் உள்ள highway சுரங்கங்களுக்கானது.",
+          "source_ref": "GEO-04 one-liners 13 and 14 (Record Railway Tunnels; Record Road Tunnels); narration block_004 (cues t_t50, t_pir, t_spm, t_atal, t_jawahar)",
+          "label": "practice",
+          "origin": "video_mcq:T04-40Q-Q33"
+        },
+        {
+          "id": "GEO-04-a-14",
+          "topic": "GEO-04",
+          "concept": "tunnels",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The Atal Tunnel in Himachal Pradesh runs beneath the Rohtang Pass and links Manali with Lahaul and Spiti.\nReason (R): The Atal Tunnel is India's longest road tunnel.\n\nகூற்று (Assertion - A): Himachal Pradesh-ல் உள்ள Atal Tunnel, Rohtang Pass-க்கு அடியில் சென்று Manali-யை Lahaul Spiti-யுடன் இணைக்கிறது.\nகாரணம் (Reason - R): Atal Tunnel-தான் இந்தியாவின் மிக நீளமான சாலை சுரங்கம்.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 2,
+          "explanation": "A is true. R is false: at 9.02 km the Atal Tunnel is shorter than the 9.28 km Dr. Syama Prasad Mookerjee (Chenani Nashri) Tunnel, which is India's longest road tunnel. The Atal Tunnel's own record is different: the world's longest highway tunnel above 10,000 feet. Mixing up these two records is what makes R look true.\n\nA சரி. R தவறு: 9.02 kilometer நீளமுள்ள Atal Tunnel, 9.28 kilometer நீளமுள்ள Dr. Syama Prasad Mookerjee (Chenani Nashri) Tunnel-ஐ விடக் குறைவு; இந்தியாவின் மிக நீளமான சாலை சுரங்கம் அதுதான். Atal Tunnel-ன் சாதனை வேறு: 10,000 அடிக்கு மேல் உலகின் மிக நீளமான highway சுரங்கம். இந்த இரு சாதனைகளையும் குழப்புவதால்தான் R சரி போலத் தோன்றுகிறது.",
+          "source_ref": "GEO-04 one-liner 14 (Record Road Tunnels of India); narration block_004 (cues t_spm, t_atal)",
+          "label": "practice",
+          "origin": "rewritten:T04-40Q-Q19"
+        },
+        {
+          "id": "GEO-04-a-15",
+          "topic": "GEO-04",
+          "concept": "passes",
+          "qtype": "application",
+          "question": "A mountaineering expedition traverses four major Himalayan passes strictly from WEST to EAST: Nathu La, Diphu Pass, Shipki La, Lipulekh Pass. What is their exact West→East order?\n\nஒரு மலையேற்றக் குழு பின்வரும் நான்கு இமயமலைக் கணவாய்களை மேற்கிலிருந்து கிழக்காகக் கடக்கிறது: நாது லா, திபு கணவாய், ஷிப்கி லா, லிபுலேக் கணவாய். சரியான மேற்கு→கிழக்கு வரிசை எது?",
+          "options": [
+            "Lipulekh Pass → Shipki La → Nathu La → Diphu Pass / லிபுலேக் → ஷிப்கி லா → நாது லா → திபு",
+            "Shipki La → Nathu La → Lipulekh Pass → Diphu Pass / ஷிப்கி லா → நாது லா → லிபுலேக் → திபு",
+            "Shipki La → Lipulekh Pass → Nathu La → Diphu Pass / ஷிப்கி லா → லிபுலேக் → நாது லா → திபு",
+            "Shipki La → Lipulekh Pass → Diphu Pass → Nathu La / ஷிப்கி லா → லிபுலேக் → திபு → நாது லா"
+          ],
+          "correct": 2,
+          "explanation": "Place each pass in its State and read the States from west to east: Shipki La in Himachal Pradesh, Lipulekh in Uttarakhand, Nathu La in Sikkim, Diphu Pass in Arunachal Pradesh. The order that puts Lipulekh first reverses Himachal Pradesh and Uttarakhand; Himachal Pradesh lies to the west.\n\nஒவ்வொரு கணவாயையும் அதன் மாநிலத்தில் வைத்து, மாநிலங்களை மேற்கிலிருந்து கிழக்காகப் படியுங்கள்: Himachal Pradesh-ல் ஷிப்கி லா, Uttarakhand-ல் லிபுலேக், Sikkim-ல் நாது லா, Arunachal Pradesh-ல் Diphu Pass. லிபுலேக்கை முதலில் வைக்கும் வரிசை Himachal Pradesh, Uttarakhand இரண்டையும் இடம் மாற்றுகிறது; Himachal Pradesh-தான் மேற்கே உள்ளது.",
+          "source_ref": "GEO-04 one-liners 17 to 20 (Himachal, Uttarakhand, Sikkim and Arunachal passes); narration block_005 (cues p_shipki, p_lipulekh, p_nathula, p_diphu)",
+          "label": "practice",
+          "origin": "video_mcq:T04-40Q-Q36"
+        },
+        {
+          "id": "GEO-04-a-16",
+          "topic": "GEO-04",
+          "concept": "passes",
+          "qtype": "application",
+          "question": "A hydrologist wants to inspect the EXACT Himalayan pass where the Sutlej River enters India and the EXACT pass where the Brahmaputra River enters India. Which pair must they visit?\n\nசட்லெஜ் நதி இந்தியாவுக்குள் நுழையும் கணவாயையும், பிரம்மபுத்திரா நதி இந்தியாவுக்குள் நுழையும் கணவாயையும் நேரில் பார்க்க விரும்பும் ஆய்வாளர் செல்ல வேண்டிய இரு கணவாய்கள் எவை?",
+          "options": [
+            "Shipki La (Himachal Pradesh) for Sutlej; Yangyap Pass (Arunachal Pradesh) for Brahmaputra / சட்லெஜ்: ஷிப்கி லா (இமாச்சல்); பிரம்மபுத்திரா: யங்யாப் (அருணாச்சல்)",
+            "Rohtang Pass (Himachal Pradesh) for Sutlej; Diphu Pass (Arunachal Pradesh) for Brahmaputra / சட்லெஜ்: ரோஹ்தாங்; பிரம்மபுத்திரா: திபு",
+            "Yangyap Pass (Himachal Pradesh) for Sutlej; Shipki La (Arunachal Pradesh) for Brahmaputra / சட்லெஜ்: யங்யாப்; பிரம்மபுத்திரா: ஷிப்கி லா",
+            "Mana Pass (Uttarakhand) for Sutlej; Bomdi La (Arunachal Pradesh) for Brahmaputra / சட்லெஜ்: மானா; பிரம்மபுத்திரா: போம்டி லா"
+          ],
+          "correct": 0,
+          "explanation": "The Sutlej enters India at Shipki La on the India and China border in Himachal Pradesh, and the Brahmaputra enters India at Yangyap Pass in Arunachal Pradesh. The pair with Rohtang and Diphu is tempting because both are in the right States, but Rohtang links Kullu with Lahaul and Spiti, and Diphu is the tri-junction pass with China and Myanmar.\n\nசட்லெஜ் நதி Himachal Pradesh-ல் India China எல்லையில் உள்ள ஷிப்கி லா வழியாகவும், பிரம்மபுத்திரா நதி Arunachal Pradesh-ல் உள்ள Yangyap Pass வழியாகவும் இந்தியாவுக்குள் நுழைகின்றன. Rohtang, Diphu இரண்டும் சரியான மாநிலங்களில் இருப்பதால் அந்த இணை சரி போலத் தோன்றும்; ஆனால் Rohtang என்பது Kullu-வை Lahaul Spiti-யுடன் இணைப்பது; Diphu என்பது China, Myanmar-உடனான முச்சந்திப்புக் கணவாய்.",
+          "source_ref": "GEO-04 one-liners 17 and 20 (Himachal Pradesh Passes; Arunachal Pradesh Passes); narration block_005 (cues p_shipki, p_rohtang, p_diphu, p_yangyap)",
+          "label": "practice",
+          "origin": "video_mcq:T04-40Q-Q39"
+        },
+        {
+          "id": "GEO-04-a-17",
+          "topic": "GEO-04",
+          "concept": "passes",
+          "qtype": "standard",
+          "question": "Which ONE of the following Himalayan Pass — State / UT pairs is INCORRECTLY matched?\n\nபின்வரும் இமயமலைக் கணவாய் — மாநிலம் / UT இணைகளில் தவறானது எது?",
+          "options": [
+            "Bara Lacha La — Himachal Pradesh (links HP to Ladakh) / பாரா லாச்சா லா — இமாச்சல்",
+            "Mana Pass & Niti Pass — Uttarakhand / மானா & நிதி கணவாய்கள் — உத்தரகாண்ட்",
+            "Jelep La — Sikkim (links Kalimpong to Lhasa) / ஜெலெப் லா — சிக்கிம்",
+            "Bomdi La — Jammu & Kashmir / போம்டி லா — ஜம்மு & காஷ்மீர்"
+          ],
+          "correct": 3,
+          "explanation": "Bomdi La is in Arunachal Pradesh, taught together with Diphu Pass and Yangyap Pass. The passes the lesson places in Jammu and Kashmir are Banihal, Pir Panjal and Burzil; the similar sound of Banihal and Bomdi La is the trap. The other three pairs are correct.\n\nBomdi La இருப்பது Arunachal Pradesh-ல்; Diphu Pass, Yangyap Pass-உடன் சேர்த்து அது கற்பிக்கப்படுகிறது. Jammu and Kashmir-ல் உள்ளவை என்று பாடம் சொல்லும் கணவாய்கள் Banihal, Pir Panjal, Burzil; Banihal, Bomdi La என்ற பெயர்களின் ஒலி ஒற்றுமைதான் இங்கு பொறி. மற்ற மூன்று இணைகளும் சரி.",
+          "source_ref": "GEO-04 one-liners 16 to 20 (J&K, Himachal, Uttarakhand, Sikkim and Arunachal passes); narration block_005 (cues p_banihal, p_bara, p_niti, p_jelep, p_bomdi)",
+          "label": "practice",
+          "origin": "video_mcq:T04-40Q-Q30"
+        },
+        {
+          "id": "GEO-04-a-18",
+          "topic": "GEO-04",
+          "concept": "passes",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Nathu La in Sikkim, on the old Silk Route, was reopened in 2006 after being closed since 1962.\n2. Lipulekh Pass stands at the tri-junction of India, China and Myanmar.\n3. Jelep La links Kalimpong with Lhasa.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. பண்டைய பட்டுப் பாதையில் (Silk Route) உள்ள Sikkim-ன் நாது லா, 1962-க்குப் பிறகு 2006-ல் மீண்டும் திறக்கப்பட்டது.\n2. லிபுலேக் பாஸ் India, China, Myanmar முச்சந்திப்பில் அமைந்துள்ளது.\n3. ஜெலெப் லா Kalimpong-ஐ Lhasa-வுடன் இணைக்கிறது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+            "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்"
+          ],
+          "correct": 2,
+          "explanation": "Statements 1 and 3 are correct. Statement 2 gives Lipulekh the tri-junction of another pass: Lipulekh in Uttarakhand is at the India, Nepal and Tibet tri-junction and is used for the Kailash Mansarovar yatra, while the India, China and Myanmar tri-junction on the McMahon Line is Diphu Pass in Arunachal Pradesh.\n\nகூற்று 1, 3 சரி. கூற்று 2, வேறொரு கணவாயின் முச்சந்திப்பை லிபுலேக்குக்குக் கொடுக்கிறது: Uttarakhand-ல் உள்ள லிபுலேக் India, Nepal, Tibet முச்சந்திப்பில் உள்ளது; கைலாஷ் மானசரோவர் யாத்திரைக்குப் பயன்படுகிறது. McMahon Line-ல் India, China, Myanmar முச்சந்திப்பில் இருப்பது Arunachal Pradesh-ன் Diphu Pass.",
+          "source_ref": "GEO-04 one-liners 18, 19 and 20 (Uttarakhand, Sikkim and Arunachal passes); narration block_005 (cues p_lipulekh, p_nathula, p_jelep, p_diphu)",
+          "label": "practice",
+          "origin": "rewritten:T04-40Q-Q13"
+        },
+        {
+          "id": "GEO-04-a-19",
+          "topic": "GEO-04",
+          "concept": "peaks",
+          "qtype": "standard",
+          "question": "Match List I (Indian State) with List II (Highest Peak):\nList I: A. Rajasthan · B. Madhya Pradesh · C. Tamil Nadu · D. Jharkhand\nList II: 1. Doddabetta (2,637 m) · 2. Parasnath (1,365 m) · 3. Guru Shikhar (1,722 m) · 4. Dhupgarh (1,350 m)\n\nபட்டியல் I (இந்திய மாநிலம்) உடன் பட்டியல் II (உயரமான சிகரம்) பொருத்துக:\nபட்டியல் I: A. Rajasthan · B. Madhya Pradesh · C. தமிழ்நாடு · D. Jharkhand\nபட்டியல் II: 1. தொட்டபெட்டா (2,637 meter) · 2. Parasnath (1,365 meter) · 3. குரு சிகார் (1,722 meter) · 4. தூப்கர் (1,350 meter)",
+          "options": [
+            "A-4, B-3, C-1, D-2",
+            "A-3, B-4, C-2, D-1",
+            "A-3, B-4, C-1, D-2",
+            "A-3, B-1, C-4, D-2"
+          ],
+          "correct": 2,
+          "explanation": "Guru Shikhar is the highest peak of the Aravalli in Rajasthan, Dhupgarh of the Satpura in Madhya Pradesh, Doddabetta in the Nilgiris is Tamil Nadu's highest, and Parasnath is the highest of the Chotanagpur plateau in Jharkhand. The slip to avoid is between Dhupgarh (1,350 m) and Parasnath (1,365 m): their heights are close, but Dhupgarh is in Madhya Pradesh and Parasnath in Jharkhand.\n\nRajasthan-ல் Aravalli தொடரின் உயரமான சிகரம் குரு சிகார்; Madhya Pradesh-ல் Satpura தொடரின் உயரமான சிகரம் தூப்கர்; நீலகிரியில் உள்ள தொட்டபெட்டா தமிழ்நாட்டின் உயரமான சிகரம்; Jharkhand-ல் Chotanagpur பீடபூமியின் உயரமான சிகரம் Parasnath. தூப்கர் (1,350 meter), Parasnath (1,365 meter) இரண்டின் உயரமும் நெருக்கமாக இருப்பதால் இவற்றை மாற்றிப் பொருத்துவதுதான் வழக்கமான தவறு: தூப்கர் Madhya Pradesh-ல்; Parasnath Jharkhand-ல்.",
+          "source_ref": "GEO-04 one-liners 21, 23 and 26 (Western & Central peaks; South Indian peaks; East & Northeast peaks); narration block_006 (cues pk_guru, pk_dhupgarh, pk_dodda, pk_parasnath)",
+          "label": "practice",
+          "origin": "rewritten:T04-40Q-Q32"
+        },
+        {
+          "id": "GEO-04-a-20",
+          "topic": "GEO-04",
+          "concept": "peaks",
+          "qtype": "tricky",
+          "question": "Doddabetta in the Nilgiris is the highest peak of Tamil Nadu. Which of the following statements about it is also correct?\n\nநீலகிரி மலைகளில் உள்ள தொட்டபெட்டா தமிழ்நாட்டின் மிக உயரமான சிகரம். அதைப் பற்றிய பின்வரும் கூற்றுகளில் எது சரியானது?",
+          "options": [
+            "It is the highest peak of South India. / இது தென்னிந்தியாவின் மிக உயரமான சிகரம்.",
+            "It is the highest peak of the Western Ghats. / இது Western Ghats-ன் மிக உயரமான சிகரம்.",
+            "It is the second-highest peak of South India, after Anamudi in Kerala. / கேரளாவின் ஆனைமுடிக்கு அடுத்து, இது தென்னிந்தியாவின் இரண்டாவது உயரமான சிகரம்.",
+            "It is the highest peak of the Eastern Ghats. / இது Eastern Ghats-ன் மிக உயரமான சிகரம்."
+          ],
+          "correct": 2,
+          "explanation": "Doddabetta (2,637 m) is first in Tamil Nadu but second in South India. The highest peak of South India and of the whole Western Ghats is Anamudi (2,695 m) in Kerala, which is why calling Doddabetta the highest of South India is wrong. The highest part of the Eastern Ghats is Jindhagada and Arma Konda in Andhra Pradesh.\n\nதொட்டபெட்டா (2,637 meter) தமிழ்நாட்டில் முதலிடம்; ஆனால் தென்னிந்தியாவில் இரண்டாவது இடம். தென்னிந்தியாவுக்கும் முழு Western Ghats-க்கும் மிக உயரமான சிகரம் கேரளாவின் ஆனைமுடி (2,695 meter); எனவே தொட்டபெட்டாவைத் தென்னிந்தியாவின் மிக உயரமான சிகரம் என்பது தவறு. Eastern Ghats-ன் மிக உயரமான பகுதி Andhra Pradesh-ல் உள்ள Jindhagada மற்றும் Arma Konda.",
+          "source_ref": "GEO-04 one-liners 23 and 25 (South Indian Peaks: Anamudi & Doddabetta; Eastern Ghats & Odisha Peaks); narration block_006 (cues pk_anamudi, pk_dodda, pk_jindha)",
+          "label": "practice",
+          "origin": "rewritten:T04-40Q-Q14"
+        },
+        {
+          "id": "GEO-04-a-21",
+          "topic": "GEO-04",
+          "concept": "peaks",
+          "qtype": "statement",
+          "question": "Consider the following statements about the highest peaks of States:\n1. Saramati is the highest peak of Nagaland.\n2. Phawngpui, also called the Blue Mountain, is the highest peak of Mizoram.\n3. Deomali is the highest peak of West Bengal.\nWhich of the statements given above is/are correct?\n\nமாநிலங்களின் மிக உயரமான சிகரங்கள் பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Nagaland-ன் மிக உயரமான சிகரம் சரமதி.\n2. Mizoram-ன் மிக உயரமான சிகரம் பாங்புய்; இதற்கு Blue Mountain என்றும் பெயர்.\n3. West Bengal-ன் மிக உயரமான சிகரம் Deomali.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+            "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3"
+          ],
+          "correct": 0,
+          "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong only in the State: Deomali (1,672 m) is the highest peak of Odisha, and the highest peak of West Bengal is Sandakphu (3,636 m).\n\nகூற்று 1, 2 சரி. கூற்று 3-ல் மாநிலம் மட்டும் தவறு: Deomali (1,672 meter) Odisha-வின் மிக உயரமான சிகரம்; West Bengal-ன் மிக உயரமான சிகரம் சண்டக்பு (3,636 meter).",
+          "source_ref": "GEO-04 one-liners 25 and 26 (Eastern Ghats & Odisha Peaks; East & Northeast State Peaks); narration block_006 (cues pk_deomali, pk_sandakphu, pk_saramati, pk_phawngpui)",
+          "label": "practice",
+          "origin": "rewritten:T04-40Q-Q16"
+        }
+      ]
+    }
+  ]
+}

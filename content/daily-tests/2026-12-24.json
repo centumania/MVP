@@ -2,10 +2,10 @@
   "date": "2026-12-24",
   "covers": {
     "p2": [
-      "POL-09",
-      "POL-10",
-      "POL-11",
-      "POL-12A"
+      "POL-05",
+      "POL-06",
+      "GEO-05",
+      "GEO-06"
     ],
     "p1": [
       "R03",
@@ -16,27 +16,27 @@
     {
       "id": "1224-P2-01",
       "paper": "p2",
-      "topic": "POL-09",
+      "topic": "POL-05",
       "qtype": "statement",
-      "question": "Consider the following statements about the election of the Vice-President:\n1. A nomination for Vice-President needs 20 Proposers and 20 Seconders.\n2. A candidate for the office of Vice-President must be qualified for election as a member of the Lok Sabha.\n3. Disputes relating to the election of the Vice-President are decided by the Supreme Court under Article 71.\nWhich of the statements given above is/are correct?\n\nVice-President தேர்தல் பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Vice-President வேட்புமனுவுக்கு 20 Proposers மற்றும் 20 Seconders தேவை.\n2. Vice-President பதவிக்குப் போட்டியிடுபவர் Lok Sabha உறுப்பினராகத் தேர்ந்தெடுக்கப்படும் தகுதி பெற்றிருக்க வேண்டும்.\n3. Vice-President தேர்தல் தொடர்பான தகராறுகளை Article 71-ன் கீழ் Supreme Court தீர்மானிக்கிறது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+      "question": "Consider the following statements about the 44th Constitutional Amendment (1978):\n1. It removed the Right to Property from the Fundamental Rights and made it a legal right under Article 300A in Part XII.\n2. Articles 20 and 21 cannot be suspended even during a National Emergency.\n3. Even when a National Emergency is declared on the ground of armed rebellion, Article 19 is automatically suspended under Article 358.\nWhich of the statements given above is/are correct?\n\n44வது அரசியலமைப்புத் திருத்தம் (1978) தொடர்பான பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. அது Right to Property-ஐ அடிப்படை உரிமைகளிலிருந்து நீக்கி, Part XII-ல் உள்ள Article 300A-ன் கீழ் ஒரு legal right ஆக்கியது.\n2. National Emergency காலத்திலும் Articles 20 மற்றும் 21-ஐ இடைநிறுத்த முடியாது.\n3. Armed rebellion காரணமாக National Emergency அறிவிக்கப்பட்டாலும், Article 358-ன் கீழ் Article 19 தானாகவே இடைநிறுத்தப்படும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
       "options": [
-        "1 and 2 only / 1 மற்றும் 2 மட்டும்",
-        "2 and 3 only / 2 மற்றும் 3 மட்டும்",
         "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+        "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+        "1 and 2 only / 1 மற்றும் 2 மட்டும்",
         "1, 2 and 3 / 1, 2 மற்றும் 3"
       ],
       "correct": 2,
-      "explanation": "Statements 1 and 3 are correct. Statement 2 is wrong: to be Vice-President one must be qualified for election as a member of the Rajya Sabha; the Lok Sabha qualification is the condition for the office of President. The trap here is swapping the pairs President (Lok Sabha, 50 + 50) and Vice-President (Rajya Sabha, 20 + 20).\n\nகூற்று 1, 3 சரி. கூற்று 2 தவறு: Vice-President ஆக Rajya Sabha உறுப்பினராகத் தேர்ந்தெடுக்கப்படும் தகுதி வேண்டும்; Lok Sabha தகுதி என்பது President பதவிக்கான நிபந்தனை. President (Lok Sabha, 50 + 50), Vice-President (Rajya Sabha, 20 + 20) என்ற இணைகளை மாற்றிப் போடுவதுதான் இங்குள்ள பொறி.",
-      "source_ref": "POL-09 lesson pack, Lesson 1 (POL-09-L01), Election (Art 66) point 3 and Qualifications (Art 66(3)); Lesson 2 Comparison Table",
+      "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: Article 19 is automatically suspended under Article 358 only when the Emergency is declared on the ground of War or External Aggression; this does not apply to the ground of armed rebellion. The trap here is to think that 'Article 19 goes in any Emergency'.\n\nகூற்று 1, 2 சரி. கூற்று 3 தவறு: Article 358-ன் கீழ் Article 19 தானாக இடைநிறுத்தப்படுவது போர் (War) அல்லது வெளிநாட்டு ஆக்கிரமிப்பு (External Aggression) காரணமாக Emergency அறிவிக்கப்படும்போது மட்டுமே; armed rebellion காரணத்துக்கு இது பொருந்தாது. 'எந்த Emergency-யிலும் Article 19 போய்விடும்' என்று நினைப்பதுதான் இங்குள்ள பொறி.",
+      "source_ref": "POL-05 lesson pack L01 (Originally 7 Rights → Now 6 Rights; National Emergency Suspension); record P0014",
       "label": "practice",
       "origin": "new"
     },
     {
       "id": "1224-P2-02",
       "paper": "p2",
-      "topic": "POL-09",
+      "topic": "POL-05",
       "qtype": "assertion_reason",
-      "question": "Assertion (A): The Vice-President does not perform the duties of Chairman of the Rajya Sabha during the period he acts as Acting President.\nReason (R): The Constitution has not fixed a separate salary for the office of Vice-President; he draws his salary in his capacity as Chairman of the Rajya Sabha.\n\nகூற்று (Assertion - A): Vice-President, Acting President-ஆகச் செயல்படும் காலத்தில் Rajya Sabha Chairman பணிகளைச் செய்வதில்லை.\nகாரணம் (Reason - R): அரசியலமைப்பு Vice-President பதவிக்கெனத் தனி ஊதியம் நிர்ணயிக்கவில்லை; அவர் Rajya Sabha Chairman என்ற முறையில் ஊதியம் பெறுகிறார்.",
+      "question": "Assertion (A): Article 16, on public employment, prohibits discrimination on seven grounds: the five grounds in Article 15 together with Descent and Residence.\nReason (R): The rights given by Articles 15 and 16 are available only to citizens of India.\n\nகூற்று (Assertion - A): பொது வேலைவாய்ப்பு தொடர்பான Article 16, Article 15-ல் உள்ள ஐந்து காரணங்களுடன் Descent, Residence ஆகிய இரண்டையும் சேர்த்து ஏழு காரணங்களின் அடிப்படையில் பாகுபாட்டைத் தடை செய்கிறது.\nகாரணம் (Reason - R): Articles 15 மற்றும் 16 வழங்கும் உரிமைகள் இந்தியக் குடிமக்களுக்கு மட்டுமே கிடைக்கும்.",
       "options": [
         "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
         "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
@@ -44,89 +44,89 @@
         "A is false, but R is true. / A தவறு; ஆனால் R சரி."
       ],
       "correct": 1,
-      "explanation": "Both A and R are true, but R is not the explanation of A. While he is Acting President (Article 65) he performs the functions of the President, so the Deputy Chairman presides over the Rajya Sabha. That the salary comes in his capacity as Chairman of the Rajya Sabha (Schedule 2) is a separate fact; the trap here is to accept R as the explanation because the word 'Chairman' appears in both.\n\nA, R இரண்டும் சரி, ஆனால் R என்பது A-க்கான விளக்கம் அல்ல. Acting President-ஆக இருக்கும்போது (Article 65) அவர் President-ன் பணிகளைச் செய்வதால் Rajya Sabha-வுக்கு Deputy Chairman தலைமை தாங்குகிறார். ஊதியம் Rajya Sabha Chairman என்ற முறையில் (Schedule 2) கிடைக்கிறது என்பது தனி உண்மை; இரண்டிலும் 'Chairman' என்ற சொல் வருவதால் R-ஐ விளக்கமாக ஏற்பதுதான் இங்குள்ள பொறி.",
-      "source_ref": "POL-09 lesson pack, Lesson 2 (POL-09-L02), Art 65 and Salary Trap; records C077, C078",
+      "explanation": "Both A and R are true, but R is not the explanation of A. Article 15 has 5 grounds (Religion, Race, Caste, Sex, Place of Birth); Article 16 adds Descent and Residence to them, making 7. That both Articles are for citizens only is a separate fact; it does not explain why the number of grounds differs.\n\nA, R இரண்டும் சரி, ஆனால் R என்பது A-க்கான விளக்கம் அல்ல. Article 15-ல் 5 காரணங்கள் (Religion, Race, Caste, Sex, Place of Birth); Article 16-ல் அவற்றுடன் Descent, Residence சேர்ந்து 7. இரண்டு சரத்துகளும் குடிமக்களுக்கு மட்டும் என்பது தனி உண்மை; அது காரணங்களின் எண்ணிக்கை ஏன் வேறுபடுகிறது என்பதை விளக்கவில்லை.",
+      "source_ref": "POL-05 lesson pack L04 (Grounds Trap 5 vs 7); L01 (Citizens ONLY: Arts 15, 16, 19, 29, 30); records C017, C018, P0014",
       "label": "practice",
       "origin": "new"
     },
     {
       "id": "1224-P2-03",
       "paper": "p2",
-      "topic": "POL-10",
+      "topic": "POL-05",
       "qtype": "statement",
-      "question": "Consider the following statements about the appointment of the Prime Minister:\n1. A person who is not a member of either House of Parliament can also be appointed Prime Minister, but he must become a member of one of the Houses within 6 months.\n2. Article 75 lays down a detailed procedure for the selection of the Prime Minister.\n3. The minimum age for a member of the Lok Sabha to become Prime Minister is 25.\nWhich of the statements given above is/are correct?\n\nபிரதமர் நியமனம் பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Parliament-ன் எந்த அவையிலும் உறுப்பினராக இல்லாதவரும் பிரதமராக நியமிக்கப்படலாம்; ஆனால் 6 மாதத்துக்குள் அவர் ஏதேனும் ஓர் அவையின் உறுப்பினராக வேண்டும்.\n2. பிரதமரைத் தேர்ந்தெடுப்பதற்கான விரிவான நடைமுறையை Article 75 வகுத்துள்ளது.\n3. Lok Sabha உறுப்பினராக உள்ள ஒருவர் பிரதமராவதற்குக் குறைந்தபட்ச வயது 25.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+      "question": "Consider the following statements about Article 20:\n1. The protection against ex post facto law applies only to criminal laws; civil and tax laws can be made with retrospective effect.\n2. The protection against double jeopardy applies to departmental inquiries as well.\n3. According to Selvi v. State of Karnataka (2010), narco-analysis conducted without a person's consent violates the protection against self-incrimination.\nWhich of the statements given above is/are correct?\n\nArticle 20 பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Ex post facto law-க்கு எதிரான பாதுகாப்பு criminal laws-க்கு மட்டுமே பொருந்தும்; civil மற்றும் tax சட்டங்களைப் பின்தேதியிட்டு (retrospective) இயற்றலாம்.\n2. Double jeopardy-க்கு எதிரான பாதுகாப்பு துறை ரீதியான விசாரணைகளுக்கும் (departmental inquiries) பொருந்தும்.\n3. Selvi v. State of Karnataka (2010) வழக்கின்படி, ஒருவரின் விருப்பமின்றி நடத்தப்படும் narco-analysis, self-incrimination-க்கு எதிரான பாதுகாப்பை மீறுகிறது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
       "options": [
-        "1 and 3 only / 1 மற்றும் 3 மட்டும்",
         "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+        "1 and 3 only / 1 மற்றும் 3 மட்டும்",
         "2 and 3 only / 2 மற்றும் 3 மட்டும்",
         "1, 2 and 3 / 1, 2 மற்றும் 3"
       ],
-      "correct": 0,
-      "explanation": "Statements 1 and 3 are correct. Statement 2 is wrong: Article 75 clause 1 says only that 'the Prime Minister shall be appointed by the President'; it lays down no procedure of selection. Appointing the leader of the party with a majority in the Lok Sabha is only a parliamentary convention; the trap here is to take it for a rule of the Constitution.\n\nகூற்று 1, 3 சரி. கூற்று 2 தவறு: Article 75 clause 1 'பிரதமரை President நியமிப்பார்' என்று மட்டுமே சொல்கிறது; தேர்வு நடைமுறை எதையும் வகுக்கவில்லை. Lok Sabha-வில் பெரும்பான்மை பெற்ற கட்சியின் தலைவரை நியமிப்பது parliamentary convention மட்டுமே; அதை அரசியலமைப்பு விதியாக நினைப்பதுதான் இங்குள்ள பொறி.",
-      "source_ref": "POL-10 lesson pack, Lesson 1 (POL-10-L01), Appointment (Art 75(1)); House Membership Trap (Art 75(5)); Minimum Age; record P0018",
+      "correct": 1,
+      "explanation": "Statements 1 and 3 are correct. Statement 2 is wrong: the double jeopardy protection of Article 20(2) is only for proceedings before courts and judicial tribunals; it does not apply to departmental inquiries. Narco-analysis, polygraph and brain-mapping are covered by 20(3); fingerprints, blood samples and handwriting specimens are not.\n\nகூற்று 1, 3 சரி. கூற்று 2 தவறு: Article 20(2)-ன் double jeopardy பாதுகாப்பு நீதிமன்றங்கள், judicial tribunals முன் நடக்கும் நடவடிக்கைகளுக்கு மட்டுமே; departmental inquiries-க்குப் பொருந்தாது. Narco-analysis, polygraph, brain-mapping ஆகியவை 20(3)-ல் அடங்கும்; fingerprints, blood samples, handwriting specimens அடங்காது.",
+      "source_ref": "POL-05 lesson pack L07 (Article 20: 3 Absolute Safeguards); record C022",
       "label": "practice",
       "origin": "new"
     },
     {
       "id": "1224-P2-04",
       "paper": "p2",
-      "topic": "POL-10",
-      "qtype": "statement",
-      "question": "Consider the following statements about the Prime Ministers of India:\n1. Gulzarilal Nanda was Acting Prime Minister twice, in 1964 and 1966.\n2. Morarji Desai, the first non-Congress Prime Minister, was also the oldest Prime Minister (81 years) at the time of taking office.\n3. P. V. Narasimha Rao was the Prime Minister who never faced Parliament even once.\nWhich of the statements given above is/are correct?\n\nஇந்தியப் பிரதமர்கள் பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. குல்சாரிலால் நந்தா 1964, 1966 ஆகிய இரு முறை தற்காலிகப் பிரதமராக (Acting Prime Minister) இருந்தார்.\n2. காங்கிரஸ் அல்லாத முதல் பிரதமரான மொரார்ஜி தேசாய், பதவியேற்றபோது மிக வயதான பிரதமரும் (81 வயது) ஆவார்.\n3. Parliament-ஐ ஒருமுறைகூடச் சந்திக்காத பிரதமர் P. V. நரசிம்ம ராவ்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+      "topic": "POL-05",
+      "qtype": "assertion_reason",
+      "question": "Assertion (A): Under Article 22 as it is in force at present, the maximum period for which a person can be kept in preventive detention without the approval of an Advisory Board is 2 months.\nReason (R): The 44th Amendment (1978) sought to reduce this period from 3 months to 2 months, but that provision has not been notified so far.\n\nகூற்று (Assertion - A): தற்போது நடைமுறையில் உள்ள Article 22-ன்படி, Advisory Board-ன் ஒப்புதல் இல்லாமல் ஒருவரை preventive detention-ல் வைக்கக்கூடிய அதிகபட்ச காலம் 2 மாதங்கள்.\nகாரணம் (Reason - R): 44வது திருத்தம் (1978) இந்தக் காலத்தை 3 மாதங்களிலிருந்து 2 மாதங்களாகக் குறைக்க முயன்றது; ஆனால் அந்தப் பிரிவு இதுவரை notify செய்யப்படவில்லை.",
       "options": [
-        "1 only / 1 மட்டும்",
-        "2 and 3 only / 2 மற்றும் 3 மட்டும்",
-        "1 and 3 only / 1 மற்றும் 3 மட்டும்",
-        "1 and 2 only / 1 மற்றும் 2 மட்டும்"
+        "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+        "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+        "A is true, but R is false. / A சரி; ஆனால் R தவறு.",
+        "A is false, but R is true. / A தவறு; ஆனால் R சரி."
       ],
       "correct": 3,
-      "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: the Prime Minister who never faced Parliament even once was Chaudhary Charan Singh. P. V. Narasimha Rao (1991) was the first Prime Minister from South India. The trap here is swapping the 'first' that belongs to each Prime Minister.\n\nகூற்று 1, 2 சரி. கூற்று 3 தவறு: Parliament-ஐ ஒருமுறைகூடச் சந்திக்காத பிரதமர் சௌத்ரி சரண் சிங். P. V. நரசிம்ம ராவ் (1991) தென்னிந்தியாவிலிருந்து வந்த முதல் பிரதமர். ஒவ்வொரு பிரதமருக்கும் உரிய 'முதல்' சாதனையை மாற்றிப் போடுவதுதான் இங்குள்ள பொறி.",
-      "source_ref": "POL-10 lesson pack, Lesson 1 (POL-10-L01), Verified PM Historical Milestones; record P0018",
+      "explanation": "A is false and R is true. The 2-month provision of the 44th Amendment never came into force; so even today the maximum without Advisory Board approval is 3 months. The trap here is to conclude it is 2 months because the Amendment was passed.\n\nA தவறு, R சரி. 44வது திருத்தத்தின் 2 மாதப் பிரிவு நடைமுறைக்கு வரவே இல்லை; எனவே இன்றும் Advisory Board ஒப்புதல் இன்றி அதிகபட்சம் 3 மாதங்கள்தான். திருத்தம் நிறைவேறியதை வைத்து 2 மாதம் என்று முடிவு செய்வதுதான் இங்குள்ள பொறி.",
+      "source_ref": "POL-05 lesson pack L09 (Article 22: Preventive Detention, Exam Trap on 44th Amendment); record C025",
       "label": "practice",
       "origin": "new"
     },
     {
       "id": "1224-P2-05",
       "paper": "p2",
-      "topic": "POL-10",
-      "qtype": "assertion_reason",
-      "question": "Assertion (A): If the President so requires, the Prime Minister must place before the Council of Ministers a decision taken by a Minister alone, which the Council has not considered.\nReason (R): Article 78 defines the constitutional duties of the Prime Minister towards the President.\n\nகூற்று (Assertion - A): President கோரினால், Council of Ministers பரிசீலிக்காமல் ஓர் அமைச்சர் தனியாக எடுத்த முடிவை, பிரதமர் Council of Ministers-ன் பரிசீலனைக்கு வைக்க வேண்டும்.\nகாரணம் (Reason - R): Article 78, President-ஐ நோக்கிய பிரதமரின் அரசியலமைப்புக் கடமைகளை வரையறுக்கிறது.",
+      "topic": "POL-06",
+      "qtype": "statement",
+      "question": "Consider the following statements about the DPSPs:\n1. The DPSPs were taken from the Irish Constitution; they resemble the Instrument of Instructions in the Government of India Act, 1935.\n2. It was Dr. B. R. Ambedkar who called Part IV a \"novel feature\" of the Constitution.\n3. It was Sir Ivor Jennings who described the DPSPs as a \"manifesto of aims and aspirations\".\nWhich of the statements given above is/are correct?\n\nDPSP-கள் பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. DPSP-கள் அயர்லாந்து அரசியலமைப்பிலிருந்து பெறப்பட்டவை; அவை Government of India Act, 1935-ல் இருந்த Instrument of Instructions-ஐ ஒத்தவை.\n2. Part IV-ஐ அரசியலமைப்பின் \"novel feature\" என்று அழைத்தவர் டாக்டர் பி. ஆர். அம்பேத்கர்.\n3. DPSP-களை \"manifesto of aims and aspirations\" என்று விவரித்தவர் Sir Ivor Jennings.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
       "options": [
-        "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
-        "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
-        "A is true, but R is false. / A சரி; ஆனால் R தவறு.",
-        "A is false, but R is true. / A தவறு; ஆனால் R சரி."
+        "1 only / 1 மட்டும்",
+        "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+        "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+        "1, 2 and 3 / 1, 2 மற்றும் 3"
       ],
-      "correct": 0,
-      "explanation": "Both A and R are true, and R is the reason for A. Article 78 lays three duties on the Prime Minister: to communicate decisions, to furnish the information asked for, and to place an individual Minister's decision before the Council of Ministers. A is that third duty itself. The mistake here is to think of it as a discretionary power of the President and treat it as unconnected with Article 78.\n\nA, R இரண்டும் சரி; R தான் A-க்கான காரணம். Article 78 பிரதமருக்கு மூன்று கடமைகளை விதிக்கிறது: முடிவுகளைத் தெரிவித்தல், கேட்கும் தகவல்களை அளித்தல், தனி அமைச்சரின் முடிவை அமைச்சரவையின் பரிசீலனைக்கு வைத்தல். A என்பது அந்த மூன்றாவது கடமையே. இதை President-ன் தனி விருப்ப அதிகாரமாக நினைத்து, Article 78-உடன் தொடர்பில்லை என்று கருதுவதுதான் இங்குள்ள தவறு.",
-      "source_ref": "POL-10 lesson pack, Lesson 2 (POL-10-L02), Article 78 (Three Constitutional Duties); record C091",
+      "correct": 1,
+      "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: it was K. C. Wheare who said \"manifesto of aims and aspirations\"; what Sir Ivor Jennings said was that the DPSPs have \"no consistent philosophy\". The trap here is swapping the remarks of the two critics.\n\nகூற்று 1, 2 சரி. கூற்று 3 தவறு: \"manifesto of aims and aspirations\" என்று சொன்னவர் K. C. Wheare; Sir Ivor Jennings சொன்னது DPSP-களுக்கு \"no consistent philosophy\" என்பது. இரண்டு விமர்சகர்களின் கூற்றுகளை மாற்றிப் போடுவதுதான் இங்குள்ள பொறி.",
+      "source_ref": "POL-06 lesson pack L01 (Irish origin, Instrument of Instructions, Ambedkar 'novel feature'); Bonus Deep-Dive (5 Extra Scholar & Critic Quotes); records C044, C045",
       "label": "practice",
       "origin": "new"
     },
     {
       "id": "1224-P2-06",
       "paper": "p2",
-      "topic": "POL-11",
-      "qtype": "statement",
-      "question": "Consider the following statements about Article 74:\n1. If the Council of Ministers reconsiders the advice once returned by the President and tenders it again, the President must act according to it.\n2. Article 74 clause 2 says that the courts cannot inquire into what advice the Ministers tendered to the President.\n3. In the Shamsher Singh case (1974), it was held that the satisfaction of the President is his personal satisfaction.\nWhich of the statements given above is/are correct?\n\nArticle 74 பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. President ஒருமுறை திருப்பி அனுப்பிய ஆலோசனையை Council of Ministers மறுபரிசீலனை செய்து மீண்டும் அளித்தால், President அதன்படி கட்டாயம் செயல்பட வேண்டும்.\n2. அமைச்சர்கள் President-க்கு என்ன ஆலோசனை அளித்தனர் என்பதை நீதிமன்றங்கள் விசாரிக்க முடியாது என்று Article 74 clause 2 சொல்கிறது.\n3. Shamsher Singh வழக்கில் (1974), President-ன் திருப்தி (satisfaction) என்பது அவரது தனிப்பட்ட திருப்தியே என்று தீர்ப்பளிக்கப்பட்டது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+      "topic": "POL-06",
+      "qtype": "assertion_reason",
+      "question": "Assertion (A): The framers of the Constitution made the DPSPs non-justiciable, that is, not enforceable by the courts.\nReason (R): The newly independent country did not have enough financial resources; time was needed to implement these principles step by step.\n\nகூற்று (Assertion - A): அரசியலமைப்பை உருவாக்கியவர்கள் DPSP-களை நீதிமன்றத்தால் நடைமுறைப்படுத்த முடியாதவையாக (non-justiciable) வைத்தனர்.\nகாரணம் (Reason - R): புதிதாகச் சுதந்திரம் பெற்ற நாட்டிடம் போதிய நிதி வளம் இல்லை; இந்த நெறிமுறைகளைப் படிப்படியாக நடைமுறைப்படுத்தக் கால அவகாசம் தேவைப்பட்டது.",
       "options": [
-        "2 and 3 only / 2 மற்றும் 3 மட்டும்",
-        "1 and 2 only / 1 மற்றும் 2 மட்டும்",
-        "1 and 3 only / 1 மற்றும் 3 மட்டும்",
-        "1, 2 and 3 / 1, 2 மற்றும் 3"
+        "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+        "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+        "A is true, but R is false. / A சரி; ஆனால் R தவறு.",
+        "A is false, but R is true. / A தவறு; ஆனால் R சரி."
       ],
-      "correct": 1,
-      "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: in the Shamsher Singh (1974) case, a 7-judge bench held that the satisfaction of the President or Governor is not personal satisfaction; it is the satisfaction of the Council of Ministers. The 44th Amendment (1978) allows the advice to be returned only once; after that it binds the President.\n\nகூற்று 1, 2 சரி. கூற்று 3 தவறு: Shamsher Singh (1974) வழக்கில் 7 நீதிபதிகள் அமர்வு, President அல்லது Governor-ன் திருப்தி தனிப்பட்ட திருப்தி அல்ல, அது Council of Ministers-ன் திருப்தியே என்று தீர்ப்பளித்தது. 44வது திருத்தம் (1978) ஆலோசனையை ஒருமுறை திருப்பி அனுப்ப மட்டுமே அனுமதிக்கிறது; அதன் பின் அது President-ஐக் கட்டுப்படுத்தும்.",
-      "source_ref": "POL-11 lesson pack, Lesson 1 (POL-11-L01), Article 74(1) (44th Amendment Act, 1978) and Article 74(2); Deep Classroom & Storytelling Expansion Pack 1 (Shamsher Singh 1974); record C087",
+      "correct": 0,
+      "explanation": "Both A and R are true, and R is the reason for A. The reasons the lesson gives for making the DPSPs non-justiciable are: lack of enough financial resources, the vast diversity of the country, the immediate challenges of a new nation, and the time needed for gradual implementation. The mistake here is to treat these as two unconnected facts.\n\nA, R இரண்டும் சரி; R தான் A-க்கான காரணம். DPSP-கள் non-justiciable ஆக்கப்பட்டதற்குப் பாடம் தரும் காரணங்கள்: போதிய நிதி வளம் இல்லாமை, நாட்டின் பரந்த பன்முகத்தன்மை, புதிய நாட்டின் உடனடிச் சவால்கள், படிப்படியான நடைமுறைக்குத் தேவையான காலம். இவற்றைத் தொடர்பில்லாத இரு உண்மைகளாக நினைப்பதுதான் இங்குள்ள தவறு.",
+      "source_ref": "POL-06 lesson pack L01 (Art 37 non-justiciable); Bonus Deep-Dive (4 Reasons DPSPs Were Made Non-Justiciable); record C045",
       "label": "practice",
       "origin": "new"
     },
     {
       "id": "1224-P2-07",
       "paper": "p2",
-      "topic": "POL-11",
+      "topic": "POL-06",
       "qtype": "statement",
-      "question": "Consider the following statements about the No-Confidence Motion and the Censure Motion:\n1. A No-Confidence Motion need not state any reason; a Censure Motion must state specific reasons.\n2. If a Censure Motion is passed, the Council of Ministers must resign at once.\n3. A Censure Motion can be moved against an individual Minister also; a No-Confidence Motion can be moved only against the entire Council of Ministers.\nWhich of the statements given above is/are correct?\n\nNo-Confidence Motion, Censure Motion பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. No-Confidence Motion-ல் காரணம் எதையும் கூறத் தேவையில்லை; Censure Motion-ல் குறிப்பிட்ட காரணங்களைக் கூற வேண்டும்.\n2. Censure Motion நிறைவேறினால் Council of Ministers உடனடியாக ராஜினாமா செய்தாக வேண்டும்.\n3. Censure Motion-ஐ ஒரு தனி அமைச்சருக்கு எதிராகவும் கொண்டு வரலாம்; No-Confidence Motion-ஐ முழு Council of Ministers-க்கு எதிராக மட்டுமே கொண்டு வர முடியும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+      "question": "Consider the following statements about these DPSP Articles:\n1. Article 41: right to work and to education; public assistance in cases of unemployment, old age and sickness.\n2. Article 43: just and humane conditions of work, and maternity relief.\n3. Article 47: raising the level of nutrition and public health; prohibition of intoxicating drinks that are injurious to health.\nWhich of the statements given above is/are correct?\n\nபின்வரும் DPSP சரத்துகளைப் பற்றிய கூற்றுகளைக் கவனிக்க:\n1. Article 41: வேலை, கல்வி பெறும் உரிமை; வேலையின்மை, முதுமை, நோய் ஆகிய நிலைகளில் public assistance.\n2. Article 43: நியாயமான, மனிதாபிமானமான பணிச் சூழல் மற்றும் maternity relief.\n3. Article 47: ஊட்டச்சத்து, பொது சுகாதாரத்தை உயர்த்துதல்; உடல்நலத்துக்குக் கேடான போதைப் பானங்களைத் தடை செய்தல்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
       "options": [
         "1 and 2 only / 1 மற்றும் 2 மட்டும்",
         "2 and 3 only / 2 மற்றும் 3 மட்டும்",
@@ -134,53 +134,53 @@
         "1, 2 and 3 / 1, 2 மற்றும் 3"
       ],
       "correct": 2,
-      "explanation": "Statements 1 and 3 are correct. Statement 2 is wrong: even if a Censure Motion is passed, the Council of Ministers need not automatically resign; compulsory resignation is only when a No-Confidence Motion is passed. The trap here is swapping the consequences of the two motions.\n\nகூற்று 1, 3 சரி. கூற்று 2 தவறு: Censure Motion நிறைவேறினாலும் Council of Ministers தானாக ராஜினாமா செய்ய வேண்டியதில்லை; கட்டாய ராஜினாமா என்பது No-Confidence Motion நிறைவேறும்போது மட்டுமே. இரண்டு தீர்மானங்களின் விளைவுகளை மாற்றிப் போடுவதுதான் இங்குள்ள பொறி.",
-      "source_ref": "POL-11 lesson pack, Deep Classroom & Storytelling Expansion Pack 3 (No-Confidence Motion vs Censure Motion table)",
+      "explanation": "Statements 1 and 3 are correct. Statement 2 is wrong: just conditions of work and maternity relief are in Article 42; Article 43 is about a living wage for workers and rural cottage industries. The trap here is swapping the consecutive numbers 42 and 43.\n\nகூற்று 1, 3 சரி. கூற்று 2 தவறு: நியாயமான பணிச் சூழலும் maternity relief-ம் இருப்பது Article 42-ல்; Article 43 என்பது தொழிலாளர்களுக்கு living wage மற்றும் கிராமப்புறக் குடிசைத் தொழில்கள் பற்றியது. அடுத்தடுத்த எண்களான 42, 43-ஐ மாற்றிப் போடுவதுதான் இங்குள்ள பொறி.",
+      "source_ref": "POL-06 lesson pack L02 (Arts 41, 42, 43, 47) and L03 (Art 47 Gandhian aspect); records C050, C051, C052, C058",
       "label": "practice",
       "origin": "new"
     },
     {
       "id": "1224-P2-08",
       "paper": "p2",
-      "topic": "POL-11",
+      "topic": "GEO-05",
       "qtype": "statement",
-      "question": "Consider the following statements about Union Ministers:\n1. The 15% ceiling imposed by the 91st Amendment (2003) is calculated on the total strength of both Houses of Parliament.\n2. Ministers of State attend Cabinet meetings only when invited.\n3. The three-tier division into Cabinet Ministers, Ministers of State and Deputy Ministers is defined in the Constitution itself.\nWhich of the statements given above is/are correct?\n\nமத்திய அமைச்சர்கள் பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. 91வது திருத்தம் (2003) விதித்த 15% உச்சவரம்பு, Parliament-ன் இரு அவைகளின் மொத்த பலத்தின் அடிப்படையில் கணக்கிடப்படுகிறது.\n2. Ministers of State, அழைக்கப்படும்போது மட்டுமே Cabinet கூட்டங்களில் பங்கேற்கின்றனர்.\n3. Cabinet Ministers, Ministers of State, Deputy Ministers என்ற மூன்றடுக்குப் பிரிவு அரசியலமைப்பிலேயே வரையறுக்கப்பட்டுள்ளது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+      "question": "Consider the following statements:\n1. The Narmada and the Tapi flow west through rift valleys and form estuaries instead of deltas.\n2. The Tibetan Plateau is an example of a plateau built by sheets of volcanic lava.\n3. The Mahi, which drains the Malwa Plateau towards the Arabian Sea, cuts the Tropic of Cancer twice.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Narmada மற்றும் Tapi நதிகள் பிளவுப் பள்ளத்தாக்குகளில் (rift valleys) மேற்கு நோக்கி ஓடி, டெல்டாக்களுக்குப் பதிலாக Estuaries (கழிமுகங்கள்) உருவாக்குகின்றன.\n2. Tibetan Plateau என்பது எரிமலைக் குழம்பு (lava) அடுக்குகளால் உருவான பீடபூமிக்கு எடுத்துக்காட்டு.\n3. Malwa பீடபூமியின் நீரை Arabian Sea நோக்கிக் கொண்டு செல்லும் Mahi நதி, கடக ரேகையை (Tropic of Cancer) இரண்டு முறை வெட்டுகிறது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
       "options": [
-        "1 only / 1 மட்டும்",
-        "2 only / 2 மட்டும்",
+        "1 and 3 only / 1 மற்றும் 3 மட்டும்",
         "1 and 2 only / 1 மற்றும் 2 மட்டும்",
-        "2 and 3 only / 2 மற்றும் 3 மட்டும்"
+        "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+        "1, 2 and 3 / 1, 2 மற்றும் 3"
       ],
-      "correct": 1,
-      "explanation": "Only statement 2 is correct. Statement 1 is wrong: the 15% ceiling is calculated on the total strength of the Lok Sabha alone (including the Prime Minister); the Rajya Sabha is not counted. Statement 3 is wrong: the three-tier division came by parliamentary convention; it is not in the Constitution. The trap here is to accept statement 1 as correct on seeing the word 'Parliament'.\n\nகூற்று 2 மட்டுமே சரி. கூற்று 1 தவறு: 15% உச்சவரம்பு Lok Sabha-வின் மொத்த பலத்தின் அடிப்படையில் மட்டும் (பிரதமர் உட்பட) கணக்கிடப்படுகிறது; Rajya Sabha சேராது. கூற்று 3 தவறு: மூன்றடுக்குப் பிரிவு parliamentary convention-ஆல் வந்தது, அரசியலமைப்பில் இல்லை. 'Parliament' என்ற சொல்லைப் பார்த்து கூற்று 1-ஐச் சரியென ஏற்பதுதான் இங்குள்ள பொறி.",
-      "source_ref": "POL-11 lesson pack, Lesson 2 (POL-11-L02), 91st Constitutional Amendment Act, 2003 (Art 75(1A)); Lesson 1 (POL-11-L01), Three-Tier Ministerial Hierarchy (By Parliamentary Convention); record C088",
+      "correct": 0,
+      "explanation": "Statements 1 and 3 are correct. Statement 2 is wrong: the Tibetan Plateau rose by crustal shortening, when two plates collided; the plateau built by lava is the Deccan. The trap here is swapping the examples of the three ways a plateau forms: volcanism (Deccan), crustal shortening (Tibet) and thermal expansion (Ethiopian Highlands).\n\nகூற்று 1, 3 சரி. கூற்று 2 தவறு: Tibetan Plateau, புவித் தட்டுகள் மோதியதால் (Crustal Shortening) உயர்ந்தது; எரிமலைக் குழம்பால் உருவானது Deccan Plateau. பீடபூமி உருவாகும் மூன்று வழிகளின் எடுத்துக்காட்டுகளை மாற்றிப் போடுவதுதான் இங்குள்ள பொறி: Volcanism (Deccan), Crustal Shortening (Tibet), Thermal Expansion (Ethiopian Highlands).",
+      "source_ref": "GEO-05 one-liners 2, 4 and 9; script Block 001 (Plateau Formation, World Plateaus & India's Peninsular Architecture) and Block 003 (Malwa Plateau)",
       "label": "practice",
       "origin": "new"
     },
     {
       "id": "1224-P2-09",
       "paper": "p2",
-      "topic": "POL-11",
-      "qtype": "assertion_reason",
-      "question": "Assertion (A): Even after the Lok Sabha is dissolved, the Council of Ministers continues in office as a Caretaker Government.\nReason (R): In U. N. R. Rao v. Indira Gandhi (1971), the Supreme Court said that \"There shall be a Council of Ministers\" in Article 74 clause 1 is a mandatory provision.\n\nகூற்று (Assertion - A): Lok Sabha கலைக்கப்பட்ட பிறகும் Council of Ministers ஒரு Caretaker Government-ஆகப் பதவியில் தொடர்கிறது.\nகாரணம் (Reason - R): Article 74 clause 1-ல் உள்ள \"There shall be a Council of Ministers\" என்பது கட்டாய விதி என்று U. N. R. Rao v. Indira Gandhi (1971) வழக்கில் உச்ச நீதிமன்றம் கூறியது.",
+      "topic": "GEO-05",
+      "qtype": "statement",
+      "question": "Consider the following statements:\n1. Mawsynram and Cherrapunji lie in the Garo Hills of the Meghalaya Plateau.\n2. The Bastar Plateau lies in southern Chhattisgarh, between the basins of the Mahanadi and the Godavari.\n3. The word \"Trap\" in Deccan Trap comes from a Swedish word meaning steps.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Mawsynram மற்றும் Cherrapunji, Meghalaya பீடபூமியின் Garo Hills-ல் அமைந்துள்ளன.\n2. Bastar பீடபூமி தென் Chhattisgarh-ல், Mahanadi மற்றும் Godavari வடிநிலங்களுக்கு இடையே அமைந்துள்ளது.\n3. Deccan Trap என்பதில் உள்ள \"Trap\" என்ற சொல், படிக்கட்டு என்று பொருள்படும் Swedish சொல்லிலிருந்து வந்தது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
       "options": [
-        "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
-        "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
-        "A is true, but R is false. / A சரி; ஆனால் R தவறு.",
-        "A is false, but R is true. / A தவறு; ஆனால் R சரி."
+        "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+        "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+        "1, 2 and 3 / 1, 2 மற்றும் 3",
+        "2 and 3 only / 2 மற்றும் 3 மட்டும்"
       ],
-      "correct": 0,
-      "explanation": "Both A and R are true, and R is the reason for A. Since Article 74 clause 1 says 'shall' as a mandate, there must always be a Council of Ministers to advise the President; that is why the Council continues as a Caretaker Government even when the Lok Sabha is dissolved. The mistake here is to think of collective responsibility to the Lok Sabha and suppose that the Council ends as soon as the House is dissolved.\n\nA, R இரண்டும் சரி; R தான் A-க்கான காரணம். Article 74 clause 1 'shall' என்று கட்டாயமாகச் சொல்வதால், President-க்கு ஆலோசனை வழங்க ஒரு Council of Ministers எப்போதும் இருந்தாக வேண்டும்; அதனால்தான் Lok Sabha கலைந்தாலும் அமைச்சரவை Caretaker Government-ஆகத் தொடர்கிறது. Lok Sabha-வுக்கான கூட்டுப் பொறுப்பை நினைத்து, அவை கலைந்ததும் அமைச்சரவையும் முடிந்துவிடும் என்று கருதுவதுதான் இங்குள்ள தவறு.",
-      "source_ref": "POL-11 lesson pack, Deep Classroom & Storytelling Expansion Pack 1 (U. N. R. Rao v. Indira Gandhi, 1971); Lesson 1 (POL-11-L01), Article 74(1); record C087",
+      "correct": 3,
+      "explanation": "Statements 2 and 3 are correct. Statement 1 is wrong: Mawsynram and Cherrapunji are in the Khasi Hills, the middle range of the Meghalaya Plateau; the Garo Hills are the range to the west. The trap here is mixing up the three ranges, which run Garo, Khasi-Jaintia, Mikir from west to east.\n\nகூற்று 2, 3 சரி. கூற்று 1 தவறு: Mawsynram, Cherrapunji இருப்பது Meghalaya பீடபூமியின் நடுப்பகுதியான Khasi Hills-ல்; Garo Hills என்பது அதற்கு மேற்கே உள்ள தொடர். மேற்கிலிருந்து கிழக்காக Garo, Khasi-Jaintia, Mikir என்று அமையும் மூன்று தொடர்களைக் குழப்புவதுதான் இங்குள்ள பொறி.",
+      "source_ref": "GEO-05 one-liners 13, 14 and 15; script Block 004 (Eastern Plateaus: Chotanagpur, Meghalaya (Malda Gap) & Bastar) and Block 005 (Deccan Plateau, Volcanic Traps)",
       "label": "practice",
       "origin": "new"
     },
     {
       "id": "1224-P2-10",
       "paper": "p2",
-      "topic": "POL-11",
+      "topic": "GEO-05",
       "qtype": "assertion_reason",
-      "question": "Assertion (A): The post of Deputy Prime Minister is a post mentioned in the Constitution; it gives additional powers that other Union Ministers do not have.\nReason (R): In 1979, Charan Singh and Jagjivan Ram were both Deputy Prime Ministers at the same time.\n\nகூற்று (Assertion - A): துணைப் பிரதமர் (Deputy Prime Minister) பதவி அரசியலமைப்பில் குறிப்பிடப்பட்டுள்ள பதவி; அது மற்ற மத்திய அமைச்சர்களுக்கு இல்லாத கூடுதல் அதிகாரங்களைத் தருகிறது.\nகாரணம் (Reason - R): 1979-ல் சரண் சிங், ஜெகஜீவன் ராம் ஆகிய இருவரும் ஒரே நேரத்தில் துணைப் பிரதமர்களாக இருந்தனர்.",
+      "question": "Assertion (A): Doddabetta (2,637 m) is the highest peak of the Western Ghats.\nReason (R): Doddabetta stands in the Nilgiri Hills, where the Western Ghats and the Eastern Ghats meet.\n\nகூற்று (Assertion - A): தொட்டபெட்டா (Doddabetta, 2,637 m) தான் Western Ghats-ன் மிக உயரமான சிகரம்.\nகாரணம் (Reason - R): தொட்டபெட்டா, Western Ghats-ம் Eastern Ghats-ம் இணையும் நீலகிரி மலைகளில் (Nilgiri Hills) அமைந்துள்ளது.",
       "options": [
         "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
         "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
@@ -188,89 +188,89 @@
         "A is false, but R is true. / A தவறு; ஆனால் R சரி."
       ],
       "correct": 3,
-      "explanation": "A is false and R is true. The post of Deputy Prime Minister is extra-constitutional; in K. M. Sharma v. Devi Lal (1990) it was held that it is only a descriptive title and gives no additional power above that of a Union Minister. It is true that there were two Deputy Prime Ministers in 1979; the trap here is to think it is a constitutional post because many have held it.\n\nA தவறு, R சரி. துணைப் பிரதமர் பதவி extra-constitutional; K. M. Sharma v. Devi Lal (1990) வழக்கில் அது விவரிக்கும் பெயர் மட்டுமே, ஒரு மத்திய அமைச்சருக்கு மேலான கூடுதல் அதிகாரம் எதையும் தராது என்று தீர்ப்பளிக்கப்பட்டது. 1979-ல் இரு துணைப் பிரதமர்கள் இருந்தது உண்மை; பலர் அப்பதவியை வகித்ததால் அது அரசியலமைப்புப் பதவி என்று நினைப்பதுதான் இங்குள்ள பொறி.",
-      "source_ref": "POL-11 lesson pack, Deep Classroom & Storytelling Expansion Pack 4 (All 7 Deputy Prime Ministers of India, Extra-Constitutional Post); Expansion Pack 1 (K. M. Sharma v. Devi Lal, 1990)",
+      "explanation": "A is false and R is true. The highest peak of the Western Ghats is Anamudi (2,695 m) in Kerala; Doddabetta is the highest peak of Tamil Nadu only. It is true that Doddabetta is in the Nilgiris and that the two Ghats meet there. The trap here is taking \"highest in Tamil Nadu\" to mean \"highest in the whole range\".\n\nA தவறு, R சரி. Western Ghats-ன் மிக உயரமான சிகரம் கேரளாவில் உள்ள ஆனைமுடி (Anamudi, 2,695 m); தொட்டபெட்டா தமிழ்நாட்டின் மிக உயரமான சிகரம் மட்டுமே. தொட்டபெட்டா நீலகிரியில் இருப்பதும், இரு மலைத்தொடர்களும் அங்கே இணைவதும் உண்மை. \"தமிழ்நாட்டில் மிக உயரம்\" என்பதை \"முழுத் தொடரிலும் மிக உயரம்\" என்று எடுத்துக்கொள்வதுதான் இங்குள்ள பொறி.",
+      "source_ref": "GEO-05 one-liners 17 and 20; script Block 006 (Western Ghats (Sahyadris): Structure) and Block 007 (Eastern Ghats: Peaks & Nilgiri Junction)",
       "label": "practice",
       "origin": "new"
     },
     {
       "id": "1224-P2-11",
       "paper": "p2",
-      "topic": "POL-12A",
-      "qtype": "statement",
-      "question": "Consider the following statements about the Rajya Sabha:\n1. The Rajya Sabha is a permanent House that is never dissolved.\n2. The 6-year term of a member of the Rajya Sabha is fixed in the Constitution itself.\n3. The system of the President nominating 12 members was taken from the Constitution of Ireland.\nWhich of the statements given above is/are correct?\n\nRajya Sabha பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Rajya Sabha ஒருபோதும் கலைக்கப்படாத நிரந்தர அவை.\n2. Rajya Sabha உறுப்பினரின் 6 ஆண்டு பதவிக்காலம் அரசியலமைப்பிலேயே நிர்ணயிக்கப்பட்டுள்ளது.\n3. President 12 உறுப்பினர்களை நியமிக்கும் முறை Ireland அரசியலமைப்பிலிருந்து பெறப்பட்டது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
-      "options": [
-        "1 and 3 only / 1 மற்றும் 3 மட்டும்",
-        "1 and 2 only / 1 மற்றும் 2 மட்டும்",
-        "2 and 3 only / 2 மற்றும் 3 மட்டும்",
-        "1, 2 and 3 / 1, 2 மற்றும் 3"
-      ],
-      "correct": 0,
-      "explanation": "Statements 1 and 3 are correct. Statement 2 is wrong: the 6-year term of a member is fixed by the Representation of the People Act, 1951, not by the Constitution. The trap here is to think the 6 years is also in the Constitution itself, because the House is permanent and one-third of its members retire every 2 years.\n\nகூற்று 1, 3 சரி. கூற்று 2 தவறு: உறுப்பினரின் 6 ஆண்டு பதவிக்காலத்தை நிர்ணயித்திருப்பது Representation of the People Act, 1951; அரசியலமைப்பு அல்ல. அவை நிரந்தரமானது, மூன்றில் ஒரு பங்கினர் 2 ஆண்டுக்கு ஒருமுறை ஓய்வு பெறுகின்றனர் என்பதால் 6 ஆண்டும் அரசியலமைப்பிலேயே உள்ளது என்று நினைப்பதுதான் இங்குள்ள பொறி.",
-      "source_ref": "POL-12 lesson pack, Unit 1 (Lessons 1–3), Rajya Sabha (Art 80); record C499",
-      "label": "practice",
-      "origin": "new"
-    },
-    {
-      "id": "1224-P2-12",
-      "paper": "p2",
-      "topic": "POL-12A",
-      "qtype": "statement",
-      "question": "Consider the following statements about the disqualification of MPs:\n1. A disqualification under Article 102 (e.g. Office of Profit) is decided by the President according to the opinion of the Election Commission.\n2. A disqualification under the Tenth Schedule is decided by the Presiding Officer of the House; that decision is subject to Judicial Review.\n3. A Nominated MP incurs disqualification if he joins a political party within 6 months of taking his seat.\nWhich of the statements given above is/are correct?\n\nMP-க்களின் தகுதி நீக்கம் பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Article 102-ன் கீழான தகுதி நீக்கத்தை (எ.கா. Office of Profit), Election Commission-ன் கருத்துப்படி President முடிவு செய்கிறார்.\n2. Tenth Schedule-ன் கீழான தகுதி நீக்கத்தை அவையின் Presiding Officer முடிவு செய்கிறார்; அந்த முடிவு Judicial Review-க்கு உட்பட்டது.\n3. நியமன உறுப்பினர் (Nominated MP) பதவியேற்ற 6 மாதத்துக்குள் ஓர் அரசியல் கட்சியில் சேர்ந்தால் தகுதி நீக்கத்துக்கு உள்ளாவார்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
-      "options": [
-        "1 and 3 only / 1 மற்றும் 3 மட்டும்",
-        "2 and 3 only / 2 மற்றும் 3 மட்டும்",
-        "1, 2 and 3 / 1, 2 மற்றும் 3",
-        "1 and 2 only / 1 மற்றும் 2 மட்டும்"
-      ],
-      "correct": 3,
-      "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: a nominated member may join a party within 6 months; he is disqualified only if he joins after 6 months have passed. That the Presiding Officer's decision is subject to Judicial Review is the Kihoto Hollohan (1992) ruling. The trap here is swapping 'within 6 months' and 'after 6 months'.\n\nகூற்று 1, 2 சரி. கூற்று 3 தவறு: நியமன உறுப்பினர் 6 மாதத்துக்குள் கட்சியில் சேரலாம்; 6 மாதம் கடந்த பின் சேர்ந்தால்தான் தகுதி நீக்கம். Presiding Officer-ன் முடிவு Judicial Review-க்கு உட்பட்டது என்பது Kihoto Hollohan (1992) தீர்ப்பு. '6 மாதத்துக்குள்' என்பதையும் '6 மாதத்துக்குப் பின்' என்பதையும் மாற்றிப் போடுவதுதான் இங்குள்ள பொறி.",
-      "source_ref": "POL-12 lesson pack, Unit 2 (Lessons 4–6), Disqualification Decision Trap (Art 103 vs 10th Schedule); Anti-Defection Disqualification (Triggers; Kihoto Hollohan 1992); record C505",
-      "label": "practice",
-      "origin": "new"
-    },
-    {
-      "id": "1224-P2-13",
-      "paper": "p2",
-      "topic": "POL-12A",
-      "qtype": "statement",
-      "question": "Consider the following statements about the Speaker of the Lok Sabha:\n1. The Speaker submits his letter of resignation to the President.\n2. A resolution to remove the Speaker needs 14 days' notice and an Effective Majority.\n3. There is no separate oath for the office of Speaker; there is only the oath taken as an MP under Article 99.\nWhich of the statements given above is/are correct?\n\nLok Sabha Speaker பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Speaker தன் ராஜினாமா கடிதத்தை President-இடம் அளிக்கிறார்.\n2. Speaker-ஐ நீக்கும் தீர்மானத்துக்கு 14 நாட்கள் முன்னறிவிப்பும், Effective Majority-யும் தேவை.\n3. Speaker பதவிக்கெனத் தனிப் பதவிப்பிரமாணம் இல்லை; Article 99-ன் கீழ் MP-யாக எடுத்த பிரமாணம் மட்டுமே.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
-      "options": [
-        "1 and 2 only / 1 மற்றும் 2 மட்டும்",
-        "2 and 3 only / 2 மற்றும் 3 மட்டும்",
-        "1 and 3 only / 1 மற்றும் 3 மட்டும்",
-        "1, 2 and 3 / 1, 2 மற்றும் 3"
-      ],
-      "correct": 1,
-      "explanation": "Statements 2 and 3 are correct. Statement 1 is wrong: the Speaker submits his letter of resignation to the Deputy Speaker; the Deputy Speaker submits his to the Speaker. The one who resigns to the President is the Vice-President; the trap here is applying that rule to the Speaker as well.\n\nகூற்று 2, 3 சரி. கூற்று 1 தவறு: Speaker ராஜினாமா கடிதத்தை Deputy Speaker-இடம் அளிக்கிறார்; Deputy Speaker தன் கடிதத்தை Speaker-இடம் அளிக்கிறார். President-இடம் ராஜினாமா அளிப்பவர் Vice-President; அந்த விதியை Speaker-க்கும் பொருத்துவதுதான் இங்குள்ள பொறி.",
-      "source_ref": "POL-12 lesson pack, Unit 3 (Lessons 7–9), Speaker of Lok Sabha (Arts 93–96); GV Kaksha PDF Critical Error Corrections 4 (Speaker Oath Error)",
-      "label": "practice",
-      "origin": "new"
-    },
-    {
-      "id": "1224-P2-14",
-      "paper": "p2",
-      "topic": "POL-12A",
+      "topic": "GEO-05",
       "qtype": "assertion_reason",
-      "question": "Assertion (A): An Effective Majority is needed to remove the Deputy Chairman of the Rajya Sabha.\nReason (R): A Simple Majority is enough to pass a No-Confidence Motion in the Lok Sabha.\n\nகூற்று (Assertion - A): Rajya Sabha-வின் Deputy Chairman-ஐப் பதவி நீக்க Effective Majority தேவை.\nகாரணம் (Reason - R): Lok Sabha-வில் No-Confidence Motion நிறைவேற Simple Majority போதும்.",
+      "question": "Assertion (A): The Coromandel Coast, between the Krishna and the Kaveri, gets its rain mainly in winter.\nReason (R): It is the North-East Monsoon, which blows in the winter months, that brings rain to the Coromandel Coast.\n\nகூற்று (Assertion - A): Krishna முதல் Kaveri வரை உள்ள சோழமண்டலக் கடற்கரை (Coromandel Coast) பெரும்பாலும் குளிர்காலத்தில் மழை பெறுகிறது.\nகாரணம் (Reason - R): குளிர்கால மாதங்களில் வீசும் வடகிழக்குப் பருவமழைதான் (North-East Monsoon) Coromandel Coast-க்கு மழை தருகிறது.",
       "options": [
         "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
         "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
         "A is true, but R is false. / A சரி; ஆனால் R தவறு.",
         "A is false, but R is true. / A தவறு; ஆனால் R சரி."
       ],
+      "correct": 0,
+      "explanation": "Both A and R are true, and R is the reason for A. The lesson teaches that the Coromandel Coast (old name Payan Ghat), covering southern Andhra Pradesh and Tamil Nadu, gets the winter North-East Monsoon. The mistake here is to treat the season of the rain and the monsoon that brings it as two unconnected facts.\n\nA, R இரண்டும் சரி; R தான் A-க்கான காரணம். தென் Andhra Pradesh மற்றும் தமிழ்நாட்டை உள்ளடக்கிய Coromandel Coast (பழைய பெயர் Payan Ghat) குளிர்கால வடகிழக்குப் பருவமழையைப் பெறுகிறது என்று பாடம் சொல்கிறது. மழை பெய்யும் பருவத்தையும் அதைத் தரும் பருவக்காற்றையும் தொடர்பில்லாத இரு உண்மைகளாக நினைப்பதுதான் இங்குள்ள தவறு.",
+      "source_ref": "GEO-05 one-liner 25; script Block 009 (Eastern Coastal Plains: Great Deltas, Lagoons & Economic Significance)",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1224-P2-12",
+      "paper": "p2",
+      "topic": "GEO-06",
+      "qtype": "statement",
+      "question": "Consider the following statements:\n1. Spring Tides occur on New Moon and Full Moon days, when the Sun, the Earth and the Moon are in a straight line.\n2. Deep-water currents (Thermohaline Circulation) are driven by differences in the temperature and salinity of sea water, not by wind.\n3. The Kuroshio and the Agulhas are cold ocean currents.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. சூரியன், பூமி, நிலா நேர்க்கோட்டில் வரும் அமாவாசை, பௌர்ணமி நாட்களில் Spring Tides உருவாகின்றன.\n2. ஆழ்கடல் நீரோட்டங்கள் (Thermohaline Circulation) காற்றால் அல்ல; கடல்நீரின் வெப்பநிலை மற்றும் உப்புத்தன்மை வேறுபாட்டால் உருவாகின்றன.\n3. Kuroshio மற்றும் Agulhas ஆகியவை குளிர் நீரோட்டங்கள் (cold currents).\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+      "options": [
+        "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+        "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+        "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+        "1, 2 and 3 / 1, 2 மற்றும் 3"
+      ],
+      "correct": 0,
+      "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: the Kuroshio and the Agulhas, like the Gulf Stream, are warm currents; the cold currents the lesson lists are the Labrador, Humboldt (Peru), Benguela, Canary and Oyashio. The trap here is the pair Kuroshio (warm) and Oyashio (cold), whose names sound alike.\n\nகூற்று 1, 2 சரி. கூற்று 3 தவறு: Gulf Stream போலவே Kuroshio, Agulhas ஆகியவையும் வெப்ப நீரோட்டங்கள் (warm currents); பாடம் பட்டியலிடும் குளிர் நீரோட்டங்கள் Labrador, Humboldt (Peru), Benguela, Canary, Oyashio. ஒலியில் ஒத்திருக்கும் Kuroshio (வெப்பம்), Oyashio (குளிர்) இணையைக் குழப்புவதுதான் இங்குள்ள பொறி.",
+      "source_ref": "GEO-06 One-Liners fact 2, 3 and 4; spoken script block_001 (World Oceans, Ocean Currents, Gyres & Global Conveyor Belt) and block_002 (Ocean Tides)",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1224-P2-13",
+      "paper": "p2",
+      "topic": "GEO-06",
+      "qtype": "statement",
+      "question": "Consider the following statements about the Great Plains of India:\n1. The Kosi, a river of the Ganga Plain, is called the \"Sorrow of Bihar\".\n2. The Rachna Doab lies between the Ravi and the Chenab.\n3. Didwana, Kuchaman and Sambhar are salt lakes of the Rajasthan (Thar) plain.\nWhich of the statements given above is/are correct?\n\nஇந்தியப் பெரும் சமவெளிகள் (Great Plains) பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Ganga Plain-ல் ஓடும் Kosi நதி \"பீகாரின் துயரம்\" (Sorrow of Bihar) என்று அழைக்கப்படுகிறது.\n2. Rachna Doab, Ravi மற்றும் Chenab நதிகளுக்கு இடையே அமைந்துள்ளது.\n3. Didwana, Kuchaman, Sambhar ஆகியவை Rajasthan (Thar) சமவெளியின் உப்பு ஏரிகள்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+      "options": [
+        "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+        "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+        "1, 2 and 3 / 1, 2 மற்றும் 3",
+        "1 and 3 only / 1 மற்றும் 3 மட்டும்"
+      ],
+      "correct": 2,
+      "explanation": "All three statements are correct. The one students doubt is statement 2: the Rachna Doab is between the Ravi and the Chenab, while the Chaj Doab next to it is between the Chenab and the Jhelum. Swapping these two neighbours is the usual mistake; here the pair is given correctly.\n\nமூன்று கூற்றுகளும் சரி. மாணவர்கள் சந்தேகப்படுவது கூற்று 2-ஐ: Rachna Doab இருப்பது Ravi, Chenab இடையே; அதற்கு அடுத்துள்ள Chaj Doab இருப்பது Chenab, Jhelum இடையே. அடுத்தடுத்த இந்த இரண்டையும் மாற்றிப் போடுவதுதான் வழக்கமான தவறு; இங்கே இணை சரியாகவே தரப்பட்டுள்ளது.",
+      "source_ref": "GEO-06 One-Liners fact 7 and 8; spoken script block_002 (The Great Plains of India (5 Doabs))",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1224-P2-14",
+      "paper": "p2",
+      "topic": "GEO-06",
+      "qtype": "statement",
+      "question": "Consider the following statements about the soils of India:\n1. Black (Regur) soil is rich in nitrogen, phosphorus and humus.\n2. Alluvial soil is rich in potash but poor in phosphorus.\n3. Laterite soil is rich in iron and aluminium and suits cashew, tea and coffee.\nWhich of the statements given above is/are correct?\n\nஇந்திய மண் வகைகள் பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. கருப்பு மண்ணில் (Black / Regur Soil) Nitrogen, Phosphorus, ஹியூமஸ் (humus) அதிகம்.\n2. வண்டல் மண்ணில் (Alluvial Soil) Potash அதிகம்; ஆனால் Phosphorus குறைவு.\n3. சரளை மண்ணில் (Laterite Soil) இரும்பு, அலுமினியம் அதிகம்; அது முந்திரி, தேயிலை, காபிக்கு ஏற்றது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+      "options": [
+        "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+        "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+        "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+        "1, 2 and 3 / 1, 2 மற்றும் 3"
+      ],
       "correct": 1,
-      "explanation": "Both A and R are true, but R is not the explanation of A. An Effective Majority (more than 50% of the members remaining after deducting vacancies) is used for the removal of the Vice-President, the Speaker, the Deputy Speaker and the Deputy Chairman of the Rajya Sabha. For a No-Confidence Motion, a Simple Majority of more than 50% of those present and voting is enough. These are two different kinds of majority; one is not the cause of the other.\n\nA, R இரண்டும் சரி, ஆனால் R என்பது A-க்கான விளக்கம் அல்ல. Effective Majority (காலியிடங்களைக் கழித்த பின் உள்ள உறுப்பினர்களில் 50%-க்கு மேல்) என்பது Vice-President, Speaker, Deputy Speaker, Rajya Sabha Deputy Chairman ஆகியோரின் நீக்கத்துக்குப் பயன்படுகிறது. No-Confidence Motion-க்கு வந்திருந்து வாக்களிப்போரில் 50%-க்கு மேல் என்ற Simple Majority போதும். இவை இரு வெவ்வேறு பெரும்பான்மை வகைகள்; ஒன்று மற்றொன்றுக்குக் காரணம் அல்ல.",
-      "source_ref": "POL-12 lesson pack, Unit 3 (Lessons 7–9), 4 Types of Majorities (1. Simple Majority; 3. Effective Majority)",
+      "explanation": "Statements 2 and 3 are correct. Statement 1 is wrong: Black soil is rich in iron, lime, calcium, potassium, aluminium and magnesium, but it is poor in nitrogen, phosphorus and humus. The trap here is to assume that a dark, fertile cotton soil must be rich in humus and nitrogen.\n\nகூற்று 2, 3 சரி. கூற்று 1 தவறு: கருப்பு மண்ணில் இரும்பு, சுண்ணாம்பு, கால்சியம், பொட்டாசியம், அலுமினியம், மெக்னீசியம் அதிகம்; ஆனால் Nitrogen, Phosphorus, ஹியூமஸ் குறைவு. கருமையான, பருத்திக்கு வளமான மண் என்பதால் அதில் ஹியூமஸும் Nitrogen-ம் அதிகம் இருக்கும் என்று நினைப்பதுதான் இங்குள்ள பொறி.",
+      "source_ref": "GEO-06 One-Liners fact 11, 13 and 14; spoken script block_003 (Alluvial Soil (43%)) and block_004 (Black / Regur Soil (15%) & Laterite Soil)",
       "label": "practice",
       "origin": "new"
     },
     {
       "id": "1224-P2-15",
       "paper": "p2",
-      "topic": "POL-12A",
+      "topic": "GEO-06",
       "qtype": "assertion_reason",
-      "question": "Assertion (A): By convention, to get recognition for a Leader of Opposition, the opposition party must have at least 10% of the seats of the House.\nReason (R): It was the 52nd Constitutional Amendment (1985) that gave statutory recognition to the post of Leader of Opposition.\n\nகூற்று (Assertion - A): மரபுப்படி, Leader of Opposition அங்கீகாரம் பெற எதிர்க்கட்சிக்கு அவையின் குறைந்தது 10% இடங்கள் இருக்க வேண்டும்.\nகாரணம் (Reason - R): Leader of Opposition பதவிக்குச் சட்டப்பூர்வ அங்கீகாரம் வழங்கியது 52வது அரசியலமைப்புத் திருத்தம் (1985).",
+      "question": "Assertion (A): Rice, maize and cotton are Kharif crops.\nReason (R): Kharif crops are sown in October–November and harvested in March–April.\n\nகூற்று (Assertion - A): நெல், மக்காச்சோளம், பருத்தி ஆகியவை காரீஃப் (Kharif) பயிர்கள்.\nகாரணம் (Reason - R): Kharif பயிர்கள் October–November-ல் விதைக்கப்பட்டு, March–April-ல் அறுவடை செய்யப்படுகின்றன.",
       "options": [
         "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
         "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
@@ -278,8 +278,8 @@
         "A is false, but R is true. / A தவறு; ஆனால் R சரி."
       ],
       "correct": 2,
-      "explanation": "A is true and R is false. The 10% rule (55 seats in the Lok Sabha, 25 seats in the Rajya Sabha) is a convention. Statutory recognition for the post of Leader of Opposition was given by an ordinary law, the Salary and Allowances of Leaders of Opposition in Parliament Act, 1977. What the 52nd Amendment (1985) brought in was the Tenth Schedule, that is, the anti-defection law.\n\nA சரி, R தவறு. 10% விதி (Lok Sabha-வில் 55, Rajya Sabha-வில் 25 இடங்கள்) ஒரு மரபு. Leader of Opposition பதவிக்குச் சட்டப்பூர்வ அங்கீகாரம் வழங்கியது Salary and Allowances of Leaders of Opposition in Parliament Act, 1977 என்ற சாதாரணச் சட்டம். 52வது திருத்தம் (1985) கொண்டு வந்தது Tenth Schedule, அதாவது கட்சித் தாவல் தடை.",
-      "source_ref": "POL-12 lesson pack, Unit 3 (Lessons 7–9), Leader of Opposition; Unit 2 (Lessons 4–6), Anti-Defection Disqualification (52nd Amend, 1985)",
+      "explanation": "A is true and R is false. Kharif crops are sown in June–July, when the South-West Monsoon begins, and harvested in September–October. Sowing in October–November and harvesting in March–April is the Rabi season, of wheat, barley, mustard and gram. The trap here is swapping the months of the two seasons.\n\nA சரி, R தவறு. Kharif பயிர்கள் தென்மேற்குப் பருவமழை தொடங்கும் June–July-ல் விதைக்கப்பட்டு, September–October-ல் அறுவடை செய்யப்படுகின்றன. October–November-ல் விதைத்து March–April-ல் அறுவடை செய்வது கோதுமை, பார்லி, கடுகு, கொண்டைக்கடலை விளையும் Rabi பருவம். இரு பருவங்களின் மாதங்களை மாற்றிப் போடுவதுதான் இங்குள்ள பொறி.",
+      "source_ref": "GEO-06 One-Liners fact 19; spoken script block_006 (Indian Cropping Seasons (Kharif, Rabi, Zaid))",
       "label": "practice",
       "origin": "new"
     },

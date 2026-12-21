@@ -4,8 +4,8 @@
     "p2": [
       "POL-01",
       "POL-02",
-      "POL-03",
-      "POL-04"
+      "GEO-01",
+      "GEO-02"
     ],
     "p1": [
       "R01",
@@ -179,99 +179,45 @@
     {
       "id": "1222-P2-10",
       "paper": "p2",
-      "topic": "POL-03",
+      "topic": "GEO-01",
       "qtype": "statement",
-      "question": "Consider the following statements about Articles 2, 3 and 4:\n1. After the 18th Amendment (1966), the President must refer an Article 3 Bill relating to a Union Territory also to its legislature for its views.\n2. Article 2 empowers Parliament to admit into the Union, or establish new States in, territories that are not part of the Union of India.\n3. A law made under Article 2 or 3 is not deemed to be an amendment of the Constitution under Article 368.\nWhich of the statements given above is/are correct?\n\nArticles 2, 3, 4 பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. 18வது திருத்தத்துக்குப் (1966) பிறகு, ஒரு Union Territory தொடர்பான Article 3 மசோதாவையும் குடியரசுத் தலைவர் அதன் சட்டமன்றத்தின் கருத்துக்கு அனுப்ப வேண்டும்.\n2. இந்திய ஒன்றியத்தின் பகுதியாக இல்லாத பகுதிகளை ஒன்றியத்தில் சேர்க்கவோ அவற்றில் புதிய மாநிலங்களை அமைக்கவோ Article 2 பாராளுமன்றத்துக்கு அதிகாரம் தருகிறது.\n3. Article 2 அல்லது 3-ன் கீழ் இயற்றப்படும் சட்டம், Article 368-ன் கீழான அரசியலமைப்புத் திருத்தமாகக் கருதப்படுவதில்லை.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+      "question": "Consider the following statements about the Inner planets:\n1. Venus rotates from East to West, and one rotation on its axis takes longer than one trip round the Sun.\n2. Mercury goes round the Sun faster than any other planet, in just 88 days.\n3. Mars looks red because of the Methane gas in its atmosphere.\nWhich of the statements given above is/are correct?\n\nInner planets பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Venus கிழக்கிலிருந்து மேற்காக (East to West) சுழல்கிறது; அது தன் அச்சில் ஒரு முறை சுழல எடுக்கும் காலம், Sun-ஐ ஒரு முறை சுற்றி வர எடுக்கும் காலத்தை விட அதிகம்.\n2. Mercury மற்ற எல்லாக் கோள்களையும் விட வேகமாக, வெறும் 88 நாட்களில் Sun-ஐச் சுற்றி வருகிறது.\n3. Mars சிவப்பாகத் தெரியக் காரணம் அதன் வளிமண்டலத்தில் உள்ள Methane வாயு.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
       "options": [
-        "1 and 2 only / 1 மற்றும் 2 மட்டும்",
-        "2 and 3 only / 2 மற்றும் 3 மட்டும்",
         "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+        "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+        "1 and 2 only / 1 மற்றும் 2 மட்டும்",
         "1, 2 and 3 / 1, 2 மற்றும் 3"
       ],
-      "correct": 1,
-      "explanation": "Statements 2 and 3 are correct. Statement 1 is wrong: the 18th Amendment clarified that the word 'State' in Article 3 includes a Union Territory, but the condition that the views of the legislature must be sought does not apply to a Union Territory. Under Article 4, such laws are passed by a simple majority.\n\nகூற்று 2, 3 சரி. கூற்று 1 தவறு: 18வது திருத்தம் Article 3-ல் உள்ள 'State' என்ற சொல்லில் Union Territory-யும் அடங்கும் என்று தெளிவுபடுத்தியது; ஆனால் சட்டமன்றத்தின் கருத்தைக் கேட்க வேண்டும் என்ற நிபந்தனை Union Territory-க்குப் பொருந்தாது. Article 4-ன்படி இத்தகைய சட்டங்கள் சாதாரணப் பெரும்பான்மையில் நிறைவேறுகின்றன.",
-      "source_ref": "POL-03 lesson pack, Lesson 2 (Article 2) and Lesson 3 (Article 3, 18th Amendment 1966; Article 4); records C003, C005, C006",
+      "correct": 2,
+      "explanation": "Statements 1 and 2 are correct. Venus spins East to West and takes 243 Earth days for one rotation against 225 days for one orbit, so its day is longer than its year; Mercury has the shortest orbit, 88 days. Statement 3 is wrong: Mars is red because of the Iron Oxide in its soil. Methane is what gives Uranus its green-blue colour, and swapping the two is the trap.\n\nகூற்று 1, 2 சரி. Venus கிழக்கிலிருந்து மேற்காகச் சுழல்கிறது; ஒரு சுழற்சிக்கு 243 Earth days, Sun-ஐ ஒரு முறை சுற்ற 225 நாட்கள்; எனவே அதன் நாள் அதன் ஆண்டை விட நீளம். Mercury-யின் சுற்றுக்காலம் மிகக் குறைவு, 88 நாட்கள். கூற்று 3 தவறு: Mars சிவப்பாக இருக்கக் காரணம் அதன் மண்ணில் உள்ள Iron Oxide. Methane என்பது Uranus-க்கு green-blue நிறம் தருவது; இரண்டையும் மாற்றிப் போடுவதுதான் இங்குள்ள பொறி.",
+      "source_ref": "GEO-01 one-liners sheet, fact 12 (Mercury), fact 14 (Venus Retrograde & Long Day), fact 17 (Mars) and fact 20 (Uranus, methane colour); GEO-01 segment concepts inner_planets (685–950 s) and ice_giants (1067–1184 s)",
       "label": "practice",
       "origin": "new"
     },
     {
       "id": "1222-P2-11",
       "paper": "p2",
-      "topic": "POL-03",
+      "topic": "GEO-01",
       "qtype": "statement",
-      "question": "Consider the following statements about the chronology of the formation of States:\n1. In November 2000, Chhattisgarh was carved out of Madhya Pradesh and Jharkhand out of Bihar.\n2. In 1972, Mizoram, Arunachal Pradesh and Goa became full States.\n3. On 2 June 2014, Telangana was separated from Andhra Pradesh and became a separate State.\nWhich of the statements given above is/are correct?\n\nமாநிலங்கள் உருவான காலவரிசை பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. நவம்பர் 2000-ல் மத்தியப் பிரதேசத்திலிருந்து சத்தீஸ்கரும், பீகாரிலிருந்து ஜார்க்கண்டும் பிரிக்கப்பட்டன.\n2. 1972-ல் மிசோரம், அருணாச்சலப் பிரதேசம், கோவா ஆகியவை முழு மாநிலங்களாயின.\n3. 2 ஜூன் 2014 அன்று ஆந்திரப் பிரதேசத்திலிருந்து தெலுங்கானா பிரிந்து தனி மாநிலமானது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+      "question": "Consider the following statements:\n1. The IAU moved Pluto to the list of Dwarf Planets in 2006 because Pluto does not orbit the Sun.\n2. The tail of a Comet always points away from the Sun.\n3. A piece of rock from space that does not burn up fully and falls on the ground is called a Meteor.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Pluto, Sun-ஐச் சுற்றி வருவதில்லை என்பதால்தான் IAU 2006-ல் அதை Dwarf Planet பட்டியலுக்கு மாற்றியது.\n2. Comet-ன் tail எப்போதும் Sun-க்கு எதிர்த் திசையில் இருக்கும்.\n3. விண்வெளியிலிருந்து வந்து, முழுவதும் எரியாமல் தரையில் விழும் பாறைத் துண்டு Meteor எனப்படும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
       "options": [
         "1 and 2 only / 1 மற்றும் 2 மட்டும்",
         "2 and 3 only / 2 மற்றும் 3 மட்டும்",
-        "1 and 3 only / 1 மற்றும் 3 மட்டும்",
-        "1, 2 and 3 / 1, 2 மற்றும் 3"
+        "1, 2 and 3 / 1, 2 மற்றும் 3",
+        "2 only / 2 மட்டும்"
       ],
-      "correct": 2,
-      "explanation": "Statements 1 and 3 are correct. Statement 2 is wrong: Mizoram, Arunachal Pradesh and Goa became full States in 1987; the ones that became States in 1972 were Manipur, Tripura and Meghalaya. The trap here is swapping the two sets of 'three States in one year' in the North-East.\n\nகூற்று 1, 3 சரி. கூற்று 2 தவறு: மிசோரம், அருணாச்சலப் பிரதேசம், கோவா முழு மாநிலங்களானது 1987-ல்; 1972-ல் மாநிலங்களானவை மணிப்பூர், திரிபுரா, மேகாலயா. வடகிழக்கில் 'ஒரே ஆண்டில் மூன்று மாநிலங்கள்' என்ற இரண்டு தொகுப்புகளை மாற்றிப் போடுவதுதான் இங்குள்ள பொறி.",
-      "source_ref": "POL-03 lesson pack, Lesson 4 Layer 2 (Verified Chronology of States & UTs 1956–2020); record P0010",
+      "correct": 3,
+      "explanation": "Only statement 2 is correct. Statement 1 is wrong: Pluto does orbit the Sun and is nearly round; it failed the third IAU rule, because it has not cleared the other objects from the neighbourhood of its orbit in the Kuiper Belt. Statement 3 is wrong: the piece that reaches the ground is a Meteorite; a Meteor is the streak of light, the 'Shooting Star', seen while it burns in the atmosphere.\n\nகூற்று 2 மட்டுமே சரி. கூற்று 1 தவறு: Pluto, Sun-ஐச் சுற்றி வருகிறது, கிட்டத்தட்ட கோள வடிவிலும் உள்ளது; அது தவறியது IAU-வின் மூன்றாவது விதியில்: Kuiper Belt-ல் தன் orbit-ன் அருகிலுள்ள மற்ற பொருட்களை அது அகற்றவில்லை. கூற்று 3 தவறு: தரையை வந்தடையும் துண்டு Meteorite; வளிமண்டலத்தில் எரியும்போது தெரியும் ஒளிக்கோடு ('Shooting Star') தான் Meteor.",
+      "source_ref": "GEO-01 one-liners sheet, fact 22 (Pluto & IAU 2006 Demotion), fact 24 (Asteroids vs Comets) and fact 26 (Meteoroid, Meteor, Meteorite); GEO-01 segment concepts pluto_dwarf (1184–1282 s) and comets_meteors (1282–1364 s)",
       "label": "practice",
       "origin": "new"
     },
     {
       "id": "1222-P2-12",
       "paper": "p2",
-      "topic": "POL-03",
+      "topic": "GEO-01",
       "qtype": "assertion_reason",
-      "question": "Assertion (A): Article 1 describes India as a 'Union of States' and not as a 'Federation of States'.\nReason (R): The 7th Constitutional Amendment of 1956 abolished the Part A, B, C and D classification of States and created the system of States and Union Territories.\n\nகூற்று (Assertion - A): Article 1 இந்தியாவை 'Federation of States' என்று அல்லாமல் 'Union of States' என்று விவரிக்கிறது.\nகாரணம் (Reason - R): 1956-ன் 7வது அரசியலமைப்புத் திருத்தம் Part A, B, C, D மாநிலப் பிரிவுகளை நீக்கி, மாநிலங்கள் (States) மற்றும் யூனியன் பிரதேசங்கள் (Union Territories) என்ற அமைப்பை உருவாக்கியது.",
-      "options": [
-        "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
-        "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
-        "A is true, but R is false. / A சரி; ஆனால் R தவறு.",
-        "A is false, but R is true. / A தவறு; ஆனால் R சரி."
-      ],
-      "correct": 1,
-      "explanation": "Both A and R are true, but R is not the explanation of A. The phrase 'Union of States' has been there since 1950; the reasons Ambedkar gave for it are that the Indian federation is not the result of an agreement among the States, and that no State has the right to secede. The 7th Amendment later changed only the classification of States.\n\nA, R இரண்டும் சரி, ஆனால் R என்பது A-க்கான விளக்கம் அல்ல. 'Union of States' என்ற சொல் 1950 முதலே உள்ளது; அதற்கு அம்பேத்கர் தந்த காரணங்கள், இந்தியக் கூட்டாட்சி மாநிலங்களின் ஒப்பந்தத்தால் உருவானதல்ல என்பதும், எந்த மாநிலமும் பிரிந்து செல்ல உரிமை இல்லை என்பதும். 7வது திருத்தம் பின்னர் மாநில வகைப்பாட்டை மட்டுமே மாற்றியது.",
-      "source_ref": "POL-03 lesson pack, Lesson 1 (Article 1; Ambedkar's two reasons; 7th Amendment Act 1956); record C002",
-      "label": "practice",
-      "origin": "new"
-    },
-    {
-      "id": "1222-P2-13",
-      "paper": "p2",
-      "topic": "POL-04",
-      "qtype": "statement",
-      "question": "Consider the following statements about OCI (Overseas Citizen of India) cardholders:\n1. They cannot buy agricultural land or plantation land in India.\n2. The visa they get is valid for ten years only.\n3. They can contest an MP or MLA election.\nWhich of the statements given above is/are correct?\n\nOCI (Overseas Citizen of India) அட்டைதாரர்கள் பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. அவர்கள் இந்தியாவில் விவசாய நிலமோ தோட்ட நிலமோ (plantation land) வாங்க முடியாது.\n2. அவர்களுக்குக் கிடைக்கும் visa பத்து ஆண்டுகளுக்கு மட்டுமே செல்லும்.\n3. அவர்கள் MP அல்லது MLA தேர்தலில் போட்டியிடலாம்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
-      "options": [
-        "1 only / 1 மட்டும்",
-        "1 and 2 only / 1 மற்றும் 2 மட்டும்",
-        "1 and 3 only / 1 மற்றும் 3 மட்டும்",
-        "1, 2 and 3 / 1, 2 மற்றும் 3"
-      ],
-      "correct": 0,
-      "explanation": "Only statement 1 is correct. Statement 2 is wrong: what OCI cardholders get is a lifelong multiple-entry, multi-purpose visa. Statement 3 is wrong: OCI cardholders have neither the right to vote nor the right to hold constitutional posts such as MP or MLA.\n\nகூற்று 1 மட்டுமே சரி. கூற்று 2 தவறு: OCI அட்டைதாரர்களுக்குக் கிடைப்பது வாழ்நாள் முழுவதற்குமான பல்நோக்கு visa (lifelong multiple-entry visa). கூற்று 3 தவறு: OCI அட்டைதாரர்களுக்கு வாக்குரிமையும் இல்லை, MP, MLA போன்ற அரசியலமைப்புப் பதவிகளை வகிக்கும் உரிமையும் இல்லை.",
-      "source_ref": "POL-04 lesson pack, Lesson 4 (OCI Exam Trap); record P0013",
-      "label": "practice",
-      "origin": "new"
-    },
-    {
-      "id": "1222-P2-14",
-      "paper": "p2",
-      "topic": "POL-04",
-      "qtype": "statement",
-      "question": "Consider the following statements about the Citizenship Act, 1955:\n1. If a citizen renounces citizenship (Renunciation), his minor children also lose citizenship; they can never get Indian citizenship again.\n2. To get citizenship by Naturalisation, a person must have lived in India for 11 of the preceding 14 years, and continuously for the 12 months immediately before the application.\n3. The conditions for Naturalisation may be relaxed for a person who has rendered distinguished service to science, philosophy, art, literature, world peace and the like.\nWhich of the statements given above is/are correct?\n\nCitizenship Act, 1955 பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. ஒரு குடிமகன் குடியுரிமையைத் துறந்தால் (Renunciation), அவரது மைனர் குழந்தைகளும் குடியுரிமையை இழப்பார்கள்; அவர்களால் மீண்டும் இந்தியக் குடியுரிமையைப் பெறவே முடியாது.\n2. Naturalisation மூலம் குடியுரிமை பெற, முந்தைய 14 ஆண்டுகளில் 11 ஆண்டுகளும், விண்ணப்பத்துக்கு உடனடி முன் 12 மாதங்கள் தொடர்ச்சியாகவும் இந்தியாவில் வசித்திருக்க வேண்டும்.\n3. அறிவியல், தத்துவம், கலை, இலக்கியம், உலக அமைதி போன்றவற்றில் சிறந்த சேவை செய்தவருக்கு Naturalisation நிபந்தனைகளைத் தளர்த்தலாம்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
-      "options": [
-        "1 and 2 only / 1 மற்றும் 2 மட்டும்",
-        "1 and 3 only / 1 மற்றும் 3 மட்டும்",
-        "2 and 3 only / 2 மற்றும் 3 மட்டும்",
-        "1, 2 and 3 / 1, 2 மற்றும் 3"
-      ],
-      "correct": 2,
-      "explanation": "Statements 2 and 3 are correct. Statement 1 is wrong: it is true that when a parent renounces citizenship the minor children also lose it; but such a child can resume Indian citizenship after reaching the age of 18. 'Lost for ever' is the trap here.\n\nகூற்று 2, 3 சரி. கூற்று 1 தவறு: பெற்றோர் குடியுரிமையைத் துறந்தால் மைனர் குழந்தைகளும் அதை இழப்பது உண்மை; ஆனால் அந்தக் குழந்தை 18 வயதை அடைந்த பிறகு இந்தியக் குடியுரிமையை மீண்டும் பெறலாம். 'எப்போதும் இழப்பு' என்பதுதான் இங்குள்ள பொறி.",
-      "source_ref": "POL-04 lesson pack, Lesson 3 (By Naturalisation, Section 6; Renunciation, Section 8); records P0011, P0012",
-      "label": "practice",
-      "origin": "new"
-    },
-    {
-      "id": "1222-P2-15",
-      "paper": "p2",
-      "topic": "POL-04",
-      "qtype": "assertion_reason",
-      "question": "Assertion (A): Since an OCI cardholder is treated as a citizen of India, he can vote in a Lok Sabha election.\nReason (R): OCI cardholders are exempt from registration with the local police station, however long they stay in India.\n\nகூற்று (Assertion - A): OCI அட்டைதாரர் இந்தியக் குடிமகனாகக் கருதப்படுவதால், மக்களவைத் தேர்தலில் வாக்களிக்கலாம்.\nகாரணம் (Reason - R): OCI அட்டைதாரர்களுக்கு, இந்தியாவில் எவ்வளவு காலம் தங்கினாலும், உள்ளூர் காவல் நிலையப் பதிவிலிருந்து விலக்கு உண்டு.",
+      "question": "Assertion (A): The Corona, the outer layer of the Sun, is cooler than the Photosphere, the surface that we see.\nReason (R): The Corona can be seen like a ring around the Sun during a total solar eclipse.\n\nகூற்று (Assertion - A): Sun-ன் வெளி அடுக்கான Corona, நாம் பார்க்கும் மேற்பரப்பான Photosphere-ஐ விடக் குளிர்ச்சியானது.\nகாரணம் (Reason - R): முழு சூரிய கிரகணத்தின் (total solar eclipse) போது Corona, Sun-ஐச் சுற்றி ஒரு வளையம் போலத் தெரியும்.",
       "options": [
         "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
         "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
@@ -279,8 +225,62 @@
         "A is false, but R is true. / A தவறு; ஆனால் R சரி."
       ],
       "correct": 3,
-      "explanation": "A is false and R is true. An OCI cardholder is not a citizen of India; he holds a foreign passport and has no right to vote. Exemption from registration with the local police station is one of the privileges an OCI gets; the trap here is to take him for a citizen because of that privilege.\n\nA தவறு, R சரி. OCI அட்டைதாரர் இந்தியக் குடிமகன் அல்ல, வெளிநாட்டுக் கடவுச்சீட்டு வைத்திருப்பவர், அவருக்கு வாக்குரிமை இல்லை. உள்ளூர் காவல் நிலையப் பதிவிலிருந்து விலக்கு என்பது OCI-க்குக் கிடைக்கும் சலுகைகளில் ஒன்று; அந்தச் சலுகையை வைத்து அவரைக் குடிமகனாக நினைப்பதுதான் இங்குள்ள பொறி.",
-      "source_ref": "POL-04 lesson pack, Lesson 4 (OCI Exam Trap); Classroom Parity Deep-Dive Supplement 5 (Specific OCI Privileges); record P0013",
+      "explanation": "A is false and R is true. The Photosphere is about 5,500 to 6,000 °C, but the Corona is far hotter, 1 to 2 million °C. It is true that the Corona shows up as a ring during a total solar eclipse. The trap is to assume that a layer farther out from the 15 million °C Core must be the coolest.\n\nA தவறு, R சரி. Photosphere சுமார் 5,500 முதல் 6,000 °C; ஆனால் Corona அதை விட மிக அதிக வெப்பம் கொண்டது, 1 முதல் 2 million °C. முழு சூரிய கிரகணத்தின் போது Corona வளையம் போலத் தெரிவது உண்மை. 15 million °C கொண்ட Core-லிருந்து வெளியே தள்ளி இருக்கும் அடுக்குதான் மிகக் குளிர்ச்சியாக இருக்கும் என்று நினைப்பதுதான் இங்குள்ள பொறி.",
+      "source_ref": "GEO-01 one-liners sheet, fact 10 (Sun Layers & ISRO Aditya-L1); GEO-01 segment concept sun (482–597 s)",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1222-P2-13",
+      "paper": "p2",
+      "topic": "GEO-02",
+      "qtype": "statement",
+      "question": "Consider the following statements about the Earth's revolution:\n1. On June 21, the Sun is vertically overhead at the Tropic of Capricorn.\n2. The Earth is closest to the Sun on January 3 (Perihelion) and farthest from it on July 4 (Aphelion).\n3. The seasons are caused by the Earth's 23.5° axial tilt together with its revolution round the Sun.\nWhich of the statements given above is/are correct?\n\nEarth-ன் Revolution பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. June 21 அன்று Sun, Tropic of Capricorn-க்கு நேர் செங்குத்தாக இருக்கும்.\n2. Earth, January 3 அன்று Sun-க்கு மிக அருகிலும் (Perihelion), July 4 அன்று மிகத் தொலைவிலும் (Aphelion) இருக்கும்.\n3. Earth-ன் 23.5° axial tilt-ம், Sun-ஐச் சுற்றி வரும் அதன் Revolution-ம் சேர்ந்துதான் பருவகாலங்களை (seasons) உருவாக்குகின்றன.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+      "options": [
+        "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+        "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+        "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+        "1, 2 and 3 / 1, 2 மற்றும் 3"
+      ],
+      "correct": 2,
+      "explanation": "Statements 2 and 3 are correct. Statement 1 is wrong: on June 21 the Sun is overhead at the Tropic of Cancer (23.5° N); it is overhead at the Tropic of Capricorn on December 22. Statement 2 looks wrong to many because January is winter in India, but the seasons come from the tilt and the revolution, not from the distance to the Sun.\n\nகூற்று 2, 3 சரி. கூற்று 1 தவறு: June 21 அன்று Sun நேர் செங்குத்தாக இருப்பது Tropic of Cancer-ல் (23.5° N); Tropic of Capricorn-ல் அது செங்குத்தாக இருப்பது December 22 அன்று. இந்தியாவில் January குளிர்காலம் என்பதால் கூற்று 2 தவறு என்று பலர் நினைப்பார்கள்; ஆனால் பருவகாலங்கள் வருவது tilt, Revolution ஆகியவற்றால், Sun-லிருந்து உள்ள தூரத்தால் அல்ல.",
+      "source_ref": "GEO-02 One-Liners facts 2, 7, 8 and 9; GEO-02 segment concepts earth_basics (0–105 s) and revolution (211–334 s)",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1222-P2-14",
+      "paper": "p2",
+      "topic": "GEO-02",
+      "qtype": "statement",
+      "question": "Consider the following statements:\n1. India's Standard Meridian is 82°30'E, and Indian Standard Time is 5 hours 30 minutes ahead of Greenwich Mean Time.\n2. When it is 12 noon at Greenwich (0°), the local time at 45°E longitude is 9:00 AM.\n3. A traveller who crosses the International Date Line from West to East (from Japan towards the USA) repeats a day.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. இந்தியாவின் Standard Meridian 82°30'E; Indian Standard Time, Greenwich Mean Time-ஐ விட 5 மணி 30 நிமிடம் முன்னே உள்ளது.\n2. Greenwich-ல் (0°) நண்பகல் 12 மணி என்றால், 45°E longitude-ல் local time காலை 9:00 மணி.\n3. International Date Line-ஐ West-லிருந்து East-ஆக (Japan-லிருந்து USA நோக்கி) கடக்கும் பயணிக்கு ஒரு நாள் மீண்டும் வரும் (repeat).\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+      "options": [
+        "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+        "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+        "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+        "1, 2 and 3 / 1, 2 மற்றும் 3"
+      ],
+      "correct": 0,
+      "explanation": "Statements 1 and 3 are correct. Statement 2 is wrong: 15° of longitude makes 1 hour, so 45° makes 3 hours, and a place to the East of Greenwich is ahead, so its local time is 3:00 PM. 9:00 AM would be the time at 45°W; adding for East and subtracting for West is the point students mix up.\n\nகூற்று 1, 3 சரி. கூற்று 2 தவறு: 15° longitude-க்கு 1 மணி நேரம்; எனவே 45°-க்கு 3 மணி நேரம். Greenwich-க்குக் கிழக்கே உள்ள இடம் நேரத்தில் முன்னே இருக்கும்; எனவே அங்கு local time பிற்பகல் 3:00 மணி. காலை 9:00 மணி என்பது 45°W-ல் உள்ள நேரம்; East-க்குக் கூட்டுவது, West-க்குக் கழிப்பது என்பதைத்தான் மாணவர்கள் மாற்றிப் போடுகிறார்கள்.",
+      "source_ref": "GEO-02 One-Liners facts 16, 17 and 20; GEO-02 segment concepts longitudes_time (457–585 s), ist (585–707 s) and idl (707–815 s)",
+      "label": "practice",
+      "origin": "new"
+    },
+    {
+      "id": "1222-P2-15",
+      "paper": "p2",
+      "topic": "GEO-02",
+      "qtype": "assertion_reason",
+      "question": "Assertion (A): The International Date Line does not follow the 180° meridian as a straight line; it bends near the Aleutian Islands, Fiji, Samoa and the Gilbert Islands.\nReason (R): The line is bent so that it runs over the sea and no country or island group is split between two calendar dates.\n\nகூற்று (Assertion - A): International Date Line, 180° meridian-ஐ நேர்கோடாகப் பின்பற்றுவதில்லை; Aleutian Islands, Fiji, Samoa, Gilbert Islands அருகே அது வளைகிறது.\nகாரணம் (Reason - R): எந்த நாடும் தீவுக்கூட்டமும் இரண்டு வெவ்வேறு தேதிகளாகப் பிரியாமல் இருக்க, அந்தக் கோடு கடல் மேல் செல்லும்படி வளைக்கப்பட்டுள்ளது.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+        "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+        "A is true, but R is false. / A சரி; ஆனால் R தவறு.",
+        "A is false, but R is true. / A தவறு; ஆனால் R சரி."
+      ],
+      "correct": 0,
+      "explanation": "Both A and R are true, and R is the reason for A. If the line ran straight along 180° it would cut through island groups, and two parts of the same country would have different dates. To avoid that it is drawn over water, in a zig-zag. The mistake is to treat the bends as an accident of the map and not as something done on purpose.\n\nA, R இரண்டும் சரி; R தான் A-க்கான காரணம். கோடு 180°-ல் நேராகச் சென்றால் அது தீவுக்கூட்டங்களை வெட்டிச் செல்லும்; ஒரே நாட்டின் இரு பகுதிகளில் இரு வெவ்வேறு தேதிகள் இருக்கும். அதைத் தவிர்க்கவே அது தண்ணீர் மேல் zig-zag-ஆக வரையப்பட்டுள்ளது. இந்த வளைவுகள் தற்செயலானவை, வேண்டுமென்றே செய்யப்பட்டவை அல்ல என்று நினைப்பதுதான் இங்குள்ள தவறு.",
+      "source_ref": "GEO-02 One-Liners fact 19 (International Date Line, 180° Zig-Zag); GEO-02 segment concept idl (707–815 s)",
       "label": "practice",
       "origin": "new"
     },

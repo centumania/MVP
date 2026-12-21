@@ -1,0 +1,824 @@
+{
+  "code": "GEO-01",
+  "title": "The Universe and the Solar System",
+  "paper": "p2",
+  "language": "ta",
+  "video_file": "centumania-lesson-01-universe-1080p-v2.mp4",
+  "video_seconds": 1592,
+  "parts": [
+    {
+      "key": "GEO-01-a",
+      "title": "The Universe and the Solar System",
+      "start_s": 0,
+      "end_s": 1592,
+      "concepts": [
+        {
+          "key": "origin_units",
+          "title": "Big Bang, Galaxies, அருகிலுள்ள மற்றும் பிரகாசமான stars, தூர அலகுகள் (AU, Light Year, Parsec)",
+          "start_s": 0,
+          "end_s": 221
+        },
+        {
+          "key": "star_death",
+          "title": "ஒரு ராட்சத star-ன் முடிவு: Supernova, Neutron Star, Pulsar; Asteroids",
+          "start_s": 221,
+          "end_s": 294
+        },
+        {
+          "key": "constellations",
+          "title": "Constellations: Ursa Major (Saptarshi), Pole Star, Orion, Sirius, Cassiopeia",
+          "start_s": 294,
+          "end_s": 482
+        },
+        {
+          "key": "sun",
+          "title": "Sun: mass, Nuclear Fusion, Photosphere, Core, Corona, Aditya L1",
+          "start_s": 482,
+          "end_s": 597
+        },
+        {
+          "key": "architecture",
+          "title": "Solar System அமைப்பு: 8 planets வரிசை, Inner மற்றும் Outer planets, Gas Giants, Ice Giants, rings",
+          "start_s": 597,
+          "end_s": 685
+        },
+        {
+          "key": "inner_planets",
+          "title": "Mercury, Venus, Earth (Moon உட்பட), Mars",
+          "start_s": 685,
+          "end_s": 950
+        },
+        {
+          "key": "gas_giants",
+          "title": "Gas Giants: Jupiter மற்றும் Saturn",
+          "start_s": 950,
+          "end_s": 1067
+        },
+        {
+          "key": "ice_giants",
+          "title": "Ice Giants: Uranus மற்றும் Neptune",
+          "start_s": 1067,
+          "end_s": 1184
+        },
+        {
+          "key": "pluto_dwarf",
+          "title": "Pluto, IAU 2006 விதிகள், ஐந்து Dwarf Planets",
+          "start_s": 1184,
+          "end_s": 1282
+        },
+        {
+          "key": "comets_meteors",
+          "title": "Comets, Halley's Comet, Meteoroid, Meteor, Meteorite, Lonar Lake",
+          "start_s": 1282,
+          "end_s": 1364
+        },
+        {
+          "key": "exam_traps",
+          "title": "7 exam traps கேள்வி-பதில் மற்றும் முழு recap",
+          "start_s": 1364,
+          "end_s": 1592
+        }
+      ],
+      "questions": [
+        {
+          "id": "GEO-01-a-01",
+          "topic": "GEO-01",
+          "concept": "origin_units",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. The Universe originated about 13.8 billion years ago from a colossal Supernova explosion.\n2. Lyman-Alpha Blobs are enormous intergalactic clusters composed mainly of hydrogen gas.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. சுமார் 13.8 பில்லியன் ஆண்டுகளுக்கு முன் ஒரு பிரம்மாண்ட சூப்பர்நோவா வெடிப்பால் பிரபஞ்சம் உருவானது.\n2. லைமன் ஆல்ஃபா பிளாப்ஸ் என்பவை முக்கியமாக ஹைட்ரஜன் வாயுவால் ஆன பிரம்மாண்ட விண்மீன் இடைத் தொகுப்புகள் ஆகும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 1,
+          "explanation": "Statement 1 is wrong: the Universe began about 13.8 billion years ago with the Big Bang, not with a Supernova; a Supernova is only the explosive death of one massive star. The age given is right, which is what makes the statement tempting. Statement 2 is correct: Lyman-Alpha Blobs are very large clusters of hydrogen gas lying among the galaxies.\n\nகூற்று 1 தவறு: Universe சுமார் 13.8 billion ஆண்டுகளுக்கு முன் Big Bang-ஆல் உருவானது, Supernova-வால் அல்ல; Supernova என்பது ஒரு பெரிய star-ன் இறுதி வெடிப்பு மட்டுமே. வயது சரியாக இருப்பதால்தான் இந்தக் கூற்று ஏமாற்றுகிறது. கூற்று 2 சரி: Galaxies-க்கு நடுவில் உள்ள மிகப்பெரிய hydrogen வாயுத் தொகுப்புகளே Lyman-Alpha Blobs.",
+          "source_ref": "GEO-01 one-liners sheet, fact 1 (Big Bang Origin) and fact 2 (Galaxies & Lyman-Alpha Blobs); GEO-01 narration block_001, block_002",
+          "label": "practice",
+          "origin": "video_mcq:T01-Q1"
+        },
+        {
+          "id": "GEO-01-a-02",
+          "topic": "GEO-01",
+          "concept": "origin_units",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. A Parsec measures a larger cosmic distance than a Light Year does.\n2. One Astronomical Unit (AU) is defined as the distance light travels in vacuum during one Earth year.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. ஒரு பார்செக் என்பது ஒரு ஒளியாண்டை விடப் பெரிய விண்வெளி தூரத்தை அளவிடுகிறது.\n2. ஒரு வானியல் அலகு (AU) என்பது ஒளி ஒரு பூமி ஆண்டில் வெற்றிடத்தில் பயணிக்கும் தூரமாகும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct: one Parsec is about 3.26 Light Years, so it is the larger unit. Statement 2 is wrong because it gives the definition of a Light Year to the AU. One Astronomical Unit is the average distance between the Earth and the Sun, about 14.96 crore km; the distance light travels in one year is the Light Year, about 9.46 trillion km.\n\nகூற்று 1 சரி: ஒரு Parsec என்பது சுமார் 3.26 Light Years; எனவே அதுவே பெரிய unit. கூற்று 2 தவறு: அது Light Year-ன் வரையறையை AU-க்குக் கொடுக்கிறது. ஒரு Astronomical Unit என்பது Earth-க்கும் Sun-க்கும் இடையிலான சராசரி தூரம், சுமார் 14.96 கோடி km; ஒளி ஒரு ஆண்டில் செல்லும் தூரம்தான் Light Year, சுமார் 9.46 trillion km.",
+          "source_ref": "GEO-01 one-liners sheet, fact 5 (Space Distance Units); GEO-01 narration block_002",
+          "label": "practice",
+          "origin": "video_mcq:T01-Q2"
+        },
+        {
+          "id": "GEO-01-a-03",
+          "topic": "GEO-01",
+          "concept": "origin_units",
+          "qtype": "standard",
+          "question": "Which star is nearest to the Sun?\n\nSun-க்கு மிக அருகில் உள்ள star எது?",
+          "options": [
+            "Sirius (Dog Star)",
+            "Polaris (Pole Star)",
+            "Proxima Centauri",
+            "Betelgeuse"
+          ],
+          "correct": 2,
+          "explanation": "Proxima Centauri, about 4.24 Light Years away, is the star nearest to the Sun. Sirius is the tempting wrong answer: it is the brightest star of the night sky, not the nearest one. The brightest and the nearest are two different stars.\n\nசுமார் 4.24 Light Years தூரத்தில் உள்ள Proxima Centauri-தான் Sun-க்கு மிக அருகில் உள்ள star. Sirius என்பது ஏமாற்றும் தவறான விடை: அது இரவு வானின் மிகப் பிரகாசமான star, மிக அருகிலுள்ளது அல்ல. மிகப் பிரகாசமானதும் மிக அருகிலுள்ளதும் வெவ்வேறு stars.",
+          "source_ref": "GEO-01 one-liners sheet, fact 4 (Nearest & Brightest Stars); GEO-01 narration block_002",
+          "label": "practice",
+          "origin": "rewritten:T01-Q3"
+        },
+        {
+          "id": "GEO-01-a-04",
+          "topic": "GEO-01",
+          "concept": "origin_units",
+          "qtype": "conceptual",
+          "question": "A \"Light Year\" is a unit of:\n\n\"Light Year\" என்பது எதன் unit?",
+          "options": [
+            "Time / காலம்",
+            "Distance / தூரம்",
+            "Speed of light / ஒளியின் வேகம்",
+            "Brightness of a star / ஒரு star-ன் பிரகாசம்"
+          ],
+          "correct": 1,
+          "explanation": "A Light Year is the distance light travels in one year, about 9.46 trillion km, so it is a unit of distance. The word \"year\" in the name makes it look like a unit of time; that is the usual mistake.\n\nLight Year என்பது ஒளி ஒரு ஆண்டில் செல்லும் தூரம், சுமார் 9.46 trillion km; எனவே அது தூரத்தின் unit. பெயரில் \"Year\" இருப்பதால் அது காலத்தின் unit போலத் தோன்றும்; அதுவே வழக்கமான தவறு.",
+          "source_ref": "GEO-01 one-liners sheet, fact 5 (Space Distance Units); GEO-01 narration block_002",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "GEO-01-a-05",
+          "topic": "GEO-01",
+          "concept": "star_death",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. After a Supernova, every giant star's core invariably collapses into a Black Hole, leaving no intermediate remnant.\n2. A Pulsar is a metallic asteroid trapped between Mars and Jupiter that reflects sunlight in rapid flashes.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. சூப்பர்நோவா வெடிப்புக்குப் பிறகு ஒவ்வொரு ராட்சத நட்சத்திரத்தின் மையமும் தவறாமல் கருந்துளையாகவே மாறும்.\n2. பல்சார் என்பது செவ்வாய்-வியாழன் இடையே சிக்கிய உலோகச் சிறுகோள் ஆகும், இது சூரிய ஒளியை விட்டுவிட்டுப் பிரதிபலிக்கும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 3,
+          "explanation": "Both statements are wrong. After a Supernova, a core that is not heavy enough to become a Black Hole is crushed by gravity into a Neutron Star, so \"every core becomes a Black Hole\" fails on the word every. A Pulsar is not an asteroid: it is a fast-spinning, strongly magnetic Neutron Star whose beams of light make it seem to blink like a lighthouse.\n\nஇரண்டு கூற்றுகளும் தவறு. Supernova-வுக்குப் பிறகு, Black Hole ஆகும் அளவுக்கு எடை இல்லாத மையம் gravity-யால் நசுங்கி Neutron Star ஆகிறது; எனவே \"ஒவ்வொரு மையமும் Black Hole ஆகும்\" என்பதில் \"ஒவ்வொரு\" என்ற சொல்லே தவறு. Pulsar என்பது Asteroid அல்ல: அது வேகமாகச் சுழலும், வலுவான magnetic சக்தி கொண்ட Neutron Star; அதன் ஒளிக்கற்றைகளால் அது lighthouse போல blink ஆவதாகத் தெரியும்.",
+          "source_ref": "GEO-01 one-liners sheet, fact 6 (Supernova, Neutron Star & Pulsar); GEO-01 narration block_003",
+          "label": "practice",
+          "origin": "video_mcq:T01-Q4"
+        },
+        {
+          "id": "GEO-01-a-06",
+          "topic": "GEO-01",
+          "concept": "star_death",
+          "qtype": "standard",
+          "question": "What is a Pulsar?\n\nPulsar என்பது என்ன?",
+          "options": [
+            "A comet that returns once every 76 years / 76 ஆண்டுகளுக்கு ஒரு முறை திரும்பும் Comet",
+            "A fast-spinning Neutron Star that sends out beams of light and seems to blink like a lighthouse / ஒளிக்கற்றைகளை வீசியபடி வேகமாகச் சுழன்று lighthouse போல blink ஆவதாகத் தெரியும் Neutron Star",
+            "A giant star that explodes when its fuel runs out / எரிபொருள் தீர்ந்ததும் வெடிக்கும் ராட்சத star",
+            "A very large cluster of hydrogen gas among the galaxies / Galaxies-க்கு நடுவில் உள்ள மிகப்பெரிய hydrogen வாயுத் தொகுப்பு"
+          ],
+          "correct": 1,
+          "explanation": "A Pulsar is a Neutron Star that spins fast with strong magnetic power and throws beams of light from two sides, so it seems to blink. The explosion of a giant star is the Supernova that comes before it, and the hydrogen gas cluster is a Lyman-Alpha Blob.\n\nPulsar என்பது வலுவான magnetic சக்தியுடன் வேகமாகச் சுழன்று இரு பக்கமும் ஒளிக்கற்றைகளை வீசும் Neutron Star; அதனால் அது blink ஆவதாகத் தெரிகிறது. ராட்சத star வெடிப்பது அதற்கு முன் நிகழும் Supernova; hydrogen வாயுத் தொகுப்பு என்பது Lyman-Alpha Blob.",
+          "source_ref": "GEO-01 one-liners sheet, fact 6 (Supernova, Neutron Star & Pulsar); GEO-01 narration block_003",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "GEO-01-a-07",
+          "topic": "GEO-01",
+          "concept": "constellations",
+          "qtype": "standard",
+          "question": "In Ursa Major (Saptarshi), a straight line drawn through Merak and Dubhe, the two front stars of the bowl, and extended northward leads to which star?\n\nUrsa Major (Saptarshi)-ல், bowl-ன் முன்பக்க இரு stars-ஆன Merak, Dubhe வழியாக நேர்கோடு வரைந்து வடக்கே நீட்டினால் எந்த star-ஐ அடையலாம்?",
+          "options": [
+            "Sirius",
+            "Betelgeuse",
+            "Schedar",
+            "Polaris (Pole Star)"
+          ],
+          "correct": 3,
+          "explanation": "Merak and Dubhe are the pointer stars; the line through them, extended north, ends at Polaris, the Pole Star. Sirius is reached by a different pointer: the three stars of Orion's Belt extended east. Swapping the two pointers is the trap.\n\nMerak, Dubhe ஆகியவை வழிகாட்டி stars; அவற்றின் வழியான கோட்டை வடக்கே நீட்டினால் அது Pole Star ஆன Polaris-ல் முடியும். Sirius-ஐக் காட்டுவது வேறு வழிகாட்டி: Orion's Belt-ன் மூன்று stars-ஐ கிழக்கே நீட்டுவது. இந்த இரண்டு வழிகாட்டிகளையும் இடம் மாற்றுவதே பொறி.",
+          "source_ref": "GEO-01 one-liners sheet, fact 7 (Ursa Major & Pole Star); GEO-01 narration block_004",
+          "label": "practice",
+          "origin": "rewritten:T01-Q5"
+        },
+        {
+          "id": "GEO-01-a-08",
+          "topic": "GEO-01",
+          "concept": "constellations",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. A stargazer stationed in Antarctica cannot observe the Pole Star (Polaris) above the horizon.\n2. Across a single night, Ursa Major remains stationary in the sky while Polaris slowly revolves around it.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. அண்டார்டிகாவில் நிற்கும் ஒரு வானியல் பார்வையாளரால் துருவ நட்சத்திரத்தை (Polaris) காண முடியாது.\n2. ஒரு இரவு முழுவதும் உர்சா மேஜர் ஒரே இடத்தில் அசையாமல் இருக்க, துருவ நட்சத்திரம் அதைச் சுற்றி வருவது போல் தோன்றும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct: the Pole Star lies straight above the Earth's North Axis, so it cannot be seen from the Southern Hemisphere, where Antarctica is. Statement 2 turns the fact upside down: it is the Pole Star that stays fixed, and Ursa Major, like the other stars, appears to go round it.\n\nகூற்று 1 சரி: Pole Star, Earth-ன் North Axis-க்கு நேர் மேலே இருப்பதால், Antarctica உள்ள Southern Hemisphere-லிருந்து அதைப் பார்க்க முடியாது. கூற்று 2 உண்மையைத் தலைகீழாக்குகிறது: அசையாமல் நிற்பது Pole Star-தான்; மற்ற stars போலவே Ursa Major-உம் அதைச் சுற்றி வருவதாகத் தெரியும்.",
+          "source_ref": "GEO-01 one-liners sheet, fact 7 (Ursa Major & Pole Star); GEO-01 narration block_004",
+          "label": "practice",
+          "origin": "video_mcq:T01-Q6"
+        },
+        {
+          "id": "GEO-01-a-09",
+          "topic": "GEO-01",
+          "concept": "constellations",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): From any location in India, the Pole Star (Polaris) appears stationary in the northern sky throughout the night.\nReason (R): Polaris is the brightest star in the entire night sky and lies directly above Earth's Equator.\n\nகூற்று (Assertion - A): இந்தியாவின் எந்தப் பகுதியிலிருந்து பார்த்தாலும் துருவ நட்சத்திரம் இரவு முழுவதும் வடக்கு வானில் அசையாமல் தெரியும்.\nகாரணம் (Reason - R): துருவ நட்சத்திரம் இரவு வானின் மிகப் பிரகாசமான நட்சத்திரம் மற்றும் அது பூமியின் நிலநடுக்கோட்டுக்கு நேர் மேலே உள்ளது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 2,
+          "explanation": "The assertion is true: the Pole Star does not seem to move through the night. The reason is false on two counts: the brightest star of the night sky is Sirius, not Polaris, and Polaris lies above the Earth's North Axis, not above the Equator. It is that position above the axis that keeps it fixed.\n\nகூற்று சரி: Pole Star இரவு முழுவதும் அசையாமல் தெரியும். காரணம் இரண்டு வகையில் தவறு: இரவு வானின் மிகப் பிரகாசமான star Sirius, Polaris அல்ல; மேலும் Polaris இருப்பது Earth-ன் North Axis-க்கு நேர் மேலே, Equator-க்கு மேலே அல்ல. Axis-க்கு மேலே இருப்பதால்தான் அது அசையாமல் தெரிகிறது.",
+          "source_ref": "GEO-01 one-liners sheet, fact 7 (Ursa Major & Pole Star) and fact 4 (Nearest & Brightest Stars); GEO-01 narration block_004, block_005",
+          "label": "practice",
+          "origin": "video_mcq:T01-Q19"
+        },
+        {
+          "id": "GEO-01-a-10",
+          "topic": "GEO-01",
+          "concept": "constellations",
+          "qtype": "application",
+          "question": "On a clear winter night in Chennai, a student spots the three aligned stars of Orion's Belt and extends an imaginary straight line eastward. Which celestial object will they hit first?\n\nசென்னையில் தெளிவான குளிர்கால இரவில் ஓரியன் பட்டையின் 3 நட்சத்திரங்கள் வழியே கிழக்கு நோக்கி நேர்கோடு நீட்டும் மாணவர் முதலில் காணும் நட்சத்திரம் எது?",
+          "options": [
+            "Sirius (Dog Star) — brightest star in the night sky / சிரியஸ் (Dog Star) — மிகப் பிரகாசமான நட்சத்திரம்",
+            "Polaris (Pole Star) — fixed northern guide star / துருவ நட்சத்திரம் — அசையாத வடக்கு வழிகாட்டி",
+            "Proxima Centauri — nearest star to the Sun / ப்ராக்சிமா சென்டாரி — சூரியனுக்கு மிக அருகிலுள்ள நட்சத்திரம்",
+            "Schedar — brightest star of Cassiopeia / ஷெடார் — காசியோபியாவின் பிரகாச நட்சத்திரம்"
+          ],
+          "correct": 0,
+          "explanation": "The three stars of Orion's Belt, extended to the east, lead to Sirius, the brightest star of the night sky. Polaris is the tempting wrong answer, but it is found from Ursa Major: the line through Merak and Dubhe extended north.\n\nOrion's Belt-ன் மூன்று stars-ஐ கிழக்கே நீட்டினால் இரவு வானின் மிகப் பிரகாசமான star ஆன Sirius கிடைக்கும். Polaris என்பது ஏமாற்றும் தவறான விடை; அதைக் காட்டுவது Ursa Major: Merak, Dubhe வழியான கோட்டை வடக்கே நீட்டுவது.",
+          "source_ref": "GEO-01 one-liners sheet, fact 8 (Orion & Cassiopeia); GEO-01 narration block_005",
+          "label": "practice",
+          "origin": "video_mcq:T01-Q37"
+        },
+        {
+          "id": "GEO-01-a-11",
+          "topic": "GEO-01",
+          "concept": "constellations",
+          "qtype": "tricky",
+          "question": "Which one of the following pairs is INCORRECTLY matched?\n\nபின்வரும் இணைகளில் தவறாகப் பொருத்தப்பட்டது எது?",
+          "options": [
+            "Orion (The Hunter) — red Betelgeuse and blue Rigel / Orion (The Hunter) — சிவப்பு Betelgeuse, நீல Rigel",
+            "Cassiopeia — a constellation of the southern sky that points to the South Pole / Cassiopeia — South Pole-ஐக் காட்டும் தெற்கு வானின் Constellation",
+            "Ursa Major (Saptarshi) — the pointer stars Merak and Dubhe / Ursa Major (Saptarshi) — வழிகாட்டி stars Merak, Dubhe",
+            "Orion's Belt — three stars in one straight line / Orion's Belt — ஒரே நேர்கோட்டில் மூன்று stars"
+          ],
+          "correct": 1,
+          "explanation": "Cassiopeia is seen towards the north in the early night of winter; it looks like the letter W or M and has five bright stars (Schedar, Caph, Navi, Ruchbah, Segin). The lesson gives it no link with the southern sky or the South Pole. The other three pairs are as taught.\n\nCassiopeia, குளிர்காலத்தின் முன்னிரவில் வடக்குப் பக்கம் தெரியும்; W அல்லது M எழுத்து வடிவில், ஐந்து பிரகாசமான stars (Schedar, Caph, Navi, Ruchbah, Segin) கொண்டது. தெற்கு வானத்துடனோ South Pole-உடனோ அதற்குத் தொடர்பு இல்லை. மற்ற மூன்று இணைகளும் பாடத்தில் சொன்னபடியே உள்ளன.",
+          "source_ref": "GEO-01 one-liners sheet, fact 8 (Orion & Cassiopeia) and fact 7 (Ursa Major & Pole Star); GEO-01 narration block_004, block_005",
+          "label": "practice",
+          "origin": "rewritten:T01-Q32"
+        },
+        {
+          "id": "GEO-01-a-12",
+          "topic": "GEO-01",
+          "concept": "sun",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. The Sun's visible surface (Photosphere) burns at roughly 15 million °C, whereas its outer Corona cools to about 5,500 °C.\n2. Sunlight emitted from the Sun takes approximately 8 hours and 20 minutes to reach Earth.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. சூரியனின் வெளிப்புற ஒளிக்கோளம் (Photosphere) 15 மில்லியன் °C வெப்பத்திலும், கொரோனா 5,500 °C குளிரிலும் உள்ளது.\n2. சூரியனிலிருந்து புறப்படும் ஒளி பூமியை வந்தடைய சுமார் 8 மணி 20 நிமிடங்கள் ஆகும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 3,
+          "explanation": "Both statements are wrong. Statement 1 interchanges the temperatures: the Photosphere, the visible surface, is about 5,500 to 6,000 °C; 15 million °C is the Core; and the Corona is 1 to 2 million °C. In statement 2 the unit is changed: sunlight reaches the Earth in about 8 minutes 20 seconds, not 8 hours 20 minutes.\n\nஇரண்டு கூற்றுகளும் தவறு. கூற்று 1 வெப்பநிலைகளை இடம் மாற்றுகிறது: வெளியில் தெரியும் மேற்பரப்பான Photosphere சுமார் 5,500 முதல் 6,000 °C; 15 million °C என்பது Core; Corona 1 முதல் 2 million °C. கூற்று 2-ல் அலகு மாற்றப்பட்டுள்ளது: Sun-ன் ஒளி Earth-ஐ அடைய சுமார் 8 நிமிடம் 20 வினாடி ஆகும், 8 மணி 20 நிமிடம் அல்ல.",
+          "source_ref": "GEO-01 one-liners sheet, fact 10 (Sun Layers & ISRO Aditya-L1) and fact 9 (The Sun); GEO-01 narration block_006",
+          "label": "practice",
+          "origin": "video_mcq:T01-Q7"
+        },
+        {
+          "id": "GEO-01-a-13",
+          "topic": "GEO-01",
+          "concept": "sun",
+          "qtype": "standard",
+          "question": "About what share of the total mass of the Solar System is held by the Sun alone?\n\nSolar System-ன் மொத்த mass-ல் Sun மட்டும் கொண்டிருக்கும் பங்கு சுமார் எவ்வளவு?",
+          "options": [
+            "73 percent / 73 சதவீதம்",
+            "25 percent / 25 சதவீதம்",
+            "99.86 percent / 99.86 சதவீதம்",
+            "0.14 percent / 0.14 சதவீதம்"
+          ],
+          "correct": 2,
+          "explanation": "The Sun holds 99.86 percent of the mass of the Solar System. The remaining 0.14 percent is everything else together: the 8 planets, the moons and the asteroids. 73 percent and 25 percent are the shares of Hydrogen and Helium inside the Sun, a different fact.\n\nSolar System-ன் mass-ல் 99.86 சதவீதம் Sun-இடம் உள்ளது. மீதி 0.14 சதவீதம்தான் 8 planets, moons, asteroids எல்லாம் சேர்ந்தது. 73 சதவீதம், 25 சதவீதம் என்பவை Sun-ல் உள்ள Hydrogen, Helium-ன் பங்குகள்; அது வேறு தகவல்.",
+          "source_ref": "GEO-01 one-liners sheet, fact 9 (The Sun); GEO-01 narration block_006",
+          "label": "practice",
+          "origin": "rewritten:T01-Q8"
+        },
+        {
+          "id": "GEO-01-a-14",
+          "topic": "GEO-01",
+          "concept": "sun",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The Sun generates its immense radiative energy deep within its 15-million-°C core by converting hydrogen into helium.\nReason (R): This solar power mechanism is known as Nuclear Fission, where heavy nuclei split apart under intense gravity.\n\nகூற்று (Assertion - A): சூரியன் தன் 15 மில்லியன் °C மையத்தில் ஹைட்ரஜனை ஹீலியமாக மாற்றிப் பெரும் ஆற்றலை உருவாக்குகிறது.\nகாரணம் (Reason - R): கனமான அணுக்கருக்கள் உடையும் அணுக்கருப் பிளவு (Nuclear Fission) மூலமே சூரியன் ஆற்றலை உற்பத்தி செய்கிறது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 2,
+          "explanation": "The assertion is true: in the Core, at about 15 million °C, hydrogen atoms join to form helium and release energy. The reason is false: atoms joining together is Nuclear Fusion. Fission is the splitting of a heavy nucleus, the opposite process, and it is not how the Sun burns.\n\nகூற்று சரி: சுமார் 15 million °C உள்ள Core-ல் hydrogen atoms இணைந்து helium ஆகி ஆற்றலை வெளியிடுகின்றன. காரணம் தவறு: atoms இணைவது Nuclear Fusion. Fission என்பது கனமான அணுக்கரு பிளவுபடுவது, அதாவது எதிர்மாறான செயல்முறை; Sun எரிவது அதனால் அல்ல.",
+          "source_ref": "GEO-01 one-liners sheet, fact 9 (The Sun) and fact 10 (Sun Layers & ISRO Aditya-L1); GEO-01 narration block_006",
+          "label": "practice",
+          "origin": "video_mcq:T01-Q27"
+        },
+        {
+          "id": "GEO-01-a-15",
+          "topic": "GEO-01",
+          "concept": "sun",
+          "qtype": "standard",
+          "question": "Match List I (part of the Sun) with List II (description):\nA. Photosphere\nB. Core\nC. Corona\n1. About 15 million °C; Nuclear Fusion takes place here\n2. Outer layer seen like a ring during a solar eclipse; 1 to 2 million °C\n3. The bright surface that we see; about 5,500 to 6,000 °C\n\nபட்டியல் I (Sun-ன் பகுதி)-ஐ பட்டியல் II (விளக்கம்)-உடன் பொருத்துக:\nA. Photosphere\nB. Core\nC. Corona\n1. சுமார் 15 million °C; Nuclear Fusion இங்கே நடக்கிறது\n2. Solar eclipse-ன் போது ring போலத் தெரியும் வெளி அடுக்கு; 1 முதல் 2 million °C\n3. நமக்குத் தெரியும் பிரகாசமான மேற்பரப்பு; சுமார் 5,500 முதல் 6,000 °C",
+          "options": [
+            "A-1, B-3, C-2",
+            "A-3, B-1, C-2",
+            "A-3, B-2, C-1",
+            "A-2, B-1, C-3"
+          ],
+          "correct": 1,
+          "explanation": "The Photosphere is the visible surface at about 5,500 to 6,000 °C, the Core is the centre at about 15 million °C, and the Corona is the outer layer at 1 to 2 million °C. The point students miss is that the outer Corona is far hotter than the surface below it; ISRO sent Aditya L1 to study the Corona.\n\nPhotosphere என்பது சுமார் 5,500 முதல் 6,000 °C உள்ள, வெளியில் தெரியும் மேற்பரப்பு; Core என்பது சுமார் 15 million °C உள்ள மையம்; Corona என்பது 1 முதல் 2 million °C உள்ள வெளி அடுக்கு. வெளியில் உள்ள Corona, அதன் கீழுள்ள மேற்பரப்பை விட மிக அதிக வெப்பம் கொண்டது என்பதையே மாணவர்கள் தவறவிடுகிறார்கள்; Corona-வை ஆய்வு செய்யவே ISRO, Aditya L1-ஐ அனுப்பியது.",
+          "source_ref": "GEO-01 one-liners sheet, fact 10 (Sun Layers & ISRO Aditya-L1); GEO-01 narration block_006",
+          "label": "practice",
+          "origin": "rewritten:T01-Q34"
+        },
+        {
+          "id": "GEO-01-a-16",
+          "topic": "GEO-01",
+          "concept": "architecture",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Planetary ring systems exist around all four Outer (Jovian) planets, not exclusively around Saturn.\n2. Uranus and Neptune are classified as Gas Giants composed predominantly of solid silicate rock.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. சனிக்கு மட்டுமின்றி நான்கு வெளிக்கோள்கள் (Jovian planets) அனைத்துக்கும் வளைய அமைப்புகள் உள்ளன.\n2. யுரேனஸ் மற்றும் நெப்டியூன் ஆகியவை முக்கியமாக சிலிக்கேட் பாறைகளால் ஆன வாயுப் பெருங்கோள்கள் எனப்படுகின்றன.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct: Jupiter, Saturn, Uranus and Neptune all have rings; Saturn is not the only one. Statement 2 is wrong: Uranus and Neptune are Ice Giants, holding much water, ammonia and methane ice. The Gas Giants are Jupiter and Saturn, and they are made mainly of hydrogen and helium, not rock.\n\nகூற்று 1 சரி: Jupiter, Saturn, Uranus, Neptune நான்குக்கும் rings உள்ளன; Saturn-க்கு மட்டும் அல்ல. கூற்று 2 தவறு: Uranus, Neptune ஆகியவை water, ammonia, methane ice அதிகம் கொண்ட Ice Giants. Gas Giants என்பவை Jupiter, Saturn; அவை முக்கியமாக hydrogen, helium வாயுவால் ஆனவை, பாறையால் அல்ல.",
+          "source_ref": "GEO-01 one-liners sheet, fact 11 (Planet Architecture & Ring Systems); GEO-01 narration block_007",
+          "label": "practice",
+          "origin": "video_mcq:T01-Q9"
+        },
+        {
+          "id": "GEO-01-a-17",
+          "topic": "GEO-01",
+          "concept": "architecture",
+          "qtype": "standard",
+          "question": "The Asteroid Belt lies between the orbits of which two planets?\n\nAsteroid Belt எந்த இரு planets-ன் orbits-க்கு இடையில் உள்ளது?",
+          "options": [
+            "Earth and Mars",
+            "Jupiter and Saturn",
+            "Mars and Jupiter",
+            "Uranus and Neptune"
+          ],
+          "correct": 2,
+          "explanation": "The Asteroid Belt lies between Mars and Jupiter. It works like a border: the four rocky Inner planets (Mercury, Venus, Earth, Mars) are inside it, and the four giant Outer planets are beyond it. Jupiter and Saturn are both outside the belt, so that pair is wrong.\n\nAsteroid Belt, Mars-க்கும் Jupiter-க்கும் இடையில் உள்ளது. அது ஓர் எல்லை போல: பாறையால் ஆன நான்கு Inner planets (Mercury, Venus, Earth, Mars) அதற்கு உள்ளே; நான்கு ராட்சத Outer planets அதற்கு வெளியே. Jupiter, Saturn இரண்டும் belt-க்கு வெளியே இருப்பதால் அந்த இணை தவறு.",
+          "source_ref": "GEO-01 one-liners sheet, fact 11 (Planet Architecture & Ring Systems); GEO-01 narration block_007",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "GEO-01-a-18",
+          "topic": "GEO-01",
+          "concept": "inner_planets",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Being closest to the Sun, Mercury maintains the highest average surface temperature among all eight planets.\n2. Mercury experiences the widest diurnal (day-to-night) temperature swing of any planet in the Solar System.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. சூரியனுக்கு மிக அருகில் இருப்பதால், எட்டு கோள்களிலும் மிக அதிக சராசரி வெப்பநிலை புதனில்தான் பதிவாகிறது.\n2. சூரிய குடும்பத்தின் அனைத்து கோள்களிலும் மிக அதிக பகல்-இரவு வெப்ப வேறுபாட்டைப் புதன் எதிர்கொள்கிறது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 1,
+          "explanation": "Statement 1 is wrong: the hottest planet is Venus, at about 475 °C, because its carbon dioxide atmosphere traps the heat. Statement 2 is correct: Mercury has almost no atmosphere, so it is about 430 °C by day and falls to about minus 180 °C at night, the greatest day-night temperature range. Nearest to the Sun does not mean hottest.\n\nகூற்று 1 தவறு: மிக வெப்பமான planet Venus, சுமார் 475 °C; அதன் carbon dioxide atmosphere வெப்பத்தை உள்ளேயே அடைத்து வைக்கிறது. கூற்று 2 சரி: Mercury-ல் atmosphere கிட்டத்தட்ட இல்லாததால் பகலில் சுமார் 430 °C, இரவில் சுமார் minus 180 °C; இதுவே மிக அதிகமான பகல்-இரவு வெப்ப வேறுபாடு. Sun-க்கு மிக அருகில் இருப்பது என்பது மிக வெப்பமானது என்று ஆகாது.",
+          "source_ref": "GEO-01 one-liners sheet, fact 12 (Mercury) and fact 13 (Venus); GEO-01 narration block_008",
+          "label": "practice",
+          "origin": "video_mcq:T01-Q10"
+        },
+        {
+          "id": "GEO-01-a-19",
+          "topic": "GEO-01",
+          "concept": "inner_planets",
+          "qtype": "standard",
+          "question": "Which two planets have no moon at all?\n\nஒரு moon கூட இல்லாத இரு planets எவை?",
+          "options": [
+            "Mercury and Venus",
+            "Mercury and Mars",
+            "Venus and Uranus",
+            "Venus and Mars"
+          ],
+          "correct": 0,
+          "explanation": "Mercury and Venus have no moons. Mars has two small moons, Phobos and Deimos, so any pair with Mars is wrong. Venus and Uranus are the pair that rotate from East to West; that is a different list.\n\nMercury, Venus இரண்டுக்கும் moons இல்லை. Mars-க்கு Phobos, Deimos என்ற இரு சிறிய moons உள்ளன; எனவே Mars உள்ள எந்த இணையும் தவறு. Venus, Uranus என்பது East to West சுழலும் இணை; அது வேறு பட்டியல்.",
+          "source_ref": "GEO-01 one-liners sheet, fact 12 (Mercury), fact 13 (Venus) and fact 17 (Mars); GEO-01 narration block_008, block_009",
+          "label": "practice",
+          "origin": "rewritten:T01-Q11"
+        },
+        {
+          "id": "GEO-01-a-20",
+          "topic": "GEO-01",
+          "concept": "inner_planets",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Venus is hotter than Mercury even though Mercury orbits much closer to the Sun.\nReason (R): Venus's dense atmosphere of ~97% Carbon Dioxide and thick sulphuric acid clouds traps thermal radiation via a runaway greenhouse effect.\n\nகூற்று (Assertion - A): புதன் சூரியனுக்கு மிக அருகில் இருந்தாலும், வெள்ளி புதனை விட அதிக வெப்பமாக உள்ளது.\nகாரணம் (Reason - R): வெள்ளியின் ~97% கார்பன் டை ஆக்சைடு மற்றும் அடர்த்தியான கந்தக அமில மேகங்கள் தீவிர பசுமைக்குடில் விளைவால் வெப்பத்தை அடைத்து வைக்கின்றன.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true, and the reason explains the assertion. Venus is about 475 °C because its atmosphere, about 97 percent carbon dioxide with thick sulphuric acid clouds, holds the heat in like a blanket: the Greenhouse Effect. Mercury is nearer the Sun but has almost no atmosphere to hold heat, so it cools sharply at night.\n\nஇரண்டும் சரி; காரணம் கூற்றை விளக்குகிறது. சுமார் 97 சதவீதம் carbon dioxide-உம் அடர்ந்த sulphuric acid clouds-உம் கொண்ட Venus-ன் atmosphere, போர்வை போல வெப்பத்தை உள்ளே அடைத்து வைக்கிறது; அதுவே Greenhouse Effect, அதனால் வெப்பநிலை சுமார் 475 °C. Mercury, Sun-க்கு அருகில் இருந்தாலும் வெப்பத்தைத் தக்கவைக்க atmosphere கிட்டத்தட்ட இல்லை; அதனால் இரவில் கடுமையாகக் குளிர்கிறது.",
+          "source_ref": "GEO-01 one-liners sheet, fact 13 (Venus) and fact 12 (Mercury); GEO-01 narration block_008",
+          "label": "practice",
+          "origin": "video_mcq:T01-Q17"
+        },
+        {
+          "id": "GEO-01-a-21",
+          "topic": "GEO-01",
+          "concept": "inner_planets",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. The Polar Diameter of the Earth is 42 km more than its Equatorial Diameter.\n2. The Earth takes about 365¾ days to go once round the Sun.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Earth-ன் Polar Diameter, அதன் Equatorial Diameter-ஐ விட 42 km அதிகம்.\n2. Earth, Sun-ஐ ஒரு முறை சுற்றி வர சுமார் 365¾ நாட்கள் ஆகும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 3,
+          "explanation": "Both statements are wrong. The Earth is slightly flat at the poles, so it is the Equatorial Diameter (12,756 km) that is 42 km more than the Polar Diameter (12,714 km), not the other way round. One revolution takes 365¼ days, not 365¾; the quarter day adds up to one Leap Day in four years.\n\nஇரண்டு கூற்றுகளும் தவறு. Earth, poles-ல் சற்றுத் தட்டையாக இருப்பதால், Equatorial Diameter (12,756 km) தான் Polar Diameter (12,714 km)-ஐ விட 42 km அதிகம்; மாறாக அல்ல. ஒரு சுற்றுக்கு 365¼ நாட்கள் ஆகும், 365¾ அல்ல; அந்தக் கால் நாள் நான்கு ஆண்டுகளில் சேர்ந்து ஒரு Leap Day ஆகிறது.",
+          "source_ref": "GEO-01 one-liners sheet, fact 15 (Earth); GEO-01 narration block_009",
+          "label": "practice",
+          "origin": "rewritten:T01-Q12"
+        },
+        {
+          "id": "GEO-01-a-22",
+          "topic": "GEO-01",
+          "concept": "inner_planets",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Earth sits inside the Solar System's Goldilocks Zone where liquid water can persist on the surface.\nReason (R): Earth is the densest of the eight planets and has an equatorial bulge of 42 km over its polar diameter.\n\nகூற்று (Assertion - A): பூமி திரவ நீர் நிலைத்திருக்கக் கூடிய சூரிய குடும்பத்தின் கோல்டிலாக்ஸ் மண்டலத்தில் அமைந்துள்ளது.\nகாரணம் (Reason - R): எட்டு கோள்களிலும் பூமியே மிக அதிக அடர்த்தி கொண்டது; இதன் நிலநடுக்கோட்டு விட்டம் துருவ விட்டத்தை விட 42 கி.மீ அதிகம்.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both are true facts about the Earth, but the reason does not explain the assertion. The Earth is in the Goldilocks Zone because of where it is placed with respect to the Sun, a spot where water can stay liquid. Being the densest planet and being 42 km wider at the Equator have nothing to do with that.\n\nஇரண்டும் Earth பற்றிய உண்மைகள்; ஆனால் காரணம் கூற்றை விளக்கவில்லை. Earth, Goldilocks Zone-ல் இருப்பது Sun-ஐப் பொறுத்து அது அமைந்துள்ள இடத்தால்; அங்கு தண்ணீர் திரவமாக இருக்க முடியும். மிக அதிக அடர்த்தி கொண்ட planet என்பதற்கும் Equator-ல் 42 km அகலம் அதிகம் என்பதற்கும் அதனுடன் தொடர்பு இல்லை.",
+          "source_ref": "GEO-01 one-liners sheet, fact 15 (Earth); GEO-01 narration block_009",
+          "label": "practice",
+          "origin": "video_mcq:T01-Q22"
+        },
+        {
+          "id": "GEO-01-a-23",
+          "topic": "GEO-01",
+          "concept": "inner_planets",
+          "qtype": "standard",
+          "question": "Mars is called the Red Planet because of:\n\nMars, Red Planet என்று அழைக்கப்படக் காரணம்:",
+          "options": [
+            "a thick atmosphere rich in oxygen / oxygen நிறைந்த அடர்ந்த atmosphere",
+            "Iron Oxide in its soil / அதன் மண்ணில் உள்ள Iron Oxide",
+            "Methane gas in its atmosphere / அதன் atmosphere-ல் உள்ள Methane வாயு",
+            "thick Sulphuric Acid clouds / அடர்ந்த Sulphuric Acid clouds"
+          ],
+          "correct": 1,
+          "explanation": "The soil of Mars has a lot of Iron Oxide, which gives the planet its red colour. Its atmosphere is thin and is mostly carbon dioxide, so a thick, oxygen-rich atmosphere is wrong. Methane is what colours Uranus, and sulphuric acid clouds belong to Venus.\n\nMars-ன் மண்ணில் Iron Oxide அதிகம்; அதுவே அந்த planet-க்குச் சிவப்பு நிறம் தருகிறது. அதன் atmosphere மெல்லியது, பெரும்பாலும் carbon dioxide; எனவே oxygen நிறைந்த அடர்ந்த atmosphere என்பது தவறு. Methane நிறம் தருவது Uranus-க்கு; sulphuric acid clouds இருப்பது Venus-ல்.",
+          "source_ref": "GEO-01 one-liners sheet, fact 17 (Mars); GEO-01 narration block_009",
+          "label": "practice",
+          "origin": "rewritten:T01-Q23"
+        },
+        {
+          "id": "GEO-01-a-24",
+          "topic": "GEO-01",
+          "concept": "inner_planets",
+          "qtype": "application",
+          "question": "An astronaut weighing 72 kgf on Earth lands on the Moon. What will the astronaut weigh on the Moon, and which planet (besides Mercury) has ZERO moons in its sky?\n\nபூமியில் 72 கிலோ எடை உள்ள ஒரு விண்வெளி வீரர் நிலவில் இறங்கினால் அவரது எடை எவ்வளவாக இருக்கும்? மேலும் புதனைத் தவிர நிலவுகளே இல்லாத மற்றொரு கோள் எது?",
+          "options": [
+            "18 kgf; Mars / 18 கிலோ; செவ்வாய்",
+            "12 kgf; Neptune / 12 கிலோ; நெப்டியூன்",
+            "12 kgf; Venus / 12 கிலோ; வெள்ளி",
+            "24 kgf; Venus / 24 கிலோ; வெள்ளி"
+          ],
+          "correct": 2,
+          "explanation": "On the Moon a person's weight is one-sixth of the weight on Earth, so 72 becomes 12. The answer 18 comes from using one-quarter, which is the Moon's diameter compared with the Earth's, not its gravity. Apart from Mercury, the only other planet without a moon is Venus.\n\nMoon-ல் ஒருவரின் எடை Earth-ல் உள்ள எடையில் ஆறில் ஒரு பங்கு; எனவே 72 என்பது 12 ஆகும். 18 என்ற விடை கால் பங்கைப் பயன்படுத்துவதால் வருகிறது; அது Earth-உடன் ஒப்பிடும்போது Moon-ன் diameter, அதன் gravity அல்ல. Mercury-யைத் தவிர moon இல்லாத மற்றொரு planet Venus மட்டுமே.",
+          "source_ref": "GEO-01 one-liners sheet, fact 16 (Earth Extremes & Moon Gravity) and fact 13 (Venus); GEO-01 narration block_008, block_009",
+          "label": "practice",
+          "origin": "video_mcq:T01-Q35"
+        },
+        {
+          "id": "GEO-01-a-25",
+          "topic": "GEO-01",
+          "concept": "inner_planets",
+          "qtype": "tricky",
+          "question": "Which comparison between Earth's relief extremes and Mars's tallest peak is factually ACCURATE?\n\nபூமியின் உயர-ஆழ எல்லைகளுக்கும் செவ்வாயின் மிக உயரமான சிகரத்திற்கும் இடையிலான எந்த ஒப்பீடு சரியானது?",
+          "options": [
+            "Mount Everest (8,848.86 m) is taller than Mariana Trench is deep, and Olympus Mons equals Everest's height / எவரெஸ்ட் மரியானா அகழியை விடப் பெரியது; ஒலிம்பஸ் மான்ஸ் எவரெஸ்ட் அளவு",
+            "Mariana Trench is 8,848 m deep, while Mount Everest is 10,994 m tall / மரியானா அகழி 8,848 மீ, எவரெஸ்ட் 10,994 மீ",
+            "Mariana Trench (10,994 m) is over 2 km deeper than Everest's height (8,848.86 m), while Mars's Olympus Mons is ~2.5× taller than Everest / மரியானா அகழி எவரெஸ்ட்டை விட 2 கி.மீ ஆழமானது; ஒலிம்பஸ் மான்ஸ் எவரெஸ்ட்டை விட ~2.5 மடங்கு உயரம்",
+            "Olympus Mons is located on Venus and is half the height of Mount Everest / ஒலிம்பஸ் மான்ஸ் வெள்ளியில் உள்ளது, எவரெஸ்ட்டில் பாதி உயரம்"
+          ],
+          "correct": 2,
+          "explanation": "The Mariana Trench in the Pacific Ocean is 10,994 m deep and Mount Everest is 8,848.86 m high, so the trench is deeper by more than 2 km. Olympus Mons, the tallest volcano of the Solar System, is on Mars and is about 2.5 times the height of Everest. The option that interchanges the two figures, and the one that places Olympus Mons on Venus, are the traps.\n\nPacific Ocean-ல் உள்ள Mariana Trench-ன் ஆழம் 10,994 m; Mount Everest-ன் உயரம் 8,848.86 m; எனவே அகழி 2 km-க்கும் மேல் அதிக ஆழம். Solar System-ன் மிக உயரமான volcano ஆன Olympus Mons இருப்பது Mars-ல்; அது Everest-ஐ விடச் சுமார் 2.5 மடங்கு உயரம். இரு எண்களையும் இடம் மாற்றும் விடையும், Olympus Mons-ஐ Venus-ல் வைக்கும் விடையும் பொறிகள்.",
+          "source_ref": "GEO-01 one-liners sheet, fact 16 (Earth Extremes & Moon Gravity) and fact 17 (Mars); GEO-01 narration block_009",
+          "label": "practice",
+          "origin": "video_mcq:T01-Q39"
+        },
+        {
+          "id": "GEO-01-a-26",
+          "topic": "GEO-01",
+          "concept": "gas_giants",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Jupiter's diameter is about 11 times Earth's, whereas its mass is roughly 318 times that of Earth.\n2. Saturn is the densest planet in the Solar System, while Earth has a density lower than liquid water.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. வியாழனின் விட்டம் பூமியை விட ~11 மடங்கும், அதன் நிறை பூமியை விட ~318 மடங்கும் அதிகமாகும்.\n2. சூரிய குடும்பத்திலேயே மிக அதிக அடர்த்தி கொண்ட கோள் சனி; நீரை விடக் குறைந்த அடர்த்தி கொண்டது பூமி.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct: Jupiter is about 11 times the Earth in diameter but about 318 times in mass; old notes mix the two figures. Statement 2 turns the facts upside down: Saturn is the least dense planet, with a density lower than water, and the densest planet is the Earth.\n\nகூற்று 1 சரி: Jupiter, diameter-ல் Earth-ஐ விடச் சுமார் 11 மடங்கு; ஆனால் mass-ல் சுமார் 318 மடங்கு. பழைய குறிப்புகள் இந்த இரு எண்களையும் குழப்புகின்றன. கூற்று 2 உண்மையைத் தலைகீழாக்குகிறது: Saturn-தான் மிகக் குறைந்த அடர்த்தி கொண்ட planet, தண்ணீரை விடக் குறைவு; மிக அதிக அடர்த்தி கொண்ட planet Earth.",
+          "source_ref": "GEO-01 one-liners sheet, fact 18 (Jupiter), fact 19 (Saturn) and fact 15 (Earth); GEO-01 narration block_010",
+          "label": "practice",
+          "origin": "video_mcq:T01-Q13"
+        },
+        {
+          "id": "GEO-01-a-27",
+          "topic": "GEO-01",
+          "concept": "gas_giants",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Jupiter records the shortest rotational day (~9.9 hours) among all planets in the Solar System.\nReason (R): Jupiter hosts Ganymede, the largest natural satellite in the entire Solar System.\n\nகூற்று (Assertion - A): சூரிய குடும்பத்தின் அனைத்து கோள்களிலும் மிகக் குறுகிய நாள் (~9.9 மணி நேரம்) வியாழனில் உள்ளது.\nகாரணம் (Reason - R): சூரிய குடும்பத்தின் மிகப்பெரிய இயற்கை நிலவான கேனிமீட் வியாழனைச் சுற்றி வருகிறது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both are true, but one does not explain the other. Jupiter has the shortest day, about 9.9 hours, because it spins on its axis faster than any other planet. That Ganymede, the biggest moon of the Solar System, goes round Jupiter is a separate fact and has no effect on the length of its day.\n\nஇரண்டும் சரி; ஆனால் ஒன்று மற்றொன்றை விளக்கவில்லை. Jupiter, மற்ற எல்லா planets-ஐ விட வேகமாகத் தன் axis-ல் சுழல்வதால் அதன் நாள் மிகக் குறுகியது, சுமார் 9.9 மணி நேரம். Solar System-ன் மிகப்பெரிய moon ஆன Ganymede, Jupiter-ஐச் சுற்றுகிறது என்பது தனித் தகவல்; நாளின் நீளத்துக்கும் அதற்கும் தொடர்பு இல்லை.",
+          "source_ref": "GEO-01 one-liners sheet, fact 18 (Jupiter); GEO-01 narration block_010",
+          "label": "practice",
+          "origin": "video_mcq:T01-Q26"
+        },
+        {
+          "id": "GEO-01-a-28",
+          "topic": "GEO-01",
+          "concept": "gas_giants",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Saturn is the last planet that can be seen with the naked eye.\n2. Among the planets Saturn has the largest number of moons, and its biggest moon is Titan.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. வெறும் கண்ணால் பார்க்கக்கூடிய கடைசி planet Saturn.\n2. Planets-ல் மிக அதிக moons கொண்டது Saturn; அதன் மிகப்பெரிய moon Titan.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 2,
+          "explanation": "Both statements are correct. Saturn is the last planet visible without a telescope. It also has more moons than any other planet, and its biggest moon is Titan. Ganymede, the biggest moon of the whole Solar System, belongs to Jupiter and must not be mixed up with Titan.\n\nஇரண்டு கூற்றுகளும் சரி. Telescope இல்லாமல் பார்க்கக்கூடிய கடைசி planet Saturn. மற்ற எந்த planet-ஐ விடவும் அதற்கே அதிக moons; அதன் மிகப்பெரிய moon Titan. முழு Solar System-ன் மிகப்பெரிய moon ஆன Ganymede, Jupiter-க்கு உரியது; அதை Titan-உடன் குழப்பக் கூடாது.",
+          "source_ref": "GEO-01 one-liners sheet, fact 19 (Saturn); GEO-01 narration block_010",
+          "label": "practice",
+          "origin": "rewritten:T01-Q18"
+        },
+        {
+          "id": "GEO-01-a-29",
+          "topic": "GEO-01",
+          "concept": "gas_giants",
+          "qtype": "tricky",
+          "question": "Which one of the following pairs is INCORRECTLY matched?\n\nபின்வரும் இணைகளில் தவறாகப் பொருத்தப்பட்டது எது?",
+          "options": [
+            "Jupiter — Ganymede, the biggest moon of the Solar System / Jupiter — Solar System-ன் மிகப்பெரிய moon ஆன Ganymede",
+            "Jupiter — Great Red Spot, a storm blowing for hundreds of years / Jupiter — நூற்றுக்கணக்கான ஆண்டுகளாக வீசும் புயலான Great Red Spot",
+            "Saturn — Phobos, its biggest moon / Saturn — அதன் மிகப்பெரிய moon ஆன Phobos",
+            "Saturn — 7 main rings of ice particles / Saturn — ice particles-ஆல் ஆன 7 main rings"
+          ],
+          "correct": 2,
+          "explanation": "The biggest moon of Saturn is Titan. Phobos is one of the two small moons of Mars, the other being Deimos. Ganymede and the Great Red Spot belong to Jupiter, and the 7 main rings to Saturn, as taught.\n\nSaturn-ன் மிகப்பெரிய moon Titan. Phobos என்பது Mars-ன் இரு சிறிய moons-ல் ஒன்று; மற்றொன்று Deimos. Ganymede, Great Red Spot ஆகியவை Jupiter-க்கும், 7 main rings Saturn-க்கும் உரியவை; பாடத்தில் சொன்னபடியே.",
+          "source_ref": "GEO-01 one-liners sheet, fact 19 (Saturn), fact 18 (Jupiter) and fact 17 (Mars); GEO-01 narration block_010",
+          "label": "practice",
+          "origin": "rewritten:T01-Q30"
+        },
+        {
+          "id": "GEO-01-a-30",
+          "topic": "GEO-01",
+          "concept": "gas_giants",
+          "qtype": "application",
+          "question": "Suppose a planet could be placed in an ocean of water large enough to hold it. Which planet would float, and why?\n\nஒரு planet-ஐ, அதைத் தாங்கும் அளவுக்குப் பெரிய தண்ணீர்க் கடலில் போட முடியும் என்று வைத்துக்கொள்வோம். எந்த planet மிதக்கும், ஏன்?",
+          "options": [
+            "Jupiter, because it is the biggest planet / Jupiter; அது மிகப்பெரிய planet என்பதால்",
+            "Saturn, because it has the largest number of moons / Saturn; அதற்கு மிக அதிக moons இருப்பதால்",
+            "Jupiter, because it spins fastest on its axis / Jupiter; அது தன் axis-ல் மிக வேகமாகச் சுழல்வதால்",
+            "Saturn, because its density is less than that of water / Saturn; அதன் அடர்த்தி தண்ணீரை விடக் குறைவு என்பதால்"
+          ],
+          "correct": 3,
+          "explanation": "Whether a body floats depends on its density, not on its size. Saturn is the least dense planet and its density is lower than that of water, so it would float like a wooden ball. Jupiter is the biggest and heaviest planet, but size and mass are not density.\n\nஒரு பொருள் மிதக்குமா என்பது அதன் அளவைப் பொறுத்தது அல்ல, அடர்த்தியைப் பொறுத்தது. Saturn மிகக் குறைந்த அடர்த்தி கொண்ட planet; அதன் அடர்த்தி தண்ணீரை விடக் குறைவு; எனவே அது ஒரு மரப் பந்து போல மிதக்கும். Jupiter மிகப்பெரிய, மிகக் கனமான planet; ஆனால் அளவும் mass-உம் அடர்த்தி அல்ல.",
+          "source_ref": "GEO-01 one-liners sheet, fact 19 (Saturn) and fact 18 (Jupiter); GEO-01 narration block_010",
+          "label": "practice",
+          "origin": "rewritten:T01-Q38"
+        },
+        {
+          "id": "GEO-01-a-31",
+          "topic": "GEO-01",
+          "concept": "ice_giants",
+          "qtype": "standard",
+          "question": "Uranus looks green-blue mainly because of which gas?\n\nUranus, green-blue நிறத்தில் தெரிய முக்கியக் காரணமான வாயு எது?",
+          "options": [
+            "Methane",
+            "Sulphur",
+            "Carbon Dioxide",
+            "Ammonia"
+          ],
+          "correct": 0,
+          "explanation": "Methane in the atmosphere of Uranus absorbs red light and reflects green-blue light. Sulphur is the wrong answer printed in some old notes, which the lesson corrects. Carbon dioxide is the gas of Venus and of the thin atmosphere of Mars.\n\nUranus-ன் atmosphere-ல் உள்ள Methane, red light-ஐ உறிஞ்சி green-blue light-ஐப் பிரதிபலிக்கிறது. Sulphur என்பது சில பழைய குறிப்புகளில் உள்ள தவறான விடை; பாடம் அதைத் திருத்துகிறது. Carbon dioxide என்பது Venus-க்கும், Mars-ன் மெல்லிய atmosphere-க்கும் உரிய வாயு.",
+          "source_ref": "GEO-01 one-liners sheet, fact 20 (Uranus); GEO-01 narration block_011",
+          "label": "practice",
+          "origin": "rewritten:T01-Q14"
+        },
+        {
+          "id": "GEO-01-a-32",
+          "topic": "GEO-01",
+          "concept": "ice_giants",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Uranus rotates on its axis from West to East, just as the Earth does.\nReason (R): The axis of Uranus is tilted by about 98 degrees, so it spins like a ball rolling on its side.\n\nகூற்று (Assertion - A): Earth போலவே Uranus-உம் தன் axis-ல் West to East சுழல்கிறது.\nகாரணம் (Reason - R): Uranus-ன் axis சுமார் 98 degree சாய்ந்துள்ளது; அதனால் அது பக்கவாட்டில் உருளும் பந்து போலச் சுழல்கிறது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 3,
+          "explanation": "The assertion is false: Uranus, like Venus, rotates from East to West, opposite to the Earth. The reason is true: its axis is tilted by about 98 degrees, so it seems to roll on its side. Venus and Uranus are the two planets with this East to West rotation.\n\nகூற்று தவறு: Venus போலவே Uranus-உம் East to West சுழல்கிறது; அது Earth-க்கு எதிர்த்திசை. காரணம் சரி: அதன் axis சுமார் 98 degree சாய்ந்திருப்பதால் அது பக்கவாட்டில் உருளுவது போலத் தெரிகிறது. East to West சுழலும் இரு planets Venus, Uranus.",
+          "source_ref": "GEO-01 one-liners sheet, fact 20 (Uranus) and fact 14 (Venus Retrograde & Long Day); GEO-01 narration block_011",
+          "label": "practice",
+          "origin": "rewritten:T01-Q24"
+        },
+        {
+          "id": "GEO-01-a-33",
+          "topic": "GEO-01",
+          "concept": "ice_giants",
+          "qtype": "tricky",
+          "question": "Which SINGLE planet satisfies ALL THREE criteria simultaneously: (1) orbits outside the Asteroid Belt, (2) spins East-to-West (retrograde), and (3) is classified as an Ice Giant?\n\n(1) சிறுகோள் பட்டைக்கு வெளியே சுற்றுவது, (2) கிழக்கிலிருந்து மேற்காக எதிர்த்திசையில் சுழல்வது, (3) பனிப் பெருங்கோள் (Ice Giant) ஆகிய மூன்று நிபந்தனைகளையும் ஒரே நேரத்தில் பூர்த்தி செய்யும் கோள் எது?",
+          "options": [
+            "Venus / வெள்ளி",
+            "Neptune / நெப்டியூன்",
+            "Saturn / சனி",
+            "Uranus / யுரேனஸ்"
+          ],
+          "correct": 3,
+          "explanation": "Take the three conditions one by one. Venus rotates East to West but is a rocky Inner planet. Neptune is an Ice Giant beyond the Asteroid Belt, but it is not one of the two planets that rotate East to West. Saturn is a Gas Giant. Only Uranus is an Ice Giant, lies beyond the belt and rotates East to West.\n\nமூன்று நிபந்தனைகளையும் ஒவ்வொன்றாகப் பாருங்கள். Venus, East to West சுழல்கிறது; ஆனால் அது பாறையால் ஆன Inner planet. Neptune, Asteroid Belt-க்கு வெளியே உள்ள Ice Giant; ஆனால் East to West சுழலும் இரு planets-ல் அது இல்லை. Saturn ஒரு Gas Giant. Ice Giant ஆகவும், belt-க்கு வெளியிலும், East to West சுழல்வதாகவும் இருப்பது Uranus மட்டுமே.",
+          "source_ref": "GEO-01 one-liners sheet, fact 20 (Uranus) and fact 11 (Planet Architecture & Ring Systems); GEO-01 narration block_011",
+          "label": "practice",
+          "origin": "video_mcq:T01-Q40"
+        },
+        {
+          "id": "GEO-01-a-34",
+          "topic": "GEO-01",
+          "concept": "ice_giants",
+          "qtype": "standard",
+          "question": "Which planet was discovered by William Herschel on 13 March 1781?\n\n1781 மார்ச் 13 அன்று William Herschel கண்டுபிடித்த planet எது?",
+          "options": [
+            "Neptune",
+            "Saturn",
+            "Uranus",
+            "Jupiter"
+          ],
+          "correct": 2,
+          "explanation": "William Herschel discovered Uranus, the 7th planet, on 13 March 1781. Neptune is the tempting wrong answer because it is the other Ice Giant taught alongside Uranus, but the lesson names Herschel only with Uranus.\n\nWilliam Herschel, 7-வது planet ஆன Uranus-ஐ 1781 மார்ச் 13 அன்று கண்டுபிடித்தார். Uranus-உடன் சேர்த்துக் கற்பிக்கப்படும் மற்றொரு Ice Giant என்பதால் Neptune ஏமாற்றும் தவறான விடை; ஆனால் பாடம் Herschel-ஐ Uranus-உடன் மட்டுமே இணைக்கிறது.",
+          "source_ref": "GEO-01 one-liners sheet, fact 20 (Uranus); GEO-01 narration block_011",
+          "label": "practice",
+          "origin": "rewritten:T01-Q33"
+        },
+        {
+          "id": "GEO-01-a-35",
+          "topic": "GEO-01",
+          "concept": "pluto_dwarf",
+          "qtype": "standard",
+          "question": "Which of the five Dwarf Planets announced by the IAU lies in the Asteroid Belt?\n\nIAU அறிவித்த ஐந்து Dwarf Planets-ல் Asteroid Belt-ல் உள்ளது எது?",
+          "options": [
+            "Pluto",
+            "Eris",
+            "Ceres",
+            "Makemake"
+          ],
+          "correct": 2,
+          "explanation": "The five Dwarf Planets of the IAU are Pluto, Ceres, Eris, Haumea and Makemake, and of these it is Ceres that lies in the Asteroid Belt. Pluto is the tempting wrong answer, but it goes round the Sun far out in the Kuiper Belt.\n\nIAU-வின் ஐந்து Dwarf Planets: Pluto, Ceres, Eris, Haumea, Makemake; இவற்றில் Asteroid Belt-ல் இருப்பது Ceres. Pluto ஏமாற்றும் தவறான விடை; ஆனால் அது வெகு தொலைவில் Kuiper Belt-ல் Sun-ஐச் சுற்றுகிறது.",
+          "source_ref": "GEO-01 one-liners sheet, fact 23 (Five Official Dwarf Planets); GEO-01 narration block_012",
+          "label": "practice",
+          "origin": "rewritten:T01-Q15"
+        },
+        {
+          "id": "GEO-01-a-36",
+          "topic": "GEO-01",
+          "concept": "pluto_dwarf",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): In 2006, the International Astronomical Union (IAU) demoted Pluto from full planet status to a Dwarf Planet.\nReason (R): Although Pluto orbits the Sun and is nearly spherical, it failed IAU Rule 3 by not clearing other icy objects from its Kuiper Belt orbital neighbourhood.\n\nகூற்று (Assertion - A): 2006-ல் சர்வதேச வானியல் ஒன்றியம் (IAU) ப்ளூட்டோவை கோள் பட்டியலிலிருந்து குறுங்கோளாகத் தரம் இறக்கியது.\nகாரணம் (Reason - R): ப்ளூட்டோ சூரியனைச் சுற்றி உருண்டையாக இருந்தாலும், கைப்பர் பெல்ட் பாதையில் உள்ள பிற பனிப் பொருட்களை அகற்றாததால் IAU விதி 3-ல் தோல்வியடைந்தது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true, and the reason is exactly why the assertion happened. Of the three IAU rules of 2006, Pluto passes two: it orbits the Sun and it is nearly round. It fails the third, clearing the neighbourhood around its orbit, because it goes round along with thousands of icy objects in the Kuiper Belt; so it was made a Dwarf Planet.\n\nஇரண்டும் சரி; கூற்றில் சொன்னது நடந்ததற்கான காரணம் அதுவே. 2006-ல் IAU அறிவித்த மூன்று விதிகளில் Pluto இரண்டில் தேறுகிறது: அது Sun-ஐச் சுற்றுகிறது, கிட்டத்தட்ட உருண்டையாக உள்ளது. தன் orbit-ஐச் சுற்றியுள்ள பகுதியைச் சுத்தம் செய்திருக்க வேண்டும் என்ற மூன்றாவது விதியில் அது தோற்கிறது; ஏனெனில் Kuiper Belt-ல் ஆயிரக்கணக்கான பனிப் பொருட்களுடன் சேர்ந்து சுற்றுகிறது. அதனால் அது Dwarf Planet ஆக்கப்பட்டது.",
+          "source_ref": "GEO-01 one-liners sheet, fact 22 (Pluto & IAU 2006 Demotion); GEO-01 narration block_012",
+          "label": "practice",
+          "origin": "video_mcq:T01-Q21"
+        },
+        {
+          "id": "GEO-01-a-37",
+          "topic": "GEO-01",
+          "concept": "comets_meteors",
+          "qtype": "conceptual",
+          "question": "In which direction does the tail of a Comet point?\n\nஒரு Comet-ன் வால் (tail) எந்தத் திசையில் இருக்கும்?",
+          "options": [
+            "Always towards the Sun / எப்போதும் Sun-ஐ நோக்கி",
+            "Always away from the Sun / எப்போதும் Sun-க்கு எதிர்த்திசையில்",
+            "Always behind the Comet, along the path it has travelled / எப்போதும் Comet-க்குப் பின்னால், அது வந்த பாதையில்",
+            "Always towards the Earth / எப்போதும் Earth-ஐ நோக்கி"
+          ],
+          "correct": 1,
+          "explanation": "The Sun's heat and the solar wind melt the ice of the Comet and push the material away, so the tail always points in the direction opposite to the Sun. \"Behind the Comet along its path\" is the natural guess, but the tail is set by where the Sun is, not by the direction of travel.\n\nSun-ன் வெப்பமும் solar wind-உம் Comet-ன் பனியை உருக்கி அந்தப் பொருளைத் தள்ளுகின்றன; அதனால் வால் எப்போதும் Sun-க்கு எதிர்த்திசையில் இருக்கும். \"Comet-க்குப் பின்னால், அது வந்த பாதையில்\" என்பது இயல்பான ஊகம்; ஆனால் வாலின் திசையைத் தீர்மானிப்பது Sun இருக்கும் இடம், பயணத் திசை அல்ல.",
+          "source_ref": "GEO-01 one-liners sheet, fact 24 (Asteroids vs Comets); GEO-01 narration block_013",
+          "label": "practice",
+          "origin": "rewritten:T01-Q16"
+        },
+        {
+          "id": "GEO-01-a-38",
+          "topic": "GEO-01",
+          "concept": "comets_meteors",
+          "qtype": "standard",
+          "question": "Halley's Comet was last seen in 1986. In which year will it be seen next?\n\nHalley's Comet கடைசியாக 1986-ல் தெரிந்தது. அடுத்து எந்த ஆண்டில் தெரியும்?",
+          "options": [
+            "2036",
+            "2050",
+            "2061",
+            "2086"
+          ],
+          "correct": 2,
+          "explanation": "Halley's Comet is seen about once in every 76 years; after 1986 the next appearance is in 2061. 2050 is the tempting wrong answer because it looks like a round figure near the right one. 2036 and 2086 come from using 50 or 100 years instead of 76.\n\nHalley's Comet சுமார் 76 ஆண்டுகளுக்கு ஒரு முறை தெரியும்; 1986-க்குப் பிறகு அடுத்தது 2061. சரியான விடைக்கு அருகிலுள்ள முழு எண் போலத் தோன்றுவதால் 2050 ஏமாற்றும் தவறான விடை. 76-க்குப் பதிலாக 50 அல்லது 100 ஆண்டுகளைப் பயன்படுத்தினால் 2036, 2086 வரும்.",
+          "source_ref": "GEO-01 one-liners sheet, fact 25 (Halley's Comet Cycle); GEO-01 narration block_013",
+          "label": "practice",
+          "origin": "rewritten:T01-Q20"
+        },
+        {
+          "id": "GEO-01-a-39",
+          "topic": "GEO-01",
+          "concept": "comets_meteors",
+          "qtype": "standard",
+          "question": "Lonar Lake in Maharashtra was formed by:\n\nMaharashtra-வில் உள்ள Lonar Lake உருவானது எதனால்?",
+          "options": [
+            "the fall of a large Meteorite / ஒரு பெரிய Meteorite விழுந்ததால்",
+            "the melting of a glacier / ஒரு பனியாறு (glacier) உருகியதால்",
+            "the tail of a Comet touching the Earth / ஒரு Comet-ன் வால் Earth-ஐத் தொட்டதால்",
+            "a river changing its course / ஓர் ஆறு தன் பாதையை மாற்றியதால்"
+          ],
+          "correct": 0,
+          "explanation": "Lonar Lake is a crater lake made when a large Meteorite fell there. A Meteorite is the piece that does not burn up fully and reaches the ground. A Comet is a different body, a ball of ice, dust and rock, and its tail does not make craters.\n\nLonar Lake என்பது ஒரு பெரிய Meteorite விழுந்ததால் உருவான crater ஏரி. முழுவதும் எரியாமல் தரையை வந்தடையும் துண்டுதான் Meteorite. Comet என்பது வேறு பொருள்: ice, dust, rock-ஆல் ஆன பந்து; அதன் வால் crater-களை உருவாக்காது.",
+          "source_ref": "GEO-01 one-liners sheet, fact 26 (Meteoroid, Meteor, Meteorite & Lonar Lake); GEO-01 narration block_013",
+          "label": "practice",
+          "origin": "rewritten:T01-Q25"
+        },
+        {
+          "id": "GEO-01-a-40",
+          "topic": "GEO-01",
+          "concept": "comets_meteors",
+          "qtype": "standard",
+          "question": "Match List I with List II:\nA. Meteoroid\nB. Meteor\nC. Meteorite\n1. Burns by friction on entering the Earth's atmosphere and is seen as a \"Shooting Star\"\n2. A small piece of rock floating in space\n3. Does not burn up fully and falls on the ground\n\nபட்டியல் I-ஐ பட்டியல் II-உடன் பொருத்துக:\nA. Meteoroid\nB. Meteor\nC. Meteorite\n1. Earth-ன் atmosphere-க்குள் நுழையும்போது friction-ஆல் எரிந்து \"Shooting Star\" ஆகத் தெரிவது\n2. Space-ல் மிதக்கும் சிறிய பாறைத் துண்டு\n3. முழுவதும் எரியாமல் தரையில் வந்து விழுவது",
+          "options": [
+            "A-1, B-2, C-3",
+            "A-2, B-3, C-1",
+            "A-3, B-1, C-2",
+            "A-2, B-1, C-3"
+          ],
+          "correct": 3,
+          "explanation": "The same piece of rock gets three names by where it is: in space it is a Meteoroid; burning in the atmosphere it is a Meteor, the \"Shooting Star\"; if it survives and lands it is a Meteorite. The usual mistake is to call the burning streak a Meteorite; the \"-ite\" is the one on the ground.\n\nஒரே பாறைத் துண்டுக்கு, அது இருக்கும் இடத்தைப் பொறுத்து மூன்று பெயர்கள்: space-ல் இருக்கும்போது Meteoroid; atmosphere-ல் எரியும்போது Meteor, அதாவது \"Shooting Star\"; தப்பித்துத் தரையில் விழுந்தால் Meteorite. எரியும் ஒளிக்கோட்டை Meteorite என்று சொல்வதே வழக்கமான தவறு; \"-ite\" என்பது தரையில் விழுந்தது.",
+          "source_ref": "GEO-01 one-liners sheet, fact 26 (Meteoroid, Meteor, Meteorite & Lonar Lake); GEO-01 narration block_013",
+          "label": "practice",
+          "origin": "rewritten:T01-Q31"
+        },
+        {
+          "id": "GEO-01-a-41",
+          "topic": "GEO-01",
+          "concept": "exam_traps",
+          "qtype": "standard",
+          "question": "Match List I (Planet) with List II (what it is known for):\nA. Venus\nB. Jupiter\nC. Saturn\nD. Uranus\n1. Coldest planet\n2. Least dense planet\n3. Shortest day\n4. A day longer than its year\n\nபட்டியல் I (Planet)-ஐ பட்டியல் II (அதன் சிறப்பு)-உடன் பொருத்துக:\nA. Venus\nB. Jupiter\nC. Saturn\nD. Uranus\n1. மிகக் குளிரான planet\n2. மிகக் குறைந்த அடர்த்தி கொண்ட planet\n3. மிகக் குறுகிய நாள்\n4. ஆண்டை விட நீளமான நாள்",
+          "options": [
+            "A-4, B-3, C-2, D-1",
+            "A-3, B-4, C-1, D-2",
+            "A-4, B-2, C-3, D-1",
+            "A-1, B-3, C-2, D-4"
+          ],
+          "correct": 0,
+          "explanation": "Venus takes 243 days to turn once but only 225 days to go round the Sun, so its day is longer than its year. Jupiter has the shortest day, 9.9 hours. Saturn is the least dense planet. Uranus is the coldest at about minus 224 °C, even though Neptune is farther away; farthest and coldest are two different planets.\n\nVenus ஒரு முறை சுழல 243 நாட்கள், ஆனால் Sun-ஐச் சுற்ற 225 நாட்கள் மட்டுமே; எனவே அதன் நாள் அதன் ஆண்டை விட நீளம். Jupiter-ன் நாள் மிகக் குறுகியது, 9.9 மணி நேரம். Saturn மிகக் குறைந்த அடர்த்தி கொண்ட planet. Neptune இன்னும் தொலைவில் இருந்தாலும், சுமார் minus 224 °C உடன் மிகக் குளிரானது Uranus; மிகத் தொலைவானதும் மிகக் குளிரானதும் வெவ்வேறு planets.",
+          "source_ref": "GEO-01 one-liners sheet, fact 14 (Venus Retrograde & Long Day), fact 18 (Jupiter), fact 19 (Saturn) and fact 20 (Uranus); GEO-01 narration block_014, block_015",
+          "label": "practice",
+          "origin": "rewritten:T01-Q29"
+        }
+      ]
+    }
+  ]
+}

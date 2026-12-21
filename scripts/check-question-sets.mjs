@@ -30,7 +30,7 @@ const JUNK = [/the exact inverse of/i, /^neither .* nor .* govern/i, /only holds
 
 const schedule = fs.existsSync(C('schedule.json')) ? read(C('schedule.json')) : { days: [], tasks: [] }
 const calendar = fs.existsSync(C('calendar.json')) ? read(C('calendar.json')) : {}
-const topicsOn = (paper, day) => schedule.tasks.filter((t) => t.course_key === paper && t.day_no === day && t.kind !== 'mock' && t.kind !== 'drill' && t.code).map((t) => t.code)
+const topicsOn = (paper, day) => schedule.tasks.filter((t) => t.course_key === paper && t.day_no === day && t.kind !== 'mock' && t.kind !== 'drill' && t.status !== 'to_build' && t.code).map((t) => t.code)
 const addDays = (date, n) => { const d = new Date(date + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10) }
 // The two papers start on different dates, so the test is keyed by calendar date, not by day number.
 export function dayNoOn(paper, date) {

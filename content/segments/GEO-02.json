@@ -1,0 +1,560 @@
+{
+  "code": "GEO-02",
+  "title": "Earth, Latitudes, Longitudes, IST & IDL",
+  "paper": "p2",
+  "language": "ta",
+  "video_file": "centumania-lesson-02-earth-latlong-1080p-v2.mp4",
+  "video_seconds": 1194,
+  "parts": [
+    {
+      "key": "GEO-02-a",
+      "title": "Earth, Latitudes, Longitudes, IST & IDL",
+      "start_s": 0,
+      "end_s": 1194,
+      "concepts": [
+        {
+          "key": "earth_basics",
+          "title": "Earth-ன் அடிப்படை அளவுகள், Geoid வடிவம், Perihelion (January 3) – Aphelion (July 4)",
+          "start_s": 0,
+          "end_s": 105
+        },
+        {
+          "key": "rotation",
+          "title": "Rotation: West to East, 23h 56m 4.09s, வேகம் (Equator 1,670 km/h – Poles 0), Coriolis விசை, விளைவுகள்",
+          "start_s": 105,
+          "end_s": 211
+        },
+        {
+          "key": "revolution",
+          "title": "Revolution, 23.5° Axial Tilt, Seasons, Solstices (June 21, December 22), Equinoxes (March 21, September 23)",
+          "start_s": 211,
+          "end_s": 334
+        },
+        {
+          "key": "latitudes",
+          "title": "Latitudes (Parallels): 181 கோடுகள், Great Circle, 1° = 111 km, 5 முக்கிய Parallels, Horse Latitudes",
+          "start_s": 334,
+          "end_s": 457
+        },
+        {
+          "key": "longitudes_time",
+          "title": "Longitudes (Meridians), Prime Meridian, 180° கோடு, Time கணக்கு: 15° = 1 hour, 1° = 4 minutes",
+          "start_s": 457,
+          "end_s": 585
+        },
+        {
+          "key": "ist",
+          "title": "Indian Standard Time: 82°30'E, Mirzapur, GMT + 5:30, 5 மாநிலங்கள், Gujarat – Arunachal 2 மணி நேர வித்தியாசம்",
+          "start_s": 585,
+          "end_s": 707
+        },
+        {
+          "key": "idl",
+          "title": "International Date Line (180°): Zig-zag பாதை, நாள் Gain / Lose விதி",
+          "start_s": 707,
+          "end_s": 815
+        },
+        {
+          "key": "tropics",
+          "title": "Tropic of Cancer (8 இந்திய மாநிலங்கள், Mahi நதி) மற்றும் Tropic of Capricorn (10 நாடுகள், Limpopo நதி)",
+          "start_s": 815,
+          "end_s": 936
+        },
+        {
+          "key": "equator_pm",
+          "title": "Equator (13 நாடுகள், Congo நதி), Prime Meridian நாடுகள், சந்திப்புப் புள்ளிகள், Africa-வின் சிறப்பு",
+          "start_s": 936,
+          "end_s": 1062
+        }
+      ],
+      "questions": [
+        {
+          "id": "GEO-02-a-01",
+          "topic": "GEO-02",
+          "concept": "earth_basics",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Earth is at Perihelion, its closest point to the Sun (about 147 million km), on January 3.\n2. Earth is an oblate spheroid: slightly flattened at the Equator and bulging at the Poles.\n3. Earth's equatorial circumference is about 40,075 km.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Earth சூரியனுக்கு மிக அருகில் (சுமார் 147 million km) வரும் Perihelion நாள் January 3.\n2. Earth ஒரு Oblate Spheroid: Equator பகுதியில் சற்றுத் தட்டையாகவும், Poles-ல் அகலமாகவும் இருக்கும்.\n3. Earth-ன் Equatorial Circumference சுமார் 40,075 km.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+            "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3"
+          ],
+          "correct": 2,
+          "explanation": "Statements 1 and 3 are correct. Statement 2 swaps the two ends: the Earth is flattened at the Poles and bulges at the Equator, which is what makes it an oblate spheroid or geoid. The swap of \"flattened\" and \"bulging\" is the trap.\n\nகூற்று 1, 3 சரி. கூற்று 2-ல் இரண்டு இடங்களும் மாற்றிப் போடப்பட்டுள்ளன: Earth தட்டையாக இருப்பது Poles-ல்; அகலமாக இருப்பது Equator பகுதியில். அதனால்தான் அதை Oblate Spheroid அல்லது Geoid என்கிறோம். \"தட்டை\" – \"அகலம்\" இடமாற்றமே இங்குள்ள பொறி.",
+          "source_ref": "GEO-02 One-Liners facts 1–2; narration block_001 (30–103 s)",
+          "label": "practice",
+          "origin": "rewritten:T02-Q01"
+        },
+        {
+          "id": "GEO-02-a-02",
+          "topic": "GEO-02",
+          "concept": "earth_basics",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Earth's distance from the Sun varies between ~147 million km on January 3 (Perihelion) and ~152 million km on July 4 (Aphelion).\nReason (R): Earth is an oblate spheroid (geoid) with an equatorial circumference of ~40,075 km and surface area of ~510 million sq km.\n\nகூற்று (Assertion - A): Earth-க்கும் Sun-க்கும் உள்ள தூரம் January 3-ல் ~147 million km (Perihelion) ஆகவும், July 4-ல் ~152 million km (Aphelion) ஆகவும் மாறுபடுகிறது.\nகாரணம் (Reason - R): Earth ~40,075 km Equatorial Circumference-உம் ~510 million sq km பரப்பளவும் கொண்ட Oblate Spheroid (Geoid) வடிவம் உடையது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both facts are true and both are taught in this lesson. But the shape and size of the Earth do not make its distance from the Sun change; that happens because the Earth moves around the Sun on an elliptical path. So R is true without being the explanation of A.\n\nஇரண்டும் உண்மை; இரண்டும் இந்தப் பாடத்தில் சொல்லப்பட்டவை. ஆனால் Earth-ன் வடிவமோ அளவோ Sun-லிருந்து அதன் தூரத்தை மாற்றுவதில்லை; Earth ஒரு elliptical (நீள்வட்ட) பாதையில் Sun-ஐச் சுற்றுவதால்தான் தூரம் மாறுகிறது. எனவே R சரியானது; ஆனால் A-க்கான விளக்கம் அல்ல.",
+          "source_ref": "GEO-02 One-Liners facts 1–2; narration block_001 (39–103 s)",
+          "label": "practice",
+          "origin": "video_mcq:T02-Q18"
+        },
+        {
+          "id": "GEO-02-a-03",
+          "topic": "GEO-02",
+          "concept": "rotation",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Earth rotates on its axis from West to East, and one rotation takes 23 hours 56 minutes 4.09 seconds.\n2. The speed of rotation is highest at the Poles (about 1,670 km/h) and falls to zero at the Equator.\n3. Because of rotation, every 15° of longitude makes a time difference of 4 minutes.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Earth தன் axis-ல் West-லிருந்து East-ஆகச் சுழல்கிறது; ஒரு முழு Rotation-க்கு 23 hours 56 minutes 4.09 seconds ஆகும்.\n2. Rotation வேகம் Poles-ல் மிக அதிகம் (சுமார் 1,670 km/h); Equator-ல் அது zero ஆகிவிடும்.\n3. Rotation காரணமாக, ஒவ்வொரு 15° longitude-க்கும் 4 நிமிட time difference உருவாகிறது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+            "1 only / 1 மட்டும்",
+            "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3"
+          ],
+          "correct": 1,
+          "explanation": "Only statement 1 is correct. Statement 2 is reversed: the speed is about 1,670 km/h at the Equator and zero at the Poles. Statement 3 mixes two rules: 15° of longitude makes 1 hour; 4 minutes is the difference for 1°.\n\nகூற்று 1 மட்டுமே சரி. கூற்று 2 தலைகீழாக உள்ளது: வேகம் Equator-ல் சுமார் 1,670 km/h; Poles-ல் zero. கூற்று 3 இரண்டு விதிகளைக் கலக்கிறது: 15° longitude-க்கு 1 மணி நேரம்; 4 நிமிடம் என்பது 1°-க்கான வித்தியாசம்.",
+          "source_ref": "GEO-02 One-Liners facts 3–5; narration block_002 (128–190 s)",
+          "label": "practice",
+          "origin": "rewritten:T02-Q02"
+        },
+        {
+          "id": "GEO-02-a-04",
+          "topic": "GEO-02",
+          "concept": "rotation",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Free-moving winds and ocean currents deflect to the right in the Northern Hemisphere and to the left in the Southern Hemisphere.\nReason (R): This Coriolis deflection arises solely from the gravitational tug of the Moon on Earth's upper atmosphere.\n\nகூற்று (Assertion - A): காற்றும் ocean currents-உம் Northern Hemisphere-ல் வலது பக்கமும், Southern Hemisphere-ல் இடது பக்கமும் விலகுகின்றன.\nகாரணம் (Reason - R): இந்த Coriolis விலகல், நிலவின் ஈர்ப்பு விசை Earth-ன் வளிமண்டலத்தை இழுப்பதால் மட்டுமே உருவாகிறது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 2,
+          "explanation": "A is true: right in the Northern Hemisphere, left in the Southern. R is false: the Coriolis force comes from the Earth's rotation on its axis. The Moon's pull, together with the Sun's, is linked in the lesson to the daily tides, not to this deflection.\n\nA சரி: Northern Hemisphere-ல் வலது, Southern Hemisphere-ல் இடது. R தவறு: Coriolis விசை Earth-ன் Rotation-ஆல் உருவாகிறது. நிலவு மற்றும் Sun-ன் ஈர்ப்பு விசை பாடத்தில் daily tides-உடன் தொடர்புபடுத்தப்படுகிறது; இந்த விலகலுடன் அல்ல.",
+          "source_ref": "GEO-02 One-Liners fact 5; narration block_002 (191–210 s)",
+          "label": "practice",
+          "origin": "video_mcq:T02-Q27"
+        },
+        {
+          "id": "GEO-02-a-05",
+          "topic": "GEO-02",
+          "concept": "rotation",
+          "qtype": "conceptual",
+          "question": "Which of the following is NOT listed in the lesson as a result of the Earth's rotation?\n\nபின்வருவனவற்றில் எது Earth-ன் Rotation-ன் விளைவாகப் பாடத்தில் சொல்லப்படவில்லை?",
+          "options": [
+            "Day and night following each other every day / தினமும் பகலும் இரவும் மாறி மாறி வருவது",
+            "The change of seasons through the year / வருடம் முழுவதும் seasons மாறுவது",
+            "The turning of winds and ocean currents by the Coriolis force / Coriolis விசையால் காற்றும் ocean currents-உம் திசை திரும்புவது",
+            "A time difference of one hour for every 15° of longitude / ஒவ்வொரு 15° longitude-க்கும் ஒரு மணி நேர time difference"
+          ],
+          "correct": 1,
+          "explanation": "Rotation gives day and night, the one-hour difference per 15° of longitude, the Coriolis force and the daily tides. Seasons are not on that list: they come from the Earth's revolution around the Sun together with its 23.5° axial tilt. Putting seasons under rotation is the common mistake.\n\nRotation-ஆல் கிடைப்பவை: பகல்–இரவு, 15° longitude-க்கு ஒரு மணி நேர வித்தியாசம், Coriolis விசை, daily tides. Seasons இந்தப் பட்டியலில் இல்லை: அவை Earth-ன் Revolution-உம் 23.5° Axial Tilt-உம் சேர்ந்ததால் உருவாகின்றன. Seasons-ஐ Rotation-ன் கீழ் வைப்பதுதான் வழக்கமான தவறு.",
+          "source_ref": "GEO-02 One-Liners facts 5 and 7; narration block_002 (180–210 s)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "GEO-02-a-06",
+          "topic": "GEO-02",
+          "concept": "revolution",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. On December 22, Australia has its shortest day and the peak of its winter.\n2. On March 21 and September 23 the Sun is overhead at the Equator, and day and night are equal everywhere.\n3. On June 21 the Sun is overhead at the Tropic of Cancer, and the Northern Hemisphere has its longest day.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. December 22 அன்று Australia-வில் வருடத்தின் மிகச் சிறிய பகலும் கடும் குளிர்காலமும் நிலவும்.\n2. March 21 மற்றும் September 23 அன்று சூரிய ஒளி நேராக Equator மேல் விழும்; உலகம் முழுவதும் பகலும் இரவும் சமம்.\n3. June 21 அன்று சூரிய ஒளி நேராக Tropic of Cancer மேல் விழும்; Northern Hemisphere-ல் வருடத்தின் மிக நீளமான பகல்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்"
+          ],
+          "correct": 3,
+          "explanation": "Statements 2 and 3 are correct. Statement 1 is the hemisphere trap: on December 22 the Sun is overhead at the Tropic of Capricorn, so the Northern Hemisphere has its shortest day while Australia, in the Southern Hemisphere, is in high summer.\n\nகூற்று 2, 3 சரி. கூற்று 1 Hemisphere பொறி: December 22 அன்று சூரிய ஒளி நேராக Tropic of Capricorn மேல் விழுகிறது; அதனால் மிகச் சிறிய பகல் Northern Hemisphere-க்கு; Southern Hemisphere-ல் உள்ள Australia-வில் அன்று கடும் கோடை.",
+          "source_ref": "GEO-02 One-Liners facts 8–10; narration block_003 (273–326 s)",
+          "label": "practice",
+          "origin": "rewritten:T02-Q05"
+        },
+        {
+          "id": "GEO-02-a-07",
+          "topic": "GEO-02",
+          "concept": "revolution",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Earth experiences recurring seasonal cycles — Summer, Autumn, Winter, and Spring — throughout the year.\nReason (R): These seasonal transitions are driven primarily by Earth's daily 24-hour rotation on its axis rather than its revolution and 23.5° axial tilt.\n\nகூற்று (Assertion - A): Earth-ல் வருடம் முழுவதும் Summer, Autumn, Winter, Spring ஆகிய seasons தொடர்ந்து மாறி மாறி வருகின்றன.\nகாரணம் (Reason - R): இந்த seasons மாற்றத்துக்கு முதன்மைக் காரணம் Earth-ன் Revolution-உம் 23.5° Axial Tilt-உம் அல்ல; அதன் தினசரி 24 மணி நேர Rotation-தான்.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 2,
+          "explanation": "A is true. R is false: the daily rotation gives day and night, while the seasons come from the revolution around the Sun combined with the 23.5° axial tilt. The question tests whether rotation and revolution are kept apart.\n\nA சரி. R தவறு: தினசரி Rotation தருவது பகல்–இரவு; seasons உருவாவது Sun-ஐச் சுற்றும் Revolution-உம் 23.5° Axial Tilt-உம் சேர்வதால். Rotation-ஐயும் Revolution-ஐயும் பிரித்து அறிகிறோமா என்பதே இங்கு சோதிக்கப்படுகிறது.",
+          "source_ref": "GEO-02 One-Liners fact 7; narration block_003 (251–272 s)",
+          "label": "practice",
+          "origin": "video_mcq:T02-Q19"
+        },
+        {
+          "id": "GEO-02-a-08",
+          "topic": "GEO-02",
+          "concept": "revolution",
+          "qtype": "application",
+          "question": "Suppose Earth's 23.5° axial tilt suddenly became 0° (strictly vertical to its orbital plane) while rotation and revolution continued normally. What would immediately happen?\n\nEarth-ன் Rotation-உம் Revolution-உம் வழக்கம்போலத் தொடர்ந்தாலும், அதன் 23.5° Axial Tilt திடீரென 0° ஆக நேராகிவிட்டால் உடனடியாக என்ன நிகழும்?",
+          "options": [
+            "Day and night would completely stop occurring anywhere on Earth / Earth-ல் பகல்–இரவு முற்றிலும் நின்றுவிடும்",
+            "Distinct seasonal cycles (Summer/Winter) would vanish, and days & nights would stay ~12 hours equal year-round / Seasons மாற்றம் மறைந்து, வருடம் முழுவதும் பகலும் இரவும் சுமார் 12 மணி நேரமாகச் சமமாக இருக்கும்",
+            "The Coriolis Force would disappear everywhere on Earth / Earth முழுவதும் Coriolis விசை மறைந்துவிடும்",
+            "The Sun would start rising in the West and setting in the East / Sun West-ல் உதித்து East-ல் மறையத் தொடங்கும்"
+          ],
+          "correct": 1,
+          "explanation": "The lesson ties the seasons and the changing length of day to the 23.5° tilt acting with the revolution. Without the tilt the Sun would stay overhead at the Equator all year, as it does on the equinox days, so there would be no seasons and day and night would stay equal. Day and night, the Coriolis force and sunrise in the East all come from rotation, which has not changed.\n\nSeasons-உம் பகல்–இரவு நீள மாற்றமும் Revolution-உடன் 23.5° Tilt சேர்வதால்தான் என்று பாடம் சொல்கிறது. Tilt இல்லையென்றால், Equinox நாட்களில் போல, சூரிய ஒளி வருடம் முழுவதும் Equator மேலேயே விழும்; seasons இருக்காது, பகலும் இரவும் சமமாகவே இருக்கும். பகல்–இரவு, Coriolis விசை, East-ல் சூரிய உதயம் ஆகியவை Rotation-ஆல் வருபவை; அது மாறவில்லை.",
+          "source_ref": "GEO-02 One-Liners facts 7 and 10; narration block_003 (251–326 s)",
+          "label": "practice",
+          "origin": "video_mcq:T02-Q36"
+        },
+        {
+          "id": "GEO-02-a-09",
+          "topic": "GEO-02",
+          "concept": "latitudes",
+          "qtype": "standard",
+          "question": "Match List I (latitude feature) with List II (value):\nA. Tropic of Capricorn\nB. Arctic Circle\nC. Horse Latitudes\nD. Distance between two neighbouring 1° latitudes\n1. About 111 km\n2. 66.5° N\n3. 23.5° S\n4. 30° to 35° N and S\n\nபட்டியல் I (Latitude அம்சம்) உடன் பட்டியல் II (அளவு) பொருத்துக:\nA. Tropic of Capricorn\nB. Arctic Circle\nC. Horse Latitudes\nD. அடுத்தடுத்த இரண்டு 1° latitudes-க்கு இடையிலான தூரம்\n1. சுமார் 111 km\n2. 66.5° N\n3. 23.5° S\n4. 30° முதல் 35° N மற்றும் S",
+          "options": [
+            "A-2, B-3, C-4, D-1",
+            "A-3, B-2, C-1, D-4",
+            "A-4, B-2, C-3, D-1",
+            "A-3, B-2, C-4, D-1"
+          ],
+          "correct": 3,
+          "explanation": "The Tropic of Capricorn is 23.5° S, the Arctic Circle is 66.5° N, the Horse Latitudes lie between 30° and 35° North and South, and one degree of latitude is always about 111 km. The tempting mistake is to give 23.5° S to the Arctic Circle and 66.5° N to the Tropic of Capricorn.\n\nTropic of Capricorn 23.5° S; Arctic Circle 66.5° N; Horse Latitudes 30° முதல் 35° North மற்றும் South; 1° latitude எப்போதும் சுமார் 111 km. Arctic Circle-க்கு 23.5° S என்றும் Tropic of Capricorn-க்கு 66.5° N என்றும் மாற்றிப் பொருத்துவதே எளிதில் நிகழும் தவறு.",
+          "source_ref": "GEO-02 One-Liners facts 12–13; narration block_004 (413–457 s)",
+          "label": "practice",
+          "origin": "rewritten:T02-Q31"
+        },
+        {
+          "id": "GEO-02-a-10",
+          "topic": "GEO-02",
+          "concept": "latitudes",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Counting the Equator, there are 181 parallels of latitude in all.\n2. Among the parallels of latitude, only the Equator is a Great Circle.\n3. The distance between two neighbouring 1° parallels becomes smaller and smaller towards the Poles.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Equator-ஐயும் சேர்த்து மொத்தம் 181 latitudes (parallels) உள்ளன.\n2. Latitudes-ல் Equator மட்டுமே Great Circle.\n3. அடுத்தடுத்த இரண்டு 1° latitudes-க்கு இடையிலான தூரம் Poles நோக்கிச் செல்லச் செல்லக் குறைந்துகொண்டே போகும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+            "1 only / 1 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3"
+          ],
+          "correct": 0,
+          "explanation": "Statements 1 and 2 are correct. Statement 3 confuses two different things: the circles of latitude get smaller towards the Poles, but the gap between one parallel and the next stays the same, about 111 km for every degree. It is the meridians of longitude whose spacing shrinks.\n\nகூற்று 1, 2 சரி. கூற்று 3 இரண்டு வெவ்வேறு விஷயங்களைக் குழப்புகிறது: latitude வட்டங்களின் அளவு Poles நோக்கிச் சிறியதாகும்; ஆனால் ஒரு parallel-க்கும் அடுத்ததற்கும் உள்ள இடைவெளி மாறாது, ஒவ்வொரு degree-க்கும் சுமார் 111 km. இடைவெளி குறைவது longitudes (meridians)-ல்தான்.",
+          "source_ref": "GEO-02 One-Liners fact 12; narration block_004 (366–424 s)",
+          "label": "practice",
+          "origin": "rewritten:T02-Q07"
+        },
+        {
+          "id": "GEO-02-a-11",
+          "topic": "GEO-02",
+          "concept": "latitudes",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Regions between 30° and 35° North and South are historically nicknamed the 'Horse Latitudes' due to calm winds and dry high-pressure conditions.\nReason (R): Any two consecutive 1° parallels of latitude remain uniformly ~111 km apart from the Equator to the Poles.\n\nகூற்று (Assertion - A): 30° முதல் 35° North மற்றும் South பகுதிகள், அமைதியான காற்று மற்றும் வறண்ட high pressure நிலை காரணமாக 'Horse Latitudes' என்று அழைக்கப்படுகின்றன.\nகாரணம் (Reason - R): Equator முதல் Poles வரை, அடுத்தடுத்த இரண்டு 1° latitudes-க்கு இடையிலான தூரம் எப்போதும் ~111 km ஆகச் சமமாக இருக்கும்.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both statements are true. But the equal 111 km spacing of the parallels is a matter of measurement on the globe; it has nothing to do with the high pressure and calm winds that gave the Horse Latitudes their name. So R does not explain A.\n\nஇரண்டும் உண்மை. ஆனால் latitudes-க்கு இடையிலான சமமான 111 km இடைவெளி என்பது globe மீதான அளவீடு மட்டுமே; Horse Latitudes என்ற பெயருக்குக் காரணமான high pressure, அமைதியான காற்று ஆகியவற்றுடன் அதற்குத் தொடர்பில்லை. எனவே R என்பது A-க்கான விளக்கம் அல்ல.",
+          "source_ref": "GEO-02 One-Liners facts 12–13; narration block_004 (413–457 s)",
+          "label": "practice",
+          "origin": "video_mcq:T02-Q22"
+        },
+        {
+          "id": "GEO-02-a-12",
+          "topic": "GEO-02",
+          "concept": "longitudes_time",
+          "qtype": "conceptual",
+          "question": "How does the ground distance covered by 1° change from the Equator to the Poles, for latitude and for longitude?\n\nEquator-லிருந்து Poles நோக்கிச் செல்லும்போது, 1° latitude-க்கான தூரமும் 1° longitude-க்கான தூரமும் எவ்வாறு மாறுகின்றன?",
+          "options": [
+            "Both stay the same, about 111 km, everywhere / இரண்டும் எல்லா இடத்திலும் சுமார் 111 km ஆகவே இருக்கும்",
+            "1° of latitude shrinks to zero at the Poles; 1° of longitude stays about 111 km / 1° latitude தூரம் Poles-ல் zero ஆகும்; 1° longitude தூரம் சுமார் 111 km ஆகவே இருக்கும்",
+            "1° of latitude stays about 111 km; 1° of longitude shrinks from about 111.3 km at the Equator to zero at the Poles / 1° latitude தூரம் சுமார் 111 km ஆகவே இருக்கும்; 1° longitude தூரம் Equator-ல் சுமார் 111.3 km-லிருந்து குறைந்து Poles-ல் zero ஆகும்",
+            "Both shrink to zero at the Poles / இரண்டும் Poles-ல் zero ஆகும்"
+          ],
+          "correct": 2,
+          "explanation": "Meridians are semicircles that all meet at the Poles, so the gap between them narrows: about 111.3 km at the Equator, 96.5 km at 30°, and zero at the Poles. Parallels of latitude never meet, so one degree of latitude stays about 111 km. Giving the shrinking distance to latitude is the usual slip.\n\nMeridians எல்லாம் Poles-ல் ஒன்று சேரும் semi circles; அதனால் அவற்றுக்கு இடையிலான இடைவெளி குறைகிறது: Equator-ல் சுமார் 111.3 km, 30°-ல் 96.5 km, Poles-ல் zero. Latitudes ஒருபோதும் சந்திப்பதில்லை; ஆகவே 1° latitude எப்போதும் சுமார் 111 km. குறையும் தூரத்தை latitude-க்குக் கொடுத்துவிடுவதுதான் வழக்கமான தவறு.",
+          "source_ref": "GEO-02 One-Liners facts 12 and 14; narration block_005 (479–508 s)",
+          "label": "practice",
+          "origin": "rewritten:T02-Q08"
+        },
+        {
+          "id": "GEO-02-a-13",
+          "topic": "GEO-02",
+          "concept": "longitudes_time",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. The distance covered by 1° of longitude is about 111.3 km at every latitude.\n2. Moving west from Greenwich, the local time goes ahead by 4 minutes for every 1° of longitude.\n3. The Earth turns through 360° in 24 hours, so 15° of longitude equals 1 hour and 1° equals 4 minutes.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. 1° longitude-க்கான தூரம் எல்லா latitude-லும் சுமார் 111.3 km ஆகவே இருக்கும்.\n2. Greenwich-லிருந்து West பக்கம் செல்லச் செல்ல, ஒவ்வொரு 1° longitude-க்கும் நேரம் 4 நிமிடம் முன்னே (கூடுதலாக) இருக்கும்.\n3. Earth 24 மணி நேரத்தில் 360° சுழல்வதால், 15° longitude = 1 hour; 1° = 4 minutes.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+            "3 only / 3 மட்டும்",
+            "2 only / 2 மட்டும்"
+          ],
+          "correct": 2,
+          "explanation": "Only statement 3 is correct. Statement 1 is wrong because the spacing of meridians shrinks from 111.3 km at the Equator to zero at the Poles. Statement 2 turns the direction rule around: time is ahead to the east of Greenwich and behind to the west (East Gain, West Lose).\n\nகூற்று 3 மட்டுமே சரி. கூற்று 1 தவறு: meridians-க்கு இடையிலான தூரம் Equator-ல் 111.3 km-லிருந்து குறைந்து Poles-ல் zero ஆகிறது. கூற்று 2 திசை விதியைத் தலைகீழாக்குகிறது: Greenwich-க்கு East-ல் நேரம் முன்னே, West-ல் பின்னே (East Gain, West Lose).",
+          "source_ref": "GEO-02 One-Liners facts 14 and 16; narration block_005 (497–585 s)",
+          "label": "practice",
+          "origin": "rewritten:T02-Q09"
+        },
+        {
+          "id": "GEO-02-a-14",
+          "topic": "GEO-02",
+          "concept": "longitudes_time",
+          "qtype": "application",
+          "question": "When Greenwich Mean Time (0°) reads 11:00 AM, a city's local solar clock simultaneously reads 3:00 PM on the same day. What is that city's longitude?\n\nGreenwich (0°) நேரம் காலை 11:00 மணி ஆகும்போது, ஒரு நகரத்தின் உள்ளூர் நேரம் அதே நாள் பிற்பகல் 3:00 மணி எனக் காட்டினால், அந்த நகரத்தின் longitude என்ன?",
+          "options": [
+            "60° W / 60° West",
+            "60° E / 60° East",
+            "45° E / 45° East",
+            "75° W / 75° West"
+          ],
+          "correct": 1,
+          "explanation": "The city is 4 hours ahead of Greenwich, and a place whose time is ahead lies to the east. At 15° for every hour, 4 hours is 60°, so the city is at 60° East. 60° West would be 4 hours behind, which is 7:00 AM.\n\nஅந்த நகரம் Greenwich-ஐ விட 4 மணி நேரம் முன்னே உள்ளது; நேரம் முன்னே இருக்கும் இடம் East-ல் இருக்கும். ஒரு மணி நேரத்துக்கு 15° என்றால் 4 மணி நேரத்துக்கு 60°; ஆகவே நகரம் 60° East-ல் உள்ளது. 60° West என்றால் 4 மணி நேரம் பின்னே, அதாவது காலை 7:00 மணி ஆகியிருக்கும்.",
+          "source_ref": "GEO-02 One-Liners fact 16; narration block_005 (540–585 s)",
+          "label": "practice",
+          "origin": "video_mcq:T02-Q40"
+        },
+        {
+          "id": "GEO-02-a-15",
+          "topic": "GEO-02",
+          "concept": "longitudes_time",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The east-west ground distance corresponding to 1° of longitude shrinks from 111.3 km at the Equator to 96.5 km at 30° latitude and 0 km at the Poles.\nReason (R): Earth's 360° of longitude are divided into 24 standard global time zones spanning 15° each.\n\nகூற்று (Assertion - A): 1° longitude-க்கான தூரம் Equator-ல் 111.3 km; 30° latitude-ல் 96.5 km எனக் குறைந்து, Poles-ல் 0 km ஆகிறது.\nகாரணம் (Reason - R): Earth-ன் 360° longitudes, ஒவ்வொன்றும் 15° கொண்ட 24 time zones-ஆகப் பிரிக்கப்பட்டுள்ளன.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both are true. The distance shrinks because all meridians are semicircles that come together at the Poles. The division into 24 time zones follows from the Earth turning 360° in 24 hours; it does not make the meridians converge. So R is not the explanation of A.\n\nஇரண்டும் உண்மை. தூரம் குறைவதற்குக் காரணம், meridians எல்லாம் Poles-ல் ஒன்று சேரும் semi circles என்பதே. 24 time zones பிரிவு, Earth 24 மணி நேரத்தில் 360° சுழல்வதிலிருந்து வருகிறது; அது meridians-ஐ ஒன்று சேர்ப்பதில்லை. எனவே R என்பது A-க்கான விளக்கம் அல்ல.",
+          "source_ref": "GEO-02 One-Liners facts 14 and 16; narration block_005 (479–570 s)",
+          "label": "practice",
+          "origin": "video_mcq:T02-Q26"
+        },
+        {
+          "id": "GEO-02-a-16",
+          "topic": "GEO-02",
+          "concept": "ist",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. India's Standard Meridian, 82°30'E, passes through Mirzapur near Prayagraj in Uttar Pradesh.\n2. Indian Standard Time is 5 hours 30 minutes behind Greenwich Mean Time.\n3. The 82°30'E meridian passes through five States: Uttar Pradesh, Madhya Pradesh, Chhattisgarh, Odisha and Andhra Pradesh.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. இந்தியாவின் Standard Meridian ஆன 82°30'E, Uttar Pradesh-ல் Prayagraj அருகிலுள்ள Mirzapur வழியாகச் செல்கிறது.\n2. Indian Standard Time, Greenwich Mean Time-ஐ விட 5 மணி 30 நிமிடம் பின்னே உள்ளது.\n3. 82°30'E கோடு Uttar Pradesh, Madhya Pradesh, Chhattisgarh, Odisha, Andhra Pradesh ஆகிய 5 மாநிலங்கள் வழியாகச் செல்கிறது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3"
+          ],
+          "correct": 1,
+          "explanation": "Statements 1 and 3 are correct. Statement 2 has the direction wrong: India lies east of Greenwich, so IST is 5 hours 30 minutes ahead of GMT (82.5 × 4 minutes = 330 minutes). When it is 12 noon in London it is 5:30 in the evening in India.\n\nகூற்று 1, 3 சரி. கூற்று 2-ல் திசை தவறு: இந்தியா Greenwich-க்கு East-ல் இருப்பதால், IST என்பது GMT-ஐ விட 5 மணி 30 நிமிடம் முன்னே (82.5 × 4 minutes = 330 minutes). London-ல் மதியம் 12 மணி என்றால் இந்தியாவில் மாலை 5:30 மணி.",
+          "source_ref": "GEO-02 One-Liners facts 17–18; narration block_006 (645–707 s)",
+          "label": "practice",
+          "origin": "rewritten:T02-Q10"
+        },
+        {
+          "id": "GEO-02-a-17",
+          "topic": "GEO-02",
+          "concept": "ist",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Even though sunrise in Arunachal Pradesh occurs ~2 hours ahead of Gujarat, clocks in both states display the exact same official time.\nReason (R): India adopts a single Standard Meridian at 82°30'E (GMT + 5:30) nationwide to prevent scheduling confusion across railways, flights, and institutions.\n\nகூற்று (Assertion - A): Gujarat-ஐ விட Arunachal Pradesh-ல் சுமார் 2 மணி நேரம் முன்னதாக சூரியன் உதித்தாலும், இரு மாநிலக் கடிகாரங்களும் ஒரே நேரத்தையே காட்டுகின்றன.\nகாரணம் (Reason - R): Trains, flights, exams ஆகியவற்றில் நேரக் குழப்பத்தைத் தவிர்க்க, இந்தியா முழுவதும் 82°30'E (GMT + 5:30) என்ற ஒரே Standard Meridian பின்பற்றப்படுகிறது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true, and R is the reason for A. The Sun does rise about two hours earlier in Arunachal Pradesh, but the whole country keeps the time of one meridian, 82°30'E, so the clocks in both States agree. Separate local times would upset trains, flights and examinations.\n\nஇரண்டும் உண்மை; R என்பதே A-க்கான காரணம். Arunachal Pradesh-ல் சூரியன் சுமார் 2 மணி நேரம் முன்னதாக உதிப்பது உண்மை; ஆனால் நாடு முழுவதும் 82°30'E என்ற ஒரே meridian-ன் நேரம் பின்பற்றப்படுவதால் இரு மாநிலக் கடிகாரங்களும் ஒன்றாகவே காட்டுகின்றன. தனித்தனி நேரம் இருந்தால் trains, flights, exams எல்லாம் குழம்பிவிடும்.",
+          "source_ref": "GEO-02 One-Liners facts 17–18; narration block_006 (599–660 s)",
+          "label": "practice",
+          "origin": "video_mcq:T02-Q17"
+        },
+        {
+          "id": "GEO-02-a-18",
+          "topic": "GEO-02",
+          "concept": "ist",
+          "qtype": "application",
+          "question": "India stretches across about 30° of longitude, from 68°7'E in Gujarat to 97°25'E in Arunachal Pradesh. What does this mean for sunrise in the two States?\n\nஇந்தியா Gujarat-ல் 68°7'E முதல் Arunachal Pradesh-ல் 97°25'E வரை சுமார் 30° longitude அகலத்துக்குப் பரவியுள்ளது. இதனால் இரு மாநிலங்களின் சூரிய உதயத்தில் என்ன வித்தியாசம் ஏற்படுகிறது?",
+          "options": [
+            "The Sun rises about 2 hours earlier in Gujarat than in Arunachal Pradesh / Arunachal Pradesh-ஐ விட Gujarat-ல் சுமார் 2 மணி நேரம் முன்னதாக சூரியன் உதிக்கும்",
+            "The Sun rises about 30 minutes earlier in Arunachal Pradesh than in Gujarat / Gujarat-ஐ விட Arunachal Pradesh-ல் சுமார் 30 நிமிடம் முன்னதாக சூரியன் உதிக்கும்",
+            "The Sun rises about 5 hours 30 minutes earlier in Arunachal Pradesh than in Gujarat / Gujarat-ஐ விட Arunachal Pradesh-ல் சுமார் 5 மணி 30 நிமிடம் முன்னதாக சூரியன் உதிக்கும்",
+            "The Sun rises about 2 hours earlier in Arunachal Pradesh than in Gujarat / Gujarat-ஐ விட Arunachal Pradesh-ல் சுமார் 2 மணி நேரம் முன்னதாக சூரியன் உதிக்கும்"
+          ],
+          "correct": 3,
+          "explanation": "At 4 minutes for each degree, 30° makes 30 × 4 = 120 minutes, that is 2 hours. Arunachal Pradesh is in the east, and the east sees the Sun first, so sunrise there is about 2 hours earlier than in Gujarat. 5 hours 30 minutes is the gap between IST and GMT, not between the two States.\n\n1°-க்கு 4 நிமிடம் என்றால், 30°-க்கு 30 × 4 = 120 நிமிடம், அதாவது 2 மணி நேரம். Arunachal Pradesh East-ல் உள்ளது; East-ல்தான் சூரியன் முதலில் தெரியும்; ஆகவே அங்கு Gujarat-ஐ விட சுமார் 2 மணி நேரம் முன்னதாக சூரியன் உதிக்கும். 5 மணி 30 நிமிடம் என்பது IST-க்கும் GMT-க்கும் உள்ள வித்தியாசம்; இரு மாநிலங்களுக்கு இடையிலானது அல்ல.",
+          "source_ref": "GEO-02 One-Liners fact 18; narration block_006 (599–625 s)",
+          "label": "practice",
+          "origin": "rewritten:T02-Q11"
+        },
+        {
+          "id": "GEO-02-a-19",
+          "topic": "GEO-02",
+          "concept": "idl",
+          "qtype": "application",
+          "question": "A jet takes off from Tokyo (West of IDL) at 8:00 AM Tuesday and immediately crosses the 180° International Date Line eastward toward Honolulu (East of IDL). Ignoring flying time, what calendar shift occurs?\n\nTokyo-விலிருந்து (Date Line-க்கு West) செவ்வாய்க்கிழமை காலை 8:00 மணிக்குப் புறப்பட்ட விமானம், East நோக்கி Honolulu பக்கமாக (Date Line-க்கு East) 180° International Date Line-ஐக் கடக்கிறது. பயண நேரத்தைக் கணக்கில் கொள்ளாவிட்டால், தேதி எவ்வாறு மாறும்?",
+          "options": [
+            "Jumps forward to 8:00 AM Wednesday (loses a day) / புதன்கிழமை காலை 8:00 மணி ஆகும் (ஒரு நாள் Lose)",
+            "Remains 8:00 AM Tuesday with no calendar change / செவ்வாய்க்கிழமை காலை 8:00 மணியாகவே இருக்கும் (மாற்றமில்லை)",
+            "Shifts to 8:00 PM Tuesday / செவ்வாய்க்கிழமை இரவு 8:00 மணி ஆகும்",
+            "Shifts back to 8:00 AM Monday (gains/repeats a day) / திங்கட்கிழமை காலை 8:00 மணி ஆகும் (ஒரு நாள் Gain / Repeat)"
+          ],
+          "correct": 3,
+          "explanation": "Japan to the USA across the Pacific is West to East, and crossing the Date Line in that direction takes the calendar back one day: Tuesday morning becomes Monday morning, so a day is gained or repeated. Jumping forward to Wednesday is what happens in the opposite direction, East to West.\n\nPacific மேல் Japan-லிருந்து USA பக்கம் செல்வது West to East; அந்தத் திசையில் Date Line-ஐக் கடந்தால் தேதி ஒரு நாள் பின்னே போகும்: செவ்வாய் காலை, திங்கள் காலை ஆகிவிடும்; ஒரு நாள் Gain அல்லது Repeat. புதன்கிழமைக்குத் தாவுவது எதிர்த் திசையில், அதாவது East to West கடக்கும்போது நிகழ்வது.",
+          "source_ref": "GEO-02 One-Liners fact 20; narration block_007 (757–815 s)",
+          "label": "practice",
+          "origin": "video_mcq:T02-Q38"
+        },
+        {
+          "id": "GEO-02-a-20",
+          "topic": "GEO-02",
+          "concept": "idl",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. The International Date Line follows the 180° meridian through the Pacific Ocean.\n2. It bends near the Aleutian Islands, Fiji, Samoa and the Gilbert Islands.\n3. It is bent so that it runs only over land and never over the sea.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. International Date Line, Pacific Ocean வழியாகச் செல்லும் 180° meridian-ஐப் பின்பற்றுகிறது.\n2. அது Aleutian Islands, Fiji, Samoa, Gilbert Islands அருகே வளைந்து செல்கிறது.\n3. அது கடல் மேல் செல்லாமல் நிலத்தின் மேல் மட்டுமே செல்லும்படி வளைக்கப்பட்டுள்ளது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+            "1 only / 1 மட்டும்",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3"
+          ],
+          "correct": 0,
+          "explanation": "Statements 1 and 2 are correct. Statement 3 says the opposite of the truth: the line zig-zags so that it stays over water. If it cut through an island or a country, one side of the same place would be on Monday and the other on Tuesday.\n\nகூற்று 1, 2 சரி. கூற்று 3 உண்மைக்கு நேர் எதிரானது: இந்தக் கோடு தண்ணீர் மேல் மட்டுமே செல்வதற்காகத்தான் zig-zag ஆக வளைக்கப்பட்டுள்ளது. அது ஒரு தீவையோ நாட்டையோ வெட்டிச் சென்றால், ஒரே ஊரின் ஒரு பக்கம் திங்கட்கிழமையாகவும் மறு பக்கம் செவ்வாய்க்கிழமையாகவும் ஆகிவிடும்.",
+          "source_ref": "GEO-02 One-Liners fact 19; narration block_007 (711–757 s)",
+          "label": "practice",
+          "origin": "rewritten:T02-Q21"
+        },
+        {
+          "id": "GEO-02-a-21",
+          "topic": "GEO-02",
+          "concept": "idl",
+          "qtype": "tricky",
+          "question": "A ship leaves the USA on Monday and sails towards Japan, crossing the International Date Line from East to West. What happens to the day on board as it crosses?\n\nஒரு கப்பல் திங்கட்கிழமை USA-விலிருந்து புறப்பட்டு Japan நோக்கிச் செல்கிறது; International Date Line-ஐ East-லிருந்து West-ஆகக் கடக்கிறது. கடக்கும்போது கப்பலில் கிழமை என்ன ஆகும்?",
+          "options": [
+            "It becomes Tuesday: a day is lost / செவ்வாய்க்கிழமை ஆகும்: ஒரு நாள் Lose",
+            "It becomes Sunday: a day is gained / ஞாயிற்றுக்கிழமை ஆகும்: ஒரு நாள் Gain",
+            "It stays Monday: the date changes only at midnight / திங்கட்கிழமையாகவே இருக்கும்: தேதி நள்ளிரவில் மட்டுமே மாறும்",
+            "It becomes Tuesday: a day is gained / செவ்வாய்க்கிழமை ஆகும்: ஒரு நாள் Gain"
+          ],
+          "correct": 0,
+          "explanation": "USA to Japan is East to West, and in that direction the calendar jumps straight from Monday to Tuesday, so a day is lost. Going back to the previous day, which is a day gained or repeated, happens only on the West to East crossing from Japan to the USA. Moving forward to Tuesday is a loss, not a gain, because a day has been skipped.\n\nUSA-விலிருந்து Japan பக்கம் செல்வது East to West; அந்தத் திசையில் தேதி திங்கட்கிழமையிலிருந்து நேராக செவ்வாய்க்கிழமைக்குத் தாவும்; ஒரு நாள் Lose. முந்தைய நாளுக்குத் திரும்புவது (ஒரு நாள் Gain / Repeat) Japan-லிருந்து USA பக்கம் West to East-ஆகக் கடக்கும்போது மட்டுமே. செவ்வாய்க்கிழமைக்கு முன்னேறுவது Gain அல்ல, Lose; ஏனெனில் ஒரு நாள் தவறிப் போகிறது.",
+          "source_ref": "GEO-02 One-Liners fact 20; narration block_007 (757–815 s)",
+          "label": "practice",
+          "origin": "rewritten:T02-Q24"
+        },
+        {
+          "id": "GEO-02-a-22",
+          "topic": "GEO-02",
+          "concept": "tropics",
+          "qtype": "standard",
+          "question": "Arrange the following four Indian states crossed by the Tropic of Cancer strictly from WEST to EAST: Jharkhand, Tripura, Rajasthan, Madhya Pradesh.\n\nTropic of Cancer செல்லும் பின்வரும் நான்கு இந்திய மாநிலங்களை West-லிருந்து East-ஆக சரியான வரிசையில் அடுக்குக: Jharkhand, Tripura, Rajasthan, Madhya Pradesh.",
+          "options": [
+            "Rajasthan → Jharkhand → Madhya Pradesh → Tripura",
+            "Madhya Pradesh → Rajasthan → Jharkhand → Tripura",
+            "Rajasthan → Madhya Pradesh → Jharkhand → Tripura",
+            "Tripura → Jharkhand → Madhya Pradesh → Rajasthan"
+          ],
+          "correct": 2,
+          "explanation": "From west to east the eight States are Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram. Picking the four named ones in that order gives Rajasthan, Madhya Pradesh, Jharkhand, Tripura. The order that starts with Tripura is the same list read from east to west.\n\nWest-லிருந்து East-ஆக 8 மாநிலங்கள்: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, Mizoram. கேட்கப்பட்ட நான்கையும் அதே வரிசையில் எடுத்தால்: Rajasthan, Madhya Pradesh, Jharkhand, Tripura. Tripura-வில் தொடங்கும் வரிசை, அதே பட்டியலை East-லிருந்து West-ஆகப் படித்தது.",
+          "source_ref": "GEO-02 One-Liners fact 21; narration block_008 (825–863 s)",
+          "label": "practice",
+          "origin": "video_mcq:T02-Q37"
+        },
+        {
+          "id": "GEO-02-a-23",
+          "topic": "GEO-02",
+          "concept": "tropics",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Bihar is one of the eight Indian States through which the Tropic of Cancer passes.\n2. The Mahi river of India crosses the Tropic of Cancer twice.\n3. The Tropic of Capricorn passes through 10 countries, all of them in Africa.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Tropic of Cancer செல்லும் 8 இந்திய மாநிலங்களில் Bihar-உம் ஒன்று.\n2. இந்தியாவின் Mahi நதி Tropic of Cancer-ஐ இரண்டு முறை கடக்கிறது.\n3. Tropic of Capricorn 10 நாடுகள் வழியாகச் செல்கிறது; அவை அனைத்தும் Africa-வில் உள்ளன.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3"
+          ],
+          "correct": 2,
+          "explanation": "Only statement 2 is correct. Bihar is not among the eight States (Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, Mizoram); its neighbour Jharkhand is. The count of 10 countries for the Tropic of Capricorn is right, but they lie in three continents: South America, Africa and Australia.\n\nகூற்று 2 மட்டுமே சரி. 8 மாநிலங்களில் (Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, Mizoram) Bihar இல்லை; அதன் அண்டை மாநிலமான Jharkhand உள்ளது. Tropic of Capricorn-க்கு 10 நாடுகள் என்ற எண்ணிக்கை சரி; ஆனால் அவை South America, Africa, Australia ஆகிய 3 கண்டங்களில் உள்ளன.",
+          "source_ref": "GEO-02 One-Liners facts 21, 23 and 25; narration block_008 (844–936 s)",
+          "label": "practice",
+          "origin": "rewritten:T02-Q13"
+        },
+        {
+          "id": "GEO-02-a-24",
+          "topic": "GEO-02",
+          "concept": "equator_pm",
+          "qtype": "standard",
+          "question": "Match List I (River / Intersection) with List II (Global Grid Line / Location):\nA. Mahi River (India)\nB. Congo River (Africa)\nC. Limpopo River (Africa)\nD. Prime Meridian × Equator\n1. Crosses Equator twice\n2. Gulf of Guinea (Atlantic)\n3. Crosses Tropic of Cancer twice\n4. Crosses Tropic of Capricorn twice\n\nபட்டியல் I (நதி / சந்திப்பு) உடன் பட்டியல் II (கோடு / இடம்) பொருத்துக:\nA. Mahi நதி (India)\nB. Congo நதி (Africa)\nC. Limpopo நதி (Africa)\nD. Prime Meridian × Equator\n1. Equator-ஐ இரண்டு முறை கடக்கிறது\n2. Gulf of Guinea (Atlantic)\n3. Tropic of Cancer-ஐ இரண்டு முறை கடக்கிறது\n4. Tropic of Capricorn-ஐ இரண்டு முறை கடக்கிறது",
+          "options": [
+            "A-4, B-1, C-3, D-2",
+            "A-3, B-4, C-1, D-2",
+            "A-3, B-1, C-4, D-2",
+            "A-1, B-3, C-4, D-2"
+          ],
+          "correct": 2,
+          "explanation": "The Mahi crosses the Tropic of Cancer twice, the Congo crosses the Equator twice, and the Limpopo crosses the Tropic of Capricorn twice; the Prime Meridian meets the Equator in the Gulf of Guinea. The two African rivers are the ones that get swapped: the Congo belongs to the Equator and the Limpopo to the Tropic of Capricorn.\n\nMahi நதி Tropic of Cancer-ஐ இரண்டு முறை, Congo நதி Equator-ஐ இரண்டு முறை, Limpopo நதி Tropic of Capricorn-ஐ இரண்டு முறை கடக்கின்றன; Prime Meridian-உம் Equator-உம் சந்திப்பது Gulf of Guinea-வில். அடிக்கடி இடம் மாறுவது இரண்டு Africa நதிகள்தான்: Congo என்றால் Equator; Limpopo என்றால் Tropic of Capricorn.",
+          "source_ref": "GEO-02 One-Liners facts 25–26; narration block_009 (991–1045 s)",
+          "label": "practice",
+          "origin": "video_mcq:T02-Q29"
+        },
+        {
+          "id": "GEO-02-a-25",
+          "topic": "GEO-02",
+          "concept": "equator_pm",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The 0° Prime Meridian intersects the 23.5° N Tropic of Cancer over the Atlantic Ocean off the coast of Namibia.\nReason (R): The 0° Prime Meridian passes through UK, France, Spain (Europe), Algeria, Mali, Burkina Faso, Ghana, Togo (Africa), and Queen Maud Land (Antarctica).\n\nகூற்று (Assertion - A): 0° Prime Meridian-உம் 23.5° N Tropic of Cancer-உம், Namibia-வுக்கு அருகிலுள்ள Atlantic Ocean-ல் சந்திக்கின்றன.\nகாரணம் (Reason - R): 0° Prime Meridian, UK, France, Spain (Europe), Algeria, Mali, Burkina Faso, Ghana, Togo (Africa) மற்றும் Queen Maud Land (Antarctica) வழியாகச் செல்கிறது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 3,
+          "explanation": "A is false: the Prime Meridian meets the Tropic of Cancer on land in Algeria. The Atlantic Ocean near Namibia is where it meets the Tropic of Capricorn, so the two tropics have been swapped. R is true: three countries in Europe, five in Africa, and Queen Maud Land in Antarctica.\n\nA தவறு: Prime Meridian, Tropic of Cancer-ஐச் சந்திப்பது Algeria-வில், நிலத்தின் மேல். Namibia அருகிலுள்ள Atlantic Ocean என்பது அது Tropic of Capricorn-ஐச் சந்திக்கும் இடம்; இரண்டு Tropics-உம் இடம் மாற்றப்பட்டுள்ளன. R சரி: Europe-ல் 3 நாடுகள், Africa-வில் 5 நாடுகள், Antarctica-வில் Queen Maud Land.",
+          "source_ref": "GEO-02 One-Liners fact 26; narration block_009 (1010–1058 s)",
+          "label": "practice",
+          "origin": "video_mcq:T02-Q20"
+        },
+        {
+          "id": "GEO-02-a-26",
+          "topic": "GEO-02",
+          "concept": "equator_pm",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. The Equator passes through 13 countries: the land of 11 and the waters of Maldives and Kiribati.\n2. Of the countries on the Equator, Brazil is the largest and Maldives is the smallest.\n3. The Prime Meridian and the Equator meet in the Gulf of Guinea in the Atlantic Ocean.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Equator மொத்தம் 13 நாடுகள் வழியாகச் செல்கிறது: 11 நாடுகளின் நிலப்பகுதி வழியாகவும், Maldives மற்றும் Kiribati-யின் கடல் பகுதி வழியாகவும்.\n2. Equator செல்லும் நாடுகளில் மிகப்பெரியது Brazil; மிகச் சிறியது Maldives.\n3. Prime Meridian-உம் Equator-உம் Atlantic Ocean-ல் உள்ள Gulf of Guinea-வில் சந்திக்கின்றன.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3"
+          ],
+          "correct": 3,
+          "explanation": "All three statements are correct. The point to hold on to in statement 3 is that 0° latitude and 0° longitude meet at sea, in the Gulf of Guinea, and not on land in Ghana or any other country on the Prime Meridian.\n\nமூன்று கூற்றுகளும் சரி. கூற்று 3-ல் நினைவில் வைக்க வேண்டியது: 0° latitude-உம் 0° longitude-உம் சந்திப்பது கடலில், Gulf of Guinea-வில்; Ghana அல்லது Prime Meridian செல்லும் வேறு எந்த நாட்டின் நிலத்திலும் அல்ல.",
+          "source_ref": "GEO-02 One-Liners facts 24 and 26; narration block_009 (939–1045 s)",
+          "label": "practice",
+          "origin": "rewritten:T02-Q15"
+        },
+        {
+          "id": "GEO-02-a-27",
+          "topic": "GEO-02",
+          "concept": "equator_pm",
+          "qtype": "standard",
+          "question": "Which is the only continent crossed by the Tropic of Cancer, the Equator and the Tropic of Capricorn, and by the Prime Meridian as well?\n\nTropic of Cancer, Equator, Tropic of Capricorn ஆகிய மூன்று கோடுகளும், அத்துடன் Prime Meridian-உம் செல்லும் ஒரே கண்டம் எது?",
+          "options": [
+            "South America",
+            "Asia",
+            "Africa",
+            "Australia"
+          ],
+          "correct": 2,
+          "explanation": "Africa is the only continent that all three lines cross, and the Prime Meridian crosses it too. South America is the tempting answer because the Equator and the Tropic of Capricorn both pass through it (Brazil lies on both), but the Tropic of Cancer does not.\n\nமூன்று கோடுகளும் செல்லும் ஒரே கண்டம் Africa; Prime Meridian-உம் அதன் வழியாகவே செல்கிறது. Equator-உம் Tropic of Capricorn-உம் South America வழியாகச் செல்வதால் (Brazil இரண்டிலும் உள்ளது) அது சரியெனத் தோன்றும்; ஆனால் Tropic of Cancer அதன் வழியாகச் செல்வதில்லை.",
+          "source_ref": "GEO-02 One-Liners fact 26; narration block_009 (1045–1062 s)",
+          "label": "practice",
+          "origin": "rewritten:T02-Q16"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,752 @@
+{
+  "code": "GEO-06",
+  "title": "Oceans, Soils & Agriculture",
+  "paper": "p2",
+  "language": "ta",
+  "video_file": "centumania-lesson-06-oceans-soils-agri-1080p.mp4",
+  "video_seconds": 1054,
+  "parts": [
+    {
+      "key": "GEO-06-a",
+      "title": "Oceans, Soils & Agriculture",
+      "start_s": 0,
+      "end_s": 1054,
+      "concepts": [
+        {
+          "key": "oceans",
+          "title": "பெருங்கடல்கள்: 5 Oceans வரிசை, Ocean Currents (Surface, Deep, Gyres, Sargasso Sea), Tides, Salinity",
+          "start_s": 0,
+          "end_s": 146
+        },
+        {
+          "key": "plains",
+          "title": "The Great Plains of India: Bhabar, Terai, Bhangar, Khadar; 4 பிரிவுகள்; Punjab-ன் 5 Doabs",
+          "start_s": 146,
+          "end_s": 229
+        },
+        {
+          "key": "soil_basics",
+          "title": "மண் அடிப்படை: Urvara, Usara; N P K ஊட்டச்சத்துக்கள்; ICAR 8 வகைகள்",
+          "start_s": 229,
+          "end_s": 311
+        },
+        {
+          "key": "soils_major",
+          "title": "முக்கிய மண் வகைகள்: Alluvial (43%), Red (18.5%), Black Regur (15%), Laterite",
+          "start_s": 311,
+          "end_s": 478
+        },
+        {
+          "key": "soils_other",
+          "title": "மற்ற மண் வகைகள்: Arid, Saline and Alkaline, Peaty and Marshy, Forest and Mountain; மண் நிறம்",
+          "start_s": 478,
+          "end_s": 588
+        },
+        {
+          "key": "seasons_farming",
+          "title": "பயிர் பருவங்கள் (Kharif, Rabi, Zaid), Cash Crops, 7 வேளாண் முறைகள், Shifting Agriculture பெயர்கள்",
+          "start_s": 588,
+          "end_s": 720
+        },
+        {
+          "key": "revolutions",
+          "title": "வேளாண் புரட்சிகள்: Green, White (Operation Flood) மற்றும் வண்ணப் புரட்சிகள்",
+          "start_s": 720,
+          "end_s": 828
+        },
+        {
+          "key": "cultivation_states",
+          "title": "17 சாகுபடி முறைகள் (-culture) மற்றும் மசாலா, பழ உற்பத்தி மாநிலங்கள்",
+          "start_s": 828,
+          "end_s": 935
+        }
+      ],
+      "questions": [
+        {
+          "id": "GEO-06-a-01",
+          "topic": "GEO-06",
+          "concept": "oceans",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. By area, the Southern Ocean ranks 4th and the Arctic Ocean ranks 5th, yet by coastline length the Arctic overtakes the Southern Ocean to rank 4th.\n2. The Mariana Trench (10,994 m), the deepest point on Earth's seafloor, lies along the Mid-Atlantic Ridge.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. பரப்பளவில் தென் பெருங்கடல் 4வது, ஆர்க்டிக் 5வது இடத்தில் இருந்தாலும், கடற்கரை நீளத்தில் ஆர்க்டிக் 4வது இடத்தைப் பிடிக்கிறது.\n2. பூமியின் மிக ஆழமான மரியானா அகழி (10,994 மீ) மத்திய அட்லாண்டிக் முகட்டில் அமைந்துள்ளது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1 மற்றும் 2 இரண்டும்",
+            "Neither 1 nor 2 / 1-ம் அல்ல, 2-ம் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct: by area the order is Pacific, Atlantic, Indian, Southern, Arctic, but by coastline length the Arctic is 4th and the Southern Ocean 5th. Statement 2 is wrong because the 10,994 m Mariana Trench is in the Pacific Ocean, not on the Mid-Atlantic Ridge.\n\nகூற்று 1 சரி: பரப்பளவில் Pacific, Atlantic, Indian, Southern, Arctic என்ற வரிசை; ஆனால் கடற்கரை நீளத்தில் Arctic 4வது, Southern 5வது. கூற்று 2 தவறு: 10,994 மீ ஆழமுள்ள Mariana Trench இருப்பது Pacific பெருங்கடலில்; Mid-Atlantic Ridge-ல் அல்ல.",
+          "source_ref": "GEO-06 One-Liners fact 1; spoken script block_001 (oceans5, coast_ord, mariana)",
+          "label": "practice",
+          "origin": "rewritten:T06-Q1"
+        },
+        {
+          "id": "GEO-06-a-02",
+          "topic": "GEO-06",
+          "concept": "oceans",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Warm currents such as the Gulf Stream, Kuroshio, and Agulhas carry tropical heat poleward, whereas cold currents like Labrador, Humboldt (Peru), Benguela, Canary, and Oyashio flow equatorward.\n2. Surface ocean currents penetrate down to 4,000 meters and are driven solely by salinity differences rather than surface winds.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. கல்ஃப் ஸ்ட்ரீம், குரோஷியோ, அகுல்ஹாஸ் போன்ற வெப்ப நீரோட்டங்கள் துருவங்களுக்கும், லாப்ரடோர், ஹம்போல்ட், பெங்குவேலா, கேனரி, ஒயாஷியோ குளிர் நீரோட்டங்கள் பூமத்திய ரேகைக்கும் ஓடுகின்றன.\n2. மேற்பரப்புக் கடல் நீரோட்டங்கள் 4,000 மீட்டர் ஆழம் வரை காற்றின்றி உப்பு அடர்த்தியால் மட்டுமே நகர்கின்றன.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1 மற்றும் 2 இரண்டும்",
+            "Neither 1 nor 2 / 1-ம் அல்ல, 2-ம் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct: warm currents (Gulf Stream, Kuroshio, Agulhas) run towards the poles and cold currents (Labrador, Humboldt, Benguela, Canary, Oyashio) towards the Equator. Statement 2 is wrong: surface currents move only in about the top 100 m (330 ft) and are driven by wind; it is the deep currents that depend on temperature and salinity.\n\nகூற்று 1 சரி: வெப்ப நீரோட்டங்கள் (Gulf Stream, Kuroshio, Agulhas) துருவங்களை நோக்கியும், குளிர் நீரோட்டங்கள் (Labrador, Humboldt, Benguela, Canary, Oyashio) பூமத்திய ரேகையை நோக்கியும் ஓடுகின்றன. கூற்று 2 தவறு: Surface Currents கடலின் மேல் சுமார் 100 மீ (330 அடி) பகுதியில் காற்றால் நகர்கின்றன; வெப்பநிலை, உப்பு அடர்த்தியைச் சார்ந்தவை Deep Water Currents தான்.",
+          "source_ref": "GEO-06 One-Liners fact 2; spoken script block_001 (surface, warm_c, cold_c)",
+          "label": "practice",
+          "origin": "rewritten:T06-Q2"
+        },
+        {
+          "id": "GEO-06-a-03",
+          "topic": "GEO-06",
+          "concept": "oceans",
+          "qtype": "standard",
+          "question": "Which of the following sets consists only of warm ocean currents?\n\nபின்வருவனவற்றில் வெப்ப நீரோட்டங்கள் (Warm Currents) மட்டுமே அடங்கிய தொகுப்பு எது?",
+          "options": [
+            "Gulf Stream, Labrador, Canary / Gulf Stream, Labrador, Canary (கல்ஃப் ஸ்ட்ரீம், லாப்ரடோர், கேனரி)",
+            "Kuroshio, Oyashio, Humboldt / Kuroshio, Oyashio, Humboldt (குரோஷியோ, ஒயாஷியோ, ஹம்போல்ட்)",
+            "Agulhas, Benguela, Canary / Agulhas, Benguela, Canary (அகுல்ஹாஸ், பெங்குவேலா, கேனரி)",
+            "Gulf Stream, Kuroshio, Agulhas / Gulf Stream, Kuroshio, Agulhas (கல்ஃப் ஸ்ட்ரீம், குரோஷியோ, அகுல்ஹாஸ்)"
+          ],
+          "correct": 3,
+          "explanation": "The lesson lists Gulf Stream, Kuroshio and Agulhas as the main warm currents. Labrador, Humboldt (Peru), Benguela, Canary and Oyashio are cold currents; Kuroshio and Oyashio sound alike, but only Kuroshio is warm.\n\nGulf Stream, Kuroshio, Agulhas ஆகிய மூன்றும் முக்கிய வெப்ப நீரோட்டங்கள். Labrador, Humboldt (Peru), Benguela, Canary, Oyashio ஆகியவை குளிர் நீரோட்டங்கள்; Kuroshio, Oyashio பெயர்கள் ஒத்திருந்தாலும் Kuroshio மட்டுமே வெப்ப நீரோட்டம்.",
+          "source_ref": "GEO-06 One-Liners fact 2; spoken script block_001 (warm_c, cold_c)",
+          "label": "practice",
+          "origin": "rewritten:T06-Q34"
+        },
+        {
+          "id": "GEO-06-a-04",
+          "topic": "GEO-06",
+          "concept": "oceans",
+          "qtype": "conceptual",
+          "question": "What drives the deep-water ocean currents known as Thermohaline Circulation?\n\nதெர்மோஹாலைன் (Thermohaline Circulation) எனப்படும் ஆழ்கடல் நீரோட்டங்களை (Deep Water Currents) இயக்குவது எது?",
+          "options": [
+            "Winds blowing over the top 100 metres of the sea / கடலின் மேல் 100 மீட்டரில் வீசும் காற்று",
+            "Differences in the temperature and salinity (density) of sea water / கடல்நீரின் வெப்பநிலை மற்றும் உப்பு அடர்த்தி வேறுபாடுகள்",
+            "The gravitational pull of the Moon and the Sun / நிலா மற்றும் சூரியனின் ஈர்ப்பு விசை",
+            "The circular motion of the Gyres / ஜயர்ஸ் (Gyres) சுழற்சி"
+          ],
+          "correct": 1,
+          "explanation": "Deep-water currents form without wind, from differences in the temperature and salt density of sea water; this Thermohaline Circulation is the Global Conveyor Belt that links all the oceans. Wind moves only the surface currents, and the pull of the Moon and Sun causes tides, not currents.\n\nஆழ்கடல் நீரோட்டங்கள் காற்று இல்லாமல், கடல்நீரின் வெப்பநிலை மற்றும் உப்பு அடர்த்தி வேறுபாட்டால் உருவாகின்றன; இந்த Thermohaline Circulation தான் எல்லாப் பெருங்கடல்களையும் இணைக்கும் Global Conveyor Belt. காற்று நகர்த்துவது Surface Currents-ஐ மட்டுமே; நிலா, சூரியனின் ஈர்ப்பு உருவாக்குவது ஓதங்களை (Tides), நீரோட்டங்களை அல்ல.",
+          "source_ref": "GEO-06 One-Liners fact 3; spoken script block_001 (deep_c, conveyor)",
+          "label": "practice",
+          "origin": "rewritten:T06-Q26"
+        },
+        {
+          "id": "GEO-06-a-05",
+          "topic": "GEO-06",
+          "concept": "oceans",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The deep-water Global Conveyor Belt connects all the oceans of the world.\nReason (R): The Sargasso Sea in the North Atlantic Gyre is bounded solely by ocean currents and possesses no land coastline.\n\nகூற்று (Assertion - A): ஆழ்கடல் Global Conveyor Belt உலகின் அனைத்துப் பெருங்கடல்களையும் இணைக்கிறது.\nகாரணம் (Reason - R): வட அட்லாண்டிக் ஜயர் நடுவே உள்ள சர்காஸோ கடலுக்கு நில எல்லையே இல்லாமல் கடல் நீரோட்டங்களே எல்லையாக உள்ளன.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்",
+            "Both A and R are true, but R is not the correct explanation of A / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல",
+            "A is true, but R is false / A சரி, ஆனால் R தவறு",
+            "A is false, but R is true / A தவறு, ஆனால் R சரி"
+          ],
+          "correct": 1,
+          "explanation": "Both are true facts from the lesson, but they are unrelated. The Conveyor Belt links the oceans because of Thermohaline Circulation (temperature and salt density), while the Sargasso Sea having no land boundary is a fact about the surface currents of the North Atlantic Gyre; it does not explain the Conveyor Belt.\n\nஇரண்டும் பாடத்தில் உள்ள உண்மைகள்; ஆனால் ஒன்றுக்கொன்று தொடர்பில்லை. Conveyor Belt பெருங்கடல்களை இணைப்பதற்குக் காரணம் Thermohaline Circulation (வெப்பநிலை, உப்பு அடர்த்தி); Sargasso Sea-க்கு நில எல்லை இல்லை என்பது North Atlantic Gyre மேற்பரப்பு நீரோட்டங்கள் பற்றிய உண்மை. அது Conveyor Belt-ஐ விளக்குவதில்லை.",
+          "source_ref": "GEO-06 One-Liners fact 2 and 3; spoken script block_001 (sargasso, deep_c, conveyor)",
+          "label": "practice",
+          "origin": "rewritten:T06-Q21"
+        },
+        {
+          "id": "GEO-06-a-06",
+          "topic": "GEO-06",
+          "concept": "oceans",
+          "qtype": "application",
+          "question": "A merchant ship crossing the middle of the North Atlantic encounters a tranquil expanse of seaweed-rich water officially named a 'Sea', yet its radar shows ZERO land borders in any direction. Which sea has it entered, and what creates its boundary?\n\nவட அட்லாண்டிக் நடுவில் பயணிக்கும் கப்பல் எந்தத் திசையிலும் நில எல்லையே இல்லாத ஒரு 'கடலை' அடைகிறது. அது எந்தக் கடல், அதன் எல்லையை உருவாக்குவது எது?",
+          "options": [
+            "Sargasso Sea — enclosed by the circulating currents of the North Atlantic Gyre / சர்காஸோ கடல் — வட அட்லாண்டிக் ஜயர் நீரோட்டங்களால் சூழப்பட்டது",
+            "Red Sea — bounded by submarine volcanic ridges / செங்கடல் — கடலடி எரிமலை முகடுகளால் சூழப்பட்டது",
+            "Dead Sea — enclosed by thermohaline sinking plumes / சாக்கடல் — தெர்மோஹாலைன் சுழற்சியால் சூழப்பட்டது",
+            "Weddell Sea — surrounded by the Antarctic Circumpolar Current / வெட்டெல் கடல் — அண்டார்டிக் நீரோட்டத்தால் சூழப்பட்டது"
+          ],
+          "correct": 0,
+          "explanation": "The Sargasso Sea lies in the middle of the North Atlantic Gyre and has no land boundary at all; the circulating currents are its only edge. The Red Sea and the Dead Sea are named in the lesson only for very high salinity, and both are bounded by land.\n\nSargasso Sea வட Atlantic Gyre நடுவில் உள்ளது; அதற்கு நில எல்லையே இல்லை, சுற்றி ஓடும் நீரோட்டங்களே அதன் எல்லை. Red Sea, Dead Sea ஆகியவை பாடத்தில் மிக அதிக உப்புத்தன்மைக்காக மட்டுமே குறிப்பிடப்படுகின்றன; அவை நிலத்தால் சூழப்பட்டவை.",
+          "source_ref": "GEO-06 One-Liners fact 2; spoken script block_001 (sargasso)",
+          "label": "practice",
+          "origin": "video_mcq:T06-Q35"
+        },
+        {
+          "id": "GEO-06-a-07",
+          "topic": "GEO-06",
+          "concept": "oceans",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Neap Tides produce the highest tidal range on New Moon and Full Moon days when the Sun, Earth, and Moon align in a straight line.\n2. Average ocean salinity is 35 parts per thousand (ppt), while Lake Van, the Dead Sea, and the Red Sea record far higher salinity.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. அமாவாசை மற்றும் பௌர்ணமி நாட்களில் சூரியன், பூமி, நிலா நேர்க்கோட்டில் வரும்போது மிக உயரமான Neap Tides உருவாகின்றன.\n2. கடலின் சராசரி உப்புத்தன்மை 35 ppt ஆகும்; லெக் வான், சாக்கடல் மற்றும் செங்கடலில் உப்புத்தன்மை மிக அதிகமாக உள்ளது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1 மற்றும் 2 இரண்டும்",
+            "Neither 1 nor 2 / 1-ம் அல்ல, 2-ம் அல்ல"
+          ],
+          "correct": 1,
+          "explanation": "Statement 1 is wrong: when the Sun, Earth and Moon are in a straight line on New Moon and Full Moon days, the strong tides formed are Spring Tides; Neap Tides are the weak tides formed when they are at right angles. Statement 2 is correct: average ocean salinity is 35 parts per thousand, and it is far higher in Lake Van, the Dead Sea and the Red Sea.\n\nகூற்று 1 தவறு: அமாவாசை, பௌர்ணமியில் சூரியன், பூமி, நிலா நேர்க்கோட்டில் வரும்போது உருவாவது வலுவான Spring Tides; Neap Tides என்பவை அவை செங்கோணத்தில் இருக்கும்போது உருவாகும் குறைந்த ஓதங்கள். கூற்று 2 சரி: கடலின் சராசரி உப்புத்தன்மை 35 parts per thousand; Lake Van, Dead Sea, Red Sea-ல் மிக அதிகம்.",
+          "source_ref": "GEO-06 One-Liners fact 4; spoken script block_002 (spring_tide, neap_tide, salinity)",
+          "label": "practice",
+          "origin": "rewritten:T06-Q3"
+        },
+        {
+          "id": "GEO-06-a-08",
+          "topic": "GEO-06",
+          "concept": "plains",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. In the Great Plains of India, Khadar represents older upland alluvium packed with calcareous Kankar nodules, while Bhangar is the annually renewed fertile floodplain alluvium.\n2. Rivers coming down the Shiwaliks vanish underground in the marshy Terai belt and re-emerge in the dry pebble-strewn Bhabar zone.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. இந்தியப் பெரும் சமவெளியில் காதர் (Khadar) என்பது கங்கர் கொண்ட பழைய வண்டலாகவும், பாங்கர் (Bhangar) என்பது ஆண்டுதோறும் படியும் புதிய வண்டலாகவும் உள்ளது.\n2. சிவாலிக் மலைகளிலிருந்து இறங்கும் ஆறுகள் ஈரமான தராய் பகுதியில் மறைந்து, கூழாங்கல் நிறைந்த பாபர் பகுதியில் மீண்டும் தோன்றுகின்றன.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1 மற்றும் 2 இரண்டும்",
+            "Neither 1 nor 2 / 1-ம் அல்ல, 2-ம் அல்ல"
+          ],
+          "correct": 3,
+          "explanation": "Both statements are reversed. Bhangar is the older alluvium with lime Kankar, away from the river, and Khadar is the new, very fertile alluvium laid down every year on the river bank. Rivers disappear in the pebbly Bhabar at the Shiwalik foothills and reappear in the wet, forested Terai.\n\nஇரண்டு கூற்றுகளும் தலைகீழாக உள்ளன. ஆற்றை விட்டுத் தள்ளி, சுண்ணாம்புக் கங்கர் கொண்ட பழைய வண்டல் பாங்கர் (Bhangar); ஆற்றங்கரையில் ஆண்டுதோறும் படியும் மிக வளமான புதிய வண்டல் காதர் (Khadar). ஆறுகள் சிவாலிக் அடிவாரத்தின் கூழாங்கல் நிறைந்த பாபரில் (Bhabar) மறைந்து, ஈரமான காடுகள் நிறைந்த தராயில் (Terai) மீண்டும் தோன்றுகின்றன.",
+          "source_ref": "GEO-06 One-Liners fact 6; spoken script block_002 (bhabar, terai, bhangar, khadar)",
+          "label": "practice",
+          "origin": "rewritten:T06-Q4"
+        },
+        {
+          "id": "GEO-06-a-09",
+          "topic": "GEO-06",
+          "concept": "plains",
+          "qtype": "application",
+          "question": "A farmer walks strictly NORTH to SOUTH from the foothills of the Shiwaliks down to the active flood channel of the Ganga. In what exact sequence does he step across the 4 alluvial relief zones?\n\nசிவாலிக் அடிவாரத்திலிருந்து கங்கை ஆற்றங்கரை வரை வடக்கிலிருந்து தெற்காக நடக்கும் விவசாயி எந்தச் சரியான வரிசையில் 4 வண்டல் மண்டலங்களைக் கடப்பார்?",
+          "options": [
+            "Terai → Bhabar → Khadar → Bhangar / தராய் → பாபர் → காதர் → பாங்கர்",
+            "Bhabar → Terai → Bhangar → Khadar / பாபர் → தராய் → பாங்கர் → காதர்",
+            "Bhabar → Bhangar → Terai → Khadar / பாபர் → பாங்கர் → தராய் → காதர்",
+            "Bhangar → Bhabar → Terai → Khadar / பாங்கர் → பாபர் → தராய் → காதர்"
+          ],
+          "correct": 1,
+          "explanation": "From the Shiwalik foothills southwards the order is Bhabar (pebbles, rivers disappear), Terai (rivers reappear, wet forest), Bhangar (old alluvium away from the river) and Khadar (new alluvium on the river bank). Putting Terai first is the common slip: the Terai lies south of the Bhabar.\n\nசிவாலிக் அடிவாரத்திலிருந்து தெற்கு நோக்கி வரிசை: பாபர் (கூழாங்கல், ஆறுகள் மறையும்), தராய் (ஆறுகள் மீண்டும் தோன்றும், ஈரக்காடு), பாங்கர் (ஆற்றை விட்டுத் தள்ளிய பழைய வண்டல்), காதர் (ஆற்றங்கரையின் புதிய வண்டல்). தராயை முதலில் வைப்பதே வழக்கமான தவறு: தராய் பாபருக்குத் தெற்கே உள்ளது.",
+          "source_ref": "GEO-06 One-Liners fact 6; spoken script block_002 (bhabar, terai, bhangar, khadar)",
+          "label": "practice",
+          "origin": "video_mcq:T06-Q37"
+        },
+        {
+          "id": "GEO-06-a-10",
+          "topic": "GEO-06",
+          "concept": "plains",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Streams descending from the Shiwalik foothills reappear at the surface to form marshy, densely forested tracts in the Terai belt.\nReason (R): The Terai lies immediately north of the Bhabar belt at a higher altitude of 2,500 meters.\n\nகூற்று (Assertion - A): சிவாலிக் அடிவாரத்தில் இறங்கும் ஆறுகள் தராய் மண்டலத்தில் மீண்டும் மேற்பரப்பில் தோன்றி சதுப்பு மற்றும் அடர்ந்த காடுகளை உருவாக்குகின்றன.\nகாரணம் (Reason - R): தராய் மண்டலம் பாபர் மண்டலத்திற்கு உடனடியாக வடக்கே 2,500 மீட்டர் உயரத்தில் அமைந்துள்ளது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்",
+            "Both A and R are true, but R is not the correct explanation of A / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல",
+            "A is true, but R is false / A சரி, ஆனால் R தவறு",
+            "A is false, but R is true / A தவறு, ஆனால் R சரி"
+          ],
+          "correct": 2,
+          "explanation": "The assertion is true: rivers that vanish in the Bhabar reappear in the Terai, a wet belt where forests grow. The reason is false: the Terai lies to the south of the Bhabar on the plains, not to its north at a height of 2,500 metres.\n\nகூற்று சரி: பாபரில் மறையும் ஆறுகள் தராயில் மீண்டும் தோன்றுகின்றன; அது காடுகள் வளரும் ஈரப்பத மண்டலம். காரணம் தவறு: தராய் பாபருக்குத் தெற்கே சமவெளியில் உள்ளது; வடக்கே 2,500 மீட்டர் உயரத்தில் அல்ல.",
+          "source_ref": "GEO-06 One-Liners fact 6; spoken script block_002 (bhabar, terai)",
+          "label": "practice",
+          "origin": "rewritten:T06-Q23"
+        },
+        {
+          "id": "GEO-06-a-11",
+          "topic": "GEO-06",
+          "concept": "plains",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. The Punjab–Haryana Plain covers ~1.75 lakh sq km, where the Ghaggar is considered the continuity of the ancient Saraswati and the Bist Doab lies between the Beas and Sutlej.\n2. In Rajasthan's Thar Marusthali, the Luni flows southwestward while Didwana, Kuchaman, and Sambhar are prominent salt lakes.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. சுமார் 1.75 லட்சம் ச.கி.மீ பரப்புள்ள பஞ்சாப்–ஹரியானா சமவெளியில் கக்கர் பண்டைய சரஸ்வதியின் தொடர்ச்சியாகவும், பிஸ்ட் தோஆப் பியாஸ்–சட்லெஜ் இடையிலும் அமைந்துள்ளன.\n2. ராஜஸ்தான் தார் மருஸ்தலியில் லூனி தென்மேற்காகப் பாய்கிறது; தித்வானா, குச்சமன், சாம்பார் ஆகியவை முக்கிய உப்பு ஏரிகளாகும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1 மற்றும் 2 இரண்டும்",
+            "Neither 1 nor 2 / 1-ம் அல்ல, 2-ம் அல்ல"
+          ],
+          "correct": 2,
+          "explanation": "Both statements are correct. The Punjab–Haryana Plain covers about 1.75 lakh sq km, the Ghaggar is taken as the continuation of the Saraswati, and the Bist Doab lies between the Beas and the Sutlej. In the Thar Marusthali of Rajasthan the Luni flows south-west, and Didwana, Kuchaman and Sambhar are salt lakes.\n\nஇரண்டு கூற்றுகளும் சரி. Punjab Haryana சமவெளி சுமார் 1.75 lakh square kilometers; Ghaggar சரஸ்வதியின் தொடர்ச்சியாகக் கருதப்படுகிறது; Bist Doab என்பது Beas, Sutlej இடையே உள்ளது. Rajasthan Thar மருஸ்தலியில் Luni தென்மேற்காக ஓடுகிறது; Didwana, Kuchaman, Sambhar ஆகியவை உப்பு ஏரிகள்.",
+          "source_ref": "GEO-06 One-Liners fact 7 and 8; spoken script block_002 (thar, punjab, d_bist)",
+          "label": "practice",
+          "origin": "rewritten:T06-Q5"
+        },
+        {
+          "id": "GEO-06-a-12",
+          "topic": "GEO-06",
+          "concept": "plains",
+          "qtype": "standard",
+          "question": "Match List I (Punjab Doabs) with List II (Bounding Rivers):\nList I: (1) Bist Doab · (2) Rachna Doab · (3) Chaj Doab · (4) Sind Sagar Doab\nList II: (A) Chenab & Jhelum · (B) Jhelum & Indus · (C) Beas & Sutlej · (D) Ravi & Chenab\n\nபட்டியல் I (பஞ்சாப் தோஆப்கள்) உடன் பட்டியல் II (இரு நதிகள்)-ஐப் பொருத்துக:",
+          "options": [
+            "1-C, 2-D, 3-A, 4-B",
+            "1-D, 2-C, 3-A, 4-B",
+            "1-C, 2-A, 3-D, 4-B",
+            "1-C, 2-D, 3-B, 4-A"
+          ],
+          "correct": 0,
+          "explanation": "Bist lies between the Beas and the Sutlej, Rachna between the Ravi and the Chenab, Chaj between the Chenab and the Jhelum, and Sind Sagar between the Jhelum and the Indus. The usual mix-up is between Rachna and Chaj, because the Chenab is one of the two rivers in both.\n\nBist என்பது Beas–Sutlej இடையே, Rachna என்பது Ravi–Chenab இடையே, Chaj என்பது Chenab–Jhelum இடையே, Sind Sagar என்பது Jhelum–Indus இடையே. Rachna, Chaj இரண்டிலும் Chenab ஒரு நதியாக வருவதால் இவை இரண்டையும் மாற்றிப் போடுவதே வழக்கமான குழப்பம்.",
+          "source_ref": "GEO-06 One-Liners fact 8; spoken script block_002 (d_bist, d_rachna, d_chaj, d_sindsagar)",
+          "label": "practice",
+          "origin": "video_mcq:T06-Q29"
+        },
+        {
+          "id": "GEO-06-a-13",
+          "topic": "GEO-06",
+          "concept": "plains",
+          "qtype": "tricky",
+          "question": "Travelling strictly from EAST to WEST across the five rivers of the Indus basin in Punjab, which exact sequence of Doabs do you cross?\n\nபஞ்சாபில் சிந்து நதிப் படுகையில் கிழக்கிலிருந்து மேற்காகப் பயணிக்கும்போது 5 தோஆப்களின் சரியான வரிசை எது?",
+          "options": [
+            "Sind Sagar → Chaj → Rachna → Bari → Bist / சிந்து சாகர் → சாஜ் → ரச்னா → பாரி → பிஸ்ட்",
+            "Bist → Rachna → Bari → Chaj → Sind Sagar / பிஸ்ட் → ரச்னா → பாரி → சாஜ் → சிந்து சாகர்",
+            "Bist → Bari → Rachna → Chaj → Sind Sagar / பிஸ்ட் → பாரி → ரச்னா → சாஜ் → சிந்து சாகர்",
+            "Bari → Bist → Chaj → Rachna → Sind Sagar / பாரி → பிஸ்ட் → சாஜ் → ரச்னா → சிந்து சாகர்"
+          ],
+          "correct": 2,
+          "explanation": "From east to west the Doabs are Bist (Beas–Sutlej), Bari (Beas–Ravi), Rachna (Ravi–Chenab), Chaj (Chenab–Jhelum) and Sind Sagar (Jhelum–Indus). The order that puts Rachna before Bari is the trap: Bari comes second, straight after Bist.\n\nகிழக்கிலிருந்து மேற்காக Doabs வரிசை: Bist (Beas–Sutlej), Bari (Beas–Ravi), Rachna (Ravi–Chenab), Chaj (Chenab–Jhelum), Sind Sagar (Jhelum–Indus). Rachna-வை Bari-க்கு முன் வைக்கும் வரிசைதான் பொறி: Bist-க்கு அடுத்து இரண்டாவதாக வருவது Bari.",
+          "source_ref": "GEO-06 One-Liners fact 8; spoken script block_002 (d_bist to d_sindsagar)",
+          "label": "practice",
+          "origin": "video_mcq:T06-Q38"
+        },
+        {
+          "id": "GEO-06-a-14",
+          "topic": "GEO-06",
+          "concept": "plains",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The Ganga Plain stretching from Delhi to Kolkata is the largest regional subdivision of India's Great Plains.\nReason (R): Punjab's Bari Doab is enclosed between the Beas and Ravi rivers.\n\nகூற்று (Assertion - A): டெல்லி முதல் கொல்கத்தா வரை நீளும் கங்கைச் சமவெளியே இந்தியப் பெரும் சமவெளிகளின் மிகப்பெரிய பிரிவாகும்.\nகாரணம் (Reason - R): பஞ்சாபின் பாரி தோஆப் பியாஸ் மற்றும் ராவி நதிகளுக்கு இடையே அமைந்துள்ளது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்",
+            "Both A and R are true, but R is not the correct explanation of A / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல",
+            "A is true, but R is false / A சரி, ஆனால் R தவறு",
+            "A is false, but R is true / A தவறு, ஆனால் R சரி"
+          ],
+          "correct": 1,
+          "explanation": "Both are true: the Ganga Plain from Delhi to Kolkata is the largest of the four divisions, and the Bari Doab lies between the Beas and the Ravi. But a Doab of the Punjab plain has nothing to do with the size of the Ganga Plain, so the reason does not explain the assertion.\n\nஇரண்டும் சரி: Delhi முதல் Kolkata வரையிலான Ganga Plain நான்கு பிரிவுகளில் மிகப்பெரியது; Bari Doab என்பது Beas, Ravi இடையே உள்ளது. ஆனால் Punjab சமவெளியின் ஒரு Doab-க்கும் Ganga Plain-ன் அளவுக்கும் தொடர்பில்லை; எனவே காரணம் கூற்றை விளக்குவதில்லை.",
+          "source_ref": "GEO-06 One-Liners fact 7 and 8; spoken script block_002 (d_bari, ganga_pl)",
+          "label": "practice",
+          "origin": "rewritten:T06-Q22"
+        },
+        {
+          "id": "GEO-06-a-15",
+          "topic": "GEO-06",
+          "concept": "soil_basics",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. In the ancient Indian classification, fertile soil was called Usara and barren soil was called Urvara.\n2. ICAR classifies the soils of India into 8 major groups.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. பண்டைய இந்திய வகைப்பாட்டில் வளமான மண் 'உசரா' (Usara) என்றும், வளமற்ற தரிசு மண் 'உர்வரா' (Urvara) என்றும் அழைக்கப்பட்டது.\n2. ICAR அமைப்பு இந்திய மண்ணை 8 முக்கிய வகைகளாகப் பிரிக்கிறது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1 மற்றும் 2 இரண்டும்",
+            "Neither 1 nor 2 / 1-ம் அல்ல, 2-ம் அல்ல"
+          ],
+          "correct": 1,
+          "explanation": "Statement 1 has the two names interchanged: Urvara is the fertile soil and Usara is the barren soil. Statement 2 is correct: ICAR recognises 8 major soil groups (the lesson adds Sub-mountain and Snowfields to study 10).\n\nகூற்று 1-ல் இரு பெயர்களும் இடம் மாறியுள்ளன: உர்வரா (Urvara) வளமான மண்; உசரா (Usara) தரிசு மண். கூற்று 2 சரி: ICAR 8 முக்கிய மண் வகைகளை ஏற்கிறது (Sub mountain, Snowfields சேர்த்து பாடத்தில் 10 வகைகளாகப் படிக்கிறோம்).",
+          "source_ref": "GEO-06 One-Liners fact 9; spoken script block_003 (urvara, usara, icar)",
+          "label": "practice",
+          "origin": "rewritten:T06-Q6"
+        },
+        {
+          "id": "GEO-06-a-16",
+          "topic": "GEO-06",
+          "concept": "soil_basics",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Phosphorus helps the growth of roots and flowers in a plant.\nReason (R): When there is too much Phosphorus in the soil, the plant cannot absorb the micronutrients Iron and Zinc.\n\nகூற்று (Assertion - A): Phosphorus செடியின் வேர்கள் மற்றும் பூக்களின் வளர்ச்சிக்கு உதவுகிறது.\nகாரணம் (Reason - R): மண்ணில் அளவுக்கு அதிகமான Phosphorus இருந்தால், செடியால் இரும்பு மற்றும் துத்தநாகம் (Iron, Zinc) நுண்ணூட்டச்சத்துக்களை உறிஞ்ச முடியாது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்",
+            "Both A and R are true, but R is not the correct explanation of A / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல",
+            "A is true, but R is false / A சரி, ஆனால் R தவறு",
+            "A is false, but R is true / A தவறு, ஆனால் R சரி"
+          ],
+          "correct": 1,
+          "explanation": "Both are true facts about Phosphorus, but the second is not the cause of the first. One says what Phosphorus does for the plant; the other says what goes wrong when it is in excess. The harm from excess cannot explain the benefit.\n\nஇரண்டும் Phosphorus பற்றிய உண்மைகள்; ஆனால் இரண்டாவது முதலாவதற்குக் காரணம் அல்ல. ஒன்று Phosphorus செடிக்கு என்ன செய்கிறது என்பதைச் சொல்கிறது; மற்றொன்று அது அதிகமானால் என்ன பாதிப்பு என்பதைச் சொல்கிறது. அதிகப்படியால் வரும் பாதிப்பு, அதன் பயனை விளக்காது.",
+          "source_ref": "GEO-06 One-Liners fact 10; spoken script block_003 (p_nut)",
+          "label": "practice",
+          "origin": "rewritten:T06-Q17"
+        },
+        {
+          "id": "GEO-06-a-17",
+          "topic": "GEO-06",
+          "concept": "soil_basics",
+          "qtype": "application",
+          "question": "After heavy use of one fertilizer, a farmer finds that his crop shoots up quickly, but the plants are weak and are easily attacked by pests and diseases. According to the lesson, which nutrient has he applied in excess?\n\nஒரு உரத்தை அதிகமாக இட்ட விவசாயியின் பயிர் வேகமாக வளர்கிறது; ஆனால் செடிகள் பலவீனமாகி பூச்சி மற்றும் நோய் தாக்குதலுக்கு எளிதில் ஆளாகின்றன. பாடத்தின்படி, அவர் அளவுக்கு அதிகமாக இட்ட ஊட்டச்சத்து எது?",
+          "options": [
+            "Phosphorus / பாஸ்பரஸ் (Phosphorus)",
+            "Zinc / துத்தநாகம் (Zinc)",
+            "Nitrogen / நைட்ரஜன் (Nitrogen)",
+            "Iron / இரும்பு (Iron)"
+          ],
+          "correct": 2,
+          "explanation": "Nitrogen makes leaves and foliage grow; with too much of it the plant grows fast but becomes weak and open to pests and diseases. Excess Phosphorus shows up differently: the plant cannot take up Iron and Zinc.\n\nNitrogen இலை, தழை வளர்ச்சிக்கு உதவுகிறது; அது அதிகமானால் செடி வேகமாக வளர்ந்தாலும் பலவீனமாகி பூச்சி, நோய் தாக்குதலுக்கு ஆளாகும். அதிகப்படியான Phosphorus-ன் விளைவு வேறு: செடியால் Iron, Zinc-ஐ உறிஞ்ச முடியாது.",
+          "source_ref": "GEO-06 One-Liners fact 10; spoken script block_003 (n_nut, p_nut)",
+          "label": "practice",
+          "origin": "rewritten:T06-Q20"
+        },
+        {
+          "id": "GEO-06-a-18",
+          "topic": "GEO-06",
+          "concept": "soils_major",
+          "qtype": "standard",
+          "question": "Match List I (Indian soils) with List II (identifying feature):\nList I: (1) Alluvial Soil · (2) Red Soil · (3) Laterite Soil · (4) Black / Regur Soil\nList II: (A) Intense leaching washes out lime and silica; hard as brick when dry · (B) About 43% of the area; rich in Potash, poor in Phosphorus · (C) Swells when wet, cracks deeply when dry: Self Ploughing · (D) Omnibus Group; red from Ferric Oxide\n\nபட்டியல் I (இந்திய மண் வகைகள்) உடன் பட்டியல் II (சிறப்பு அடையாளம்)-ஐப் பொருத்துக:\nபட்டியல் I: (1) வண்டல் மண் · (2) செம்மண் · (3) சரளை மண் (Laterite) · (4) கருப்பு / ரீகர் மண்\nபட்டியல் II: (A) Intense leaching-ஆல் சுண்ணாம்பும் சிலிக்காவும் அடித்துச் செல்லப்படும்; காய்ந்தால் செங்கல் போலக் கடினம் · (B) சுமார் 43% பரப்பு; Potash அதிகம், Phosphorus குறைவு · (C) நனைந்தால் உப்பும், காய்ந்தால் ஆழமான வெடிப்பு: Self Ploughing · (D) Omnibus Group; Ferric Oxide-ஆல் சிவப்பு",
+          "options": [
+            "1-B, 2-A, 3-D, 4-C",
+            "1-B, 2-D, 3-A, 4-C",
+            "1-D, 2-B, 3-A, 4-C",
+            "1-B, 2-D, 3-C, 4-A"
+          ],
+          "correct": 1,
+          "explanation": "Alluvial soil is the most widespread (about 43%) and is rich in Potash but poor in Phosphorus; Red soil is the Omnibus Group, red because of Ferric Oxide; Laterite is the leached soil that turns brick-hard; Black Regur soil is the Self Ploughing soil. Red and Laterite are the pair most often interchanged, since both are reddish and contain iron.\n\nவண்டல் மண் மிக அதிகமாக (சுமார் 43%) பரவியது; Potash அதிகம், Phosphorus குறைவு. செம்மண் Omnibus Group; Ferric Oxide-ஆல் சிவப்பு. Laterite என்பது leaching-ஆல் உருவாகி செங்கல் போலக் கடினமாகும் மண். கருப்பு ரீகர் மண் Self Ploughing மண். செம்மண், Laterite இரண்டும் சிவப்பு நிறமும் இரும்பும் கொண்டவை என்பதால் இவையே அதிகம் மாற்றிப் போடப்படுகின்றன.",
+          "source_ref": "GEO-06 One-Liners fact 11 to 14; spoken script block_003 (alluvial, rich_k), block_004 (omnibus, ferric, self_pl, leaching)",
+          "label": "practice",
+          "origin": "rewritten:T06-Q30"
+        },
+        {
+          "id": "GEO-06-a-19",
+          "topic": "GEO-06",
+          "concept": "soils_major",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Red Soil (~18.5%, 'Omnibus Group') is porous, lacks Kankar nodules, owes its red colour to Ferric Oxide, and shifts to a yellow tint when hydrated in lower layers.\n2. Black (Regur) Soil (~15%) is rich in Iron, Lime, Calcium, Potassium, Aluminium, and Magnesium, yet deficient in Nitrogen, Phosphorus, and Humus.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. செம்மண் (~18.5%, Omnibus Group) தளர்வானது, கங்கர் அற்றது; ஃபெரிக் ஆக்சைடால் சிவப்பாகவும் கீழடுக்கு நீரேற்றத்தால் மஞ்சளாகவும் தோன்றும்.\n2. கருப்பு (ரீகர்) மண் (~15%) இரும்பு, சுண்ணாம்பு, கால்சியம், பொட்டாசியம், அலுமினியம், மெக்னீசியம் நிறைந்து, நைட்ரஜன், பாஸ்பரஸ், ஹியூமஸ் குறைவாகக் கொண்டது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1 மற்றும் 2 இரண்டும்",
+            "Neither 1 nor 2 / 1-ம் அல்ல, 2-ம் அல்ல"
+          ],
+          "correct": 2,
+          "explanation": "Both statements are correct. Red soil (about 18.5%, the Omnibus Group) is loose and porous with no Kankar; Ferric Oxide makes it red, and it looks yellow where the lower layer is hydrated. Black Regur soil (about 15%) is rich in iron, lime, calcium, potassium, aluminium and magnesium, and poor in nitrogen, phosphorus and humus.\n\nஇரண்டு கூற்றுகளும் சரி. செம்மண் (சுமார் 18.5%, Omnibus Group) தளர்வானது, porous, கங்கர் இல்லை; Ferric Oxide-ஆல் சிவப்பு, கீழ் அடுக்கில் நீரேற்றம் அடைந்து மஞ்சளாகத் தெரியும். கருப்பு ரீகர் மண்ணில் (சுமார் 15%) இரும்பு, சுண்ணாம்பு, கால்சியம், பொட்டாசியம், அலுமினியம், மெக்னீசியம் அதிகம்; நைட்ரஜன், பாஸ்பரஸ், ஹியூமஸ் குறைவு.",
+          "source_ref": "GEO-06 One-Liners fact 12 and 13; spoken script block_004 (red_soil, omnibus, ferric, black_soil)",
+          "label": "practice",
+          "origin": "rewritten:T06-Q7"
+        },
+        {
+          "id": "GEO-06-a-20",
+          "topic": "GEO-06",
+          "concept": "soils_major",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Black (Regur) Soil of the Deccan Plateau is celebrated as 'Self-Ploughing Soil'.\nReason (R): Its mature clayey texture swells and becomes sticky when wet, then shrinks upon drying to open wide, deep cracks that naturally aerate and turn the soil.\n\nகூற்று (Assertion - A): தக்காணப் பீடபூமியின் கருப்பு (ரீகர்) மண் 'தானாக உழவாகும் மண்' (Self-Ploughing Soil) எனப் போற்றப்படுகிறது.\nகாரணம் (Reason - R): இதன் முதிர்ந்த களிமண் நனைந்தால் உப்பி பிசுபிசுப்பாகி, காய்ந்ததும் சுருங்கி ஆழமான வெடிப்புகளை உருவாக்கி இயற்கையாகவே காற்றோட்டம் மற்றும் உழவை ஏற்படுத்துகிறது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்",
+            "Both A and R are true, but R is not the correct explanation of A / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல",
+            "A is true, but R is false / A சரி, ஆனால் R தவறு",
+            "A is false, but R is true / A தவறு, ஆனால் R சரி"
+          ],
+          "correct": 0,
+          "explanation": "Both are true and the reason is the cause. The mature clay of Black soil swells and turns sticky when wet, then shrinks and opens deep cracks as it dries; this loosening of the soil by itself is what is called Self Ploughing.\n\nஇரண்டும் சரி; காரணமே கூற்றை விளக்குகிறது. கருப்பு மண்ணின் முதிர்ந்த களிமண் நனைந்தால் உப்பிப் பிசுபிசுப்பாகும்; காய்ந்தால் சுருங்கி ஆழமான வெடிப்புகள் விழும். இவ்வாறு மண் தானாகவே உழவாவதுதான் Self Ploughing.",
+          "source_ref": "GEO-06 One-Liners fact 13; spoken script block_004 (black_soil, self_pl)",
+          "label": "practice",
+          "origin": "rewritten:T06-Q18"
+        },
+        {
+          "id": "GEO-06-a-21",
+          "topic": "GEO-06",
+          "concept": "soils_major",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Laterite soil (from Latin 'Later' meaning brick) is enriched in lime and silica while losing iron and aluminium during intense tropical leaching.\n2. Laterite soil retains extraordinarily high humus content because tropical heat suppresses soil bacteria.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. லத்தீன் 'Later' (செங்கல்) என்ற சொல்லிலிருந்து வந்த சரளை மண்ணில், தீவிர Leaching காரணமாக இரும்பும் அலுமினியமும் அடித்துச் செல்லப்பட்டு சுண்ணாம்பும் சிலிக்காவும் அதிகமாகின்றன.\n2. அதிக வெப்பம் பாக்டீரியாக்களைத் தடுப்பதால் சரளை மண்ணில் ஹியூமஸ் அளவு மிக அதிகமாகத் தங்குகிறது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1 மற்றும் 2 இரண்டும்",
+            "Neither 1 nor 2 / 1-ம் அல்ல, 2-ம் அல்ல"
+          ],
+          "correct": 3,
+          "explanation": "Both statements are wrong. Intense leaching under high heat and heavy rain washes out lime and silica, and it is iron and aluminium that remain in plenty. Humus is low in Laterite soil, not high, because of the bacteria that thrive in the heat.\n\nஇரண்டு கூற்றுகளும் தவறு. அதிக வெப்பம், அதிக மழையில் நடக்கும் intense leaching-ஆல் அடித்துச் செல்லப்படுவது சுண்ணாம்பும் சிலிக்காவும்; இரும்பும் அலுமினியமும் அதிகமாக எஞ்சுகின்றன. வெப்ப பாக்டீரியாவால் Laterite மண்ணில் ஹியூமஸ் குறைவு; அதிகம் அல்ல.",
+          "source_ref": "GEO-06 One-Liners fact 14; spoken script block_004 (laterite, leaching)",
+          "label": "practice",
+          "origin": "rewritten:T06-Q8"
+        },
+        {
+          "id": "GEO-06-a-22",
+          "topic": "GEO-06",
+          "concept": "soils_major",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Laterite soil hardens like a baked brick when exposed to intense sun after losing moisture.\nReason (R): Laterite soil is the single largest soil group in India, covering 43% of the country's land area.\n\nகூற்று (Assertion - A): சரளை மண் ஈரத்தை இழந்து வெயிலில் காய்ந்ததும் சுட்ட செங்கல் போலக் கடினமாக மாறுகிறது.\nகாரணம் (Reason - R): சரளை மண் இந்தியாவின் 43% நிலப்பரப்பைக் கொண்டு நாட்டின் மிகப்பெரிய மண் வகையாக உள்ளது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்",
+            "Both A and R are true, but R is not the correct explanation of A / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல",
+            "A is true, but R is false / A சரி, ஆனால் R தவறு",
+            "A is false, but R is true / A தவறு, ஆனால் R சரி"
+          ],
+          "correct": 2,
+          "explanation": "The assertion is true: Laterite (from the Latin word Later, brick) is soft when wet and hard like a brick when dry. The reason is false: the soil that covers about 43% of India and is the most widespread is Alluvial soil, not Laterite.\n\nகூற்று சரி: Laterite (லத்தீன் சொல் Later = செங்கல்) நனைந்தால் மென்மையாகவும், காய்ந்தால் செங்கல் போலக் கடினமாகவும் மாறும். காரணம் தவறு: இந்தியாவில் சுமார் 43% பரவி மிக அதிகமாக உள்ள மண் வண்டல் மண் (Alluvial Soil); Laterite அல்ல.",
+          "source_ref": "GEO-06 One-Liners fact 11 and 14; spoken script block_003 (alluvial), block_004 (laterite)",
+          "label": "practice",
+          "origin": "rewritten:T06-Q24"
+        },
+        {
+          "id": "GEO-06-a-23",
+          "topic": "GEO-06",
+          "concept": "soils_other",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Even after heavy rainfall in arid Rajasthan, rainwater often fails to infiltrate rapidly down through desert soil.\nReason (R): Arid soils develop a dense subsurface Kankar (calcium carbonate) hardpan in their lower horizons that physically blocks downward water percolation.\n\nகூற்று (Assertion - A): வறண்ட ராஜஸ்தானில் மழை பெய்தாலும், பாலைவன மண்ணில் தண்ணீர் எளிதில் ஆழமாக உள்இறங்குவதில்லை.\nகாரணம் (Reason - R): பாலைவன மண்ணின் கீழ் அடுக்குகளில் அடர்த்தியான கங்கர் (கால்சியம் கார்பனேட்) அடுக்கு உருவாகி தண்ணீர் கீழே இறங்குவதைத் தடுக்கிறது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்",
+            "Both A and R are true, but R is not the correct explanation of A / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல",
+            "A is true, but R is false / A சரி, ஆனால் R தவறு",
+            "A is false, but R is true / A தவறு, ஆனால் R சரி"
+          ],
+          "correct": 0,
+          "explanation": "Both are true and the reason is the cause. In Desert (Arid) soil the lower layer has a thick band of Kankar, that is calcium carbonate, and this band stops water from going down.\n\nஇரண்டும் சரி; காரணமே கூற்றை விளக்குகிறது. பாலைவன மண்ணின் (Arid Soil) கீழ் அடுக்கில் கங்கர், அதாவது calcium carbonate அடுக்கு அதிகமாக உள்ளது; அந்த அடுக்கே தண்ணீர் உள்ளே இறங்குவதைத் தடுக்கிறது.",
+          "source_ref": "GEO-06 One-Liners fact 15; spoken script block_005 (arid, kankar)",
+          "label": "practice",
+          "origin": "rewritten:T06-Q19"
+        },
+        {
+          "id": "GEO-06-a-24",
+          "topic": "GEO-06",
+          "concept": "soils_other",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Peaty and Marshy soils of high-rainfall, high-humidity regions like Kerala's Kuttanad are dark black, heavy, rich in decayed humus and mostly acidic.\n2. Saline and Alkaline soils (Reh / Kallar) accumulate Sodium, Potassium, and Magnesium salts in the root zone and are commonly reclaimed using Gypsum.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. கேரளாவின் குட்டநாடு போன்ற அதிக மழை, அதிக ஈரப்பதப் பகுதிகளின் சதுப்பு மண் அடர் கருப்பு நிறமும் கனமும் கொண்டது; மக்கிய ஹியூமஸ் நிறைந்து பெரும்பாலும் அமிலத்தன்மையுடன் இருக்கும்.\n2. உவர் மற்றும் கார மண்ணில் (ரெஹ் / கல்லர்) வேர் மண்டலத்தில் சோடியம், பொட்டாசியம், மெக்னீசியம் உப்புகள் சேரும்; இதைச் சீரமைக்க ஜிப்சம் சேர்க்கப்படுகிறது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1 மற்றும் 2 இரண்டும்",
+            "Neither 1 nor 2 / 1-ம் அல்ல, 2-ம் அல்ல"
+          ],
+          "correct": 2,
+          "explanation": "Both statements are correct. Peaty and Marshy soil is the dark, heavy, humus-rich and mostly acidic soil of wet areas such as Kuttanad. Saline and Alkaline soil (Usara, Reh, Kallar) has sodium, potassium and magnesium salts in the root zone, and Gypsum is added to correct it. Do not carry the acidity of Peaty soil over to the salt-affected soil.\n\nஇரண்டு கூற்றுகளும் சரி. சதுப்பு மண் (Peaty and Marshy Soil) என்பது குட்டநாடு போன்ற ஈரப் பகுதிகளின் அடர் கருப்பு, கனமான, ஹியூமஸ் நிறைந்த, பெரும்பாலும் அமிலத்தன்மை கொண்ட மண். உவர் மண்ணில் (Usara, Reh, Kallar) வேர் மண்டலத்தில் சோடியம், பொட்டாசியம், மெக்னீசியம் உப்புகள் சேரும்; அதைச் சரி செய்ய Gypsum சேர்க்கப்படுகிறது. சதுப்பு மண்ணின் அமிலத்தன்மையை உவர் மண்ணுக்கு மாற்றிப் போடக் கூடாது.",
+          "source_ref": "GEO-06 One-Liners fact 16 and 17; spoken script block_005 (saline, gypsum, peaty)",
+          "label": "practice",
+          "origin": "rewritten:T06-Q9"
+        },
+        {
+          "id": "GEO-06-a-25",
+          "topic": "GEO-06",
+          "concept": "soils_other",
+          "qtype": "application",
+          "question": "A farmer in canal-irrigated northern India finds white saline crusts (Reh / Kallar) choking his crop roots due to accumulated sodium, potassium, and magnesium salts. Which soil amendment directly reclaims this Usara land?\n\nவட இந்தியக் கால்வாய்ப் பாசனப் பகுதியில் சோடியம், பொட்டாசியம், மெக்னீசியம் உப்புகளால் உவர் மண்ணாக (Reh/Kallar) மாறிய நிலத்தைச் சீரமைக்கச் சேர்க்கப்படும் பொருள் எது?",
+          "options": [
+            "Excess Urea / அதிக யூரியா",
+            "Ferric Oxide / ஃபெரிக் ஆக்சைடு",
+            "Superphosphate / சூப்பர் பாஸ்பேட்",
+            "Gypsum / ஜிப்சம்"
+          ],
+          "correct": 3,
+          "explanation": "Saline and Alkaline soil (Usara, Reh, Kallar) is corrected by adding Gypsum. Ferric Oxide is only what gives Red soil its colour, and more urea or phosphate does not remove the salts collected in the root zone.\n\nஉவர் மண்ணை (Usara, Reh, Kallar) சரி செய்ய Gypsum சேர்க்கப்படுகிறது. Ferric Oxide என்பது செம்மண்ணுக்கு நிறம் தருவது மட்டுமே; யூரியா அல்லது பாஸ்பேட் கூடுதலாக இடுவது வேர் மண்டலத்தில் சேர்ந்த உப்புகளை நீக்காது.",
+          "source_ref": "GEO-06 One-Liners fact 16; spoken script block_005 (saline, gypsum)",
+          "label": "practice",
+          "origin": "video_mcq:T06-Q40"
+        },
+        {
+          "id": "GEO-06-a-26",
+          "topic": "GEO-06",
+          "concept": "seasons_farming",
+          "qtype": "standard",
+          "question": "Which of the following is a set of Rabi crops, sown in October–November and harvested in March–April?\n\nOctober–November-ல் விதைத்து March–April-ல் அறுவடை செய்யப்படும் ரபி (Rabi) பயிர்களின் தொகுப்பு எது?",
+          "options": [
+            "Wheat, barley, mustard, gram / கோதுமை, பார்லி, கடுகு, கொண்டைக்கடலை",
+            "Rice, maize, soybean, cotton / நெல், மக்காச்சோளம், சோயாபீன், பருத்தி",
+            "Watermelon, muskmelon, cucumber, pumpkin / தர்பூசணி, முலாம்பழம், வெள்ளரி, பூசணி",
+            "Rice, jowar, bajra, turmeric / நெல், சோளம், கம்பு, மஞ்சள்"
+          ],
+          "correct": 0,
+          "explanation": "Wheat, barley, mustard and gram are Rabi (winter) crops that need irrigation. Rice, maize, jowar, bajra, soybean, cotton and turmeric are Kharif crops sown in June–July with the South-West Monsoon, and the melons and cucumber belong to the hot, dry Zaid season from March to June.\n\nகோதுமை, பார்லி, கடுகு, கொண்டைக்கடலை ஆகியவை பாசனம் தேவைப்படும் ரபி (குளிர்கால) பயிர்கள். நெல், மக்காச்சோளம், சோளம், கம்பு, சோயாபீன், பருத்தி, மஞ்சள் ஆகியவை தென்மேற்குப் பருவமழையுடன் June–July-ல் விதைக்கப்படும் காரீஃப் பயிர்கள்; தர்பூசணி, முலாம்பழம், வெள்ளரி ஆகியவை March முதல் June வரையிலான வெப்ப வறண்ட ஜைத் (Zaid) பருவத்தவை.",
+          "source_ref": "GEO-06 One-Liners fact 19; spoken script block_006 (kharif, rabi, zaid)",
+          "label": "practice",
+          "origin": "rewritten:T06-Q11"
+        },
+        {
+          "id": "GEO-06-a-27",
+          "topic": "GEO-06",
+          "concept": "seasons_farming",
+          "qtype": "standard",
+          "question": "Which of the following local names of shifting agriculture is correctly matched with its State?\n\nஇடப்பெயர்வு வேளாண்மையின் (Shifting Agriculture) மாநிலப் பெயர்களில் சரியாகப் பொருத்தப்பட்டது எது?",
+          "options": [
+            "Jhum – Kerala / ஜும் (Jhum) – Kerala",
+            "Ponam – Assam / போனம் (Ponam) – Assam",
+            "Bewar and Mashan – Odisha / பீவார், மாஷன் (Bewar, Mashan) – Odisha",
+            "Podu – Andhra Pradesh and Odisha / போடு (Podu) – Andhra Pradesh, Odisha"
+          ],
+          "correct": 3,
+          "explanation": "Podu is the name used in Andhra Pradesh and Odisha. Jhum belongs to Assam and the North-East and Ponam to Kerala, so those two pairs are interchanged; Bewar and Mashan are the names in Madhya Pradesh.\n\nபோடு (Podu) என்பது Andhra Pradesh, Odisha-வில் வழங்கும் பெயர். ஜும் (Jhum) என்பது Assam மற்றும் வடகிழக்கு; போனம் (Ponam) என்பது Kerala. எனவே அந்த இரு இணைகளும் இடம் மாறியுள்ளன; பீவார், மாஷன் என்பவை Madhya Pradesh-ன் பெயர்கள்.",
+          "source_ref": "GEO-06 One-Liners fact 20; spoken script block_006 (shifting, s_jhum, s_ponam, s_podu)",
+          "label": "practice",
+          "origin": "rewritten:T06-Q27"
+        },
+        {
+          "id": "GEO-06-a-28",
+          "topic": "GEO-06",
+          "concept": "seasons_farming",
+          "qtype": "conceptual",
+          "question": "Which of the following correctly describes Mixed Farming?\n\nகலப்பு வேளாண்மையை (Mixed Farming) சரியாக விவரிப்பது எது?",
+          "options": [
+            "Growing two cereal crops on the same plot, with no livestock / கால்நடை இல்லாமல், ஒரே நிலத்தில் இரு தானியப் பயிர்களைப் பயிரிடுதல்",
+            "Raising crops and rearing livestock at the same time / பயிர் சாகுபடியும் கால்நடை வளர்ப்பும் ஒரே நேரத்தில்",
+            "Growing a single cash crop such as tea or rubber for sale / விற்பனைக்காகத் தேயிலை, ரப்பர் போன்ற ஒரே பணப்பயிரைப் பயிரிடுதல்",
+            "Farming a large area with few workers and machines / பெரிய நிலத்தில் குறைந்த ஆட்களுடன் இயந்திரங்களால் விவசாயம்"
+          ],
+          "correct": 1,
+          "explanation": "Mixed Farming means crop cultivation and livestock rearing carried on together. A single cash crop grown for sale is Plantation Farming, and a large area worked by few people with machines is Extensive Farming; \"mixed\" does not mean two crops mixed on one plot.\n\nMixed Farming என்பது பயிர் சாகுபடியும் கால்நடை வளர்ப்பும் ஒரே நேரத்தில் நடப்பது. விற்பனைக்கு ஒரே பணப்பயிர் என்பது Plantation Farming; பெரிய நிலம், குறைந்த ஆட்கள், இயந்திரம் என்பது Extensive Farming. \"Mixed\" என்பது ஒரே நிலத்தில் இரு பயிர்களைக் கலப்பது அல்ல.",
+          "source_ref": "GEO-06 One-Liners fact 21; spoken script block_006 (extensive, plantation, mixed)",
+          "label": "practice",
+          "origin": "rewritten:T06-Q12"
+        },
+        {
+          "id": "GEO-06-a-29",
+          "topic": "GEO-06",
+          "concept": "revolutions",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. The phrase 'Green Revolution' was coined in 1968 by William Gaud, while Norman Borlaug earned the 1970 Nobel Peace Prize for Mexican HYV wheat and Dr. M. S. Swaminathan led India's 1965 grain surge.\n2. Operation Flood (White Revolution) was launched in 1970 through NDDB under Dr. Verghese Kurien, transforming India into the world's top milk producer.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. 'பசுமைப் புரட்சி' என்ற சொல்லை 1968-இல் வில்லியம் காட் உருவாக்கினார்; நார்மன் போர்லாக் 1970 அமைதி நோபல் பெற்றார்; இந்தியாவில் 1965-இல் டாக்டர் எம். எஸ். சுவாமிநாதன் வழிநடத்தினார்.\n2. வெண்மைப் புரட்சி (Operation Flood) 1970-இல் NDDB வழியாக டாக்டர் வர்கீஸ் குரியனால் தொடங்கப்பட்டு இந்தியாவை உலகின் நம்பர் 1 பால் உற்பத்தி நாடாக்கியது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1 மற்றும் 2 இரண்டும்",
+            "Neither 1 nor 2 / 1-ம் அல்ல, 2-ம் அல்ல"
+          ],
+          "correct": 2,
+          "explanation": "Both statements are correct. William Gaud first used the term Green Revolution in 1968, Norman Borlaug received the 1970 Nobel Peace Prize for HYV wheat developed in Mexico, and Dr. M. S. Swaminathan led it in India from 1965. Operation Flood began in 1970 through NDDB under Dr. Verghese Kurien. The years 1965, 1968 and 1970 belong to three different facts; keep them apart.\n\nஇரண்டு கூற்றுகளும் சரி. Green Revolution என்ற சொல்லை 1968-ல் முதலில் பயன்படுத்தியவர் William Gaud; Mexico-வில் HYV கோதுமையை உருவாக்கியதற்காக Norman Borlaug 1970 அமைதி Nobel Prize பெற்றார்; இந்தியாவில் 1965 முதல் டாக்டர் எம். எஸ். சுவாமிநாதன் வழிநடத்தினார். Operation Flood 1970-ல் NDDB வழியாக டாக்டர் வர்கீஸ் குரியன் தலைமையில் தொடங்கியது. 1965, 1968, 1970 ஆகிய ஆண்டுகள் மூன்று வெவ்வேறு உண்மைகளுக்கு உரியவை.",
+          "source_ref": "GEO-06 One-Liners fact 22 and 23; spoken script block_007 (gaud, borlaug, swami, white_rev, kurien)",
+          "label": "practice",
+          "origin": "rewritten:T06-Q13"
+        },
+        {
+          "id": "GEO-06-a-30",
+          "topic": "GEO-06",
+          "concept": "revolutions",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): India's 1965 Green Revolution dramatically turned the nation from food-deficit to food-surplus, led by Punjab, Haryana, and western Uttar Pradesh.\nReason (R): The initial Green Revolution breakthrough focused primarily on pulses, oilseeds, and jute using rain-fed traditional seeds.\n\nகூற்று (Assertion - A): 1965 இந்தியப் பசுமைப் புரட்சி பஞ்சாப், ஹரியானா, மேற்கு UP வழியாக இந்தியாவை உணவு உபரி நாடாக மாற்றியது.\nகாரணம் (Reason - R): தொடக்கப் பசுமைப் புரட்சி மழை நம்பிய பாரம்பரிய விதைகள் மூலம் பருப்பு, எண்ணெய் வித்து, சணல் ஆகியவற்றில் மட்டுமே கவனம் செலுத்தியது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்",
+            "Both A and R are true, but R is not the correct explanation of A / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல",
+            "A is true, but R is false / A சரி, ஆனால் R தவறு",
+            "A is false, but R is true / A தவறு, ஆனால் R சரி"
+          ],
+          "correct": 2,
+          "explanation": "The assertion is true: the Green Revolution made India a food-surplus country, with its biggest success in Punjab, Haryana and western Uttar Pradesh. The reason is false: it rested on HYV seeds, fertilizer and irrigation and raised the output of wheat and rice, not pulses, oilseeds and jute from rain-fed traditional seeds.\n\nகூற்று சரி: பசுமைப் புரட்சி இந்தியாவை உணவு உபரி நாடாக்கியது; Punjab, Haryana, மேற்கு UP-ல் மாபெரும் வெற்றி. காரணம் தவறு: அது HYV விதை, உரம், பாசனம் ஆகியவற்றின் மூலம் கோதுமை மற்றும் நெல் உற்பத்தியை உயர்த்தியது; மழையை நம்பிய பாரம்பரிய விதைகளால் பருப்பு, எண்ணெய் வித்து, சணலை அல்ல.",
+          "source_ref": "GEO-06 One-Liners fact 22; spoken script block_007 (swami)",
+          "label": "practice",
+          "origin": "rewritten:T06-Q25"
+        },
+        {
+          "id": "GEO-06-a-31",
+          "topic": "GEO-06",
+          "concept": "revolutions",
+          "qtype": "standard",
+          "question": "Match List I (Agricultural Revolutions) with List II (Target Sector):\nList I: (1) Pink Revolution · (2) Grey Revolution · (3) Brown Revolution · (4) Round Revolution\nList II: (A) Leather & Cocoa · (B) Potato · (C) Onion & Prawns · (D) Fertilizers\n\nபட்டியல் I (வேளாண் புரட்சிகள்) உடன் பட்டியல் II (துறை)-ஐப் பொருத்துக:",
+          "options": [
+            "1-C, 2-A, 3-D, 4-B",
+            "1-C, 2-D, 3-A, 4-B",
+            "1-D, 2-C, 3-A, 4-B",
+            "1-C, 2-D, 3-B, 4-A"
+          ],
+          "correct": 1,
+          "explanation": "Pink is onion and prawns, Grey is fertilizers, Brown is leather and cocoa, and Round is potato. Grey and Brown are the two that get interchanged most easily.\n\nPink என்பது வெங்காயம் மற்றும் இறால்; Grey என்பது உரங்கள்; Brown என்பது தோல் மற்றும் கோகோ; Round என்பது உருளைக்கிழங்கு. Grey, Brown ஆகிய இரண்டுமே எளிதில் இடம் மாறக்கூடியவை.",
+          "source_ref": "GEO-06 One-Liners fact 24; spoken script block_007 (r_pink, r_round and the colour list)",
+          "label": "practice",
+          "origin": "video_mcq:T06-Q31"
+        },
+        {
+          "id": "GEO-06-a-32",
+          "topic": "GEO-06",
+          "concept": "revolutions",
+          "qtype": "tricky",
+          "question": "The \"Golden Fiber\" and \"Silver Fiber\" revolutions relate, respectively, to:\n\n\"Golden Fiber\", \"Silver Fiber\" புரட்சிகள் முறையே எவற்றுடன் தொடர்புடையவை?",
+          "options": [
+            "Fruits and honey; eggs / பழங்கள் மற்றும் தேன்; முட்டை",
+            "Cotton; jute / பருத்தி; சணல்",
+            "Jute; cotton / சணல்; பருத்தி",
+            "Jute; eggs / சணல்; முட்டை"
+          ],
+          "correct": 2,
+          "explanation": "Golden Fiber is jute and Silver Fiber is cotton. Without the word \"Fiber\" the meaning changes: the Golden Revolution is fruits and honey and the Silver Revolution is eggs, which is why the option with fruits, honey and eggs is tempting.\n\nGolden Fiber என்பது சணல் (Jute); Silver Fiber என்பது பருத்தி. \"Fiber\" என்ற சொல் இல்லாவிட்டால் பொருள் மாறும்: Golden Revolution என்பது பழங்கள் மற்றும் தேன்; Silver Revolution என்பது முட்டை. அதனால்தான் பழம், தேன், முட்டை உள்ள விடை ஈர்க்கிறது.",
+          "source_ref": "GEO-06 One-Liners fact 24; spoken script block_007 (r_golden, r_silver)",
+          "label": "practice",
+          "origin": "rewritten:T06-Q14"
+        },
+        {
+          "id": "GEO-06-a-33",
+          "topic": "GEO-06",
+          "concept": "cultivation_states",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Moriculture is the cultivation of mulberry plants specifically supporting Sericulture (silkworm rearing).\n2. Aeroponics grows plants with roots suspended in water, whereas Hydroponics suspends roots in air without soil.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. பட்டுப்புழு வளர்ப்புக்கான (Sericulture) மல்பெரி தாவரச் சாகுபடியே மோரிகல்ச்சர் (Moriculture) எனப்படுகிறது.\n2. ஏரோபோனிக்ஸ் என்பது நீரில் வேர்களை வளர்ப்பதும், ஹைட்ரோபோனிக்ஸ் என்பது காற்றில் வேர்களை வளர்ப்பதுமாகும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1 மற்றும் 2 இரண்டும்",
+            "Neither 1 nor 2 / 1-ம் அல்ல, 2-ம் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct: Moriculture is mulberry cultivation, done for Sericulture (silkworm rearing). Statement 2 has the two soil-less methods interchanged: Aeroponics grows plants in air and Hydroponics grows them in water.\n\nகூற்று 1 சரி: Moriculture என்பது பட்டுப்புழு வளர்ப்புக்கான (Sericulture) மல்பெரி சாகுபடி. கூற்று 2-ல் மண்ணில்லா இரு முறைகளும் இடம் மாறியுள்ளன: Aeroponics என்பது காற்றில் வளர்ப்பு; Hydroponics என்பது தண்ணீரில் வளர்ப்பு.",
+          "source_ref": "GEO-06 One-Liners fact 25; spoken script block_008 (seri, aero)",
+          "label": "practice",
+          "origin": "rewritten:T06-Q15"
+        },
+        {
+          "id": "GEO-06-a-34",
+          "topic": "GEO-06",
+          "concept": "cultivation_states",
+          "qtype": "tricky",
+          "question": "Olericulture and Viticulture are, respectively, the cultivation of:\n\nOlericulture, Viticulture ஆகியவை முறையே எவற்றின் சாகுபடி?",
+          "options": [
+            "Grapes and vegetables / திராட்சை மற்றும் காய்கறிகள்",
+            "Fruits and flowers / பழங்கள் மற்றும் மலர்கள்",
+            "Vegetables and trees / காய்கறிகள் மற்றும் மரங்கள்",
+            "Vegetables and grapes / காய்கறிகள் மற்றும் திராட்சை"
+          ],
+          "correct": 3,
+          "explanation": "Olericulture is the cultivation of vegetables and Viticulture is the cultivation of grapes. The reversed pair is the trap. Fruits and flowers are Pomiculture and Floriculture, and trees are Arboriculture.\n\nOlericulture என்பது காய்கறி சாகுபடி; Viticulture என்பது திராட்சை சாகுபடி. இவற்றை இடம் மாற்றிய விடைதான் பொறி. பழங்கள், மலர்கள் என்பவை Pomiculture, Floriculture; மரங்கள் என்பது Arboriculture.",
+          "source_ref": "GEO-06 One-Liners fact 25; spoken script block_008 (pomi, viti)",
+          "label": "practice",
+          "origin": "rewritten:T06-Q28"
+        },
+        {
+          "id": "GEO-06-a-35",
+          "topic": "GEO-06",
+          "concept": "cultivation_states",
+          "qtype": "standard",
+          "question": "Match List I (Cultivation Disciplines) with List II (Subject):\nList I: (1) Apiculture · (2) Vermiculture · (3) Cuniculture · (4) Mariculture\nList II: (A) Earthworms · (B) Marine fish farming · (C) Rabbits · (D) Honeybees\n\nபட்டியல் I (சாகுபடி முறைகள்) உடன் பட்டியல் II (பொருள்)-ஐப் பொருத்துக:",
+          "options": [
+            "1-D, 2-C, 3-A, 4-B",
+            "1-A, 2-D, 3-C, 4-B",
+            "1-D, 2-A, 3-C, 4-B",
+            "1-D, 2-A, 3-B, 4-C"
+          ],
+          "correct": 2,
+          "explanation": "Apiculture is bee-keeping, Vermiculture is earthworms, Cuniculture is rabbit rearing and Mariculture is marine fish farming. Vermiculture and Cuniculture are the pair usually confused.\n\nApiculture என்பது தேனீ வளர்ப்பு; Vermiculture என்பது மண்புழு; Cuniculture என்பது முயல் வளர்ப்பு; Mariculture என்பது கடல் மீன் வளர்ப்பு. Vermiculture, Cuniculture ஆகிய இரண்டுமே வழக்கமாகக் குழப்பப்படுகின்றன.",
+          "source_ref": "GEO-06 One-Liners fact 25; spoken script block_008 (api, pisci, vermi)",
+          "label": "practice",
+          "origin": "video_mcq:T06-Q32"
+        },
+        {
+          "id": "GEO-06-a-36",
+          "topic": "GEO-06",
+          "concept": "cultivation_states",
+          "qtype": "application",
+          "question": "A lab technician regenerates an entire disease-free banana plant inside a sterile glass vial starting from just a single plant cell. Which modern technique from Lesson 06 is she performing?\n\nஒரு தனித் தாவர செல்லிலிருந்து முழு வாழைத் தாவரத்தை ஆய்வகத்தில் உருவாக்கும் நவீன முறை எது?",
+          "options": [
+            "Aeroponics / ஏரோபோனிக்ஸ்",
+            "Arboriculture / ஆர்போரிகல்ச்சர்",
+            "Tissue Culture / திசு வளர்ப்பு (Tissue Culture)",
+            "Horticulture / தோட்டக்கலை"
+          ],
+          "correct": 2,
+          "explanation": "Growing a whole plant from a single cell is Tissue Culture. Aeroponics is growing plants in air without soil, Arboriculture is the cultivation of trees, and Horticulture is fruit, flower and ornamental gardening.\n\nஒரு செல்லிலிருந்து முழுத் தாவரத்தை உருவாக்குவது Tissue Culture. Aeroponics என்பது மண்ணில்லாமல் காற்றில் வளர்ப்பு; Arboriculture என்பது மரங்கள் சாகுபடி; Horticulture என்பது பழம், மலர், அலங்காரத் தோட்டக்கலை.",
+          "source_ref": "GEO-06 One-Liners fact 25; spoken script block_008 (tissue, aero)",
+          "label": "practice",
+          "origin": "video_mcq:T06-Q39"
+        },
+        {
+          "id": "GEO-06-a-37",
+          "topic": "GEO-06",
+          "concept": "cultivation_states",
+          "qtype": "standard",
+          "question": "Which State or Union Territory does the lesson name as the producer of both saffron and apple?\n\nகுங்குமப்பூ (Saffron), ஆப்பிள் ஆகிய இரண்டின் உற்பத்திக்கும் பாடத்தில் குறிப்பிடப்படுவது எது?",
+          "options": [
+            "Himachal Pradesh / இமாச்சலப் பிரதேசம்",
+            "Jammu and Kashmir / ஜம்மு மற்றும் காஷ்மீர்",
+            "Kerala / கேரளா",
+            "Maharashtra / மகாராஷ்டிரா"
+          ],
+          "correct": 1,
+          "explanation": "The lesson names Jammu and Kashmir for both saffron and apple. Himachal Pradesh is tempting because of its hill orchards, but the lesson names Jammu and Kashmir, not Himachal Pradesh, for apple.\n\nகுங்குமப்பூ, ஆப்பிள் இரண்டுக்கும் பாடத்தில் குறிப்பிடப்படுவது Jammu and Kashmir. மலைத் தோட்டங்களால் Himachal Pradesh ஈர்க்கும் விடை; ஆனால் ஆப்பிளுக்குப் பாடத்தில் குறிப்பிடப்படுவது Jammu and Kashmir தான்; Himachal Pradesh அல்ல.",
+          "source_ref": "GEO-06 One-Liners fact 26; spoken script block_008 (spices, fruits)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "GEO-06-a-38",
+          "topic": "GEO-06",
+          "concept": "cultivation_states",
+          "qtype": "statement",
+          "question": "Consider the following pairs of fruit and State, as given in the lesson:\n1. Litchi – Bihar\n2. Mango – Uttar Pradesh\n3. Grapes – Kerala\nWhich of the pairs (statements) given above is/are correctly matched?\n\nபாடத்தில் கூறப்பட்டபடி, பின்வரும் பழம் – மாநிலம் இணைகளைக் (கூற்றுகளைக்) கவனிக்க:\n1. லிச்சி – Bihar\n2. மாம்பழம் – Uttar Pradesh\n3. திராட்சை – Kerala\nமேற்கண்ட இணைகளில் சரியாகப் பொருந்தியவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3",
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்"
+          ],
+          "correct": 3,
+          "explanation": "Litchi with Bihar and mango with Uttar Pradesh are as the lesson gives them. The third pair is wrong: the lesson names Maharashtra for grapes.\n\nலிச்சி – Bihar, மாம்பழம் – Uttar Pradesh ஆகியவை பாடத்தில் கூறப்பட்டபடியே உள்ளன. மூன்றாவது இணை தவறு: திராட்சைக்குப் பாடத்தில் குறிப்பிடப்படுவது Maharashtra.",
+          "source_ref": "GEO-06 One-Liners fact 26; spoken script block_008 (fruits, mh_f)",
+          "label": "practice",
+          "origin": "new"
+        }
+      ]
+    }
+  ]
+}

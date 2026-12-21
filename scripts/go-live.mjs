@@ -54,7 +54,7 @@ const sets = [
   { table: 'tournament_days', key: 'course_key,day_no', order: 'course_key' },
   { table: 'tournament_tasks', key: 'id', order: 'id' },
   { table: 'day0_segments', key: 'key', order: 'key', where: (q) => q.neq('lesson_group', 'day0') },
-  { table: 'day0_questions', key: 'id', order: 'id', where: (q) => q.eq('use_in', 'segment').like('segment_key', 'POL-%'),
+  { table: 'day0_questions', key: 'id', order: 'id', where: (q) => q.eq('use_in', 'segment').or('segment_key.like.POL-%,segment_key.like.GEO-%'),
     clean: (r) => ({ ...r, source_question_id: null, approved_by: null, created_by: null }) },
   { table: 'tournament_daily_questions', key: 'id', order: 'id' },
 ]

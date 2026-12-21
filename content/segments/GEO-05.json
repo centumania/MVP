@@ -1,0 +1,554 @@
+{
+  "code": "GEO-05",
+  "title": "Plateaus, Ghats & Coastal Plains",
+  "paper": "p2",
+  "language": "ta",
+  "video_file": "centumania-lesson-05-plateaus-coasts-1080p.mp4",
+  "video_seconds": 1178,
+  "parts": [
+    {
+      "key": "GEO-05-a",
+      "title": "Plateaus, Ghats & Coastal Plains",
+      "start_s": 0,
+      "end_s": 1178,
+      "concepts": [
+        {
+          "key": "formation",
+          "title": "பீடபூமி (Plateau) உருவாகும் 3 வழிகள், உலகப் பீடபூமிகள், Peninsular Plateau அமைப்பு, மேற்கு நோக்கி ஓடும் N M S Te நதிகள்",
+          "start_s": 0,
+          "end_s": 117
+        },
+        {
+          "key": "central",
+          "title": "Central Highlands: Madhya Bharat Pathar, Mewar, Bundelkhand, Malwa (இரட்டை வடிகால்), Baghelkhand",
+          "start_s": 117,
+          "end_s": 313
+        },
+        {
+          "key": "eastern",
+          "title": "கிழக்குப் பீடபூமிகள்: Chotanagpur, Meghalaya (Malda Gap), Bastar",
+          "start_s": 313,
+          "end_s": 447
+        },
+        {
+          "key": "deccan",
+          "title": "Deccan Plateau, Deccan Trap, கருப்பு மண் (Regur), பீடபூமி அருவிகள்",
+          "start_s": 447,
+          "end_s": 567
+        },
+        {
+          "key": "wghats",
+          "title": "Western Ghats (சஹ்யாத்ரி): அமைப்பு, ஆனைமுடி, 4 கணவாய்கள்",
+          "start_s": 567,
+          "end_s": 679
+        },
+        {
+          "key": "eghats",
+          "title": "Eastern Ghats: தொடர்ச்சியற்ற மலைகள் (வடக்கிலிருந்து தெற்காக), சிகரங்கள், நீலகிரியில் இணைவு",
+          "start_s": 679,
+          "end_s": 801
+        },
+        {
+          "key": "wcoast",
+          "title": "இந்தியக் கடற்கரை (9 மாநிலங்கள், 4 UTs) மற்றும் Western Coastal Plains: Konkan, Kanara, Malabar",
+          "start_s": 801,
+          "end_s": 922
+        },
+        {
+          "key": "ecoast",
+          "title": "Eastern Coastal Plains: டெல்டாக்கள், Utkal, Northern Circars, Coromandel, ஏரிகள்",
+          "start_s": 922,
+          "end_s": 1039
+        }
+      ],
+      "questions": [
+        {
+          "id": "GEO-05-a-01",
+          "topic": "GEO-05",
+          "concept": "formation",
+          "qtype": "standard",
+          "question": "Plateaus form in three main ways. Which plateau does the lesson give as the example of uplift by thermal expansion (heat expanding below the surface)?\n\nபீடபூமிகள் மூன்று முக்கிய வழிகளில் உருவாகின்றன. பூமிக்கடியில் வெப்பம் விரிவடைவதால் (Thermal Expansion) உயர்ந்த பீடபூமிக்கு எடுத்துக்காட்டாகப் பாடம் கூறுவது எது?",
+          "options": [
+            "Tibetan Plateau / திபெத் பீடபூமி",
+            "Deccan Plateau / தக்காணப் பீடபூமி",
+            "Ethiopian Highlands / எத்தியோப்பிய உயர்நிலம்",
+            "Western Plateau of Australia / ஆஸ்திரேலியாவின் மேற்குப் பீடபூமி"
+          ],
+          "correct": 2,
+          "explanation": "The Ethiopian Highlands are the example of thermal expansion. The Tibetan Plateau is the tempting wrong answer: it rose by crustal shortening, when plates collided. The Deccan Plateau was built by volcanism, by lava spreading and cooling.\n\nThermal Expansion-க்கு எடுத்துக்காட்டு எத்தியோப்பிய உயர்நிலம். திபெத் பீடபூமி என்பது ஏமாற்றும் தவறான விடை: அது புவித் தட்டுகள் மோதியதால் (Crustal Shortening) உயர்ந்தது. தக்காணப் பீடபூமி எரிமலைக் குழம்பு பரவி உறைந்ததால் (Volcanism) உருவானது.",
+          "source_ref": "GEO-05 one-liner 2; script Block 001 (Plateau Formation, World Plateaus & India's Peninsular Architecture)",
+          "label": "practice",
+          "origin": "rewritten:Q33,Q1"
+        },
+        {
+          "id": "GEO-05-a-02",
+          "topic": "GEO-05",
+          "concept": "formation",
+          "qtype": "statement",
+          "question": "Consider the following statements about the Peninsular Plateau:\n1. It is a part of ancient Gondwanaland and tilts from west to east.\n2. The Godavari divides it into the Central Highlands in the north and the Deccan Plateau in the south.\n3. The Narmada and the Tapi flow westward through rift valleys into the Arabian Sea.\nWhich of the statements given above is/are correct?\n\nPeninsular Plateau பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. இது பழமையான Gondwanaland-ன் பகுதி; மேற்கிலிருந்து கிழக்காகச் சாய்ந்துள்ளது.\n2. Godavari நதி இதை வடக்கே Central Highlands என்றும் தெற்கே Deccan Plateau என்றும் பிரிக்கிறது.\n3. Narmada, Tapi நதிகள் பிளவுப் பள்ளத்தாக்குகள் (rift valleys) வழியாக மேற்கு நோக்கி Arabian Sea-யில் கலக்கின்றன.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3"
+          ],
+          "correct": 1,
+          "explanation": "Statements 1 and 3 are correct. Statement 2 is wrong: the river that divides the plateau into the Central Highlands and the Deccan Plateau is the Narmada, not the Godavari. Swapping the river's name is the trap.\n\nகூற்று 1, 3 சரி. கூற்று 2 தவறு: பீடபூமியை Central Highlands, Deccan Plateau என்று பிரிப்பது Narmada நதி; Godavari அல்ல. நதியின் பெயரை மாற்றுவதுதான் இங்குள்ள பொறி.",
+          "source_ref": "GEO-05 one-liners 3 and 4; script Block 001",
+          "label": "practice",
+          "origin": "rewritten:Q2"
+        },
+        {
+          "id": "GEO-05-a-03",
+          "topic": "GEO-05",
+          "concept": "central",
+          "qtype": "statement",
+          "question": "Consider the following statements about the Central Highlands:\n1. They are narrower in the west and wider in the east.\n2. The Vindhyas bound them on the south and the Aravallis on the north-west.\n3. The Mewar Plateau of eastern Rajasthan slopes eastward, and the Banas flowing through it joins the Chambal.\nWhich of the statements given above is/are correct?\n\nCentral Highlands பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. இவை மேற்கே குறுகியும் கிழக்கே அகலமாகவும் உள்ளன.\n2. இவற்றுக்குத் தெற்கே Vindhyas, வடமேற்கே Aravallis எல்லையாக உள்ளன.\n3. கிழக்கு Rajasthan-ல் உள்ள Mewar பீடபூமி கிழக்காகச் சாய்ந்துள்ளது; அங்கு பாயும் Banas நதி Chambal-ல் கலக்கிறது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+            "3 only / 3 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3"
+          ],
+          "correct": 0,
+          "explanation": "Statements 2 and 3 are correct. Statement 1 is reversed: the Central Highlands are wider in the west and narrower in the east. The direction is the only detail changed, so a student who remembers just 'wide and narrow' gets caught.\n\nகூற்று 2, 3 சரி. கூற்று 1 தலைகீழாக உள்ளது: Central Highlands மேற்கே அகலமாகவும் கிழக்கே குறுகியும் இருக்கின்றன. திசை மட்டுமே மாற்றப்பட்டுள்ளது; 'அகலம், குறுகல்' என்று மட்டும் நினைவில் வைத்தவர் இங்கே தவறுவார்.",
+          "source_ref": "GEO-05 one-liners 5 and 7; script Block 002 (Central Highlands Part 1: Madhya Bharat Pathar & Marwar Mewar Plateau)",
+          "label": "practice",
+          "origin": "rewritten:Q3"
+        },
+        {
+          "id": "GEO-05-a-04",
+          "topic": "GEO-05",
+          "concept": "central",
+          "qtype": "standard",
+          "question": "The Chambal, known for its badlands and ravines, rises in which of the following places?\n\nBadlands, ravines எனப்படும் ஆழமான அரிப்புப் பள்ளங்களுக்குப் பெயர்பெற்ற Chambal நதி எங்கே பிறக்கிறது?",
+          "options": [
+            "Amarkantak in the Maikal Range / Maikal தொடரில் உள்ள Amarkantak",
+            "The Aravalli Hills near Ajmer / Ajmer அருகே Aravalli மலைகள்",
+            "The Kaimur Range of Baghelkhand / Baghelkhand-ன் Kaimur மலைத்தொடர்",
+            "The Janapav Hills of the Malwa region / Malwa பகுதியின் Janapav குன்றுகள்"
+          ],
+          "correct": 3,
+          "explanation": "The Chambal rises in the Janapav Hills of Malwa and flows through Madhya Pradesh, Rajasthan and Uttar Pradesh to join the Yamuna. Amarkantak is the tempting wrong answer because it is a well-known river source, but the lesson names it only as part of the northern boundary of the Deccan Plateau, not as the source of the Chambal.\n\nChambal நதி Malwa பகுதியின் Janapav குன்றுகளில் பிறந்து Madhya Pradesh, Rajasthan, Uttar Pradesh வழியாக Yamuna-வில் கலக்கிறது. Amarkantak பிரபலமான நதிப் பிறப்பிடம் என்பதால் ஏமாற்றும்; ஆனால் பாடத்தில் அது Deccan Plateau-வின் வடக்கு எல்லை மலைகளில் ஒன்றாக மட்டுமே வருகிறது; Chambal-ன் பிறப்பிடமாக அல்ல.",
+          "source_ref": "GEO-05 one-liner 6; script Block 002",
+          "label": "practice",
+          "origin": "rewritten:Q5,Q23"
+        },
+        {
+          "id": "GEO-05-a-05",
+          "topic": "GEO-05",
+          "concept": "central",
+          "qtype": "application",
+          "question": "The Malwa Plateau has a dual drainage system: rain falling on it can reach either sea. Which pair correctly shows one river for each sea?\n\nMalwa Plateau-வுக்கு இரட்டை வடிகால் அமைப்பு உண்டு: இங்கு பெய்யும் மழைநீர் இரண்டு கடல்களில் எதையும் அடையலாம். ஒவ்வொரு கடலுக்கும் ஒரு நதி என்று சரியாகக் காட்டும் இணை எது?",
+          "options": [
+            "Narmada to the Arabian Sea; Tapi to the Bay of Bengal / Narmada - Arabian Sea; Tapi - Bay of Bengal",
+            "Mahi to the Arabian Sea; Chambal to the Bay of Bengal through the Yamuna / Mahi - Arabian Sea; Chambal - Yamuna வழியாக Bay of Bengal",
+            "Betwa to the Arabian Sea; Ken to the Bay of Bengal / Betwa - Arabian Sea; Ken - Bay of Bengal",
+            "Chambal to the Arabian Sea; Mahi to the Bay of Bengal / Chambal - Arabian Sea; Mahi - Bay of Bengal"
+          ],
+          "correct": 1,
+          "explanation": "The Mahi (with the Narmada and the Tapi) drains towards the Arabian Sea, while the Chambal, Betwa, Sindh, Ken and Parbati join the Yamuna and so reach the Bay of Bengal. The Narmada and Tapi pair is wrong because both go to the Arabian Sea; the Betwa and Ken pair is wrong because both go to the Yamuna.\n\nMahi (Narmada, Tapi-யுடன்) Arabian Sea நோக்கி ஓடுகிறது; Chambal, Betwa, Sindh, Ken, Parbati நதிகள் Yamuna-வில் சேர்ந்து Bay of Bengal-ஐ அடைகின்றன. Narmada, Tapi இரண்டும் Arabian Sea-க்கே செல்வதால் அந்த இணை தவறு; Betwa, Ken இரண்டும் Yamuna-வுக்கே செல்வதால் அதுவும் தவறு.",
+          "source_ref": "GEO-05 one-liner 9; script Block 003 (Central Highlands Part 2: Bundelkhand Upland, Malwa Plateau & Baghelkhand)",
+          "label": "practice",
+          "origin": "rewritten:Q39,Q28"
+        },
+        {
+          "id": "GEO-05-a-06",
+          "topic": "GEO-05",
+          "concept": "central",
+          "qtype": "standard",
+          "question": "The Baghelkhand Plateau acts as the water divide between which two rivers?\n\nBaghelkhand பீடபூமி எந்த இரு நதிகளுக்கு இடையே நீர்ப்பிரிவு மேடாக (water divide) செயல்படுகிறது?",
+          "options": [
+            "Son and Mahanadi / Son மற்றும் Mahanadi",
+            "Mahanadi and Godavari / Mahanadi மற்றும் Godavari",
+            "Chambal and Betwa / Chambal மற்றும் Betwa",
+            "Narmada and Tapi / Narmada மற்றும் Tapi"
+          ],
+          "correct": 0,
+          "explanation": "Baghelkhand, north of the Maikal Range, separates the Son to its north from the Mahanadi to its south. Mahanadi and Godavari is the near miss: those two rivers flank the Bastar Plateau of southern Chhattisgarh, not Baghelkhand.\n\nMaikal தொடருக்கு வடக்கே உள்ள Baghelkhand, வடக்கே Son நதியையும் தெற்கே Mahanadi நதியையும் பிரிக்கிறது. Mahanadi, Godavari என்பது நெருங்கிய தவறான விடை: அந்த இரு நதிகளுக்கு நடுவில் இருப்பது தென் Chhattisgarh-ன் Bastar பீடபூமி; Baghelkhand அல்ல.",
+          "source_ref": "GEO-05 one-liners 10 and 14; script Block 003 and Block 004",
+          "label": "practice",
+          "origin": "rewritten:Q4,Q29"
+        },
+        {
+          "id": "GEO-05-a-07",
+          "topic": "GEO-05",
+          "concept": "eastern",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The Chotanagpur Plateau is called the 'Ruhr of India'.\nReason (R): The Chotanagpur Plateau has a radial drainage pattern, with rivers such as the Damodar, Subarnarekha, North Koel and South Koel.\n\nகூற்று (Assertion - A): Chotanagpur பீடபூமி 'இந்தியாவின் ரூஹர்' (Ruhr of India) என்று அழைக்கப்படுகிறது.\nகாரணம் (Reason - R): Chotanagpur பீடபூமியில் Damodar, Subarnarekha, North Koel, South Koel போன்ற நதிகளுடன் ஆர வடிவ வடிகால் (radial drainage) உள்ளது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both are true, but the name 'Ruhr of India' comes from the plateau's mineral wealth (coal, iron and manganese in Gondwana rocks), not from the way its rivers flow. Radial drainage is a separate fact about the same plateau, so R does not explain A.\n\nஇரண்டும் உண்மை. ஆனால் 'Ruhr of India' என்ற பெயர் இந்தப் பீடபூமியின் கனிம வளத்தால் (Gondwana பாறைகளில் நிலக்கரி, இரும்பு, மாங்கனீசு) வந்தது; நதிகள் ஓடும் விதத்தால் அல்ல. Radial drainage என்பது அதே பீடபூமி பற்றிய தனி உண்மை; எனவே R என்பது A-க்கான விளக்கம் அல்ல.",
+          "source_ref": "GEO-05 one-liner 11; script Block 004 (Eastern Plateaus: Chotanagpur, Meghalaya (Malda Gap) & Bastar)",
+          "label": "practice",
+          "origin": "rewritten:Q21"
+        },
+        {
+          "id": "GEO-05-a-08",
+          "topic": "GEO-05",
+          "concept": "eastern",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. The Damodar flows from west to east through a rift valley across the Gondwana coalfields.\n2. The Hazaribagh peneplain lies north of the Damodar and the Ranchi Plateau lies south of it.\n3. The highest peak of the Chotanagpur Plateau is Shillong Peak (1,961 m).\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Damodar நதி மேற்கிலிருந்து கிழக்காக, பிளவுப் பள்ளத்தாக்கில் (rift valley) Gondwana நிலக்கரி வயல்கள் வழியாக ஓடுகிறது.\n2. Damodar-க்கு வடக்கே Hazaribagh peneplain, தெற்கே Ranchi பீடபூமி உள்ளன.\n3. Chotanagpur பீடபூமியின் மிக உயரமான சிகரம் Shillong Peak (1,961 m).\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3",
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்"
+          ],
+          "correct": 3,
+          "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: the highest peak of Chotanagpur is Parasnath (Sri Sammed Shikharji, 1,366 m). Shillong Peak (1,961 m) is the highest point of the Meghalaya Plateau; the two peaks are taught side by side, which is why they get mixed up.\n\nகூற்று 1, 2 சரி. கூற்று 3 தவறு: Chotanagpur-ன் மிக உயரமான சிகரம் Parasnath (Sri Sammed Shikharji, 1,366 m). Shillong Peak (1,961 m) என்பது Meghalaya பீடபூமியின் உயரமான சிகரம்; இரண்டும் அடுத்தடுத்துக் கற்பிக்கப்படுவதால் குழப்பம் வரும்.",
+          "source_ref": "GEO-05 one-liners 11, 12 and 13; script Block 004 and Block 010 (question 2)",
+          "label": "practice",
+          "origin": "rewritten:Q6"
+        },
+        {
+          "id": "GEO-05-a-09",
+          "topic": "GEO-05",
+          "concept": "eastern",
+          "qtype": "application",
+          "question": "A survey team drills between the Rajmahal Hills of Jharkhand and the Garo Hills of Meghalaya. Instead of old hard plateau rock it finds thick alluvium of the Ganga and the Brahmaputra. On which feature is the team standing?\n\nJharkhand-ன் Rajmahal Hills-க்கும் Meghalaya-வின் Garo Hills-க்கும் நடுவில் ஓர் ஆய்வுக் குழு துளையிடுகிறது. பழமையான கடினப் பீடபூமிப் பாறைக்குப் பதிலாக Ganga, Brahmaputra கொண்டுவந்த அடர்ந்த வண்டல் கிடைக்கிறது. அந்தக் குழு நிற்கும் இடம் எது?",
+          "options": [
+            "The rift valley of the Damodar / Damodar நதியின் பிளவுப் பள்ளத்தாக்கு",
+            "The Chambal ravines / Chambal ravines (அரிப்புப் பள்ளங்கள்)",
+            "The Malda Gap (Garo-Rajmahal Gap), formed by down-faulting / Down faulting-ஆல் உருவான Malda Gap (Garo-Rajmahal Gap)",
+            "The Palakkad Gap (Pal Ghat) / பாலக்காடு கணவாய் (Pal Ghat)"
+          ],
+          "correct": 2,
+          "explanation": "The Meghalaya Plateau is the eastern extension of the Peninsular Plateau. The Garo-Rajmahal or Malda Gap between them formed by down-faulting and was filled with Ganga-Brahmaputra alluvium. The Damodar rift valley also lies in this part of India, but it runs inside the Chotanagpur Plateau through coalfields, not between the two plateaus.\n\nMeghalaya பீடபூமி, தீபகற்பப் பீடபூமியின் கிழக்கு நீட்சி. இவற்றுக்கு நடுவில் உள்ள Garo-Rajmahal Gap (Malda Gap) down faulting-ஆல் உருவாகி Ganga-Brahmaputra வண்டலால் நிரம்பியது. Damodar பிளவுப் பள்ளத்தாக்கும் இதே பகுதியில் இருந்தாலும், அது Chotanagpur பீடபூமிக்குள் நிலக்கரி வயல்கள் வழியாகச் செல்கிறது; இரு பீடபூமிகளுக்கு நடுவில் அல்ல.",
+          "source_ref": "GEO-05 one-liner 13; script Block 004 and Block 010 (question 2)",
+          "label": "practice",
+          "origin": "rewritten:Q35"
+        },
+        {
+          "id": "GEO-05-a-10",
+          "topic": "GEO-05",
+          "concept": "eastern",
+          "qtype": "standard",
+          "question": "Going from west to east across the Meghalaya Plateau, in which order do the hills appear?\n\nMeghalaya பீடபூமியில் மேற்கிலிருந்து கிழக்காகச் செல்லும்போது மலைகள் எந்த வரிசையில் வருகின்றன?",
+          "options": [
+            "Khasi-Jaintia, Garo, Mikir",
+            "Garo, Mikir, Khasi-Jaintia",
+            "Mikir, Khasi-Jaintia, Garo",
+            "Garo, Khasi-Jaintia, Mikir"
+          ],
+          "correct": 3,
+          "explanation": "From west to east the order is Garo (900 m), Khasi-Jaintia (1,500 m) and Mikir (700 m). The order that starts with Khasi-Jaintia tempts because those hills are the highest and the best known (Mawsynram and Cherrapunji are in the Khasi Hills), but the Garo Hills are the westernmost.\n\nமேற்கிலிருந்து கிழக்காக: Garo (900 m), Khasi-Jaintia (1,500 m), Mikir (700 m). Khasi-Jaintia-வில் தொடங்கும் வரிசை ஏமாற்றும்; ஏனெனில் அவையே உயரமானவை, பிரபலமானவை (Mawsynram, Cherrapunji இருப்பது Khasi Hills-ல்). ஆனால் மேற்குக் கோடியில் இருப்பது Garo Hills.",
+          "source_ref": "GEO-05 one-liner 13; script Block 004",
+          "label": "practice",
+          "origin": "rewritten:Q7"
+        },
+        {
+          "id": "GEO-05-a-11",
+          "topic": "GEO-05",
+          "concept": "eastern",
+          "qtype": "standard",
+          "question": "Chitrakote Falls, called the 'Niagara of India', is on which river and plateau?\n\n'இந்தியாவின் நயாகரா' எனப்படும் Chitrakote அருவி எந்த நதியில், எந்தப் பீடபூமியில் உள்ளது?",
+          "options": [
+            "Subarnarekha, Chotanagpur Plateau / Subarnarekha நதி, Chotanagpur பீடபூமி",
+            "Indravati, Bastar Plateau / Indravati நதி, Bastar பீடபூமி",
+            "Sharavathi, Karnataka Plateau / Sharavathi நதி, Karnataka பீடபூமி",
+            "Son, Baghelkhand Plateau / Son நதி, Baghelkhand பீடபூமி"
+          ],
+          "correct": 1,
+          "explanation": "Chitrakote Falls is on the Indravati, the river that cuts through the Bastar Plateau of southern Chhattisgarh. The fall on the Subarnarekha in Jharkhand is Hundru Falls (98 m), which is the one students most often swap with it.\n\nChitrakote அருவி, தென் Chhattisgarh-ன் Bastar பீடபூமியைப் பிரிக்கும் Indravati நதியில் உள்ளது. Jharkhand-ல் Subarnarekha நதியில் இருப்பது Hundru Falls (98 m); மாணவர்கள் அதிகம் மாற்றிப் போடுவது இதைத்தான்.",
+          "source_ref": "GEO-05 one-liners 14 and 16; script Block 004 and Block 005",
+          "label": "practice",
+          "origin": "rewritten:Q8,Q34"
+        },
+        {
+          "id": "GEO-05-a-12",
+          "topic": "GEO-05",
+          "concept": "deccan",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Black Cotton Soil (Regur) is found over the Deccan Trap region.\nReason (R): This soil is formed by the breaking down of the basalt rock laid by the lava flows of the Deccan Trap.\n\nகூற்று (Assertion - A): கருப்பு மண் (Black Cotton Soil / Regur) Deccan Trap பகுதியில் காணப்படுகிறது.\nகாரணம் (Reason - R): Deccan Trap-ன் எரிமலைக் குழம்பால் உருவான basalt பாறைகள் சிதைவடைந்து இந்த மண் உருவாகிறது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true and R is the cause of A: the basaltic lava of the Deccan Trap weathered into Regur, so the soil lies where the lava lies. Choosing 'both true but not the explanation' is the common slip; here the soil's location follows directly from the rock it came from.\n\nஇரண்டும் உண்மை; R தான் A-க்குக் காரணம்: Deccan Trap-ன் basalt எரிமலைப் பாறை சிதைந்து Regur மண் ஆனது; எனவே அந்தப் பாறை இருக்கும் இடத்தில்தான் இந்த மண்ணும் இருக்கிறது. 'இரண்டும் சரி, ஆனால் விளக்கம் அல்ல' என்று தேர்வது வழக்கமான தவறு; இங்கே மண் இருக்கும் இடம் அது உருவான பாறையிலிருந்தே நேரடியாக வருகிறது.",
+          "source_ref": "GEO-05 one-liner 15; script Block 005 (Deccan Plateau, Volcanic Traps, Black Soil & Plateau Waterfalls) and Block 010 (question 3)",
+          "label": "practice",
+          "origin": "rewritten:Q19"
+        },
+        {
+          "id": "GEO-05-a-13",
+          "topic": "GEO-05",
+          "concept": "deccan",
+          "qtype": "tricky",
+          "question": "According to the lesson, which is the highest waterfall of India, and on which river is it?\n\nபாடத்தின்படி இந்தியாவின் மிக உயரமான அருவி எது, அது எந்த நதியில் உள்ளது?",
+          "options": [
+            "Jog (Gersoppa) Falls on the Sharavathi / Sharavathi நதியில் Jog (Gersoppa) Falls",
+            "Kunchikal Falls on the Sharavathi / Sharavathi நதியில் Kunchikal Falls",
+            "Kunchikal Falls on the Varahi / Varahi நதியில் Kunchikal Falls",
+            "Shivasamudram Falls on the Kaveri / Kaveri நதியில் Shivasamudram Falls"
+          ],
+          "correct": 2,
+          "explanation": "Kunchikal Falls (455 m) on the Varahi in Karnataka is the highest. Jog or Gersoppa Falls (253 m) is the more famous name and is on the Sharavathi, which is why 'Jog' and 'Kunchikal on the Sharavathi' both tempt; the height and the river must be remembered together.\n\nKarnataka-வில் Varahi நதியில் உள்ள Kunchikal Falls (455 m) தான் மிக உயரமானது. Jog (Gersoppa) Falls (253 m) அதிகம் பிரபலமானது; அது Sharavathi நதியில் உள்ளது. அதனால்தான் 'Jog' என்பதும் 'Sharavathi-யில் Kunchikal' என்பதும் ஏமாற்றுகின்றன; உயரத்தையும் நதியையும் சேர்த்து நினைவில் வைக்க வேண்டும்.",
+          "source_ref": "GEO-05 one-liner 16; script Block 005 and Block 010 (question 3); fact register row 3",
+          "label": "practice",
+          "origin": "rewritten:Q9,Q34"
+        },
+        {
+          "id": "GEO-05-a-14",
+          "topic": "GEO-05",
+          "concept": "deccan",
+          "qtype": "conceptual",
+          "question": "What are the 'inter-trappean layers' of the Deccan Trap?\n\nDeccan Trap-ல் 'inter trappean layers' என்பவை எவை?",
+          "options": [
+            "Sedimentary rocks laid down in the quiet periods between the lava flows / எரிமலை அடுக்குகளுக்கு நடுவே, அமைதியான காலத்தில் படிந்த படிவப் பாறைகள்",
+            "The step-like layers of basalt lava themselves / படிக்கட்டு போன்ற basalt எரிமலை அடுக்குகளே",
+            "The layers of black soil formed when basalt breaks down / basalt சிதைந்து உருவாகும் கருப்பு மண் அடுக்குகள்",
+            "The Archaean gneiss and schist rocks of the Peninsular Plateau / தீபகற்பப் பீடபூமியின் ஆர்க்கியன் gneiss, schist பாறைகள்"
+          ],
+          "correct": 0,
+          "explanation": "The lava came out in many flows during the Cretaceous period, about 6.6 crore years ago. The sedimentary rocks deposited in the calm gaps between two flows are the inter-trappean layers. The step-like basalt layers are the 'trap' itself (Trap means stairs in Swedish), not what lies between them.\n\nசுமார் 6.6 கோடி ஆண்டுகளுக்கு முன் Cretaceous காலத்தில் எரிமலைக் குழம்பு பல முறை வெளியேறியது. இரண்டு வெளியேற்றங்களுக்கு இடைப்பட்ட அமைதியான காலத்தில் படிந்த படிவப் பாறைகளே inter trappean layers. படிக்கட்டு போன்ற basalt அடுக்குகள் தான் 'Trap' (Swedish மொழியில் Trap என்றால் படிக்கட்டு); அவற்றுக்கு நடுவில் இருப்பவை அல்ல.",
+          "source_ref": "GEO-05 one-liner 15; script Block 005",
+          "label": "practice",
+          "origin": "rewritten:Q8"
+        },
+        {
+          "id": "GEO-05-a-15",
+          "topic": "GEO-05",
+          "concept": "wghats",
+          "qtype": "statement",
+          "question": "Consider the following statements about the Western Ghats:\n1. They run for about 1,600 km through five States, and Gujarat is not one of them.\n2. Their steep slope faces the Deccan Plateau and their gentle slope faces the Arabian Sea.\n3. Their highest peak is Anamudi (2,695 m) in Kerala.\nWhich of the statements given above is/are correct?\n\nWestern Ghats பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. இவை சுமார் 1,600 km நீளத்துக்கு ஐந்து மாநிலங்கள் வழியாகச் செல்கின்றன; Gujarat அவற்றில் ஒன்றல்ல.\n2. இவற்றின் செங்குத்தான சரிவு Deccan பீடபூமியை நோக்கியும், மென்மையான சரிவு Arabian Sea-யை நோக்கியும் உள்ளது.\n3. இவற்றின் மிக உயரமான சிகரம் கேரளாவில் உள்ள ஆனைமுடி (2,695 m).\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+            "3 only / 3 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3"
+          ],
+          "correct": 2,
+          "explanation": "Only statement 3 is correct. Statement 1 is wrong: the Western Ghats pass through six States (Gujarat, Maharashtra, Goa, Karnataka, Kerala and Tamil Nadu), starting from the Tapi valley. Statement 2 has the slopes swapped: the steep side faces the Arabian Sea and the gentle side faces the Deccan.\n\nகூற்று 3 மட்டுமே சரி. கூற்று 1 தவறு: Western Ghats, Tapi பள்ளத்தாக்கில் தொடங்கி ஆறு மாநிலங்கள் (Gujarat, Maharashtra, Goa, Karnataka, Kerala, Tamil Nadu) வழியாகச் செல்கின்றன. கூற்று 2-ல் சரிவுகள் மாற்றப்பட்டுள்ளன: செங்குத்தான பக்கம் Arabian Sea-யை நோக்கியது; மென்மையான பக்கம் Deccan-ஐ நோக்கியது.",
+          "source_ref": "GEO-05 one-liner 17; script Block 006 (Western Ghats (Sahyadris): Structure, Biodiversity & 4 Strategic Passes)",
+          "label": "practice",
+          "origin": "rewritten:Q10"
+        },
+        {
+          "id": "GEO-05-a-16",
+          "topic": "GEO-05",
+          "concept": "wghats",
+          "qtype": "application",
+          "question": "A lorry has to go from Kochi to Chennai across the Western Ghats without climbing over the range. Which pass does it use, and between which hills does that pass lie?\n\nஒரு லாரி Kochi-யிலிருந்து Chennai-க்கு, Western Ghats மலையின் மீது ஏறாமல் அதைக் கடக்க வேண்டும். அது எந்தக் கணவாயைப் பயன்படுத்தும், அந்தக் கணவாய் எந்த மலைகளுக்கு நடுவில் உள்ளது?",
+          "options": [
+            "Shencottah Pass, between the Cardamom Hills and Agasthyamalai / செங்கோட்டை கணவாய்; Cardamom Hills, Agasthyamalai நடுவில்",
+            "Pal Ghat, between the Nilgiris and the Anaimalai / பாலக்காடு கணவாய் (Pal Ghat); Nilgiris, Anaimalai நடுவில்",
+            "Pal Ghat, between the Cardamom Hills and Agasthyamalai / பாலக்காடு கணவாய் (Pal Ghat); Cardamom Hills, Agasthyamalai நடுவில்",
+            "Bhor Ghat, between the Nilgiris and the Anaimalai / போர் காட்; Nilgiris, Anaimalai நடுவில்"
+          ],
+          "correct": 1,
+          "explanation": "Pal Ghat (the Palakkad Gap) lies between the Nilgiris and the Anaimalai and links Kochi with Chennai. Shencottah Pass is the one between the Cardamom Hills and Agasthyamalai, and it links Thiruvananthapuram with Madurai; pairing Pal Ghat with those hills mixes up the two southern passes.\n\nபாலக்காடு கணவாய் (Pal Ghat) Nilgiris, Anaimalai மலைகளுக்கு நடுவில் அமைந்து Kochi-யையும் Chennai-யையும் இணைக்கிறது. Cardamom Hills, Agasthyamalai நடுவில் இருப்பது செங்கோட்டை கணவாய்; அது Thiruvananthapuram-ஐயும் Madurai-யையும் இணைக்கிறது. Pal Ghat-ஐ அந்த மலைகளோடு சேர்ப்பது இரண்டு தெற்குக் கணவாய்களையும் குழப்புவதாகும்.",
+          "source_ref": "GEO-05 one-liner 18; script Block 006 and Block 010 (question 4)",
+          "label": "practice",
+          "origin": "rewritten:Q38"
+        },
+        {
+          "id": "GEO-05-a-17",
+          "topic": "GEO-05",
+          "concept": "wghats",
+          "qtype": "tricky",
+          "question": "Which two cities does Bhor Ghat connect?\n\nபோர் காட் (Bhor Ghat) எந்த இரு நகரங்களை இணைக்கிறது?",
+          "options": [
+            "Mumbai and Nashik / Mumbai மற்றும் Nashik",
+            "Kochi and Chennai / Kochi மற்றும் Chennai",
+            "Thiruvananthapuram and Madurai / Thiruvananthapuram மற்றும் Madurai",
+            "Mumbai and Pune / Mumbai மற்றும் Pune"
+          ],
+          "correct": 3,
+          "explanation": "Bhor Ghat connects Mumbai and Pune. Mumbai and Nashik is the near miss: that is Thal Ghat, the other pass in Maharashtra, which lies to the north of Bhor Ghat. Both start from Mumbai, so only the second city tells them apart.\n\nபோர் காட் Mumbai-யையும் Pune-யையும் இணைக்கிறது. Mumbai, Nashik என்பது நெருங்கிய தவறான விடை: அது Maharashtra-வின் மற்றொரு கணவாயான தால் காட்; அது போர் காட்டுக்கு வடக்கே உள்ளது. இரண்டும் Mumbai-யில் தொடங்குவதால், இரண்டாவது நகரம்தான் வேறுபடுத்துகிறது.",
+          "source_ref": "GEO-05 one-liner 18; script Block 006",
+          "label": "practice",
+          "origin": "rewritten:Q11,Q30"
+        },
+        {
+          "id": "GEO-05-a-18",
+          "topic": "GEO-05",
+          "concept": "eghats",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Major Peninsular rivers such as the Godavari, the Krishna and the Kaveri rise in the Western Ghats.\nReason (R): The average height of the Eastern Ghats is greater than that of the Western Ghats.\n\nகூற்று (Assertion - A): Godavari, Krishna, Kaveri போன்ற முக்கிய தீபகற்ப நதிகள் Western Ghats-ல் பிறக்கின்றன.\nகாரணம் (Reason - R): Eastern Ghats-ன் சராசரி உயரம் Western Ghats-ன் சராசரி உயரத்தை விட அதிகம்.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 2,
+          "explanation": "A is true: the Western Ghats block the south-west monsoon, get very heavy rain, and these rivers rise there. R is false because the heights are swapped: the Eastern Ghats average only about 600 m, while the Western Ghats average 900 to 1,600 m.\n\nA சரி: Western Ghats தென்மேற்குப் பருவக்காற்றை மறித்து மிக அதிக மழை பெறுகின்றன; இந்த நதிகள் அங்கேயே பிறக்கின்றன. R தவறு; உயரங்கள் மாற்றப்பட்டுள்ளன: Eastern Ghats-ன் சராசரி உயரம் சுமார் 600 m மட்டுமே; Western Ghats-ன் சராசரி உயரம் 900 முதல் 1,600 m.",
+          "source_ref": "GEO-05 one-liners 17 and 19; script Block 006 and Block 007 (Eastern Ghats: Discontinuous Hills (N to S), Peaks & Nilgiri Junction)",
+          "label": "practice",
+          "origin": "rewritten:Q24"
+        },
+        {
+          "id": "GEO-05-a-19",
+          "topic": "GEO-05",
+          "concept": "eghats",
+          "qtype": "application",
+          "question": "A traveller moves from north to south along the Eastern Ghats. In which order does she cross these hills?\n\nஒரு பயணி Eastern Ghats வழியாக வடக்கிலிருந்து தெற்காகச் செல்கிறார். இந்த மலைகளை அவர் எந்த வரிசையில் கடப்பார்?",
+          "options": [
+            "Nallamala, Velikonda, Palkonda, Javadi, Shevaroy",
+            "Javadi, Shevaroy, Nallamala, Velikonda, Palkonda",
+            "Nallamala, Javadi, Velikonda, Shevaroy, Palkonda",
+            "Shevaroy, Javadi, Palkonda, Velikonda, Nallamala"
+          ],
+          "correct": 0,
+          "explanation": "From north to south: Nallamala, (Erramala,) Velikonda and Palkonda in the Andhra Pradesh and Telangana region, then Javadi and Shevaroy in Tamil Nadu. The order that starts with Shevaroy is the same list read from south to north, which catches a student who knows the hills but not the direction.\n\nவடக்கிலிருந்து தெற்காக: Andhra Pradesh, Telangana பகுதியில் Nallamala, (Erramala,) Velikonda, Palkonda; பிறகு தமிழ்நாட்டில் Javadi, Shevaroy. Shevaroy-ல் தொடங்கும் வரிசை இதே பட்டியலைத் தெற்கிலிருந்து வடக்காகப் படிப்பது; மலைகள் தெரிந்தும் திசை தெரியாத மாணவர் அதில் சிக்குவார்.",
+          "source_ref": "GEO-05 one-liner 19; script Block 007 and Block 010 (question 5)",
+          "label": "practice",
+          "origin": "rewritten:Q36"
+        },
+        {
+          "id": "GEO-05-a-20",
+          "topic": "GEO-05",
+          "concept": "eghats",
+          "qtype": "tricky",
+          "question": "According to the lesson, which is the highest peak of the State of Odisha?\n\nபாடத்தின்படி Odisha மாநிலத்தின் மிக உயரமான சிகரம் எது?",
+          "options": [
+            "Mahendragiri (1,501 m)",
+            "Jindhagada (1,690 m)",
+            "Arma Konda (1,680 m)",
+            "Deomali (1,672 m)"
+          ],
+          "correct": 3,
+          "explanation": "Deomali (1,672 m) is the highest peak of Odisha. Mahendragiri (1,501 m) is the famous Odisha name but is lower. Jindhagada (1,690 m) and Arma Konda (1,680 m) are higher still, but they are in Andhra Pradesh: they are the highest part of the Eastern Ghats as a whole, not of Odisha.\n\nOdisha-வின் மிக உயரமான சிகரம் Deomali (1,672 m). Mahendragiri (1,501 m) Odisha-வில் பிரபலமான பெயர்; ஆனால் உயரம் குறைவு. Jindhagada (1,690 m), Arma Konda (1,680 m) இன்னும் உயரமானவை; ஆனால் அவை Andhra Pradesh-ல் உள்ளன: அவை மொத்த Eastern Ghats-ன் உயரமான பகுதி; Odisha-வின் சிகரம் அல்ல.",
+          "source_ref": "GEO-05 one-liner 19; script Block 007; fact register row 6",
+          "label": "practice",
+          "origin": "rewritten:Q13,Q31"
+        },
+        {
+          "id": "GEO-05-a-21",
+          "topic": "GEO-05",
+          "concept": "eghats",
+          "qtype": "standard",
+          "question": "Where do the Western Ghats and the Eastern Ghats meet?\n\nWestern Ghats-உம் Eastern Ghats-உம் எங்கே சந்தித்து இணைகின்றன?",
+          "options": [
+            "Cardamom Hills / Cardamom Hills (ஏலக்காய் மலைகள்)",
+            "Nilgiri Hills / நீலகிரி மலைகள்",
+            "Anaimalai Hills / ஆனைமலை",
+            "Shevaroy Hills / Shevaroy Hills (சேர்வராயன் மலைகள்)"
+          ],
+          "correct": 1,
+          "explanation": "The two Ghats join in the Nilgiri Hills (Blue Mountains) of Tamil Nadu, where Doddabetta (2,637 m), the highest peak of Tamil Nadu, stands. The Anaimalai tempt because Anamudi, the highest peak of the Western Ghats, is there, but that is in Kerala and is not the meeting point.\n\nஇரண்டு Ghats-உம் தமிழ்நாட்டின் நீலகிரி மலைகளில் (Blue Mountains) இணைகின்றன; அங்குதான் தமிழ்நாட்டின் மிக உயரமான சிகரம் தொட்டபெட்டா (2,637 m) உள்ளது. Western Ghats-ன் உயரமான சிகரம் ஆனைமுடி இருப்பதால் ஆனைமலை ஏமாற்றும்; ஆனால் அது கேரளாவில் உள்ளது; இணையும் இடம் அதுவல்ல.",
+          "source_ref": "GEO-05 one-liner 20; script Block 007 and Block 010 (question 5)",
+          "label": "practice",
+          "origin": "rewritten:Q26"
+        },
+        {
+          "id": "GEO-05-a-22",
+          "topic": "GEO-05",
+          "concept": "eghats",
+          "qtype": "conceptual",
+          "question": "Why are the Eastern Ghats a broken, discontinuous line of hills, unlike the Western Ghats?\n\nWestern Ghats போல் இல்லாமல், Eastern Ghats ஏன் துண்டு துண்டான, தொடர்ச்சியற்ற (discontinuous) மலைகளாக உள்ளன?",
+          "options": [
+            "Passes such as Pal Ghat and Shencottah cut them into blocks / Pal Ghat, செங்கோட்டை போன்ற கணவாய்கள் அவற்றைத் துண்டுகளாக்குகின்றன",
+            "Down-faulting at the Malda Gap split them / Malda Gap-ல் நடந்த down faulting அவற்றைப் பிரித்தது",
+            "The big east-flowing rivers Mahanadi, Godavari, Krishna and Kaveri have cut deeply through them / கிழக்கே பாயும் பெரிய நதிகளான Mahanadi, Godavari, Krishna, Kaveri அவற்றை ஆழமாக அரித்துள்ளன",
+            "The lava flows of the Deccan Trap buried parts of them / Deccan Trap எரிமலைக் குழம்பு அவற்றின் பகுதிகளை மூடிவிட்டது"
+          ],
+          "correct": 2,
+          "explanation": "The large rivers that flow east to the Bay of Bengal have eroded deep gaps through the Eastern Ghats, leaving separate hill blocks. Pal Ghat and Shencottah are passes of the Western Ghats, which the lesson describes as a continuous range even with those passes.\n\nBay of Bengal நோக்கிக் கிழக்கே பாயும் பெரிய நதிகள் Eastern Ghats-ஐ ஆழமாக அரித்து இடைவெளிகளை உண்டாக்கியதால், அவை தனித்தனி மலைத் துண்டுகளாக நிற்கின்றன. Pal Ghat, செங்கோட்டை ஆகியவை Western Ghats-ன் கணவாய்கள்; அந்தக் கணவாய்கள் இருந்தும் Western Ghats தொடர்ச்சியான மலைத்தொடர் என்றே பாடம் கூறுகிறது.",
+          "source_ref": "GEO-05 one-liner 19; script Block 007",
+          "label": "practice",
+          "origin": "rewritten:Q12"
+        },
+        {
+          "id": "GEO-05-a-23",
+          "topic": "GEO-05",
+          "concept": "wcoast",
+          "qtype": "standard",
+          "question": "How many States and Union Territories does India's coastline touch, and which of them have the longest coastline?\n\nஇந்தியாவின் கடற்கரை எத்தனை மாநிலங்களையும் Union Territories-ஐயும் தொடுகிறது? அவற்றில் மிக நீளமான கடற்கரை கொண்டவை எவை?",
+          "options": [
+            "9 States and 4 UTs; Gujarat and Andaman and Nicobar / 9 மாநிலங்கள், 4 UTs; Gujarat மற்றும் Andaman and Nicobar",
+            "9 States and 4 UTs; Tamil Nadu and Lakshadweep / 9 மாநிலங்கள், 4 UTs; Tamil Nadu மற்றும் Lakshadweep",
+            "9 States and 3 UTs; Gujarat and Andaman and Nicobar / 9 மாநிலங்கள், 3 UTs; Gujarat மற்றும் Andaman and Nicobar",
+            "8 States and 4 UTs; Andhra Pradesh and Puducherry / 8 மாநிலங்கள், 4 UTs; Andhra Pradesh மற்றும் Puducherry"
+          ],
+          "correct": 0,
+          "explanation": "The coast touches 9 States and 4 Union Territories. Gujarat has the longest coastline among the States and Andaman and Nicobar among the UTs. '9 States and 3 UTs' is the near miss: the four coastal UTs are Andaman and Nicobar, Lakshadweep, Puducherry, and Dadra and Nagar Haveli and Daman and Diu, and students often leave one out.\n\nகடற்கரை 9 மாநிலங்களையும் 4 Union Territories-ஐயும் தொடுகிறது. மாநிலங்களில் Gujarat, UT-களில் Andaman and Nicobar மிக நீளமான கடற்கரை கொண்டவை. '9 மாநிலங்கள், 3 UTs' என்பது நெருங்கிய தவறான விடை: நான்கு கடற்கரை UT-கள் Andaman and Nicobar, Lakshadweep, Puducherry, Dadra and Nagar Haveli and Daman and Diu; மாணவர்கள் அடிக்கடி ஒன்றை விட்டுவிடுவார்கள்.",
+          "source_ref": "GEO-05 one-liner 21; script Block 008 (India's Coastline (9 States, 4 UTs) & Western Coastal Plains) and Block 010 (question 6); fact register row 2",
+          "label": "practice",
+          "origin": "rewritten:Q14,Q40"
+        },
+        {
+          "id": "GEO-05-a-24",
+          "topic": "GEO-05",
+          "concept": "wcoast",
+          "qtype": "statement",
+          "question": "Consider the following statements about the west coast of India:\n1. The Konkan Coast is a Coastline of Emergence.\n2. The Kanara (Kannada) Coast lies between Mormugao and Mangaluru and is known for iron ore.\n3. The Malabar Coast has brackish backwaters called Kayals, such as Vembanad and Ashtamudi.\nWhich of the statements given above is/are correct?\n\nஇந்தியாவின் மேற்குக் கடற்கரை பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Konkan Coast ஒரு Coastline of Emergence (நிலம் உயர்ந்து உருவான கடற்கரை).\n2. Kanara (Kannada) Coast, Mormugao முதல் Mangaluru வரை அமைந்துள்ளது; இரும்புத் தாதுவுக்குப் பெயர்பெற்றது.\n3. Malabar Coast-ல் Vembanad, Ashtamudi போன்ற உவர்நீர் காயல்கள் (Kayals) உள்ளன.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+            "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்"
+          ],
+          "correct": 3,
+          "explanation": "Statements 2 and 3 are correct. Statement 1 is wrong: the lesson teaches the Konkan Coast as a Coastline of Submergence, good for natural harbours such as Mumbai and Mormugao. It is the Malabar Coast that is taught as a Coastline of Emergence; the two words are swapped here.\n\nகூற்று 2, 3 சரி. கூற்று 1 தவறு: Konkan Coast ஒரு Coastline of Submergence என்றும், Mumbai, Mormugao போன்ற இயற்கைத் துறைமுகங்களுக்குச் சிறந்தது என்றும் பாடம் கூறுகிறது. Coastline of Emergence என்று கற்பிக்கப்படுவது Malabar Coast; இங்கே அந்த இரு சொற்களும் மாற்றப்பட்டுள்ளன.",
+          "source_ref": "GEO-05 one-liner 23; script Block 008 and Block 010 (question 7); fact register row 4",
+          "label": "practice",
+          "origin": "rewritten:Q15,Q27"
+        },
+        {
+          "id": "GEO-05-a-25",
+          "topic": "GEO-05",
+          "concept": "wcoast",
+          "qtype": "standard",
+          "question": "On which water body is the Nehru Trophy Vallamkali boat race held?\n\nNehru Trophy வள்ளம்களி படகுப் போட்டி எந்த நீர்நிலையில் நடக்கிறது?",
+          "options": [
+            "Ashtamudi Kayal / Ashtamudi காயல்",
+            "Kolleru Lake / Kolleru ஏரி",
+            "Punnamada Kayal / Punnamada காயல்",
+            "Pulicat Lake / Pulicat ஏரி"
+          ],
+          "correct": 2,
+          "explanation": "The race is held on Punnamada Kayal on the Malabar Coast of Kerala. Ashtamudi is also a Kayal of Kerala, which makes it the tempting wrong answer; Kolleru and Pulicat are lakes of the east coast.\n\nஇந்தப் போட்டி கேரளாவின் Malabar Coast-ல் உள்ள Punnamada காயலில் நடக்கிறது. Ashtamudi-யும் கேரளாவின் காயல் என்பதால் அது ஏமாற்றும் தவறான விடை; Kolleru, Pulicat ஆகியவை கிழக்குக் கடற்கரையின் ஏரிகள்.",
+          "source_ref": "GEO-05 one-liner 23; script Block 008 and Block 010 (question 7)",
+          "label": "practice",
+          "origin": "rewritten:Q25"
+        },
+        {
+          "id": "GEO-05-a-26",
+          "topic": "GEO-05",
+          "concept": "ecoast",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The east coast of India has fewer natural harbours than the west coast.\nReason (R): The east coast is a Coastline of Emergence with a straight shoreline and a gently sloping continental shelf.\n\nகூற்று (Assertion - A): இந்தியாவின் கிழக்குக் கடற்கரையில் மேற்குக் கடற்கரையை விட இயற்கைத் துறைமுகங்கள் குறைவு.\nகாரணம் (Reason - R): கிழக்குக் கடற்கரை ஒரு Coastline of Emergence; அதன் கடற்கரை நேராகவும் கண்டத் திட்டு (continental shelf) மென்மையான சரிவுடனும் உள்ளது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true, and R is the reason for A: the lesson says that because the shoreline is straight and the shelf is gentle, the east coast has fewer natural harbours than the west. Marking R as false is the usual slip, from mixing it up with the Konkan Coast, which is the Coastline of Submergence.\n\nஇரண்டும் உண்மை; R தான் A-க்குக் காரணம்: கடற்கரை நேராகவும் கண்டத் திட்டு மென்மையாகவும் இருப்பதால் கிழக்குக் கடற்கரையில் மேற்கை விட இயற்கைத் துறைமுகங்கள் குறைவு என்று பாடம் கூறுகிறது. Coastline of Submergence ஆன Konkan Coast-உடன் குழப்பி, R தவறு என்று குறிப்பதுதான் வழக்கமான தவறு.",
+          "source_ref": "GEO-05 one-liner 24; script Block 009 (Eastern Coastal Plains: Great Deltas, Lagoons & Economic Significance); fact register row 5",
+          "label": "practice",
+          "origin": "rewritten:Q17"
+        },
+        {
+          "id": "GEO-05-a-27",
+          "topic": "GEO-05",
+          "concept": "ecoast",
+          "qtype": "statement",
+          "question": "Consider the following statements about the lakes of the east coast:\n1. Chilika Lake, in the Utkal Plains of Odisha, is India's largest brackish-water lagoon.\n2. Kolleru Lake is a brackish-water lake between the deltas of the Godavari and the Krishna.\n3. Pulicat Lake and Sriharikota island are on the border of Tamil Nadu and Andhra Pradesh.\nWhich of the statements given above is/are correct?\n\nகிழக்குக் கடற்கரையின் ஏரிகள் பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Odisha-வின் Utkal Plains-ல் உள்ள Chilika Lake இந்தியாவின் மிகப்பெரிய உவர்நீர் காயல் ஏரி.\n2. Kolleru Lake என்பது Godavari, Krishna டெல்டாக்களுக்கு நடுவில் உள்ள உவர்நீர் ஏரி.\n3. Pulicat Lake-உம் Sriharikota தீவும் Tamil Nadu, Andhra Pradesh எல்லையில் உள்ளன.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1 மற்றும் 2 மட்டும்",
+            "1 and 3 only / 1 மற்றும் 3 மட்டும்",
+            "2 and 3 only / 2 மற்றும் 3 மட்டும்",
+            "1, 2 and 3 / 1, 2 மற்றும் 3"
+          ],
+          "correct": 1,
+          "explanation": "Statements 1 and 3 are correct. Statement 2 is wrong in one word: Kolleru is a freshwater lake. Of the three east-coast lakes taught from north to south (Chilika, Kolleru, Pulicat), the first and the last are brackish and only the middle one is fresh.\n\nகூற்று 1, 3 சரி. கூற்று 2 ஒரே சொல்லில் தவறு: Kolleru ஒரு நன்னீர் ஏரி. வடக்கிலிருந்து தெற்காகக் கற்பிக்கப்படும் மூன்று கிழக்குக் கடற்கரை ஏரிகளில் (Chilika, Kolleru, Pulicat) முதலும் கடைசியும் உவர்நீர்; நடுவில் உள்ளது மட்டுமே நன்னீர்.",
+          "source_ref": "GEO-05 one-liner 25; script Block 009 and Block 010 (question 8)",
+          "label": "practice",
+          "origin": "rewritten:Q16,Q37"
+        }
+      ]
+    }
+  ]
+}
