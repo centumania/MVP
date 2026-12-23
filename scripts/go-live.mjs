@@ -62,9 +62,11 @@ const strip = (r) => { const { updated_at, approved_at, created_at, approved_by,
 const same = (a, b) => JSON.stringify(a.map(strip)) === JSON.stringify(b.map(strip))
 
 // The dev database must be in its normal state: a rehearsal moves the start date and the test slot.
+// The real start dates live in content/calendar.json (owner moved Day 1 to 24 Dec 2026).
+const START = Object.fromEntries(Object.entries(JSON.parse(fs.readFileSync(path.join(ROOT, 'content', 'calendar.json'), 'utf8'))).map(([k, v]) => [k, v.starts_on]))
 const devCourses = await all(dev, 'tournament_courses')
 for (const c of devCourses) {
-  if (c.starts_on !== '2026-12-21' || !String(c.window_start).startsWith('07:00') || !String(c.window_end).startsWith('07:30'))
+  if (c.starts_on !== START[c.key] || !String(c.window_start).startsWith('07:00') || !String(c.window_end).startsWith('07:30'))
     throw new Error(`dev course ${c.key} is not at its real dates (starts ${c.starts_on}, slot ${c.window_start}–${c.window_end}). Put it back first.`)
 }
 
