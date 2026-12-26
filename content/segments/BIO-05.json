@@ -1,0 +1,470 @@
+{
+  "code": "BIO-05",
+  "title": "Plant and Animal Tissues (Morphology and Anatomy)",
+  "paper": "p2",
+  "language": "ta",
+  "video_file": "BIO-05-Plant-Animal-Tissues-Morphology-Anatomy-Masterclass-V2-1080p.mp4",
+  "video_seconds": 941,
+  "parts": [
+    {
+      "key": "BIO-05-a",
+      "title": "Plant and Animal Tissues (Morphology and Anatomy)",
+      "start_s": 0,
+      "end_s": 941,
+      "concepts": [
+        {
+          "key": "cell_facts_intro",
+          "title": "Cell superlatives recap, Tissue என்றால் என்ன, Plant vs Animal tissues",
+          "start_s": 0,
+          "end_s": 97
+        },
+        {
+          "key": "meristematic",
+          "title": "Meristematic tissues (Apical, Lateral, Intercalary) மற்றும் Permanent tissues ஒப்பீடு",
+          "start_s": 97,
+          "end_s": 210
+        },
+        {
+          "key": "simple_permanent",
+          "title": "Simple permanent tissues: Parenchyma, Collenchyma, Sclerenchyma",
+          "start_s": 210,
+          "end_s": 317
+        },
+        {
+          "key": "xylem_phloem",
+          "title": "Complex permanent tissues: Xylem மற்றும் Phloem",
+          "start_s": 317,
+          "end_s": 408
+        },
+        {
+          "key": "plant_organs",
+          "title": "Leaves, Stems, Roots: அமைப்பும் பணியும்",
+          "start_s": 408,
+          "end_s": 504
+        },
+        {
+          "key": "epithelial",
+          "title": "Animal tissues: Epithelial tissue வகைகள்",
+          "start_s": 504,
+          "end_s": 602
+        },
+        {
+          "key": "muscular",
+          "title": "Muscular tissue: Skeletal, Smooth, Cardiac muscles",
+          "start_s": 602,
+          "end_s": 694
+        },
+        {
+          "key": "connective",
+          "title": "Connective tissues; Darwin மற்றும் Evolution bridge",
+          "start_s": 694,
+          "end_s": 807
+        },
+        {
+          "key": "recap",
+          "title": "Rapid revision: முழு chapter recap",
+          "start_s": 807,
+          "end_s": 941
+        }
+      ],
+      "questions": [
+        {
+          "id": "BIO-05-a-01",
+          "topic": "BIO-05",
+          "concept": "cell_facts_intro",
+          "qtype": "standard",
+          "question": "The single largest cell in the world is that of:\n\nஉலகின் மிகப்பெரிய ஒற்றை cell எதனுடையது?",
+          "options": [
+            "The human female (ovum) / மனிதப் பெண் (ovum)",
+            "A nerve cell / Nerve cell",
+            "An ostrich / Ostrich (நெருப்புக்கோழி)",
+            "Mycoplasma"
+          ],
+          "correct": 2,
+          "explanation": "The single largest cell in the world is that of an ostrich, its egg. The female ovum is the tempting wrong answer: it is the largest cell of the human body, not of the world. Nerve cells are the longest cells in animals, and the cells of mycoplasma are the smallest.\n\nஉலகின் மிகப்பெரிய ஒற்றை cell, ostrich-உடையது, அதாவது அதன் முட்டை. Female ovum என்பது ஏமாற்றும் தவறான விடை: அது மனித உடலின் மிகப்பெரிய cell, உலகின் மிகப்பெரியது அல்ல. Animals-ல் மிக நீளமான cells, nerve cells; மிகச் சிறிய cells, mycoplasma-வுடையவை.",
+          "source_ref": "BIO-05 learning package, fact 2, 4–6 (GV Kaksha Biology p.7); BIO-05 narration block_001",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-05-a-02",
+          "topic": "BIO-05",
+          "concept": "cell_facts_intro",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): When a tadpole changes into a frog, its gills and tail disappear.\nReason (R): These embryonic tissues are digested by the lysosome.\n\nகூற்று (Assertion - A): Tadpole, frog ஆக மாறும்போது அதன் gills, tail ஆகியவை மறைந்துவிடுகின்றன.\nகாரணம் (Reason - R): இந்த embryonic tissues, lysosome-ஆல் செரிக்கப்படுகின்றன.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true, and the reason is the cause: during the change from tadpole to frog, embryonic tissues such as the gills and the tail are digested by the lysosome, and that is how they disappear. The same lesson gives a second job of lysosomal enzymes: in the sperm they digest the limiting membranes of the ovum so that the sperm can enter.\n\nஇரண்டும் சரி; காரணமே கூற்றின் விளக்கம்: tadpole, frog ஆக மாறும்போது gills, tail போன்ற embryonic tissues-ஐ lysosome செரிக்கிறது; அதனால்தான் அவை மறைகின்றன. Lysosomal enzymes-ன் இன்னொரு பணியையும் பாடம் சொல்கிறது: sperm-ல் உள்ள அவை ovum-ன் வெளிச் சவ்வுகளைச் செரித்து, sperm உள்ளே நுழைய வழி செய்கின்றன.",
+          "source_ref": "BIO-05 learning package, fact 10–11 (GV Kaksha Biology p.7); BIO-05 narration block_001",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-05-a-03",
+          "topic": "BIO-05",
+          "concept": "meristematic",
+          "qtype": "standard",
+          "question": "Which meristem is responsible for the horizontal growth of a plant, that is, the increase in the girth of its stem?\n\nஒரு plant-ன் பக்கவாட்டு வளர்ச்சிக்கு, அதாவது stem-ன் சுற்றளவு (girth) அதிகரிப்பதற்குக் காரணமான meristem எது?",
+          "options": [
+            "Apical meristem",
+            "Lateral meristem",
+            "Intercalary meristem",
+            "Root cap"
+          ],
+          "correct": 1,
+          "explanation": "The lateral meristem lies on the lateral walls of the stem and increases its girth. The apical meristem is the tempting wrong answer: it sits at the apex of the shoot and the root and increases the height of the plant, not its thickness.\n\nLateral meristem, stem-ன் பக்கவாட்டுச் சுவர்களில் உள்ளது; அது stem-ன் girth-ஐ அதிகரிக்கிறது. Apical meristem என்பது ஏமாற்றும் தவறான விடை: அது shoot, root ஆகியவற்றின் நுனியில் (apex) இருந்து plant-ன் உயரத்தை அதிகரிக்கிறது, தடிமனை அல்ல.",
+          "source_ref": "BIO-05 learning package, fact 20–21 (GV Kaksha Biology p.8); BIO-05 narration block_002",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-05-a-04",
+          "topic": "BIO-05",
+          "concept": "meristematic",
+          "qtype": "statement",
+          "question": "Consider the following statements about meristematic tissue:\n1. Its cells divide repeatedly and are undifferentiated.\n2. Intercellular spaces are absent.\n3. Vacuoles are present and the cell walls are thick.\nWhich of the statements given above is/are correct?\n\nMeristematic tissue பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. இதன் cells திரும்பத் திரும்பப் பிரிகின்றன (divide); அவை undifferentiated நிலையில் உள்ளன.\n2. Intercellular spaces இல்லை.\n3. Vacuoles உள்ளன; cell walls தடிமனானவை.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 0,
+          "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: in meristematic tissue vacuoles are absent and the cell walls are thin. Vacuoles, intercellular spaces and walls that may be thick belong to permanent tissue, whose cells have lost the ability to divide.\n\nகூற்று 1, 2 சரி. கூற்று 3 தவறு: meristematic tissue-ல் vacuoles இல்லை; cell walls மெல்லியவை. Vacuoles, intercellular spaces, தடிமனாகவும் இருக்கக்கூடிய walls ஆகியவை, பிரியும் திறனை இழந்த permanent tissue-வுக்கு உரியவை.",
+          "source_ref": "BIO-05 learning package, facts 24 (GV Kaksha Biology p.8) and 47–51 (p.10); BIO-05 narration block_002",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-05-a-05",
+          "topic": "BIO-05",
+          "concept": "meristematic",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The apical meristem helps in increasing the height of the plant.\nReason (R): The apical meristem is present on the lateral walls of the stem.\n\nகூற்று (Assertion - A): Apical meristem, plant-ன் உயரத்தை அதிகரிக்க உதவுகிறது.\nகாரணம் (Reason - R): Apical meristem, stem-ன் பக்கவாட்டுச் சுவர்களில் (lateral walls) உள்ளது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 2,
+          "explanation": "The assertion is true: the apical meristem increases the height of the plant. The reason is false: the apical meristem is present at the apex of the shoot and the root. The tissue on the lateral walls of the stem is the lateral meristem, which increases the girth.\n\nகூற்று சரி: apical meristem, plant-ன் உயரத்தை அதிகரிக்கிறது. காரணம் தவறு: apical meristem இருப்பது shoot, root ஆகியவற்றின் நுனியில் (apex). Stem-ன் பக்கவாட்டுச் சுவர்களில் இருப்பது lateral meristem; அது girth-ஐ அதிகரிக்கிறது.",
+          "source_ref": "BIO-05 learning package, fact 20–21 (GV Kaksha Biology p.8); BIO-05 narration block_002",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-05-a-06",
+          "topic": "BIO-05",
+          "concept": "simple_permanent",
+          "qtype": "standard",
+          "question": "Which simple permanent tissue is made up of dead, long and narrow cells whose walls are thickened by lignin?\n\nLignin-ஆல் தடிமனான சுவர்களைக் கொண்ட, உயிரற்ற (dead), நீண்ட, குறுகிய cells-ஆல் ஆன simple permanent tissue எது?",
+          "options": [
+            "Parenchyma",
+            "Collenchyma",
+            "Chlorenchyma",
+            "Sclerenchyma"
+          ],
+          "correct": 3,
+          "explanation": "Sclerenchyma makes up the hard and stiff parts of a plant: its cells are dead, long and narrow, with almost no intercellular space because the walls are thickened with lignin. Collenchyma is the tempting wrong answer: its walls are also thickened, but only at the corners, and its cells are alive.\n\nSclerenchyma, plant-ன் கடினமான, விறைப்பான பகுதிகளை உருவாக்குகிறது: அதன் cells உயிரற்றவை, நீண்டவை, குறுகியவை; சுவர்கள் lignin-ஆல் தடித்திருப்பதால் intercellular space கிட்டத்தட்ட இல்லை. Collenchyma என்பது ஏமாற்றும் தவறான விடை: அதன் சுவர்களும் தடித்தவைதான், ஆனால் மூலைகளில் மட்டும்; மேலும் அதன் cells உயிருள்ளவை.",
+          "source_ref": "BIO-05 learning package, facts 28 (GV Kaksha Biology p.8) and 30–31 (p.9); BIO-05 narration block_003",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-05-a-07",
+          "topic": "BIO-05",
+          "concept": "simple_permanent",
+          "qtype": "application",
+          "question": "An aquatic plant stays afloat on a pond. The tissue that helps it float is a special type of which simple permanent tissue, and what is that type called?\n\nஒரு நீர்த் தாவரம் குளத்தில் மிதக்கிறது. அது மிதக்க உதவும் tissue, எந்த simple permanent tissue-ன் சிறப்பு வகை, அதன் பெயர் என்ன?",
+          "options": [
+            "Parenchyma; the type is Aerenchyma / Parenchyma; அதன் வகை Aerenchyma",
+            "Parenchyma; the type is Chlorenchyma / Parenchyma; அதன் வகை Chlorenchyma",
+            "Collenchyma; it has no special type / Collenchyma; சிறப்பு வகை இல்லை",
+            "Sclerenchyma; the type is Aerenchyma / Sclerenchyma; அதன் வகை Aerenchyma"
+          ],
+          "correct": 0,
+          "explanation": "Parenchyma has two special types, Chlorenchyma and Aerenchyma, and its functions are storage, photosynthesis and helping the plant float on water. Aerenchyma is the one that helps floating. Chlorenchyma is the tempting wrong answer: it is also a parenchyma, but it carries chlorophyll and does photosynthesis.\n\nParenchyma-வுக்கு Chlorenchyma, Aerenchyma என இரண்டு சிறப்பு வகைகள் உண்டு; அதன் பணிகள் storage, photosynthesis, plant நீரில் மிதக்க உதவுதல். மிதக்க உதவுவது Aerenchyma. Chlorenchyma என்பது ஏமாற்றும் தவறான விடை: அதுவும் parenchyma-தான், ஆனால் chlorophyll கொண்டு photosynthesis செய்கிறது.",
+          "source_ref": "BIO-05 learning package, fact 26–27 (GV Kaksha Biology p.8); BIO-05 narration block_003",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-05-a-08",
+          "topic": "BIO-05",
+          "concept": "simple_permanent",
+          "qtype": "statement",
+          "question": "Consider the following statements about simple permanent tissues:\n1. Collenchyma is made up of dead cells with irregularly thickened corners.\n2. Parenchyma is made up of live, loosely packed cells with thin cell walls and large intercellular spaces.\nWhich of the statements given above is/are correct?\n\nSimple permanent tissues பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Collenchyma, மூலைகளில் ஒழுங்கற்ற முறையில் தடித்த, உயிரற்ற (dead) cells-ஆல் ஆனது.\n2. Parenchyma, மெல்லிய cell walls மற்றும் பெரிய intercellular spaces கொண்ட, தளர்வாக அமைந்த உயிருள்ள (live) cells-ஆல் ஆனது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 1,
+          "explanation": "Statement 1 is wrong in one word: collenchyma cells do have irregularly thickened corners, but they are live cells. Among the three simple permanent tissues only sclerenchyma is made of dead cells. Statement 2 is correct as taught.\n\nகூற்று 1-ல் ஒரே ஒரு சொல் தவறு: collenchyma cells-க்கு மூலைகளில் ஒழுங்கற்ற தடிப்பு உண்டு என்பது சரி; ஆனால் அவை உயிருள்ள cells. மூன்று simple permanent tissues-ல் உயிரற்ற cells-ஆல் ஆனது sclerenchyma மட்டுமே. கூற்று 2 பாடத்தில் சொன்னபடி சரி.",
+          "source_ref": "BIO-05 learning package, facts 26, 28 (GV Kaksha Biology p.8) and 30 (p.9); BIO-05 narration block_003",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-05-a-09",
+          "topic": "BIO-05",
+          "concept": "xylem_phloem",
+          "qtype": "statement",
+          "question": "Consider the following statements about transport in plants:\n1. Translocation of food occurs in the tracheids and vessels.\n2. Xylem carries water and minerals, and the movement is upward.\n3. Phloem carries sugar and amino acids, and the flow is in all directions.\nWhich of the statements given above is/are correct?\n\nPlants-ல் நடைபெறும் transport பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. உணவின் translocation, tracheids மற்றும் vessels-ல் நடைபெறுகிறது.\n2. Xylem, water மற்றும் minerals-ஐக் கடத்துகிறது; அந்த நகர்வு மேல்நோக்கியது (upward).\n3. Phloem, sugar மற்றும் amino acids-ஐக் கடத்துகிறது; அந்த ஓட்டம் எல்லாத் திசைகளிலும் நடக்கிறது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 1,
+          "explanation": "Statement 1 is wrong: translocation occurs in the sieve tubes of the phloem. Tracheids and vessels belong to the xylem, where they form a continuous system for carrying water and minerals. Statements 2 and 3 are correct: xylem moves water and minerals upward, and phloem moves sugar and amino acids in all directions.\n\nகூற்று 1 தவறு: translocation நடப்பது phloem-ன் sieve tubes-ல். Tracheids, vessels ஆகியவை xylem-க்கு உரியவை; அவை water, minerals கடத்தும் தொடர்ச்சியான அமைப்பை உருவாக்குகின்றன. கூற்று 2, 3 சரி: xylem, water மற்றும் minerals-ஐ மேல்நோக்கிக் கடத்துகிறது; phloem, sugar மற்றும் amino acids-ஐ எல்லாத் திசைகளிலும் கடத்துகிறது.",
+          "source_ref": "BIO-05 learning package, facts 34–35 (GV Kaksha Biology p.9) and 38–46 (p.10); BIO-05 narration block_004",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-05-a-10",
+          "topic": "BIO-05",
+          "concept": "xylem_phloem",
+          "qtype": "tricky",
+          "question": "Which one of the following is NOT a component of phloem?\n\nபின்வருவனவற்றில் phloem-ன் பகுதி (component) அல்லாதது எது?",
+          "options": [
+            "Sieve tubes",
+            "Companion cells",
+            "Phloem parenchyma",
+            "Tracheids"
+          ],
+          "correct": 3,
+          "explanation": "Phloem is made up of sieve tubes, companion cells, phloem parenchyma and phloem fibres. Tracheids belong to the xylem: together with the vessels they conduct water and minerals. The trap is that both tissues lie side by side in the vascular bundle and both have a parenchyma and fibres of their own.\n\nPhloem என்பது sieve tubes, companion cells, phloem parenchyma, phloem fibres ஆகியவற்றால் ஆனது. Tracheids, xylem-க்கு உரியவை: vessels-உடன் சேர்ந்து water, minerals-ஐக் கடத்துகின்றன. இரு tissues-உம் vascular bundle-ல் அருகருகே இருப்பதும், இரண்டுக்கும் தனித்தனி parenchyma, fibres இருப்பதும்தான் trap.",
+          "source_ref": "BIO-05 learning package, fact 33–35 (GV Kaksha Biology p.9); BIO-05 narration block_004",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-05-a-11",
+          "topic": "BIO-05",
+          "concept": "xylem_phloem",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Xylem and phloem are called complex permanent tissues.\nReason (R): Xylem and phloem are found in the vascular bundles of plants.\n\nகூற்று (Assertion - A): Xylem, phloem ஆகியவை complex permanent tissues என அழைக்கப்படுகின்றன.\nகாரணம் (Reason - R): Xylem, phloem ஆகியவை plants-ன் vascular bundles-ல் காணப்படுகின்றன.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both statements are true, but the reason is not why the assertion holds. These tissues are called complex because each is made up of more than one type of cell working together, whereas a simple permanent tissue has only one type of cell. Being in the vascular bundle tells us where they are, not why they are complex.\n\nஇரண்டும் சரி; ஆனால் காரணம் கூற்றை விளக்கவில்லை. ஒன்றுக்கு மேற்பட்ட வகை cells சேர்ந்து வேலை செய்வதால்தான் இவை complex எனப்படுகின்றன; simple permanent tissue-ல் ஒரே வகை cells மட்டுமே. Vascular bundle-ல் இருப்பது அவை எங்கே உள்ளன என்பதைச் சொல்கிறது, ஏன் complex என்பதை அல்ல.",
+          "source_ref": "BIO-05 learning package, facts 25 (GV Kaksha Biology p.8) and 32–33 (p.9); BIO-05 narration block_004",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-05-a-12",
+          "topic": "BIO-05",
+          "concept": "plant_organs",
+          "qtype": "standard",
+          "question": "What is the function of the root cap?\n\nRoot cap-ன் பணி என்ன?",
+          "options": [
+            "It provides a huge surface area for absorbing water and nutrients. / Water, nutrients உறிஞ்சப் பெரிய surface area தருகிறது.",
+            "It covers the root tip and protects and lubricates the growing root. / Root tip-ஐ மூடி, வளரும் root-ஐப் பாதுகாத்து lubricate செய்கிறது.",
+            "It is the area of cell division from which the root grows into the soil. / Cell division நடக்கும் பகுதி; இங்கிருந்து root மண்ணுக்குள் வளர்கிறது.",
+            "It conducts water and minerals up to the leaves. / Water, minerals-ஐ இலைகளுக்கு மேலே கடத்துகிறது."
+          ],
+          "correct": 1,
+          "explanation": "The root cap covers the root tip and protects and lubricates the growing root. The huge surface area for absorption is the work of the root hairs, and the area of cell division is the root tip itself; these two neighbours of the root cap are the usual wrong picks.\n\nRoot cap, root tip-ஐ மூடி, வளரும் root-ஐப் பாதுகாத்து lubricate செய்கிறது. உறிஞ்சுவதற்கான பெரிய surface area தருவது root hairs; cell division நடக்கும் பகுதி root tip. Root cap-க்கு அருகிலுள்ள இவ்விரண்டையும் தவறாகத் தேர்வதுதான் வழக்கம்.",
+          "source_ref": "BIO-05 learning package, fact 57, 59–60 (GV Kaksha Biology p.11); BIO-05 narration block_005",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-05-a-13",
+          "topic": "BIO-05",
+          "concept": "plant_organs",
+          "qtype": "conceptual",
+          "question": "Leaves are thin and have a large surface area. What does this design achieve?\n\nஇலைகள் மெல்லியவை, பெரிய surface area கொண்டவை. இந்த அமைப்பால் என்ன பயன்?",
+          "options": [
+            "Firm anchorage of the plant in the soil / மண்ணில் plant-க்கு உறுதியான பிடிப்பு",
+            "Strength to bend or resist the wind / காற்றில் வளைய அல்லது எதிர்த்து நிற்க வலிமை",
+            "Short distances for gases to diffuse and a large area for absorbing light / Gases பரவக் குறுகிய தூரம்; ஒளியை உறிஞ்சப் பெரிய பரப்பு",
+            "Storage of fat and conservation of heat / Fat சேமிப்பு, வெப்பத்தைக் காத்தல்"
+          ],
+          "correct": 2,
+          "explanation": "Being thin gives gases only a short distance to diffuse, and the large surface gives a large area for absorbing light; both serve photosynthesis, for which the leaf is the main site. Anchorage is the work of the roots, and strength against the wind comes from the woody tissues of the stem.\n\nமெல்லியதாக இருப்பதால் gases பரவ வேண்டிய தூரம் குறைவு; பெரிய பரப்பு ஒளியை அதிகம் உறிஞ்ச உதவுகிறது. இரண்டும் photosynthesis-க்காக; அதன் முக்கிய இடம் இலை. பிடிப்பு (anchorage) roots-ன் வேலை; காற்றை எதிர்க்கும் வலிமை stem-ன் woody tissues-லிருந்து வருகிறது.",
+          "source_ref": "BIO-05 learning package, fact 53–56 (GV Kaksha Biology p.11); BIO-05 narration block_005",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-05-a-14",
+          "topic": "BIO-05",
+          "concept": "epithelial",
+          "qtype": "tricky",
+          "question": "Which one of the following epithelial tissues is CORRECTLY matched with its location?\n\nபின்வரும் epithelial tissues-ல் எது அதன் இடத்துடன் சரியாகப் பொருத்தப்பட்டுள்ளது?",
+          "options": [
+            "Columnar epithelium: lining of kidney tubules / Columnar epithelium: kidney tubules-ன் உட்புற அடுக்கு",
+            "Cuboidal epithelium: lining of the intestines / Cuboidal epithelium: intestines-ன் உட்புற அடுக்கு",
+            "Stratified squamous epithelium: skin / Stratified squamous epithelium: தோல் (skin)",
+            "Ciliated columnar epithelium: lining of salivary glands / Ciliated columnar epithelium: salivary glands-ன் உட்புற அடுக்கு"
+          ],
+          "correct": 2,
+          "explanation": "Our skin is made of stratified squamous epithelium, many layers of squamous cells. Two of the options have their places exchanged: cuboidal epithelium lines the kidney tubules and the salivary glands, while columnar epithelium lines the intestines. Ciliated columnar epithelium is found in the respiratory tract.\n\nநம் தோல், பல அடுக்கு squamous cells கொண்ட stratified squamous epithelium-ஆல் ஆனது. இரண்டு விடைகளில் இடங்கள் மாற்றப்பட்டுள்ளன: kidney tubules, salivary glands ஆகியவற்றின் உட்புறத்தில் இருப்பது cuboidal epithelium; intestines-ன் உட்புறத்தில் இருப்பது columnar epithelium. Ciliated columnar epithelium, respiratory tract-ல் காணப்படுகிறது.",
+          "source_ref": "BIO-05 learning package, facts 65–66 (GV Kaksha Biology p.11) and 67–69 (p.12); BIO-05 narration block_006",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-05-a-15",
+          "topic": "BIO-05",
+          "concept": "epithelial",
+          "qtype": "statement",
+          "question": "Consider the following statements about epithelial tissue:\n1. An epithelium with a single layer of cells is called simple epithelium, while one with multiple tiers of cells is called stratified epithelium.\n2. Cuboidal epithelium is called glandular epithelium when it forms glands.\nWhich of the statements given above is/are correct?\n\nEpithelial tissue பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. ஒரே அடுக்கு cells கொண்ட epithelium, simple epithelium எனப்படும்; பல அடுக்கு cells கொண்டது stratified epithelium எனப்படும்.\n2. Cuboidal epithelium, glands-ஐ உருவாக்கும்போது glandular epithelium எனப்படும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 2,
+          "explanation": "Both statements are correct. Epithelium is first classified by the number of cell layers: one layer is simple, many layers are stratified. Cuboidal epithelium lines the salivary glands and kidney tubules, and when it forms glands it is called glandular epithelium. Nothing has been altered here; not every statement question hides a wrong statement.\n\nஇரண்டு கூற்றுகளும் சரி. Epithelium முதலில் cell அடுக்குகளின் எண்ணிக்கையால் வகைப்படுத்தப்படுகிறது: ஒரு அடுக்கு simple, பல அடுக்குகள் stratified. Cuboidal epithelium, salivary glands மற்றும் kidney tubules-ன் உட்புறத்தில் உள்ளது; அது glands-ஐ உருவாக்கும்போது glandular epithelium எனப்படுகிறது. இங்கு எதுவும் மாற்றப்படவில்லை; எல்லா statement கேள்வியிலும் தவறான கூற்று ஒளிந்திருக்கும் என்று எண்ண வேண்டாம்.",
+          "source_ref": "BIO-05 learning package, fact 61–62, 65–66 (GV Kaksha Biology p.11); BIO-05 narration block_006",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-05-a-16",
+          "topic": "BIO-05",
+          "concept": "muscular",
+          "qtype": "standard",
+          "question": "Which muscles are branched, uninucleated and have intercalated discs?\n\nகிளைத்த (branched), uninucleated, intercalated discs கொண்ட muscles எவை?",
+          "options": [
+            "Cardiac muscles",
+            "Striated (skeletal) muscles",
+            "Unstriated (smooth) muscles",
+            "Tendons"
+          ],
+          "correct": 0,
+          "explanation": "Cardiac muscles, which make up the heart, look like striated muscles but are branched, uninucleated and have intercalated discs. Skeletal muscles are the tempting wrong answer: they share the striations, but they are unbranched and multinucleated.\n\nHeart-ஐ உருவாக்கும் cardiac muscles, striated muscles போலத் தோன்றினாலும், கிளைத்தவை, uninucleated, intercalated discs கொண்டவை. Skeletal muscles என்பது ஏமாற்றும் தவறான விடை: striations இரண்டுக்கும் பொது; ஆனால் skeletal muscles கிளைக்காதவை (unbranched), multinucleated.",
+          "source_ref": "BIO-05 learning package, fact 71, 74–75 (GV Kaksha Biology p.12); BIO-05 narration block_007",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-05-a-17",
+          "topic": "BIO-05",
+          "concept": "muscular",
+          "qtype": "statement",
+          "question": "Consider the following statements about muscular tissue:\n1. Skeletal muscles carry out voluntary movements and are multinucleated.\n2. Cardiac muscles are voluntary in nature.\n3. Smooth muscles are spindle-shaped and uninucleate.\nWhich of the statements given above is/are correct?\n\nMuscular tissue பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Skeletal muscles, voluntary அசைவுகளைச் செய்கின்றன; அவை multinucleated.\n2. Cardiac muscles, voluntary தன்மை கொண்டவை.\n3. Smooth muscles, spindle வடிவம் கொண்டவை; uninucleate.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 2,
+          "explanation": "Statements 1 and 3 are correct. Statement 2 is wrong: cardiac muscles are involuntary; they contract and relax rhythmically without our control to pump blood. Of the three kinds of muscle, only the skeletal muscles are voluntary.\n\nகூற்று 1, 3 சரி. கூற்று 2 தவறு: cardiac muscles involuntary; நம் கட்டுப்பாடின்றித் தாளகதியில் சுருங்கி விரிந்து ரத்தத்தை pump செய்கின்றன. மூன்று வகை muscles-ல் voluntary ஆனவை skeletal muscles மட்டுமே.",
+          "source_ref": "BIO-05 learning package, fact 71–74 (GV Kaksha Biology p.12); BIO-05 narration block_007",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-05-a-18",
+          "topic": "BIO-05",
+          "concept": "muscular",
+          "qtype": "application",
+          "question": "After a meal, food keeps moving along the alimentary canal without any conscious effort from us. Which muscles carry out this movement?\n\nஉணவு உண்ட பின், நம் முயற்சி ஏதுமின்றி உணவு alimentary canal வழியே நகர்ந்துகொண்டே இருக்கிறது. இந்த அசைவைச் செய்யும் muscles எவை?",
+          "options": [
+            "Striated (skeletal) muscles",
+            "Cardiac muscles",
+            "Unstriated (smooth) muscles",
+            "Ligaments"
+          ],
+          "correct": 2,
+          "explanation": "Movement that happens without our will is involuntary, and almost all involuntary movements are carried out by the smooth, or unstriated, muscles, which are found in places like the alimentary canal and the blood vessels. Cardiac muscles are the tempting wrong answer: they too are involuntary, but they are found only in the heart.\n\nநம் விருப்பமின்றி நடக்கும் அசைவு involuntary; கிட்டத்தட்ட எல்லா involuntary அசைவுகளையும் செய்வது smooth (unstriated) muscles. இவை alimentary canal, blood vessels போன்ற இடங்களில் உள்ளன. Cardiac muscles என்பது ஏமாற்றும் தவறான விடை: அவையும் involuntary-தான், ஆனால் heart-ல் மட்டுமே உள்ளன.",
+          "source_ref": "BIO-05 learning package, fact 73–74 (GV Kaksha Biology p.12); BIO-05 narration block_007",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-05-a-19",
+          "topic": "BIO-05",
+          "concept": "connective",
+          "qtype": "standard",
+          "question": "What does a tendon connect?\n\nTendon எவற்றை இணைக்கிறது?",
+          "options": [
+            "Bone to bone / Bone-ஐ bone-உடன்",
+            "Skin to muscle / Skin-ஐ muscle-உடன்",
+            "Muscle to muscle / Muscle-ஐ muscle-உடன்",
+            "Muscle to bone / Muscle-ஐ bone-உடன்"
+          ],
+          "correct": 3,
+          "explanation": "A tendon connects muscles to bones. \"Bone to bone\" is the tempting wrong answer: that is the work of a ligament. Joining skin to muscles is the function of areolar tissue.\n\nTendon, muscles-ஐ bones-உடன் இணைக்கிறது. \"Bone-ஐ bone-உடன்\" என்பது ஏமாற்றும் தவறான விடை: அது ligament-ன் வேலை. Skin-ஐ muscles-உடன் இணைப்பது areolar tissue-ன் பணி.",
+          "source_ref": "BIO-05 learning package, fact 79 (GV Kaksha Biology p.13); BIO-05 narration block_008",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-05-a-20",
+          "topic": "BIO-05",
+          "concept": "connective",
+          "qtype": "statement",
+          "question": "Consider the following statements about Charles Darwin:\n1. He travelled on HMS Beagle to the Galapagos Islands.\n2. He proposed his theory of evolution in the book \"On the Origin of Species\" in 1895.\nWhich of the statements given above is/are correct?\n\nCharles Darwin பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. அவர் HMS Beagle கப்பலில் Galapagos Islands-க்குப் பயணம் செய்தார்.\n2. அவர் தம் evolution கோட்பாட்டை 1895-ல் \"On the Origin of Species\" நூலில் முன்வைத்தார்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct. Statement 2 has the right book but the wrong year: \"On the Origin of Species\" came out in 1859, not 1895; the last two digits have been exchanged. In it Darwin explained natural selection as the basic mechanism of evolution.\n\nகூற்று 1 சரி. கூற்று 2-ல் நூல் சரி, ஆண்டு தவறு: \"On the Origin of Species\" வெளிவந்தது 1859-ல், 1895-ல் அல்ல; கடைசி இரண்டு இலக்கங்கள் இடம் மாற்றப்பட்டுள்ளன. அந்நூலில் Darwin, natural selection-தான் evolution-ன் அடிப்படை இயங்குமுறை என விளக்கினார்.",
+          "source_ref": "BIO-05 learning package, fact 89–92 (GV Kaksha Biology p.13); BIO-05 narration block_008",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-05-a-21",
+          "topic": "BIO-05",
+          "concept": "recap",
+          "qtype": "tricky",
+          "question": "Which one of the following descriptions is correct?\n\nபின்வரும் விவரிப்புகளில் சரியானது எது?",
+          "options": [
+            "Xylem: cells are dead; carries water and minerals; upward movement / Xylem: cells உயிரற்றவை; water, minerals கடத்தும்; மேல்நோக்கிய நகர்வு",
+            "Phloem: cells are dead; carries sugar and amino acids; upward movement only / Phloem: cells உயிரற்றவை; sugar, amino acids கடத்தும்; மேல்நோக்கி மட்டும்",
+            "Xylem: cells are alive; carries sugar and amino acids; flow in all directions / Xylem: cells உயிருள்ளவை; sugar, amino acids கடத்தும்; எல்லாத் திசைகளிலும்",
+            "Phloem: cells are alive; carries water and minerals; upward movement only / Phloem: cells உயிருள்ளவை; water, minerals கடத்தும்; மேல்நோக்கி மட்டும்"
+          ],
+          "correct": 0,
+          "explanation": "Xylem: cells are dead, it carries water and minerals, and the movement is upward. Phloem is the opposite on all three points: its cells are alive, it carries sugar and amino acids, and the flow is in all directions. Each wrong option gets one or two of the three points right, which is what makes it tempting.\n\nXylem: cells உயிரற்றவை; water, minerals கடத்தும்; நகர்வு மேல்நோக்கியது. Phloem மூன்று அம்சத்திலும் இதற்கு எதிரானது: cells உயிருள்ளவை; sugar, amino acids கடத்தும்; ஓட்டம் எல்லாத் திசைகளிலும். ஒவ்வொரு தவறான விடையிலும் மூன்றில் ஒன்றிரண்டு அம்சங்கள் சரியாக இருப்பதால்தான் அவை ஏமாற்றுகின்றன.",
+          "source_ref": "BIO-05 learning package, facts 44–46 (GV Kaksha Biology p.10); BIO-05 narration block_009",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-05-a-22",
+          "topic": "BIO-05",
+          "concept": "recap",
+          "qtype": "standard",
+          "question": "Which of the following is made up of long, cylindrical, unbranched and multinucleated cells?\n\nநீண்ட, cylindrical, கிளைக்காத (unbranched), multinucleated cells-ஆல் ஆனது எது?",
+          "options": [
+            "Smooth muscle",
+            "Skeletal muscle",
+            "Cardiac muscle",
+            "Collenchyma"
+          ],
+          "correct": 1,
+          "explanation": "Skeletal, or striated, muscles are long, cylindrical, unbranched, striated and multinucleated. Smooth muscle is spindle-shaped with a single nucleus, and cardiac muscle is branched with a single nucleus and intercalated discs. Collenchyma is a plant tissue, not a muscle.\n\nSkeletal (striated) muscles நீண்டவை, cylindrical, கிளைக்காதவை, striations கொண்டவை, multinucleated. Smooth muscle, spindle வடிவம், ஒரே nucleus; cardiac muscle கிளைத்தது, ஒரே nucleus, intercalated discs கொண்டது. Collenchyma ஒரு plant tissue, muscle அல்ல.",
+          "source_ref": "BIO-05 learning package, facts 71, 73, 75 (GV Kaksha Biology p.12); BIO-05 narration block_009",
+          "label": "practice",
+          "origin": "new"
+        }
+      ]
+    }
+  ]
+}

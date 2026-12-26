@@ -1,0 +1,470 @@
+{
+  "code": "BIO-06",
+  "title": "Cell Structure and Function",
+  "paper": "p2",
+  "language": "ta",
+  "video_file": "BIO-06-Cell-Structure-and-Function-Masterclass-V2-1080p.mp4",
+  "video_seconds": 948,
+  "parts": [
+    {
+      "key": "BIO-06-a",
+      "title": "Cell Structure and Function",
+      "start_s": 0,
+      "end_s": 948,
+      "concepts": [
+        {
+          "key": "cell_basics",
+          "title": "Cell கண்டுபிடிப்பு, cell அளவுகள், Prokaryotic vs Eukaryotic cells",
+          "start_s": 0,
+          "end_s": 111
+        },
+        {
+          "key": "membrane_transport",
+          "title": "Cell membrane, Diffusion, Osmosis, மூன்று வகை solutions, Cell wall, Endocytosis",
+          "start_s": 111,
+          "end_s": 218
+        },
+        {
+          "key": "nucleus",
+          "title": "Nucleus, Chromatin, Chromosomes, Genes, Nucleolus, Cytoplasm",
+          "start_s": 218,
+          "end_s": 334
+        },
+        {
+          "key": "er_golgi",
+          "title": "Endoplasmic Reticulum (Rough, Smooth), Ribosomes, Membrane biogenesis, Golgi apparatus",
+          "start_s": 334,
+          "end_s": 430
+        },
+        {
+          "key": "lysosome_mitochondria",
+          "title": "Lysosomes (suicide bags) மற்றும் Mitochondria (powerhouse), ATP",
+          "start_s": 430,
+          "end_s": 532
+        },
+        {
+          "key": "plastids_vacuoles",
+          "title": "Plastids (Chloroplast, Chromoplast, Leucoplast), Vacuoles, Centrioles",
+          "start_s": 532,
+          "end_s": 618
+        },
+        {
+          "key": "plant_animal_division",
+          "title": "Plant cell vs Animal cell; Cell division: Mitosis, Meiosis",
+          "start_s": 618,
+          "end_s": 711
+        },
+        {
+          "key": "nicknames",
+          "title": "Organelle nicknames master table; Tissues bridge",
+          "start_s": 711,
+          "end_s": 807
+        },
+        {
+          "key": "recap",
+          "title": "Rapid revision: முழு chapter recap",
+          "start_s": 807,
+          "end_s": 948
+        }
+      ],
+      "questions": [
+        {
+          "id": "BIO-06-a-01",
+          "topic": "BIO-06",
+          "concept": "cell_basics",
+          "qtype": "standard",
+          "question": "Who discovered the cell?\n\nCell-ஐக் கண்டுபிடித்தவர் யார்?",
+          "options": [
+            "Robert Brown",
+            "Matthias Schleiden",
+            "Theodor Schwann",
+            "Robert Hooke"
+          ],
+          "correct": 3,
+          "explanation": "The cell, the basic structural and functional unit of life, was discovered by Robert Hooke. Robert Brown is the tempting wrong answer because the two names begin alike; the lesson gives the discovery of the cell to Hooke alone.\n\nஉயிரின் அடிப்படை structural மற்றும் functional unit ஆன cell-ஐக் கண்டுபிடித்தவர் Robert Hooke. இரு பெயர்களும் ஒரே மாதிரித் தொடங்குவதால் Robert Brown என்பது ஏமாற்றும் தவறான விடை; cell கண்டுபிடிப்பைப் பாடம் Hooke-க்கே தருகிறது.",
+          "source_ref": "BIO-06 learning package, fact 2 (GV Kaksha Biology p.2); BIO-06 narration block_001",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-06-a-02",
+          "topic": "BIO-06",
+          "concept": "cell_basics",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Prokaryotic cells lack a well-defined nucleus, and their genetic material lies in a region called the nucleoid.\n2. Bacteria and blue-green algae are examples of eukaryotic cells.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Prokaryotic cells-க்குத் தெளிவான nucleus இல்லை; அவற்றின் genetic material, nucleoid எனப்படும் பகுதியில் உள்ளது.\n2. Bacteria, blue-green algae ஆகியவை eukaryotic cells-க்கு எடுத்துக்காட்டுகள்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct. Statement 2 is wrong: bacteria and blue-green algae are the two examples of prokaryotic cells. Eukaryotic cells, which have a well-defined nucleus with a nuclear membrane, are those of all organisms other than bacteria and blue-green algae.\n\nகூற்று 1 சரி. கூற்று 2 தவறு: bacteria, blue-green algae ஆகிய இரண்டும் prokaryotic cells-க்கான எடுத்துக்காட்டுகள். Nuclear membrane-உடன் தெளிவான nucleus கொண்ட eukaryotic cells என்பவை, bacteria மற்றும் blue-green algae தவிர்த்த மற்ற எல்லா உயிரினங்களின் cells.",
+          "source_ref": "BIO-06 learning package, facts 9–10 (GV Kaksha Biology p.2) and 29, 33 (p.4); BIO-06 narration block_001",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-06-a-03",
+          "topic": "BIO-06",
+          "concept": "membrane_transport",
+          "qtype": "standard",
+          "question": "The structure of the cell membrane is best described by which model?\n\nCell membrane-ன் அமைப்பைச் சிறப்பாக விளக்கும் model எது?",
+          "options": [
+            "Lock and key model",
+            "Fluid mosaic model",
+            "Double helix model",
+            "Electron transport chain"
+          ],
+          "correct": 1,
+          "explanation": "The cell membrane is a selectively permeable phospholipid bilayer, and its structure is best described by the fluid mosaic model. The other options are real terms of biology but describe other things; the electron transport chain, for example, is how mitochondria generate ATP.\n\nCell membrane என்பது selectively permeable ஆன phospholipid bilayer; அதன் அமைப்பைச் சிறப்பாக விளக்குவது fluid mosaic model. மற்ற விடைகள் biology-யில் உள்ள உண்மையான சொற்கள்தான், ஆனால் வேறு விஷயங்களைக் குறிப்பவை; எடுத்துக்காட்டாக electron transport chain என்பது mitochondria, ATP உருவாக்கும் வழி.",
+          "source_ref": "BIO-06 learning package, facts 13–15 (GV Kaksha Biology p.3) and 51 (p.5); BIO-06 narration block_002",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-06-a-04",
+          "topic": "BIO-06",
+          "concept": "membrane_transport",
+          "qtype": "application",
+          "question": "An animal cell is placed in a hypotonic solution. What is most likely to happen to it?\n\nஒரு animal cell, hypotonic solution-ல் வைக்கப்படுகிறது. அதற்கு என்ன நிகழ அதிக வாய்ப்பு உள்ளது?",
+          "options": [
+            "Water leaves the cell and the cell shrinks. / Cell-லிருந்து தண்ணீர் வெளியேறி cell சுருங்கும்.",
+            "There is no net movement of water and the cell stays the same size. / தண்ணீரின் நிகர நகர்வு இல்லை; cell அதே அளவில் இருக்கும்.",
+            "Excess water enters the cell and the cell may rupture. / அதிகத் தண்ணீர் cell-க்குள் நுழைந்து cell வெடிக்கக்கூடும்.",
+            "Its cell wall keeps it from bursting. / அதன் cell wall, அது வெடிக்காமல் காக்கும்."
+          ],
+          "correct": 2,
+          "explanation": "A hypotonic solution has less solute than the cell, so excess water flows into the cell and can force it to rupture. Shrinking is the tempting wrong answer: that is what a hypertonic solution does, by pushing water out. A cell wall does protect a cell from bursting, but animal cells have no cell wall.\n\nHypotonic solution-ல் solute, cell-ஐ விடக் குறைவு; எனவே அதிகத் தண்ணீர் cell-க்குள் பாய்ந்து அதை வெடிக்கச் செய்யலாம். சுருங்குதல் என்பது ஏமாற்றும் தவறான விடை: அது hypertonic solution-ன் விளைவு; அது தண்ணீரை வெளியே தள்ளுகிறது. Cell wall வெடிக்காமல் காக்கும் என்பது சரி; ஆனால் animal cells-க்கு cell wall இல்லை.",
+          "source_ref": "BIO-06 learning package, fact 20–24 (GV Kaksha Biology p.3); BIO-06 narration block_002",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-06-a-05",
+          "topic": "BIO-06",
+          "concept": "membrane_transport",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): A plant cell can withstand a hypotonic solution without bursting.\nReason (R): A plant cell has a rigid cell wall made of cellulose.\n\nகூற்று (Assertion - A): Plant cell ஒன்று, hypotonic solution-ல் வெடிக்காமல் தாங்கக்கூடியது.\nகாரணம் (Reason - R): Plant cell-க்கு cellulose-ஆல் ஆன உறுதியான cell wall உள்ளது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true and the reason explains the assertion: the cellulose cell wall gives the plant cell a rigid structure, and it is this wall that lets the cell withstand a hypotonic solution without bursting. An animal cell, which has no cell wall, can rupture in the same solution.\n\nஇரண்டும் சரி; காரணமே கூற்றின் விளக்கம்: cellulose cell wall, plant cell-க்கு உறுதியான அமைப்பைத் தருகிறது; இந்தச் சுவரால்தான் cell, hypotonic solution-ல் வெடிக்காமல் தாங்குகிறது. Cell wall இல்லாத animal cell அதே solution-ல் வெடிக்கக்கூடும்.",
+          "source_ref": "BIO-06 learning package, fact 21, 23–24 (GV Kaksha Biology p.3); BIO-06 narration block_002",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-06-a-06",
+          "topic": "BIO-06",
+          "concept": "membrane_transport",
+          "qtype": "standard",
+          "question": "By which process does Amoeba acquire its food?\n\nAmoeba தன் உணவை எந்தச் செயல்முறையால் பெறுகிறது?",
+          "options": [
+            "Osmosis",
+            "Diffusion",
+            "Membrane biogenesis",
+            "Endocytosis"
+          ],
+          "correct": 3,
+          "explanation": "Amoeba acquires its food through endocytosis: the cell membrane folds inward and pinches off to form a membrane-bound vesicle. Diffusion is the tempting wrong answer: it also moves things across the membrane, but it is how gases such as carbon dioxide and oxygen cross, not how food is taken in.\n\nAmoeba, endocytosis மூலம் உணவைப் பெறுகிறது: cell membrane உள்நோக்கி மடிந்து, பிரிந்து, membrane-ஆல் சூழப்பட்ட vesicle-ஐ உருவாக்குகிறது. Diffusion என்பது ஏமாற்றும் தவறான விடை: அதுவும் membrane வழியே பொருட்களை நகர்த்துகிறது; ஆனால் அது carbon dioxide, oxygen போன்ற gases கடக்கும் வழி, உணவு எடுக்கும் வழி அல்ல.",
+          "source_ref": "BIO-06 learning package, facts 5 (GV Kaksha Biology p.2), 16 (p.3), 26 (p.4); BIO-06 narration block_002",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-06-a-07",
+          "topic": "BIO-06",
+          "concept": "nucleus",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. The nucleus is a double membrane-bound organelle, and the nuclear membrane contains pores.\n2. Human cells contain 23 pairs of chromosomes.\n3. The fluid found inside the cell, the cytoplasm, was earlier called protoplasm by scientists.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Nucleus என்பது double membrane-ஆல் சூழப்பட்ட organelle; nuclear membrane-ல் pores உள்ளன.\n2. மனித cells-ல் 23 pairs chromosomes உள்ளன.\n3. Cell-க்குள் உள்ள திரவமான cytoplasm-ஐ அறிவியலாளர்கள் முன்பு protoplasm என்று அழைத்தனர்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 3,
+          "explanation": "All three statements are correct. The nucleus has a double membrane whose pores allow materials to pass between the nucleus and the cytoplasm; human cells have 23 pairs of chromosomes; and the fluid of the cell, the cytoplasm, used to be called protoplasm. None of the three has been altered.\n\nமூன்று கூற்றுகளும் சரி. Nucleus-க்கு double membrane உண்டு; அதன் pores வழியாக nucleus-க்கும் cytoplasm-க்கும் இடையே பொருட்கள் செல்கின்றன. மனித cells-ல் 23 pairs chromosomes உள்ளன. Cell-ன் திரவமான cytoplasm முன்பு protoplasm என அழைக்கப்பட்டது. மூன்றிலும் எதுவும் மாற்றப்படவில்லை.",
+          "source_ref": "BIO-06 learning package, fact 27–28, 30, 39–40 (GV Kaksha Biology p.4); BIO-06 narration block_003",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-06-a-08",
+          "topic": "BIO-06",
+          "concept": "nucleus",
+          "qtype": "standard",
+          "question": "Segments of DNA arranged in specific patterns, which carry hereditary information, are called:\n\nபரம்பரைத் தகவலைச் சுமக்கும், குறிப்பிட்ட அமைப்பில் உள்ள DNA-வின் பகுதிகளுக்கு (segments) என்ன பெயர்?",
+          "options": [
+            "Genes",
+            "Chromatin",
+            "Nucleoid",
+            "Nucleolus"
+          ],
+          "correct": 0,
+          "explanation": "Segments of DNA in specific patterns are called genes. Chromatin is the tempting wrong answer: it is the whole thread-like material of DNA and protein inside the nucleus, not a segment of DNA. The nucleoid is the region holding the DNA in prokaryotes, and the nucleolus is a dense spherical granule inside the nucleus.\n\nகுறிப்பிட்ட அமைப்பில் உள்ள DNA-வின் பகுதிகளே genes. Chromatin என்பது ஏமாற்றும் தவறான விடை: அது nucleus-க்குள் DNA, protein சேர்ந்த நூல் போன்ற முழுப் பொருள், DNA-வின் ஒரு பகுதி அல்ல. Nucleoid என்பது prokaryotes-ல் DNA இருக்கும் பகுதி; nucleolus என்பது nucleus-க்குள் உள்ள அடர்ந்த கோள வடிவத் துகள்.",
+          "source_ref": "BIO-06 learning package, fact 32–33, 37–38 (GV Kaksha Biology p.4); BIO-06 narration block_003",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-06-a-09",
+          "topic": "BIO-06",
+          "concept": "nucleus",
+          "qtype": "tricky",
+          "question": "A dog has 78 chromosomes, while a human cell has 23 pairs, that is 46. What does this difference tell us, according to the lesson?\n\nஒரு நாய்க்கு 78 chromosomes உள்ளன; மனித cell-ல் 23 pairs, அதாவது 46. பாடத்தின்படி இந்த வேறுபாடு எதைக் காட்டுகிறது?",
+          "options": [
+            "The dog is a more complex organism than the human. / மனிதனை விட நாய் அதிகச் சிக்கலான உயிரினம்.",
+            "The dog is more intelligent than the human. / மனிதனை விட நாய் அதிக அறிவுள்ளது.",
+            "The number of chromosomes is not related to intelligence or complexity. / Chromosomes எண்ணிக்கைக்கும் அறிவு அல்லது சிக்கல்தன்மைக்கும் தொடர்பில்லை.",
+            "Dog cells must be prokaryotic. / நாயின் cells, prokaryotic ஆக இருக்க வேண்டும்."
+          ],
+          "correct": 2,
+          "explanation": "The number of chromosomes is not related to the intelligence or the complexity of the creature; a dog has more chromosomes than a human without being more complex. The trap is to read a bigger number as \"more advanced\". Both dog and human cells are eukaryotic, with a well-defined nucleus.\n\nChromosomes எண்ணிக்கைக்கும் ஓர் உயிரினத்தின் அறிவுக்கும் சிக்கல்தன்மைக்கும் தொடர்பில்லை; நாய்க்கு மனிதனை விட அதிக chromosomes இருந்தாலும் அது அதிகச் சிக்கலான உயிரினம் அல்ல. பெரிய எண்ணை \"அதிக முன்னேற்றம்\" என்று படிப்பதுதான் trap. நாய், மனிதன் இரண்டின் cells-உம் தெளிவான nucleus கொண்ட eukaryotic cells.",
+          "source_ref": "BIO-06 learning package, fact 30, 36–37 (GV Kaksha Biology p.4); BIO-06 narration block_003",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-06-a-10",
+          "topic": "BIO-06",
+          "concept": "er_golgi",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Rough ER has ribosomes on it, and ribosomes are the site of protein synthesis.\n2. Smooth ER is the main site of protein synthesis in the cell.\n3. The Golgi apparatus is the organelle that builds lysosomes.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Rough ER-ன் மேல் ribosomes உள்ளன; ribosomes-தான் protein synthesis நடக்கும் இடம்.\n2. Cell-ல் protein synthesis நடக்கும் முக்கிய இடம் Smooth ER.\n3. Lysosomes-ஐ உருவாக்கும் organelle, Golgi apparatus ஆகும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 2,
+          "explanation": "Statements 1 and 3 are correct. Statement 2 is wrong: Smooth ER has no ribosomes, so it is not involved in protein synthesis; it helps in the manufacture of fats (lipids) and in detoxifying many poisons and drugs. Protein synthesis belongs to the ribosomes on the Rough ER.\n\nகூற்று 1, 3 சரி. கூற்று 2 தவறு: Smooth ER-ல் ribosomes இல்லை; எனவே அது protein synthesis-ல் ஈடுபடுவதில்லை. அது fats (lipids) தயாரிக்கவும், பல poisons மற்றும் drugs-ஐ detoxify செய்யவும் உதவுகிறது. Protein synthesis, Rough ER-ன் மேலுள்ள ribosomes-ன் வேலை.",
+          "source_ref": "BIO-06 learning package, fact 43–45, 48–49 (GV Kaksha Biology p.5); BIO-06 narration block_004",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-06-a-11",
+          "topic": "BIO-06",
+          "concept": "er_golgi",
+          "qtype": "conceptual",
+          "question": "What is \"membrane biogenesis\"?\n\n\"Membrane biogenesis\" என்றால் என்ன?",
+          "options": [
+            "The movement of water across a semi-permeable membrane / Semi-permeable membrane வழியே தண்ணீர் நகர்வது",
+            "The building of cell membranes with the help of proteins and fats (lipids) / Proteins மற்றும் fats (lipids) உதவியால் cell membranes கட்டப்படுவது",
+            "The infolding of the cell membrane to form a vesicle / Cell membrane உள்நோக்கி மடிந்து vesicle உருவாவது",
+            "The digestion of a damaged cell by its own enzymes / சேதமடைந்த cell-ஐ அதன் சொந்த enzymes செரிப்பது"
+          ],
+          "correct": 1,
+          "explanation": "Proteins and fats (lipids) help in building the cell membranes, and this process is called membrane biogenesis. The infolding of the membrane to form a vesicle is the tempting wrong answer because it too is about the membrane, but that process is endocytosis. Movement of water across a membrane is osmosis.\n\nProteins மற்றும் fats (lipids), cell membranes-ஐக் கட்ட உதவுகின்றன; இந்தச் செயல்முறைக்கு membrane biogenesis என்று பெயர். Membrane மடிந்து vesicle உருவாவது என்பது ஏமாற்றும் தவறான விடை: அதுவும் membrane பற்றியதுதான், ஆனால் அது endocytosis. Membrane வழியே தண்ணீர் நகர்வது osmosis.",
+          "source_ref": "BIO-06 learning package, facts 46–47 (GV Kaksha Biology p.5), 17 (p.3), 26 (p.4); BIO-06 narration block_004",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-06-a-12",
+          "topic": "BIO-06",
+          "concept": "lysosome_mitochondria",
+          "qtype": "conceptual",
+          "question": "Why are lysosomes called the \"suicide bags\" of the cell?\n\nLysosomes ஏன் cell-ன் \"suicide bags\" என்று அழைக்கப்படுகின்றன?",
+          "options": [
+            "They contain potent enzymes that can digest the cell itself. / Cell-ஐயே செரிக்கக்கூடிய வலிமையான enzymes அவற்றில் உள்ளன.",
+            "They generate ATP through the electron transport chain. / Electron transport chain மூலம் ATP உருவாக்குகின்றன.",
+            "They package proteins and transport them across the cytoplasm. / Proteins-ஐ package செய்து cytoplasm முழுவதும் கொண்டு செல்கின்றன.",
+            "They have their own DNA and can divide on their own. / அவற்றுக்குச் சொந்த DNA உண்டு; தாமாகப் பிரியக்கூடியவை."
+          ],
+          "correct": 0,
+          "explanation": "Lysosomes hold potent enzymes that can digest a cell, which is why they are called suicide bags; they also act as a waste disposal system and help in defence. Generating ATP is the work of the mitochondria, packaging and transporting proteins is the work of the Golgi apparatus, and having their own DNA is a feature of mitochondria and plastids.\n\nLysosomes-ல் ஒரு cell-ஐயே செரிக்கக்கூடிய வலிமையான enzymes உள்ளன; அதனால்தான் அவை suicide bags எனப்படுகின்றன. அவை waste disposal system ஆகவும், பாதுகாப்பிலும் செயல்படுகின்றன. ATP உருவாக்குவது mitochondria-வின் வேலை; proteins-ஐ package செய்து அனுப்புவது Golgi apparatus-ன் வேலை; சொந்த DNA இருப்பது mitochondria, plastids ஆகியவற்றின் அம்சம்.",
+          "source_ref": "BIO-06 learning package, fact 48, 50–51, 56–57 (GV Kaksha Biology p.5); BIO-06 narration block_005",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-06-a-13",
+          "topic": "BIO-06",
+          "concept": "lysosome_mitochondria",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Mitochondria are called the powerhouse of the cell.\nReason (R): Mitochondria have their own DNA and ribosomes.\n\nகூற்று (Assertion - A): Mitochondria, cell-ன் powerhouse என்று அழைக்கப்படுகின்றன.\nகாரணம் (Reason - R): Mitochondria-வுக்குச் சொந்த DNA மற்றும் ribosomes உள்ளன.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both statements are true, but the reason does not explain the assertion. Mitochondria are the powerhouse because they generate ATP, the energy currency of the cell, through the electron transport chain. Having their own DNA and ribosomes explains something else: why they can make their own proteins and are called semi-autonomous.\n\nஇரண்டும் சரி; ஆனால் காரணம் கூற்றை விளக்கவில்லை. Mitochondria, electron transport chain மூலம் cell-ன் energy currency ஆன ATP-ஐ உருவாக்குவதால்தான் powerhouse எனப்படுகின்றன. சொந்த DNA, ribosomes இருப்பது வேறொன்றை விளக்குகிறது: அவை தம் proteins-ஐத் தாமே தயாரிப்பதையும், semi-autonomous என அழைக்கப்படுவதையும்.",
+          "source_ref": "BIO-06 learning package, fact 51–54 (GV Kaksha Biology p.5); BIO-06 narration block_005",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-06-a-14",
+          "topic": "BIO-06",
+          "concept": "lysosome_mitochondria",
+          "qtype": "tricky",
+          "question": "In which of the following pairs are mitochondria absent in both?\n\nபின்வரும் இணைகளில், இரண்டிலும் mitochondria இல்லாதது எது?",
+          "options": [
+            "Amoeba and bacteria / Amoeba மற்றும் bacteria",
+            "Nerve cells and the female ovum / Nerve cells மற்றும் female ovum",
+            "Plant cells and fungal cells / Plant cells மற்றும் fungal cells",
+            "Bacteria and the red blood cells of mammals / Bacteria மற்றும் mammals-ன் red blood cells"
+          ],
+          "correct": 3,
+          "explanation": "Mitochondria are absent in bacteria and in the red blood cells of mammals. The pair with Amoeba is the trap: it is half right, since bacteria have no mitochondria, but Amoeba is a eukaryote with membrane-bound organelles. Both members of the pair must lack mitochondria.\n\nBacteria-விலும் mammals-ன் red blood cells-லும் mitochondria இல்லை. Amoeba உள்ள இணைதான் trap: அது பாதி சரி, ஏனெனில் bacteria-வில் mitochondria இல்லை; ஆனால் Amoeba, membrane-bound organelles கொண்ட eukaryote. இணையின் இரண்டிலும் mitochondria இல்லாமல் இருக்க வேண்டும்.",
+          "source_ref": "BIO-06 learning package, facts 55 (GV Kaksha Biology p.5), 9–10 (p.2), 11 (p.3); BIO-06 narration block_005",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-06-a-15",
+          "topic": "BIO-06",
+          "concept": "plastids_vacuoles",
+          "qtype": "standard",
+          "question": "Which plastids are white or colourless and store starch, oil and protein granules?\n\nவெண்மையான அல்லது நிறமற்ற, starch, oil, protein granules-ஐச் சேமிக்கும் plastids எவை?",
+          "options": [
+            "Chloroplasts",
+            "Leucoplasts",
+            "Chromoplasts",
+            "Thylakoids"
+          ],
+          "correct": 1,
+          "explanation": "Leucoplasts are the white or colourless plastids that store starch, oil and protein granules. Chromoplasts are the tempting wrong answer because the names sound alike, but they are the coloured plastids that give colour to flowers and fruits. Thylakoids are not plastids; they are the membranes inside a chloroplast.\n\nLeucoplasts என்பவை வெண்மையான அல்லது நிறமற்ற plastids; அவை starch, oil, protein granules-ஐச் சேமிக்கின்றன. பெயர் ஒத்திருப்பதால் Chromoplasts என்பது ஏமாற்றும் தவறான விடை; அவை பூக்களுக்கும் பழங்களுக்கும் நிறம் தரும் coloured plastids. Thylakoids என்பவை plastids அல்ல; chloroplast-க்குள் உள்ள membranes.",
+          "source_ref": "BIO-06 learning package, facts 58–60 (GV Kaksha Biology p.6); BIO-06 narration block_006",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-06-a-16",
+          "topic": "BIO-06",
+          "concept": "plastids_vacuoles",
+          "qtype": "statement",
+          "question": "Consider the following statements about plastids:\n1. Chromoplasts contain chlorophyll and are the site of photosynthesis.\n2. Chloroplasts contain membranes known as thylakoids, embedded in the stroma.\nWhich of the statements given above is/are correct?\n\nPlastids பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Chromoplasts-ல் chlorophyll உள்ளது; அவை photosynthesis நடக்கும் இடம்.\n2. Chloroplasts-ல் stroma-வில் பதிந்துள்ள thylakoids எனப்படும் membranes உள்ளன.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 1,
+          "explanation": "Statement 1 is wrong: the plastid that contains chlorophyll and carries out photosynthesis is the chloroplast. Chromoplasts are the coloured plastids that give colour to flowers and fruits; one changed syllable in the name is the trap. Statement 2 is correct.\n\nகூற்று 1 தவறு: chlorophyll கொண்டு photosynthesis செய்யும் plastid, chloroplast. Chromoplasts என்பவை பூக்களுக்கும் பழங்களுக்கும் நிறம் தரும் coloured plastids; பெயரில் ஒரு அசை மாறியிருப்பதுதான் trap. கூற்று 2 சரி.",
+          "source_ref": "BIO-06 learning package, facts 56 (GV Kaksha Biology p.5) and 59–60 (p.6); BIO-06 narration block_006",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-06-a-17",
+          "topic": "BIO-06",
+          "concept": "plant_animal_division",
+          "qtype": "tricky",
+          "question": "Which one of the following statements comparing plant and animal cells is correct?\n\nPlant cell, animal cell ஒப்பீடு பற்றிய பின்வரும் கூற்றுகளில் சரியானது எது?",
+          "options": [
+            "Animal cells have large vacuoles, while in plant cells vacuoles are very small or absent. / Animal cells-ல் பெரிய vacuoles உள்ளன; plant cells-ல் அவை மிகச் சிறியவை அல்லது இல்லை.",
+            "The nucleus lies at the periphery in plant cells and at the centre in animal cells. / Plant cells-ல் nucleus ஓரத்தில் (periphery) உள்ளது; animal cells-ல் மையத்தில் உள்ளது.",
+            "Both plant and animal cells have a cell wall made of cellulose. / Plant, animal cells இரண்டுக்கும் cellulose-ஆல் ஆன cell wall உண்டு.",
+            "Chloroplasts are present in animal cells but missing in plant cells. / Chloroplasts, animal cells-ல் உள்ளன; plant cells-ல் இல்லை."
+          ],
+          "correct": 1,
+          "explanation": "The nucleus is at the periphery in plant cells and at the centre in animal cells. The vacuole statement is the trap because it has the right facts tied to the wrong cells: it is plant cells that have large vacuoles, while in animal cells they are very small or missing. Cell walls and chloroplasts are found in plant cells and are missing in animal cells.\n\nPlant cells-ல் nucleus ஓரத்திலும், animal cells-ல் மையத்திலும் உள்ளது. Vacuole பற்றிய கூற்றுதான் trap: உண்மைகள் சரி, ஆனால் cells மாற்றிப் போடப்பட்டுள்ளன. பெரிய vacuoles இருப்பது plant cells-ல்; animal cells-ல் அவை மிகச் சிறியவை அல்லது இல்லை. Cell wall, chloroplasts ஆகியவை plant cells-ல் உள்ளன; animal cells-ல் இல்லை.",
+          "source_ref": "BIO-06 learning package, fact 62, 67–68 (GV Kaksha Biology p.6); BIO-06 narration block_007",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-06-a-18",
+          "topic": "BIO-06",
+          "concept": "plant_animal_division",
+          "qtype": "standard",
+          "question": "How many cell divisions take place in mitosis and in meiosis, in that order?\n\nMitosis, meiosis ஆகியவற்றில் முறையே எத்தனை cell divisions நடைபெறுகின்றன?",
+          "options": [
+            "Two and one / இரண்டு, ஒன்று",
+            "One and one / ஒன்று, ஒன்று",
+            "Two and two / இரண்டு, இரண்டு",
+            "One and two / ஒன்று, இரண்டு"
+          ],
+          "correct": 3,
+          "explanation": "Mitosis has one division, giving two daughter cells with the same genetic code; the main theme of meiosis is that there are two cell divisions. The reversed pair is the tempting wrong answer, since the two words look alike and are easily exchanged.\n\nMitosis-ல் ஒரு division; அதே genetic code கொண்ட இரண்டு daughter cells உருவாகின்றன. Meiosis-ன் முக்கிய அம்சம், இரண்டு cell divisions நடப்பது. இரு சொற்களும் ஒத்திருப்பதால் எளிதில் மாறிவிடும்; தலைகீழான இணைதான் ஏமாற்றும் தவறான விடை.",
+          "source_ref": "BIO-06 learning package, fact 63–66 (GV Kaksha Biology p.6); BIO-06 narration block_007",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-06-a-19",
+          "topic": "BIO-06",
+          "concept": "nicknames",
+          "qtype": "tricky",
+          "question": "Which one of the following is INCORRECTLY matched?\n\nபின்வருவனவற்றில் தவறாகப் பொருத்தப்பட்டது எது?",
+          "options": [
+            "Powerhouse of the cell: Mitochondria",
+            "Energy currency of the cell: ATP",
+            "Post office of the cell: Lysosomes",
+            "Site of protein synthesis: Ribosomes"
+          ],
+          "correct": 2,
+          "explanation": "The post office of the cell is the Golgi apparatus, which packages and transports proteins. Lysosomes are the suicide bags, the waste disposal system of the cell. The pairing is tempting because the Golgi apparatus is the organelle that builds lysosomes, so the two are taught together.\n\nCell-ன் post office என்பது Golgi apparatus; அது proteins-ஐ package செய்து அனுப்புகிறது. Lysosomes என்பவை suicide bags, அதாவது cell-ன் waste disposal system. Lysosomes-ஐ உருவாக்குவதே Golgi apparatus என்பதால் இரண்டும் சேர்த்துப் படிக்கப்படுகின்றன; அதனால்தான் இந்தப் பொருத்தம் ஏமாற்றுகிறது.",
+          "source_ref": "BIO-06 learning package, fact 43, 48–51, 53 (GV Kaksha Biology p.5); BIO-06 narration block_008",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-06-a-20",
+          "topic": "BIO-06",
+          "concept": "nicknames",
+          "qtype": "standard",
+          "question": "Which two organelles have their own DNA and ribosomes?\n\nசொந்த DNA மற்றும் ribosomes கொண்ட இரண்டு organelles எவை?",
+          "options": [
+            "Mitochondria and plastids / Mitochondria மற்றும் plastids",
+            "Lysosomes and the Golgi apparatus / Lysosomes மற்றும் Golgi apparatus",
+            "Rough ER and Smooth ER / Rough ER மற்றும் Smooth ER",
+            "Vacuoles and centrioles / Vacuoles மற்றும் centrioles"
+          ],
+          "correct": 0,
+          "explanation": "Mitochondria and plastids both contain their own DNA and ribosomes, so they can make their own proteins; plastids are self-replicating for the same reason. Rough ER is the tempting wrong answer because it carries ribosomes on its surface, but it has no DNA of its own.\n\nMitochondria, plastids இரண்டுக்கும் சொந்த DNA மற்றும் ribosomes உள்ளன; எனவே அவை தம் proteins-ஐத் தாமே தயாரிக்கின்றன. அதே காரணத்தால் plastids, self-replicating. Rough ER-ன் மேல் ribosomes இருப்பதால் அது ஏமாற்றும் தவறான விடை; ஆனால் அதற்குச் சொந்த DNA இல்லை.",
+          "source_ref": "BIO-06 learning package, fact 43, 51, 54, 56–57 (GV Kaksha Biology p.5); BIO-06 narration block_008",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-06-a-21",
+          "topic": "BIO-06",
+          "concept": "recap",
+          "qtype": "application",
+          "question": "Under a microscope, a student sees a cell with no nuclear membrane; its DNA lies in a region called the nucleoid. Which of the following could it be?\n\nMicroscope-ல் ஒரு மாணவர், nuclear membrane இல்லாத ஒரு cell-ஐப் பார்க்கிறார்; அதன் DNA, nucleoid எனப்படும் பகுதியில் உள்ளது. அது பின்வருவனவற்றில் எதுவாக இருக்கலாம்?",
+          "options": [
+            "An Amoeba",
+            "A fungal cell",
+            "A bacterium",
+            "A nerve cell"
+          ],
+          "correct": 2,
+          "explanation": "A cell with no well-defined nucleus, whose DNA lies in the nucleoid, is a prokaryotic cell, and the examples of prokaryotes are bacteria and blue-green algae. Amoeba is the tempting wrong answer because it is a single cell, but being single-celled does not make it a prokaryote; it has a well-defined nucleus.\n\nதெளிவான nucleus இல்லாமல், DNA nucleoid-ல் இருக்கும் cell என்பது prokaryotic cell; prokaryotes-க்கு எடுத்துக்காட்டுகள் bacteria மற்றும் blue-green algae. ஒற்றை cell உயிரி என்பதால் Amoeba ஏமாற்றும் தவறான விடை; ஆனால் ஒற்றை cell என்பதால் அது prokaryote ஆகிவிடாது; அதற்குத் தெளிவான nucleus உண்டு.",
+          "source_ref": "BIO-06 learning package, facts 9–10 (GV Kaksha Biology p.2) and 29, 33 (p.4); BIO-06 narration block_009",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-06-a-22",
+          "topic": "BIO-06",
+          "concept": "recap",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Smooth ER plays a crucial role in detoxifying many poisons and drugs.\nReason (R): Smooth ER carries ribosomes on its surface.\n\nகூற்று (Assertion - A): Smooth ER, பல poisons மற்றும் drugs-ஐ detoxify செய்வதில் முக்கியப் பங்கு வகிக்கிறது.\nகாரணம் (Reason - R): Smooth ER-ன் மேற்பரப்பில் ribosomes உள்ளன.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 2,
+          "explanation": "The assertion is true: Smooth ER detoxifies many poisons and drugs and helps in the manufacture of fats. The reason is false: Smooth ER does not have ribosomes; it is the Rough ER that has ribosomes on it and is therefore tied to protein synthesis.\n\nகூற்று சரி: Smooth ER, பல poisons மற்றும் drugs-ஐ detoxify செய்கிறது; fats தயாரிக்கவும் உதவுகிறது. காரணம் தவறு: Smooth ER-ல் ribosomes இல்லை; ribosomes இருப்பது Rough ER-ன் மேல்தான்; அதனால்தான் அது protein synthesis-உடன் தொடர்புடையது.",
+          "source_ref": "BIO-06 learning package, fact 43–45, 48 (GV Kaksha Biology p.5); BIO-06 narration block_009",
+          "label": "practice",
+          "origin": "new"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,776 @@
+{
+  "code": "POL-17",
+  "title": "The Indian Judiciary",
+  "paper": "p2",
+  "language": "ta",
+  "video_file": "POL-17-Judiciary-Masterclass-V2-1080p.mp4",
+  "video_seconds": 1814,
+  "parts": [
+    {
+      "key": "POL-17-a",
+      "title": "இந்திய நீதித்துறை (The Indian Judiciary): Supreme Court (Articles 124–147), High Courts மற்றும் Subordinate Courts (Articles 214–237), Tribunals (Articles 323A, 323B)",
+      "start_s": 0,
+      "end_s": 1814,
+      "concepts": [
+        {
+          "key": "sc_basics",
+          "title": "Integrated Judiciary, 28 ஜனவரி 1950, Supreme Court பலம் 34, Four Judges Cases, Collegium, 99வது திருத்தம் (NJAC) ரத்து",
+          "start_s": 0,
+          "end_s": 207
+        },
+        {
+          "key": "sc_judges",
+          "title": "Article 124: தகுதிகள் (Distinguished Jurist), ஓய்வு வயது 65, பதவி நீக்கம் (100 LS / 50 RS), Article 127 Ad hoc Judges",
+          "start_s": 207,
+          "end_s": 412
+        },
+        {
+          "key": "sc_jurisdiction",
+          "title": "Supreme Court அதிகார வரம்புகள்: Articles 131, 136, 137, 141, 142 (Complete Justice), 143 (Advisory)",
+          "start_s": 412,
+          "end_s": 627
+        },
+        {
+          "key": "hc_basics",
+          "title": "High Courts: 25 High Courts, 1862, Madras High Court, Article 231 (7வது திருத்தம்), Article 217, வயது 62 (15வது திருத்தம்), Article 219 Oath",
+          "start_s": 627,
+          "end_s": 816
+        },
+        {
+          "key": "hc_powers",
+          "title": "High Court அதிகாரங்கள்: Article 226 Writ (Article 32-ஐ விடப் பரந்தது), Article 227 Superintendence",
+          "start_s": 816,
+          "end_s": 1016
+        },
+        {
+          "key": "sub_tribunals",
+          "title": "Subordinate Courts (Article 233), Lok Adalat (1987 Act), Tribunals: Articles 323A, 323B, L. Chandra Kumar (1997)",
+          "start_s": 1016,
+          "end_s": 1238
+        }
+      ],
+      "questions": [
+        {
+          "id": "POL-17-a-01",
+          "topic": "POL-17",
+          "concept": "sc_basics",
+          "qtype": "standard",
+          "question": "On which date was the Supreme Court of India inaugurated?\n\nஇந்திய Supreme Court எந்தத் தேதியில் தொடங்கி வைக்கப்பட்டது?",
+          "options": [
+            "26 January 1950 / 26 ஜனவரி 1950",
+            "15 August 1947 / 15 ஆகஸ்ட் 1947",
+            "28 January 1950 / 28 ஜனவரி 1950",
+            "1 October 1937 / 1 அக்டோபர் 1937"
+          ],
+          "correct": 2,
+          "explanation": "The Supreme Court was inaugurated on 28 January 1950, two days after the Constitution came into force on 26 January. It took the place of the Federal Court of India, which had been set up in 1937 under the Government of India Act, 1935.\n\nSupreme Court 28 ஜனவரி 1950-ல் தொடங்கி வைக்கப்பட்டது; அரசியலமைப்பு 26 ஜனவரியில் நடைமுறைக்கு வந்த இரண்டு நாட்களுக்குப் பின். Government of India Act, 1935-ன் கீழ் 1937-ல் அமைக்கப்பட்ட Federal Court of India-வின் இடத்தை அது பிடித்தது.",
+          "source_ref": "POL-17 lesson pack, Unit 1 (Lessons 1–4), Integrated Single Judicial System",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-17-a-02",
+          "topic": "POL-17",
+          "concept": "sc_basics",
+          "qtype": "tricky",
+          "question": "What is the present sanctioned strength of the Supreme Court, including the Chief Justice of India?\n\nChief Justice of India உட்பட, Supreme Court-ன் தற்போதைய அனுமதிக்கப்பட்ட மொத்த பலம் எவ்வளவு?",
+          "options": [
+            "31",
+            "33",
+            "35",
+            "34"
+          ],
+          "correct": 3,
+          "explanation": "The present strength is 34: the Chief Justice of India and 33 other Judges, fixed by an Act of 2019. The number 33 counts only the other Judges and leaves out the Chief Justice.\n\nதற்போதைய பலம் 34: Chief Justice of India மற்றும் 33 பிற நீதிபதிகள்; 2019 சட்டத்தால் நிர்ணயிக்கப்பட்டது. 33 என்பது பிற நீதிபதிகளை மட்டும் எண்ணுகிறது; Chief Justice-ஐச் சேர்க்கவில்லை.",
+          "source_ref": "POL-17 lesson pack, Unit 1 (Lessons 1–4), Strength (Art 124(1))",
+          "label": "practice",
+          "origin": "rewritten:LP-Q1"
+        },
+        {
+          "id": "POL-17-a-03",
+          "topic": "POL-17",
+          "concept": "sc_basics",
+          "qtype": "statement",
+          "question": "Consider the following statements about the strength of the Supreme Court:\n1. Originally the Supreme Court had 8 Judges, including the Chief Justice of India.\n2. The strength of the Supreme Court is raised by the President by an order.\nWhich of the statements given above is/are correct?\n\nSupreme Court-ன் பலம் பற்றிய கூற்றுகளைக் கவனிக்க:\n1. தொடக்கத்தில் Supreme Court-ல் Chief Justice of India உட்பட 8 நீதிபதிகள் இருந்தனர்.\n2. Supreme Court-ன் பலத்தை President ஓர் ஆணை மூலம் உயர்த்துகிறார்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct: the original strength was 8, the Chief Justice and 7 Judges. Statement 2 is wrong: it is Parliament that has raised the strength by law, up to the present 34.\n\nகூற்று 1 சரி: தொடக்கப் பலம் 8, அதாவது Chief Justice மற்றும் 7 நீதிபதிகள். கூற்று 2 தவறு: பலத்தைச் சட்டம் மூலம் உயர்த்தியது Parliament; தற்போது அது 34.",
+          "source_ref": "POL-17 lesson pack, Unit 1 (Lessons 1–4), Strength (Art 124(1))",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-17-a-04",
+          "topic": "POL-17",
+          "concept": "sc_basics",
+          "qtype": "tricky",
+          "question": "Under the system now in force, the Collegium that recommends Judges for the Supreme Court consists of:\n\nதற்போது நடைமுறையில் உள்ள முறைப்படி, Supreme Court நீதிபதிகளைப் பரிந்துரைக்கும் Collegium எவரைக் கொண்டது?",
+          "options": [
+            "The Chief Justice of India alone / Chief Justice of India மட்டும்",
+            "The Chief Justice of India and the 4 senior-most Judges of the Supreme Court / Chief Justice of India மற்றும் Supreme Court-ன் 4 மூத்த நீதிபதிகள்",
+            "The Chief Justice of India and the 2 senior-most Judges of the Supreme Court / Chief Justice of India மற்றும் Supreme Court-ன் 2 மூத்த நீதிபதிகள்",
+            "The Chief Justice of India, the Law Minister and 2 eminent persons / Chief Justice of India, Law Minister, 2 சிறந்த நபர்கள்"
+          ],
+          "correct": 1,
+          "explanation": "The Third Judges Case (1998) expanded the Collegium to the Chief Justice of India and the 4 senior-most Judges, and that is the current system. \"Chief Justice and 2\" was the Collegium as born in the Second Judges Case (1993).\n\nThird Judges Case (1998), Collegium-ஐ Chief Justice of India மற்றும் 4 மூத்த நீதிபதிகள் என விரிவுபடுத்தியது; அதுவே தற்போதைய முறை. \"Chief Justice மற்றும் 2\" என்பது Second Judges Case (1993)-ல் பிறந்த Collegium.",
+          "source_ref": "POL-17 lesson pack, Unit 1 (Lessons 1–4), Appointment & Collegium Evolution (3rd Judges Case, 1998)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-17-a-05",
+          "topic": "POL-17",
+          "concept": "sc_basics",
+          "qtype": "statement",
+          "question": "Consider the following statements about the Judges Cases:\n1. The First Judges Case (1981) held that \"consultation\" does not mean concurrence.\n2. The Second Judges Case (1993) gave birth to the Collegium system.\n3. The Third Judges Case (1998) reduced the Collegium to the Chief Justice of India and 2 Judges.\nWhich of the statements given above is/are correct?\n\nJudges Cases பற்றிய கூற்றுகளைக் கவனிக்க:\n1. First Judges Case (1981), \"consultation\" என்பது concurrence (சம்மதம்) அல்ல என்று தீர்ப்பளித்தது.\n2. Second Judges Case (1993), Collegium முறையைப் பிறப்பித்தது.\n3. Third Judges Case (1998), Collegium-ஐ Chief Justice of India மற்றும் 2 நீதிபதிகள் என்று குறைத்தது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 2,
+          "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: the Third Judges Case did not reduce the Collegium; it expanded it from the Chief Justice and 2 Judges to the Chief Justice and 4 senior-most Judges.\n\nகூற்றுகள் 1, 2 சரி. கூற்று 3 தவறு: Third Judges Case Collegium-ஐக் குறைக்கவில்லை; Chief Justice மற்றும் 2 நீதிபதிகள் என்பதிலிருந்து Chief Justice மற்றும் 4 மூத்த நீதிபதிகள் என விரிவுபடுத்தியது.",
+          "source_ref": "POL-17 lesson pack, Unit 1 (Lessons 1–4), Appointment & Collegium Evolution (Four Judges Cases)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-17-a-06",
+          "topic": "POL-17",
+          "concept": "sc_basics",
+          "qtype": "standard",
+          "question": "Which Constitutional Amendment, along with the NJAC Act, was struck down by the Supreme Court in the Fourth Judges Case (2015)?\n\nFourth Judges Case (2015)-ல் NJAC Act-உடன் சேர்த்து Supreme Court ரத்து செய்த அரசியலமைப்புத் திருத்தம் எது?",
+          "options": [
+            "99th Amendment (2014) / 99வது திருத்தம் (2014)",
+            "97th Amendment (2011) / 97வது திருத்தம் (2011)",
+            "101st Amendment / 101வது திருத்தம்",
+            "42nd Amendment (1976) / 42வது திருத்தம் (1976)"
+          ],
+          "correct": 0,
+          "explanation": "The 99th Amendment (2014), which inserted Articles 124A to 124C for a National Judicial Appointments Commission, was struck down in 2015. The 97th Amendment is the co-operative societies amendment, a different one that was struck down only in part.\n\nNational Judicial Appointments Commission-க்காக Articles 124A முதல் 124C வரை சேர்த்த 99வது திருத்தம் (2014), 2015-ல் ரத்து செய்யப்பட்டது. 97வது திருத்தம் கூட்டுறவுச் சங்கங்கள் பற்றியது; அது ஒரு பகுதி மட்டுமே ரத்து செய்யப்பட்ட வேறொரு திருத்தம்.",
+          "source_ref": "POL-17 lesson pack, Unit 1 (Lessons 1–4), Appointment & Collegium Evolution (4th Judges Case, 2015)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q2"
+        },
+        {
+          "id": "POL-17-a-07",
+          "topic": "POL-17",
+          "concept": "sc_basics",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): In the Fourth Judges Case (2015), the Supreme Court struck down the 99th Amendment and the NJAC Act.\nReason (R): The Court held that they violated the independence of the judiciary, which is part of the basic structure.\n\nகூற்று (Assertion - A): Fourth Judges Case (2015)-ல் Supreme Court, 99வது திருத்தத்தையும் NJAC Act-ஐயும் ரத்து செய்தது.\nகாரணம் (Reason - R): அவை basic structure-ன் பகுதியான நீதித்துறை சுதந்திரத்தை (judicial independence) மீறுகின்றன என்று நீதிமன்றம் கருதியது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true, and R is the ground on which A rests: the 99th Amendment and the NJAC Act were struck down because they were held to violate judicial independence, a part of the basic structure.\n\nஇரண்டும் சரி; A-க்கான அடிப்படையே R: basic structure-ன் பகுதியான நீதித்துறை சுதந்திரத்தை மீறுகின்றன என்று கருதப்பட்டதால்தான் 99வது திருத்தமும் NJAC Act-உம் ரத்து செய்யப்பட்டன.",
+          "source_ref": "POL-17 lesson pack, Unit 1 (Lessons 1–4), Appointment & Collegium Evolution (4th Judges Case, 2015)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-17-a-08",
+          "topic": "POL-17",
+          "concept": "sc_judges",
+          "qtype": "tricky",
+          "question": "Which qualification is valid for appointment as a Judge of the Supreme Court, but NOT for appointment as a Judge of a High Court?\n\nSupreme Court நீதிபதி நியமனத்துக்குச் செல்லும், ஆனால் High Court நீதிபதி நியமனத்துக்குச் செல்லாத தகுதி எது?",
+          "options": [
+            "Being a citizen of India / இந்தியக் குடிமகனாக இருத்தல்",
+            "Being an advocate of a High Court for at least 10 years / குறைந்தபட்சம் 10 ஆண்டுகள் High Court advocate ஆக இருத்தல்",
+            "Having held a judicial office for at least 10 years / குறைந்தபட்சம் 10 ஆண்டுகள் judicial office வகித்தல்",
+            "Being a distinguished jurist in the opinion of the President / President-ன் கருத்தில் distinguished jurist ஆக இருத்தல்"
+          ],
+          "correct": 3,
+          "explanation": "The \"distinguished jurist\" category exists only for the Supreme Court under Article 124 clause 3; Article 217 has no such category for High Courts. Ten years as a High Court advocate qualifies a person for both courts.\n\n\"Distinguished jurist\" பிரிவு Article 124 clause 3-ன் கீழ் Supreme Court-க்கு மட்டுமே உண்டு; High Court-க்கான Article 217-ல் அப்படி ஒரு பிரிவு இல்லை. 10 ஆண்டுகள் High Court advocate என்பது இரு நீதிமன்றங்களுக்கும் தகுதி தரும்.",
+          "source_ref": "POL-17 lesson pack, Unit 1 (Lessons 1–4), Qualifications (Art 124(3)); POL-17 lesson pack, Unit 2, 3 & 4 (Lessons 5–9), Qualifications (217(2))",
+          "label": "practice",
+          "origin": "rewritten:LP-Q3"
+        },
+        {
+          "id": "POL-17-a-09",
+          "topic": "POL-17",
+          "concept": "sc_judges",
+          "qtype": "tricky",
+          "question": "What minimum age does the Constitution prescribe for appointment as a Judge of the Supreme Court?\n\nSupreme Court நீதிபதியாக நியமிக்கப்பட அரசியலமைப்பு நிர்ணயிக்கும் குறைந்தபட்ச வயது என்ன?",
+          "options": [
+            "35 years / 35 வயது",
+            "No minimum age is prescribed / குறைந்தபட்ச வயது எதுவும் நிர்ணயிக்கப்படவில்லை",
+            "45 years / 45 வயது",
+            "40 years / 40 வயது"
+          ],
+          "correct": 1,
+          "explanation": "The Constitution prescribes no minimum age for a Supreme Court Judge; it fixes only the retirement age of 65. Thirty-five is the minimum age for the President, which is why it is the tempting wrong answer.\n\nSupreme Court நீதிபதிக்கு அரசியலமைப்பு குறைந்தபட்ச வயது எதையும் நிர்ணயிக்கவில்லை; ஓய்வு வயது 65 என்பதை மட்டுமே நிர்ணயிக்கிறது. 35 என்பது President-க்கான குறைந்தபட்ச வயது; அதனால்தான் அது ஈர்க்கும் தவறான விடை.",
+          "source_ref": "POL-17 lesson pack, Unit 1 (Lessons 1–4), Qualifications (Art 124(3)): NO minimum age",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-17-a-10",
+          "topic": "POL-17",
+          "concept": "sc_judges",
+          "qtype": "standard",
+          "question": "What are the retirement ages of a Supreme Court Judge and a High Court Judge, respectively?\n\nSupreme Court நீதிபதி, High Court நீதிபதி ஆகியோரின் ஓய்வு வயது முறையே என்ன?",
+          "options": [
+            "65 and 65 years / 65, 65 வயது",
+            "62 and 60 years / 62, 60 வயது",
+            "65 and 62 years / 65, 62 வயது",
+            "62 and 65 years / 62, 65 வயது"
+          ],
+          "correct": 2,
+          "explanation": "A Supreme Court Judge retires at 65 and a High Court Judge at 62. The High Court age was 60 at first and was raised to 62 by the 15th Amendment, 1963.\n\nSupreme Court நீதிபதி 65 வயதிலும் High Court நீதிபதி 62 வயதிலும் ஓய்வு பெறுகின்றனர். High Court வயது முதலில் 60 ஆக இருந்தது; 15வது திருத்தம், 1963 அதை 62 ஆக உயர்த்தியது.",
+          "source_ref": "POL-17 lesson pack, Unit 1 (Lessons 1–4), Qualifications (Retirement age = 65); POL-17 lesson pack, Unit 2, 3 & 4 (Lessons 5–9), Retirement Age",
+          "label": "practice",
+          "origin": "rewritten:LP-Q4"
+        },
+        {
+          "id": "POL-17-a-11",
+          "topic": "POL-17",
+          "concept": "sc_judges",
+          "qtype": "standard",
+          "question": "Under the Judges Inquiry Act, 1968, a motion to remove a Judge must be signed by at least:\n\nJudges Inquiry Act, 1968 படி, ஒரு நீதிபதியை நீக்கும் தீர்மானத்தில் குறைந்தபட்சம் எத்தனை பேர் கையெழுத்திட வேண்டும்?",
+          "options": [
+            "50 Lok Sabha MPs or 50 Rajya Sabha MPs / 50 Lok Sabha MP-க்கள் அல்லது 50 Rajya Sabha MP-க்கள்",
+            "100 Lok Sabha MPs or 50 Rajya Sabha MPs / 100 Lok Sabha MP-க்கள் அல்லது 50 Rajya Sabha MP-க்கள்",
+            "50 Lok Sabha MPs or 100 Rajya Sabha MPs / 50 Lok Sabha MP-க்கள் அல்லது 100 Rajya Sabha MP-க்கள்",
+            "100 Lok Sabha MPs and 100 Rajya Sabha MPs / 100 Lok Sabha MP-க்கள் மற்றும் 100 Rajya Sabha MP-க்கள்"
+          ],
+          "correct": 1,
+          "explanation": "The motion needs 100 members in the Lok Sabha or 50 members in the Rajya Sabha. The larger House needs the larger number; reversing the two figures is the trap.\n\nதீர்மானத்துக்கு Lok Sabha-வில் 100 உறுப்பினர்கள் அல்லது Rajya Sabha-வில் 50 உறுப்பினர்கள் தேவை. பெரிய அவைக்குப் பெரிய எண்; இரு எண்களையும் இடம் மாற்றுவதே பொறி.",
+          "source_ref": "POL-17 lesson pack, Unit 1 (Lessons 1–4), Removal (Art 124(4) & Judges Inquiry Act, 1968)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q6"
+        },
+        {
+          "id": "POL-17-a-12",
+          "topic": "POL-17",
+          "concept": "sc_judges",
+          "qtype": "statement",
+          "question": "Consider the following statements about the removal of a Supreme Court Judge:\n1. The only grounds of removal are proved misbehaviour and incapacity.\n2. The motion must be passed by a special majority in both Houses of Parliament in the same session.\nWhich of the statements given above is/are correct?\n\nSupreme Court நீதிபதி பதவி நீக்கம் பற்றிய கூற்றுகளைக் கவனிக்க:\n1. நீக்கத்துக்கான காரணங்கள் proved misbehaviour, incapacity ஆகிய இரண்டு மட்டுமே.\n2. தீர்மானம் Parliament-ன் இரு அவைகளிலும் ஒரே கூட்டத்தொடரில் (same session) Special Majority-யில் நிறைவேற வேண்டும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 2,
+          "explanation": "Both statements are correct. A Judge can be removed only for proved misbehaviour or incapacity, and the motion must be passed in the same session by both Houses by a special majority; the President then orders the removal.\n\nஇரு கூற்றுகளும் சரி. Proved misbehaviour அல்லது incapacity காரணத்துக்காக மட்டுமே நீதிபதியை நீக்க முடியும்; தீர்மானம் ஒரே கூட்டத்தொடரில் இரு அவைகளிலும் Special Majority-யில் நிறைவேற வேண்டும்; அதன் பின் President நீக்க உத்தரவிடுவார்.",
+          "source_ref": "POL-17 lesson pack, Unit 1 (Lessons 1–4), Removal (Art 124(4) & Judges Inquiry Act, 1968)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-17-a-13",
+          "topic": "POL-17",
+          "concept": "sc_judges",
+          "qtype": "application",
+          "question": "A motion to remove a Supreme Court Judge is signed by 60 members in the Lok Sabha. A separate motion is signed by 60 members in the Rajya Sabha. Which motion has the required number of signatures?\n\nSupreme Court நீதிபதியை நீக்கும் ஒரு தீர்மானத்தில் Lok Sabha-வில் 60 உறுப்பினர்கள் கையெழுத்திட்டுள்ளனர். தனியாக ஒரு தீர்மானத்தில் Rajya Sabha-வில் 60 உறுப்பினர்கள் கையெழுத்திட்டுள்ளனர். தேவையான கையெழுத்து எண்ணிக்கை உள்ள தீர்மானம் எது?",
+          "options": [
+            "Both motions / இரு தீர்மானங்களும்",
+            "Only the Lok Sabha motion / Lok Sabha தீர்மானம் மட்டும்",
+            "Neither motion / இரண்டும் இல்லை",
+            "Only the Rajya Sabha motion / Rajya Sabha தீர்மானம் மட்டும்"
+          ],
+          "correct": 3,
+          "explanation": "The Rajya Sabha needs 50 signatures, so 60 is enough there. The Lok Sabha needs 100, so 60 falls short. Only the Rajya Sabha motion qualifies.\n\nRajya Sabha-வில் 50 கையெழுத்துகள் போதும்; எனவே 60 அங்கு போதுமானது. Lok Sabha-வில் 100 தேவை; 60 போதாது. Rajya Sabha தீர்மானம் மட்டுமே தகுதி பெறுகிறது.",
+          "source_ref": "POL-17 lesson pack, Unit 1 (Lessons 1–4), Removal (Art 124(4) & Judges Inquiry Act, 1968)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-17-a-14",
+          "topic": "POL-17",
+          "concept": "sc_judges",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The Constitution uses the word \"impeachment\" for the removal of a Supreme Court Judge.\nReason (R): A Supreme Court Judge can be removed only on the ground of proved misbehaviour or incapacity.\n\nகூற்று (Assertion - A): Supreme Court நீதிபதியின் பதவி நீக்கத்துக்கு அரசியலமைப்பு \"impeachment\" என்ற சொல்லைப் பயன்படுத்துகிறது.\nகாரணம் (Reason - R): Supreme Court நீதிபதியை proved misbehaviour அல்லது incapacity என்ற காரணத்துக்காக மட்டுமே நீக்க முடியும்.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 3,
+          "explanation": "A is false: the word \"impeachment\" is not used in the Constitution for Judges; the Constitution speaks only of their removal. R is true: those are the only two grounds.\n\nA தவறு: நீதிபதிகளுக்கு \"impeachment\" என்ற சொல் அரசியலமைப்பில் பயன்படுத்தப்படவில்லை; அவர்களின் நீக்கம் (removal) பற்றி மட்டுமே அது பேசுகிறது. R சரி: காரணங்கள் அந்த இரண்டு மட்டுமே.",
+          "source_ref": "POL-17 lesson pack, Unit 1 (Lessons 1–4), Removal (Art 124(4) & Judges Inquiry Act, 1968)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-17-a-15",
+          "topic": "POL-17",
+          "concept": "sc_judges",
+          "qtype": "standard",
+          "question": "Under Article 127, who appoints an ad hoc Judge to the Supreme Court?\n\nArticle 127 படி Supreme Court-க்கு ad hoc Judge-ஐ நியமிப்பவர் யார்?",
+          "options": [
+            "The Chief Justice of India, with the consent of the President / President-ன் ஒப்புதலுடன் Chief Justice of India",
+            "The President, on the advice of the Council of Ministers / Council of Ministers-ன் ஆலோசனைப்படி President",
+            "Parliament, by a resolution / Parliament, தீர்மானம் மூலம்",
+            "The Governor of the State concerned / தொடர்புடைய மாநில Governor"
+          ],
+          "correct": 0,
+          "explanation": "Under Article 127 the Chief Justice of India appoints a High Court Judge as an ad hoc Judge of the Supreme Court, with the consent of the President. Ad hoc Judges exist only for the Supreme Court.\n\nArticle 127 படி Chief Justice of India, President-ன் ஒப்புதலுடன், ஒரு High Court நீதிபதியை Supreme Court-ன் ad hoc Judge ஆக நியமிக்கிறார். Ad hoc Judges என்ற ஏற்பாடு Supreme Court-க்கு மட்டுமே உண்டு.",
+          "source_ref": "POL-17 lesson pack, Unit 1 (Lessons 1–4), Key Supreme Court Articles (Art 127)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-17-a-16",
+          "topic": "POL-17",
+          "concept": "sc_jurisdiction",
+          "qtype": "standard",
+          "question": "Which Article empowers the Supreme Court to pass any order necessary for doing \"complete justice\" in a matter pending before it?\n\nதன் முன் நிலுவையில் உள்ள வழக்கில் \"complete justice\" (முழுமையான நீதி) வழங்கத் தேவையான எந்த உத்தரவையும் பிறப்பிக்க Supreme Court-க்கு அதிகாரம் தரும் Article எது?",
+          "options": [
+            "Article 136",
+            "Article 141",
+            "Article 142",
+            "Article 143"
+          ],
+          "correct": 2,
+          "explanation": "Article 142 gives the power to do complete justice. Article 141 makes the law declared by the Supreme Court binding on all courts, and Article 143 is the advisory jurisdiction.\n\nComplete justice வழங்கும் அதிகாரத்தைத் தருவது Article 142. Article 141, Supreme Court அறிவிக்கும் சட்டம் எல்லா நீதிமன்றங்களையும் கட்டுப்படுத்தும் என்கிறது; Article 143 ஆலோசனை அதிகார வரம்பு.",
+          "source_ref": "POL-17 lesson pack, Unit 1 (Lessons 1–4), Key Supreme Court Articles (Art 142)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q8"
+        },
+        {
+          "id": "POL-17-a-17",
+          "topic": "POL-17",
+          "concept": "sc_jurisdiction",
+          "qtype": "tricky",
+          "question": "Which of the following disputes is excluded from the exclusive original jurisdiction of the Supreme Court under Article 131?\n\nArticle 131-ன் கீழ் Supreme Court-ன் exclusive original jurisdiction-லிருந்து விலக்கப்பட்ட தகராறு எது?",
+          "options": [
+            "A dispute between the Centre and a State / மத்திய அரசுக்கும் ஒரு மாநிலத்துக்கும் இடையிலான தகராறு",
+            "An inter-State river water dispute under Article 262 / Article 262-ன் கீழான மாநிலங்களுக்கு இடையிலான நதி நீர் தகராறு",
+            "A dispute between two States / இரு மாநிலங்களுக்கு இடையிலான தகராறு",
+            "A dispute between the Centre and several States / மத்திய அரசுக்கும் பல மாநிலங்களுக்கும் இடையிலான தகராறு"
+          ],
+          "correct": 1,
+          "explanation": "Article 131 covers federal disputes, Centre against State and State against State, but inter-State water disputes under Article 262 and disputes arising from pre-1950 treaties are kept out of it.\n\nArticle 131, மத்திய அரசு - மாநிலம், மாநிலம் - மாநிலம் என்ற கூட்டாட்சித் தகராறுகளை உள்ளடக்குகிறது; ஆனால் Article 262-ன் கீழான மாநிலங்களுக்கு இடையிலான நதி நீர் தகராறுகளும், 1950-க்கு முந்தைய ஒப்பந்தங்களிலிருந்து எழும் தகராறுகளும் அதிலிருந்து விலக்கப்பட்டுள்ளன.",
+          "source_ref": "POL-17 lesson pack, Unit 1 (Lessons 1–4), Key Supreme Court Articles (Art 131)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q9"
+        },
+        {
+          "id": "POL-17-a-18",
+          "topic": "POL-17",
+          "concept": "sc_jurisdiction",
+          "qtype": "tricky",
+          "question": "Which one of the following pairs is correctly matched?\n\nபின்வரும் இணைகளில் சரியாகப் பொருத்தப்பட்டது எது?",
+          "options": [
+            "Article 136: power to review its own judgments / Article 136: தன் தீர்ப்புகளை மறுஆய்வு செய்யும் அதிகாரம்",
+            "Article 137: Special Leave Petition / Article 137: Special Leave Petition",
+            "Article 143: power to do complete justice / Article 143: complete justice வழங்கும் அதிகாரம்",
+            "Article 141: law declared by the Supreme Court binds all courts / Article 141: Supreme Court அறிவிக்கும் சட்டம் எல்லா நீதிமன்றங்களையும் கட்டுப்படுத்தும்"
+          ],
+          "correct": 3,
+          "explanation": "Article 141 makes the law declared by the Supreme Court binding on all courts in India. The other pairs are shifted: Article 136 is the Special Leave Petition, Article 137 is review, and Article 143 is the advisory jurisdiction.\n\nArticle 141, Supreme Court அறிவிக்கும் சட்டம் இந்தியாவின் எல்லா நீதிமன்றங்களையும் கட்டுப்படுத்தும் என்கிறது. மற்ற இணைகள் இடம் மாறியுள்ளன: Article 136 என்பது Special Leave Petition; Article 137 மறுஆய்வு; Article 143 ஆலோசனை அதிகார வரம்பு.",
+          "source_ref": "POL-17 lesson pack, Unit 1 (Lessons 1–4), Key Supreme Court Articles (Arts 136, 137, 141, 143)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-17-a-19",
+          "topic": "POL-17",
+          "concept": "sc_jurisdiction",
+          "qtype": "standard",
+          "question": "From the Constitution of which country was the advisory jurisdiction of the Supreme Court (Article 143) borrowed?\n\nSupreme Court-ன் ஆலோசனை அதிகார வரம்பு (Article 143) எந்த நாட்டின் அரசியலமைப்பிலிருந்து பெறப்பட்டது?",
+          "options": [
+            "Canada / கனடா",
+            "United States of America / அமெரிக்கா",
+            "Ireland / அயர்லாந்து",
+            "Australia / ஆஸ்திரேலியா"
+          ],
+          "correct": 0,
+          "explanation": "The advisory jurisdiction under Article 143 was borrowed from Canada. The other three countries are known as sources of other features, not of this jurisdiction.\n\nArticle 143-ன் கீழான ஆலோசனை அதிகார வரம்பு Canada-விலிருந்து பெறப்பட்டது. மற்ற மூன்று நாடுகளும் வேறு அம்சங்களுக்காகவே அறியப்படுகின்றன; இந்த அதிகார வரம்புக்கு அல்ல.",
+          "source_ref": "POL-17 lesson pack, Unit 1 (Lessons 1–4), Key Supreme Court Articles (Art 143)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-17-a-20",
+          "topic": "POL-17",
+          "concept": "sc_jurisdiction",
+          "qtype": "statement",
+          "question": "Consider the following statements about Article 143:\n1. On a question of public importance referred by the President, the Supreme Court may give its advice.\n2. The advice given by the Supreme Court under Article 143 is binding on the President.\nWhich of the statements given above is/are correct?\n\nArticle 143 பற்றிய கூற்றுகளைக் கவனிக்க:\n1. President அனுப்பும் பொது முக்கியத்துவம் வாய்ந்த கேள்வியில் Supreme Court தன் ஆலோசனையைத் தரலாம்.\n2. Article 143-ன் கீழ் Supreme Court தரும் ஆலோசனை President-ஐக் கட்டுப்படுத்தும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct: on a question of public importance the Court may advise. Statement 2 is wrong: the advice is not legally binding on the President in either kind of reference.\n\nகூற்று 1 சரி: பொது முக்கியத்துவம் வாய்ந்த கேள்வியில் நீதிமன்றம் ஆலோசனை தரலாம். கூற்று 2 தவறு: இரு வகைப் பரிந்துரைகளிலும் அந்த ஆலோசனை President-ஐச் சட்டப்படி கட்டுப்படுத்தாது.",
+          "source_ref": "POL-17 lesson pack, Unit 1 (Lessons 1–4), Key Supreme Court Articles (Art 143)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q7"
+        },
+        {
+          "id": "POL-17-a-21",
+          "topic": "POL-17",
+          "concept": "sc_jurisdiction",
+          "qtype": "application",
+          "question": "The President refers to the Supreme Court, under Article 143, a dispute arising out of a treaty made before 1950. What is the position of the Court?\n\n1950-க்கு முன் செய்யப்பட்ட ஓர் ஒப்பந்தத்திலிருந்து எழும் தகராறை President, Article 143-ன் கீழ் Supreme Court-க்கு அனுப்புகிறார். நீதிமன்றத்தின் நிலை என்ன?",
+          "options": [
+            "It may decline to give its opinion / கருத்துத் தர மறுக்கலாம்",
+            "It must give its opinion, and the opinion binds the President / கருத்தைக் கட்டாயம் தர வேண்டும்; அது President-ஐக் கட்டுப்படுத்தும்",
+            "It must give its opinion, but the opinion does not bind the President / கருத்தைக் கட்டாயம் தர வேண்டும்; ஆனால் அது President-ஐக் கட்டுப்படுத்தாது",
+            "It must decide the dispute under Article 131 instead / அதற்குப் பதிலாக Article 131-ன் கீழ் தகராறைத் தீர்க்க வேண்டும்"
+          ],
+          "correct": 2,
+          "explanation": "For a pre-1950 treaty dispute the Court must advise; only on a question of public importance may it decline. In both cases the advice is not legally binding on the President. Such treaty disputes are outside Article 131.\n\n1950-க்கு முந்தைய ஒப்பந்தத் தகராறில் நீதிமன்றம் கட்டாயம் ஆலோசனை தர வேண்டும்; பொது முக்கியத்துவக் கேள்வியில் மட்டுமே மறுக்கலாம். இரு நிலைகளிலும் ஆலோசனை President-ஐச் சட்டப்படி கட்டுப்படுத்தாது. அத்தகைய ஒப்பந்தத் தகராறுகள் Article 131-க்கு வெளியே உள்ளன.",
+          "source_ref": "POL-17 lesson pack, Unit 1 (Lessons 1–4), Key Supreme Court Articles (Art 143; Art 131)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-17-a-22",
+          "topic": "POL-17",
+          "concept": "sc_jurisdiction",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The advice given by the Supreme Court under Article 143 is not binding on the President.\nReason (R): Under Article 141, the law declared by the Supreme Court is binding on all courts in India.\n\nகூற்று (Assertion - A): Article 143-ன் கீழ் Supreme Court தரும் ஆலோசனை President-ஐக் கட்டுப்படுத்தாது.\nகாரணம் (Reason - R): Article 141 படி, Supreme Court அறிவிக்கும் சட்டம் இந்தியாவின் எல்லா நீதிமன்றங்களையும் கட்டுப்படுத்தும்.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both statements are true, but they are separate rules. Article 141 is about the binding force of the Court's law on other courts; it says nothing on why advisory opinions do not bind the President.\n\nஇரண்டும் சரி; ஆனால் அவை தனித்தனி விதிகள். Article 141, நீதிமன்றம் அறிவிக்கும் சட்டம் பிற நீதிமன்றங்களைக் கட்டுப்படுத்துவது பற்றியது; ஆலோசனைக் கருத்து ஏன் President-ஐக் கட்டுப்படுத்தாது என்பதை அது விளக்குவதில்லை.",
+          "source_ref": "POL-17 lesson pack, Unit 1 (Lessons 1–4), Key Supreme Court Articles (Arts 141, 143)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-17-a-23",
+          "topic": "POL-17",
+          "concept": "hc_basics",
+          "qtype": "standard",
+          "question": "How many High Courts are there in India at present?\n\nதற்போது இந்தியாவில் எத்தனை High Courts உள்ளன?",
+          "options": [
+            "21",
+            "24",
+            "28",
+            "25"
+          ],
+          "correct": 3,
+          "explanation": "There are 25 High Courts. The latest is the Andhra Pradesh High Court at Amaravati, set up on 1 January 2019; the count of 24 comes from notes written before that.\n\n25 High Courts உள்ளன. மிகச் சமீபத்தியது 1 ஜனவரி 2019-ல் Amaravati-யில் அமைக்கப்பட்ட Andhra Pradesh High Court; 24 என்ற எண்ணிக்கை அதற்கு முன் எழுதப்பட்ட குறிப்புகளிலிருந்து வருகிறது.",
+          "source_ref": "POL-17 lesson pack, GV Kaksha PDF Critical Error Corrections 1 (Total High Courts = 25)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q10"
+        },
+        {
+          "id": "POL-17-a-24",
+          "topic": "POL-17",
+          "concept": "hc_basics",
+          "qtype": "standard",
+          "question": "Under the territorial jurisdiction of which High Court does the Union Territory of Puducherry fall?\n\nPuducherry Union Territory எந்த High Court-ன் அதிகார வரம்பின் (territorial jurisdiction) கீழ் வருகிறது?",
+          "options": [
+            "Madras High Court",
+            "Kerala High Court",
+            "Karnataka High Court",
+            "A separate High Court at Puducherry / Puducherry-யில் உள்ள தனி High Court"
+          ],
+          "correct": 0,
+          "explanation": "The Madras High Court has its principal seat at Chennai and a permanent bench at Madurai, and its jurisdiction covers Tamil Nadu and Puducherry. Puducherry is within its jurisdiction; it is not a seat of the court.\n\nMadras High Court-ன் முதன்மை அமர்வு (principal seat) Chennai; நிரந்தரக் கிளை (permanent bench) Madurai; அதிகார வரம்பு தமிழ்நாடு மற்றும் Puducherry. Puducherry அதன் அதிகார வரம்புக்குள் உள்ளது; அது நீதிமன்றத்தின் அமர்விடம் அல்ல.",
+          "source_ref": "POL-17 lesson pack, GV Kaksha PDF Critical Error Corrections 2 (Madras High Court)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q11"
+        },
+        {
+          "id": "POL-17-a-25",
+          "topic": "POL-17",
+          "concept": "hc_basics",
+          "qtype": "statement",
+          "question": "Consider the following statements about the Calcutta High Court:\n1. Established in 1862, it is the oldest High Court in India.\n2. Its jurisdiction covers West Bengal and Lakshadweep.\nWhich of the statements given above is/are correct?\n\nCalcutta High Court பற்றிய கூற்றுகளைக் கவனிக்க:\n1. 1862-ல் நிறுவப்பட்ட அது, இந்தியாவின் மிகப் பழமையான High Court.\n2. அதன் அதிகார வரம்பு West Bengal மற்றும் Lakshadweep-ஐ உள்ளடக்கியது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct. Statement 2 is wrong: the jurisdiction of the Calcutta High Court covers West Bengal and the Andaman and Nicobar Islands, not Lakshadweep.\n\nகூற்று 1 சரி. கூற்று 2 தவறு: Calcutta High Court-ன் அதிகார வரம்பு West Bengal மற்றும் Andaman and Nicobar Islands; Lakshadweep அல்ல.",
+          "source_ref": "POL-17 lesson pack, GV Kaksha PDF Critical Error Corrections 2 (Calcutta High Court)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-17-a-26",
+          "topic": "POL-17",
+          "concept": "hc_basics",
+          "qtype": "standard",
+          "question": "Which Amendment authorised Parliament to establish a common High Court for two or more States or Union Territories?\n\nஇரண்டு அல்லது அதற்கு மேற்பட்ட மாநிலங்கள் அல்லது Union Territories-க்குப் பொதுவான High Court அமைக்க Parliament-க்கு அதிகாரம் தந்த திருத்தம் எது?",
+          "options": [
+            "15th Amendment (1963) / 15வது திருத்தம் (1963)",
+            "7th Amendment (1956) / 7வது திருத்தம் (1956)",
+            "42nd Amendment (1976) / 42வது திருத்தம் (1976)",
+            "99th Amendment (2014) / 99வது திருத்தம் (2014)"
+          ],
+          "correct": 1,
+          "explanation": "The 7th Amendment (1956) allowed a common High Court under Article 231. The 15th Amendment is also about High Courts, but it raised the retirement age of their Judges.\n\n7வது திருத்தம் (1956), Article 231-ன் கீழ் பொது High Court-க்கு வழி செய்தது. 15வது திருத்தமும் High Court தொடர்பானதுதான்; ஆனால் அது நீதிபதிகளின் ஓய்வு வயதை உயர்த்தியது.",
+          "source_ref": "POL-17 lesson pack, Unit 2, 3 & 4 (Lessons 5–9), High Courts (Arts 214–231), 7th Amendment (1956), Art 231",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-17-a-27",
+          "topic": "POL-17",
+          "concept": "hc_basics",
+          "qtype": "standard",
+          "question": "Who administers the oath of office to a Judge of a High Court?\n\nHigh Court நீதிபதிக்குப் பதவிப்பிரமாணம் (oath) செய்து வைப்பவர் யார்?",
+          "options": [
+            "The President / President",
+            "The Chief Justice of India / Chief Justice of India",
+            "The Governor of the State / மாநில Governor",
+            "The Chief Justice of that High Court / அந்த High Court-ன் Chief Justice"
+          ],
+          "correct": 2,
+          "explanation": "Under Article 219 the oath is administered by the Governor. The President appoints and removes a High Court Judge, which makes \"the President\" the natural but wrong answer.\n\nArticle 219 படி பதவிப்பிரமாணம் செய்து வைப்பவர் Governor. High Court நீதிபதியை நியமிப்பதும் நீக்குவதும் President என்பதால், \"President\" என்பது இயல்பாகத் தோன்றும் தவறான விடை.",
+          "source_ref": "POL-17 lesson pack, Unit 2, 3 & 4 (Lessons 5–9), Oath (Art 219)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q5"
+        },
+        {
+          "id": "POL-17-a-28",
+          "topic": "POL-17",
+          "concept": "hc_basics",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): A Judge of a High Court is administered the oath of office by the Governor of the State.\nReason (R): A Judge of a High Court is appointed by the Governor of the State.\n\nகூற்று (Assertion - A): High Court நீதிபதிக்குப் பதவிப்பிரமாணம் செய்து வைப்பவர் மாநில Governor.\nகாரணம் (Reason - R): High Court நீதிபதியை நியமிப்பவர் மாநில Governor.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 2,
+          "explanation": "A is true under Article 219. R is false: under Article 217 a High Court Judge is appointed by the President; the Governor is only consulted in the appointment.\n\nA, Article 219 படி சரி. R தவறு: Article 217 படி High Court நீதிபதியை நியமிப்பவர் President; நியமனத்தில் Governor ஆலோசிக்கப்படுபவர் மட்டுமே.",
+          "source_ref": "POL-17 lesson pack, Unit 2, 3 & 4 (Lessons 5–9), Appointment (Art 217); Oath (Art 219)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-17-a-29",
+          "topic": "POL-17",
+          "concept": "hc_basics",
+          "qtype": "standard",
+          "question": "Which Amendment raised the retirement age of High Court Judges from 60 to 62?\n\nHigh Court நீதிபதிகளின் ஓய்வு வயதை 60-லிருந்து 62 ஆக உயர்த்திய திருத்தம் எது?",
+          "options": [
+            "7th Amendment, 1956 / 7வது திருத்தம், 1956",
+            "42nd Amendment, 1976 / 42வது திருத்தம், 1976",
+            "44th Amendment, 1978 / 44வது திருத்தம், 1978",
+            "15th Amendment, 1963 / 15வது திருத்தம், 1963"
+          ],
+          "correct": 3,
+          "explanation": "The 15th Amendment, 1963 raised the age from 60 to 62. The 7th Amendment, 1956 is the one that allowed a common High Court for two or more States.\n\n15வது திருத்தம், 1963 வயதை 60-லிருந்து 62 ஆக உயர்த்தியது. 7வது திருத்தம், 1956 என்பது இரண்டு அல்லது அதற்கு மேற்பட்ட மாநிலங்களுக்குப் பொது High Court-க்கு வழி செய்தது.",
+          "source_ref": "POL-17 lesson pack, Unit 2, 3 & 4 (Lessons 5–9), Retirement Age (15th Amendment, 1963)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-17-a-30",
+          "topic": "POL-17",
+          "concept": "hc_basics",
+          "qtype": "application",
+          "question": "A citizen of India has held a judicial office for 10 years. He has never been a High Court Judge or a High Court advocate, and is not regarded as a distinguished jurist. To which court can he be appointed as a Judge?\n\nஓர் இந்தியக் குடிமகன் 10 ஆண்டுகள் judicial office வகித்துள்ளார். அவர் High Court நீதிபதியாகவோ High Court advocate ஆகவோ இருந்ததில்லை; distinguished jurist என்றும் கருதப்படவில்லை. அவரை எந்த நீதிமன்றத்தின் நீதிபதியாக நியமிக்கலாம்?",
+          "options": [
+            "The Supreme Court only / Supreme Court மட்டும்",
+            "A High Court only / High Court மட்டும்",
+            "Both the Supreme Court and a High Court / Supreme Court, High Court இரண்டும்",
+            "Neither court / இரண்டும் இல்லை"
+          ],
+          "correct": 1,
+          "explanation": "Ten years in a judicial office is a qualification for a High Court under Article 217. For the Supreme Court he would need 5 years as a High Court Judge, 10 years as a High Court advocate, or to be a distinguished jurist, and he has none of these.\n\n10 ஆண்டுகள் judicial office என்பது Article 217-ன் கீழ் High Court-க்கான தகுதி. Supreme Court-க்கு 5 ஆண்டுகள் High Court நீதிபதி, 10 ஆண்டுகள் High Court advocate, அல்லது distinguished jurist என்பதில் ஒன்று தேவை; அவரிடம் இவற்றில் எதுவும் இல்லை.",
+          "source_ref": "POL-17 lesson pack, Unit 2, 3 & 4 (Lessons 5–9), Qualifications (217(2)); POL-17 lesson pack, Unit 1 (Lessons 1–4), Qualifications (Art 124(3))",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-17-a-31",
+          "topic": "POL-17",
+          "concept": "hc_powers",
+          "qtype": "conceptual",
+          "question": "Why is the writ jurisdiction of a High Court under Article 226 said to be wider than that of the Supreme Court under Article 32?\n\nArticle 226-ன் கீழ் High Court-ன் Writ அதிகாரம், Article 32-ன் கீழ் Supreme Court-ன் Writ அதிகாரத்தை விடப் பரந்தது என்று ஏன் கூறப்படுகிறது?",
+          "options": [
+            "Because a High Court can issue writs anywhere in India / High Court இந்தியா முழுவதும் Writ பிறப்பிக்க முடியும் என்பதால்",
+            "Because a High Court can issue more kinds of writs than the Supreme Court / Supreme Court-ஐ விட அதிக வகை Writ-களை High Court பிறப்பிக்க முடியும் என்பதால்",
+            "Because a High Court can issue writs for Fundamental Rights and also for ordinary legal rights / Fundamental Rights-க்கு மட்டுமன்றி சாதாரணச் சட்ட உரிமைகளுக்கும் High Court Writ பிறப்பிக்க முடியும் என்பதால்",
+            "Because the Supreme Court cannot issue writs against a State Government / மாநில அரசுக்கு எதிராக Supreme Court Writ பிறப்பிக்க முடியாது என்பதால்"
+          ],
+          "correct": 2,
+          "explanation": "Article 226 covers the enforcement of Fundamental Rights and of ordinary legal rights, while Article 32 is available only for Fundamental Rights. \"Wider\" refers to this range of rights, not to territory: a High Court acts within its own territory.\n\nArticle 226, Fundamental Rights மற்றும் சாதாரணச் சட்ட உரிமைகள் இரண்டையும் நிலைநாட்ட உதவுகிறது; Article 32, Fundamental Rights-க்கு மட்டுமே. \"பரந்தது\" என்பது இந்த உரிமைகளின் வீச்சைக் குறிக்கிறது; நிலப்பரப்பை அல்ல: High Court தன் எல்லைக்குள் மட்டுமே செயல்படுகிறது.",
+          "source_ref": "POL-17 lesson pack, Unit 2, 3 & 4 (Lessons 5–9), Writ Jurisdiction (Art 226)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-17-a-32",
+          "topic": "POL-17",
+          "concept": "hc_powers",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The writ jurisdiction of a High Court is wider than that of the Supreme Court.\nReason (R): A High Court can issue writs under Article 226 for Fundamental Rights and for ordinary legal rights, whereas Article 32 covers Fundamental Rights only.\n\nகூற்று (Assertion - A): High Court-ன் Writ அதிகாரம் Supreme Court-ன் Writ அதிகாரத்தை விடப் பரந்தது.\nகாரணம் (Reason - R): High Court, Article 226-ன் கீழ் Fundamental Rights-க்கும் சாதாரணச் சட்ட உரிமைகளுக்கும் Writ பிறப்பிக்கலாம்; Article 32, Fundamental Rights-ஐ மட்டுமே உள்ளடக்கும்.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true, and R is exactly why A holds: Article 226 reaches ordinary legal rights in addition to Fundamental Rights, so the High Court's writ power covers more than the Supreme Court's power under Article 32.\n\nஇரண்டும் சரி; A உண்மையாக இருப்பதற்கான காரணமே R: Article 226, Fundamental Rights-உடன் சாதாரணச் சட்ட உரிமைகளையும் எட்டுகிறது; எனவே High Court-ன் Writ அதிகாரம், Article 32-ன் கீழான Supreme Court அதிகாரத்தை விட அதிகமானவற்றை உள்ளடக்குகிறது.",
+          "source_ref": "POL-17 lesson pack, Unit 2, 3 & 4 (Lessons 5–9), Writ Jurisdiction (Art 226)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-17-a-33",
+          "topic": "POL-17",
+          "concept": "hc_powers",
+          "qtype": "standard",
+          "question": "Which Article gives a High Court the power of superintendence over all subordinate courts and tribunals in its territory?\n\nதன் எல்லையில் உள்ள அனைத்துக் கீழமை நீதிமன்றங்கள், தீர்ப்பாயங்கள் மீது மேற்பார்வை (superintendence) அதிகாரத்தை High Court-க்குத் தரும் Article எது?",
+          "options": [
+            "Article 219",
+            "Article 227",
+            "Article 226",
+            "Article 233"
+          ],
+          "correct": 1,
+          "explanation": "Article 227 gives the supervisory jurisdiction over all subordinate courts and tribunals in the High Court's territory, except military tribunals. Article 226, next to it, is the writ jurisdiction.\n\nArticle 227, High Court-ன் எல்லையில் உள்ள, ராணுவத் தீர்ப்பாயங்கள் தவிர்த்த அனைத்துக் கீழமை நீதிமன்றங்கள், தீர்ப்பாயங்கள் மீது மேற்பார்வை அதிகாரத்தைத் தருகிறது. அதற்கு அடுத்துள்ள Article 226 என்பது Writ அதிகாரம்.",
+          "source_ref": "POL-17 lesson pack, Unit 2, 3 & 4 (Lessons 5–9), Supervisory Jurisdiction (Art 227)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-17-a-34",
+          "topic": "POL-17",
+          "concept": "sub_tribunals",
+          "qtype": "standard",
+          "question": "Under Article 233, who appoints District Judges?\n\nArticle 233 படி District Judges-ஐ நியமிப்பவர் யார்?",
+          "options": [
+            "The President, in consultation with the Chief Justice of India / Chief Justice of India-வுடன் ஆலோசித்து President",
+            "The Chief Justice of the High Court / High Court-ன் Chief Justice",
+            "The State Public Service Commission / State Public Service Commission",
+            "The Governor, in consultation with the High Court / High Court-உடன் ஆலோசித்து Governor"
+          ],
+          "correct": 3,
+          "explanation": "District Judges are appointed by the Governor in consultation with the High Court. The President appoints Judges of the High Courts and the Supreme Court, not of the district courts.\n\nDistrict Judges-ஐ High Court-உடன் ஆலோசித்து Governor நியமிக்கிறார். President நியமிப்பது High Court, Supreme Court நீதிபதிகளை; மாவட்ட நீதிமன்ற நீதிபதிகளை அல்ல.",
+          "source_ref": "POL-17 lesson pack, Unit 2, 3 & 4 (Lessons 5–9), Subordinate Courts (Arts 233–237)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q12"
+        },
+        {
+          "id": "POL-17-a-35",
+          "topic": "POL-17",
+          "concept": "sub_tribunals",
+          "qtype": "statement",
+          "question": "Consider the following statements about Lok Adalats:\n1. They function under the Legal Services Authorities Act, 1987.\n2. An appeal against the award of a Lok Adalat lies to the High Court.\nWhich of the statements given above is/are correct?\n\nLok Adalat பற்றிய கூற்றுகளைக் கவனிக்க:\n1. அவை Legal Services Authorities Act, 1987-ன் கீழ் செயல்படுகின்றன.\n2. Lok Adalat தீர்ப்புக்கு (award) எதிராக High Court-ல் மேல்முறையீடு செய்யலாம்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct. Statement 2 is wrong: the award of a Lok Adalat is final and binding like a decree of a civil court, and no appeal lies against it.\n\nகூற்று 1 சரி. கூற்று 2 தவறு: Lok Adalat தீர்ப்பு சிவில் நீதிமன்றத் தீர்ப்பாணை (decree) போல இறுதியானது, கட்டுப்படுத்தக்கூடியது; அதற்கு எதிராக மேல்முறையீடு இல்லை.",
+          "source_ref": "POL-17 lesson pack, Unit 2, 3 & 4 (Lessons 5–9), NALSA / Lok Adalats (Legal Services Authorities Act, 1987)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-17-a-36",
+          "topic": "POL-17",
+          "concept": "sub_tribunals",
+          "qtype": "standard",
+          "question": "Part XIVA of the Constitution (Tribunals: Articles 323A and 323B) was inserted by which Amendment?\n\nஅரசியலமைப்பின் Part XIVA (Tribunals: Articles 323A, 323B) எந்தத் திருத்தத்தால் சேர்க்கப்பட்டது?",
+          "options": [
+            "42nd Amendment (1976) / 42வது திருத்தம் (1976)",
+            "44th Amendment (1978) / 44வது திருத்தம் (1978)",
+            "73rd Amendment (1992) / 73வது திருத்தம் (1992)",
+            "15th Amendment (1963) / 15வது திருத்தம் (1963)"
+          ],
+          "correct": 0,
+          "explanation": "Part XIVA was inserted by the 42nd Amendment, 1976; it was not in the original Constitution. The 44th Amendment is a different amendment that came two years later.\n\nPart XIVA, 42வது திருத்தம், 1976-ஆல் சேர்க்கப்பட்டது; அது மூல அரசியலமைப்பில் இல்லை. 44வது திருத்தம் அதற்கு இரண்டு ஆண்டுகள் பின் வந்த வேறொரு திருத்தம்.",
+          "source_ref": "POL-17 lesson pack, Unit 2, 3 & 4 (Lessons 5–9), Tribunals (Part XIVA: Arts 323A & 323B)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q13"
+        },
+        {
+          "id": "POL-17-a-37",
+          "topic": "POL-17",
+          "concept": "sub_tribunals",
+          "qtype": "tricky",
+          "question": "Who can establish tribunals under Article 323A and under Article 323B, respectively?\n\nArticle 323A, Article 323B ஆகியவற்றின் கீழ் தீர்ப்பாயங்களை (tribunals) முறையே யார் அமைக்கலாம்?",
+          "options": [
+            "323A: Parliament and State Legislatures; 323B: Parliament only / 323A: Parliament, மாநில சட்டமன்றங்கள்; 323B: Parliament மட்டும்",
+            "323A: State Legislatures only; 323B: Parliament only / 323A: மாநில சட்டமன்றங்கள் மட்டும்; 323B: Parliament மட்டும்",
+            "323A: Parliament only; 323B: Parliament and State Legislatures / 323A: Parliament மட்டும்; 323B: Parliament, மாநில சட்டமன்றங்கள்",
+            "Both: Parliament only / இரண்டும்: Parliament மட்டும்"
+          ],
+          "correct": 2,
+          "explanation": "Administrative tribunals under Article 323A can be established by Parliament only; tribunals for other matters under Article 323B can be established by both Parliament and the State Legislatures. Swapping the two is the usual trap.\n\nArticle 323A-ன் கீழான நிர்வாகத் தீர்ப்பாயங்களை Parliament மட்டுமே அமைக்க முடியும்; Article 323B-ன் கீழான பிற துறைத் தீர்ப்பாயங்களை Parliament, மாநில சட்டமன்றங்கள் இரண்டும் அமைக்கலாம். இரண்டையும் இடம் மாற்றுவதே வழக்கமான பொறி.",
+          "source_ref": "POL-17 lesson pack, Unit 2, 3 & 4 (Lessons 5–9), Tribunals (Art 323A, Art 323B)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q14"
+        },
+        {
+          "id": "POL-17-a-38",
+          "topic": "POL-17",
+          "concept": "sub_tribunals",
+          "qtype": "application",
+          "question": "A State Legislature wants to set up, by its own law, a tribunal to decide rent disputes. Is this permitted?\n\nஒரு மாநில சட்டமன்றம், வாடகைத் தகராறுகளைத் தீர்க்க ஒரு தீர்ப்பாயத்தைத் தன் சொந்தச் சட்டத்தால் அமைக்க விரும்புகிறது. இது அனுமதிக்கப்படுமா?",
+          "options": [
+            "No; only Parliament can establish any tribunal / இல்லை; எந்தத் தீர்ப்பாயத்தையும் Parliament மட்டுமே அமைக்க முடியும்",
+            "Yes, under Article 323B / ஆம், Article 323B-ன் கீழ்",
+            "Yes, under Article 323A / ஆம், Article 323A-ன் கீழ்",
+            "Only with the prior order of the Supreme Court / Supreme Court-ன் முன் உத்தரவுடன் மட்டும்"
+          ],
+          "correct": 1,
+          "explanation": "Rent is one of the \"other matters\" under Article 323B, for which both Parliament and the State Legislatures can establish tribunals. Article 323A is limited to administrative tribunals for public service disputes, and those only Parliament can set up.\n\nவாடகை என்பது Article 323B-ன் கீழான \"பிற துறைகளில்\" ஒன்று; அவற்றுக்கு Parliament, மாநில சட்டமன்றங்கள் இரண்டும் தீர்ப்பாயம் அமைக்கலாம். Article 323A, அரசுப் பணித் தகராறுகளுக்கான நிர்வாகத் தீர்ப்பாயங்களுக்கு மட்டுமே; அவற்றை Parliament மட்டுமே அமைக்க முடியும்.",
+          "source_ref": "POL-17 lesson pack, Unit 2, 3 & 4 (Lessons 5–9), Tribunals (Art 323B: Tax, Land, Rent, Elections)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-17-a-39",
+          "topic": "POL-17",
+          "concept": "sub_tribunals",
+          "qtype": "standard",
+          "question": "According to L. Chandra Kumar v. Union of India (1997), where does a challenge to the decision of a tribunal lie first?\n\nL. Chandra Kumar v. Union of India (1997) தீர்ப்பின்படி, ஒரு தீர்ப்பாயத்தின் முடிவை முதலில் எங்கு எதிர்க்க வேண்டும்?",
+          "options": [
+            "Directly before the Supreme Court / நேரடியாக Supreme Court-ல்",
+            "Before the District Judge / District Judge முன்",
+            "Before the President / President முன்",
+            "Before a Division Bench of the High Court / High Court-ன் Division Bench முன்"
+          ],
+          "correct": 3,
+          "explanation": "The Court struck down the exclusion of the judicial review of the High Courts and held that challenges go first to a Division Bench of the High Court under Articles 226 and 227, and not straight to the Supreme Court bypassing the High Court.\n\nHigh Court-களின் judicial review-ஐ விலக்கிய ஏற்பாட்டை நீதிமன்றம் ரத்து செய்து, முதலில் Articles 226, 227-ன் கீழ் High Court-ன் Division Bench முன்தான் செல்ல வேண்டும் என்று தீர்ப்பளித்தது; High Court-ஐத் தவிர்த்து நேரடியாக Supreme Court-க்கு அல்ல.",
+          "source_ref": "POL-17 lesson pack, Unit 2, 3 & 4 (Lessons 5–9), L. Chandra Kumar v. UoI (1997)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q15"
+        },
+        {
+          "id": "POL-17-a-40",
+          "topic": "POL-17",
+          "concept": "sub_tribunals",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Administrative tribunals under Article 323A can be established by the State Legislatures as well.\nReason (R): Part XIVA, containing Articles 323A and 323B, was inserted by the 42nd Amendment.\n\nகூற்று (Assertion - A): Article 323A-ன் கீழான நிர்வாகத் தீர்ப்பாயங்களை மாநில சட்டமன்றங்களும் அமைக்கலாம்.\nகாரணம் (Reason - R): Articles 323A, 323B அடங்கிய Part XIVA, 42வது திருத்தத்தால் சேர்க்கப்பட்டது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 3,
+          "explanation": "A is false: tribunals under Article 323A can be established by Parliament only; it is under Article 323B that the State Legislatures also have the power. R is true.\n\nA தவறு: Article 323A-ன் கீழான தீர்ப்பாயங்களை Parliament மட்டுமே அமைக்க முடியும்; மாநில சட்டமன்றங்களுக்கும் அதிகாரம் இருப்பது Article 323B-ன் கீழ்தான். R சரி.",
+          "source_ref": "POL-17 lesson pack, Unit 2, 3 & 4 (Lessons 5–9), Tribunals (Part XIVA: Arts 323A & 323B)",
+          "label": "practice",
+          "origin": "new"
+        }
+      ]
+    }
+  ]
+}

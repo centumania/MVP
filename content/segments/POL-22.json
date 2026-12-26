@@ -1,0 +1,704 @@
+{
+  "code": "POL-22",
+  "title": "Public Finance, Property & Trade",
+  "paper": "p2",
+  "language": "ta",
+  "video_file": "POL-22-Public-Finance-Property-Trade-Masterclass-V2-1080p.mp4",
+  "video_seconds": 1603,
+  "parts": [
+    {
+      "key": "POL-22-a",
+      "title": "பொது நிதி, சொத்துரிமை, ஒப்பந்தங்கள் மற்றும் வணிகம் (Public Finance, Property, Contracts & Trade): Part XII Articles 264–300A, Part XIII Articles 301–307",
+      "start_s": 0,
+      "end_s": 1603,
+      "concepts": [
+        {
+          "key": "funds",
+          "title": "Article 265 (No tax without authority of law) மற்றும் மூன்று நிதிகள்: Consolidated Fund, Public Account, Contingency Fund (Articles 266–267)",
+          "start_s": 0,
+          "end_s": 186
+        },
+        {
+          "key": "tax_sharing",
+          "title": "மத்திய–மாநில வரிப் பகிர்வு: Articles 268–279, 80வது / 101வது திருத்தங்கள், IGST, Article 271 Surcharge, Profession Tax, CAG Net Proceeds",
+          "start_s": 186,
+          "end_s": 387
+        },
+        {
+          "key": "grants_immunity",
+          "title": "Statutory Grants (Article 275) vs Discretionary Grants (Article 282), Article 281, Tax Immunities (Articles 285–289)",
+          "start_s": 387,
+          "end_s": 563
+        },
+        {
+          "key": "devaswom_borrowing",
+          "title": "Devaswom Fund (Article 290A), Privy Purses (Article 291), கடன் அதிகாரங்கள் (Articles 292–293), EEZ (Article 297), ஒப்பந்தங்கள் (Articles 299–300)",
+          "start_s": 563,
+          "end_s": 770
+        },
+        {
+          "key": "property",
+          "title": "சொத்துரிமை (Article 300A): 44வது திருத்தம், Vidya Devi 2020, Kolkata Municipal Corporation 2024",
+          "start_s": 770,
+          "end_s": 925
+        },
+        {
+          "key": "trade",
+          "title": "Freedom of Trade, Commerce and Intercourse (Part XIII, Articles 301–307), Jindal Stainless 2016",
+          "start_s": 984,
+          "end_s": 1166
+        }
+      ],
+      "questions": [
+        {
+          "id": "POL-22-a-01",
+          "topic": "POL-22",
+          "concept": "funds",
+          "qtype": "tricky",
+          "question": "The Contingency Fund of India is placed at the disposal of the President. Who operates it on the President's behalf?\n\nContingency Fund of India, President-ன் கைவசம் வைக்கப்பட்டுள்ளது. President சார்பாக அதை இயக்குபவர் யார்?",
+          "options": [
+            "The Finance Minister / Finance Minister",
+            "The Finance Secretary / Finance Secretary",
+            "The Comptroller and Auditor General / Comptroller and Auditor General (CAG)",
+            "The Governor of the Reserve Bank of India / Reserve Bank of India Governor"
+          ],
+          "correct": 1,
+          "explanation": "The Fund is held on behalf of the President by the Finance Secretary, an official, and not by the Finance Minister. The CAG audits accounts and does not operate any fund.\n\nPresident சார்பாக இந்த நிதியை இயக்குபவர் Finance Secretary என்ற அதிகாரி; Finance Minister அல்ல. CAG கணக்குகளைத் தணிக்கை செய்பவர்; எந்த நிதியையும் இயக்குவதில்லை.",
+          "source_ref": "POL-22 lesson pack, Lesson 1 (POL-22-L01), Three Constitutional Funds (Art 267: Contingency Fund of India)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-22-a-02",
+          "topic": "POL-22",
+          "concept": "funds",
+          "qtype": "statement",
+          "question": "Consider the following statements about the public funds of the Union:\n1. All loans raised by the Government of India are credited to the Consolidated Fund of India.\n2. No money can be withdrawn from the Consolidated Fund of India except under an Appropriation Act.\n3. Withdrawal of money from the Public Account of India also requires an Appropriation Act.\nWhich of the statements given above is/are correct?\n\nமத்திய அரசின் பொது நிதிகள் பற்றிய கூற்றுகளைக் கவனிக்க:\n1. இந்திய அரசு வாங்கும் அனைத்துக் கடன்களும் Consolidated Fund of India-வில் சேரும்.\n2. Appropriation Act இல்லாமல் Consolidated Fund of India-விலிருந்து எந்தப் பணத்தையும் எடுக்க முடியாது.\n3. Public Account of India-விலிருந்து பணம் எடுக்கவும் Appropriation Act தேவை.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 1,
+          "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: the Public Account holds money the government keeps in trust like a banker (provident fund, small savings, court deposits), and payments from it are made by executive action without Parliamentary appropriation.\n\nகூற்றுகள் 1, 2 சரி. கூற்று 3 தவறு: Public Account-ல் இருப்பது அரசு ஒரு வங்கியாளர் போல நம்பிக்கையின் பேரில் வைத்திருக்கும் பணம் (provident fund, சிறுசேமிப்பு, நீதிமன்ற வைப்புத் தொகைகள்); அதிலிருந்து பணம் வழங்க Parliament ஒதுக்கீடு தேவையில்லை; நிர்வாக நடவடிக்கையே போதும்.",
+          "source_ref": "POL-22 lesson pack, Lesson 1 (POL-22-L01), Three Constitutional Funds (Art 266(1), Art 266(2)); Statement Trap 1",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-22-a-03",
+          "topic": "POL-22",
+          "concept": "funds",
+          "qtype": "standard",
+          "question": "To what amount was the corpus of the Contingency Fund of India raised by the Finance Act, 2021?\n\nFinance Act, 2021 மூலம் Contingency Fund of India-வின் தொகை எவ்வளவாக உயர்த்தப்பட்டது?",
+          "options": [
+            "₹500 crore / ₹500 கோடி",
+            "₹3,000 crore / ₹3,000 கோடி",
+            "₹5,000 crore / ₹5,000 கோடி",
+            "₹30,000 crore / ₹30,000 கோடி"
+          ],
+          "correct": 3,
+          "explanation": "The corpus was raised from ₹500 crore to ₹30,000 crore. ₹500 crore is the old figure, and it is the one examiners still put in a statement to catch out-of-date notes.\n\nதொகை ₹500 கோடியிலிருந்து ₹30,000 கோடியாக உயர்த்தப்பட்டது. ₹500 கோடி என்பது பழைய எண்; பழைய குறிப்புகளைப் படித்தவர்களைப் பிடிக்கத் தேர்வில் அதையே கூற்றில் வைப்பார்கள்.",
+          "source_ref": "POL-22 lesson pack, Lesson 1 (POL-22-L01), Three Constitutional Funds (Art 267: corpus ₹30,000 crore, Finance Act 2021)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-22-a-04",
+          "topic": "POL-22",
+          "concept": "funds",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): A tax cannot be imposed or collected by an executive order alone.\nReason (R): Article 265 provides that no tax shall be levied or collected except by authority of law.\n\nகூற்று (Assertion - A): நிர்வாக ஆணை (executive order) மூலம் மட்டும் ஒரு வரியை விதிக்கவோ வசூலிக்கவோ முடியாது.\nகாரணம் (Reason - R): சட்டத்தின் அதிகாரம் இன்றி எந்த வரியும் விதிக்கப்படவோ வசூலிக்கப்படவோ கூடாது என்று Article 265 கூறுகிறது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true and the Reason explains the Assertion: because Article 265 demands the authority of law, a tax needs a valid law made by Parliament or a State Legislature, and an executive order is not enough.\n\nஇரண்டும் சரி; காரணமே கூற்றை விளக்குகிறது: Article 265 சட்டத்தின் அதிகாரத்தைக் கேட்பதால், வரிக்கு Parliament அல்லது State Legislature இயற்றிய செல்லுபடியான சட்டம் தேவை; நிர்வாக ஆணை போதாது.",
+          "source_ref": "POL-22 lesson pack, Lesson 1 (POL-22-L01), Constitutional Basis of Taxation (Article 265)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-22-a-05",
+          "topic": "POL-22",
+          "concept": "tax_sharing",
+          "qtype": "standard",
+          "question": "How are the stamp duties mentioned in Article 268 (on cheques, bills of exchange, transfer of shares and the like) handled?\n\nArticle 268-ல் குறிப்பிடப்படும் stamp duties (cheques, bills of exchange, transfer of shares போன்றவற்றின் மீது) எவ்வாறு கையாளப்படுகின்றன?",
+          "options": [
+            "Levied by the Union, collected and appropriated by the States / மத்திய அரசு விதிக்கும்; மாநிலங்கள் வசூலித்துப் பயன்படுத்தும்",
+            "Levied and collected by the Union, then assigned to the States / மத்திய அரசு விதித்து வசூலிக்கும்; பின் மாநிலங்களுக்கு வழங்கும்",
+            "Levied, collected and retained by the Union / மத்திய அரசு விதித்து, வசூலித்து, தானே வைத்துக்கொள்ளும்",
+            "Levied and collected by the States under their own laws / மாநிலங்கள் தம் சொந்தச் சட்டப்படி விதித்து வசூலிக்கும்"
+          ],
+          "correct": 0,
+          "explanation": "Article 268 duties are levied by the Union but collected and appropriated by the States. \"Levied and collected by the Union, then assigned to the States\" is the pattern of Article 269, the next Article, which is why the two get mixed up.\n\nArticle 268 வரிகளை மத்திய அரசு விதிக்கும்; ஆனால் மாநிலங்கள் வசூலித்துப் பயன்படுத்தும். \"மத்திய அரசு விதித்து வசூலித்து மாநிலங்களுக்கு வழங்கும்\" என்பது அடுத்த பிரிவான Article 269-ன் முறை; அதனால்தான் இரண்டும் குழம்புகின்றன.",
+          "source_ref": "POL-22 lesson pack, Lesson 2 (POL-22-L02), Tax Distribution Matrix (Article 268)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-22-a-06",
+          "topic": "POL-22",
+          "concept": "tax_sharing",
+          "qtype": "statement",
+          "question": "Consider the following statements about Article 268A (Service Tax):\n1. It was inserted by the 80th Amendment Act, 2000.\n2. It was omitted by the 101st Amendment Act, 2016.\nWhich of the statements given above is/are correct?\n\nArticle 268A (Service Tax) பற்றிய கூற்றுகளைக் கவனிக்க:\n1. அது 80வது திருத்தச் சட்டம், 2000 மூலம் சேர்க்கப்பட்டது.\n2. அது 101வது திருத்தச் சட்டம், 2016 மூலம் நீக்கப்பட்டது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 1,
+          "explanation": "Statement 2 is correct: service tax was subsumed into GST, so the 101st Amendment omitted Article 268A. Statement 1 is wrong: it was inserted by the 88th Amendment (2003). The 80th Amendment (2000) did something else: it widened the divisible pool and omitted Article 272.\n\nகூற்று 2 சரி: Service tax, GST-க்குள் அடங்கிவிட்டதால் 101வது திருத்தம் Article 268A-ஐ நீக்கியது. கூற்று 1 தவறு: அதைச் சேர்த்தது 88வது திருத்தம் (2003). 80வது திருத்தம் (2000) செய்தது வேறு: divisible pool-ஐ விரிவாக்கி Article 272-ஐ நீக்கியது.",
+          "source_ref": "POL-22 lesson pack, Lesson 2 (POL-22-L02), Tax Distribution Matrix (Omitted Article 268A; 80th Amendment Act, 2000)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-22-a-07",
+          "topic": "POL-22",
+          "concept": "tax_sharing",
+          "qtype": "tricky",
+          "question": "Under Article 269A, the inter-State GST (IGST) collected by the Union is apportioned between the Union and the States as Parliament provides by law, on whose recommendations?\n\nArticle 269A படி, மத்திய அரசு வசூலிக்கும் Inter-State GST (IGST), Parliament சட்டம் மூலம் வகுப்பதுபோல் மத்திய, மாநில அரசுகளுக்கிடையே பகிரப்படுகிறது. இது யாருடைய பரிந்துரையின் பேரில்?",
+          "options": [
+            "Finance Commission",
+            "GST Council",
+            "Comptroller and Auditor General",
+            "Inter-State Council"
+          ],
+          "correct": 1,
+          "explanation": "IGST is apportioned on the recommendations of the GST Council. The Finance Commission is the tempting answer because it recommends the sharing of the divisible pool under Article 270, which is a different tax-sharing channel.\n\nIGST பகிர்வு GST Council-ன் பரிந்துரைப்படி நடக்கிறது. Finance Commission என்ற விடை ஈர்க்கும்; ஏனெனில் Article 270-ன் கீழ் divisible pool பகிர்வைப் பரிந்துரைப்பது அதுவே; ஆனால் அது வேறு வரிப் பகிர்வு வழி.",
+          "source_ref": "POL-22 lesson pack, Lesson 2 (POL-22-L02), Tax Distribution Matrix (Article 269A; Article 270)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-22-a-08",
+          "topic": "POL-22",
+          "concept": "tax_sharing",
+          "qtype": "application",
+          "question": "Parliament levies a surcharge under Article 271 on a tax that falls in the divisible pool under Article 270. Where do the proceeds of that surcharge go?\n\nArticle 270-ன் divisible pool-ல் வரும் ஒரு வரியின் மீது Parliament, Article 271-ன் கீழ் surcharge விதிக்கிறது. அந்த surcharge வருவாய் எங்கே செல்லும்?",
+          "options": [
+            "It is shared with the States as the Finance Commission recommends / Finance Commission பரிந்துரைப்படி மாநிலங்களுடன் பகிரப்படும்",
+            "It is divided equally between the Union and the States / மத்திய, மாநில அரசுகளுக்கிடையே சமமாகப் பிரிக்கப்படும்",
+            "It goes wholly to the States where it is collected / வசூலிக்கப்பட்ட மாநிலங்களுக்கே முழுவதும் செல்லும்",
+            "It goes wholly to the Consolidated Fund of India / முழுவதும் Consolidated Fund of India-வுக்கே செல்லும்"
+          ],
+          "correct": 3,
+          "explanation": "A surcharge under Article 271 is for the purposes of the Union alone: all of it goes to the Consolidated Fund of India and none is shared with the States. Only the basic tax is part of the divisible pool.\n\nArticle 271 surcharge மத்திய அரசின் தேவைக்கு மட்டுமே: அது முழுவதும் Consolidated Fund of India-வுக்குச் செல்லும்; மாநிலங்களுடன் பகிரப்படாது. அடிப்படை வரி மட்டுமே divisible pool-ன் பகுதி.",
+          "source_ref": "POL-22 lesson pack, Lesson 2 (POL-22-L02), Tax Distribution Matrix (Article 271: Surcharge)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-22-a-09",
+          "topic": "POL-22",
+          "concept": "tax_sharing",
+          "qtype": "statement",
+          "question": "Consider the following statements about Article 271:\n1. A surcharge levied under it is not shared with the States.\n2. After the 101st Amendment Act, 2016, Parliament can levy a surcharge under it on GST as well.\nWhich of the statements given above is/are correct?\n\nArticle 271 பற்றிய கூற்றுகளைக் கவனிக்க:\n1. அதன் கீழ் விதிக்கப்படும் surcharge மாநிலங்களுடன் பகிரப்படுவதில்லை.\n2. 101வது திருத்தச் சட்டம், 2016-க்குப் பின், Parliament அதன் கீழ் GST மீதும் surcharge விதிக்கலாம்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct. Statement 2 is wrong: the 101st Amendment expressly excluded GST from Article 271, so no Article 271 surcharge can be put on GST.\n\nகூற்று 1 சரி. கூற்று 2 தவறு: 101வது திருத்தம் GST-ஐ Article 271-லிருந்து வெளிப்படையாக விலக்கியது; எனவே GST மீது Article 271 surcharge விதிக்க முடியாது.",
+          "source_ref": "POL-22 lesson pack, Lesson 2 (POL-22-L02), Tax Distribution Matrix (Article 271: 101st Amendment exclusion of GST); Statement Trap 2",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-22-a-10",
+          "topic": "POL-22",
+          "concept": "tax_sharing",
+          "qtype": "standard",
+          "question": "Which Amendment raised the ceiling on profession tax under Article 276 from ₹250 to ₹2,500 a year?\n\nArticle 276-ன் கீழ் Profession Tax உச்சவரம்பை ஆண்டுக்கு ₹250-லிருந்து ₹2,500 ஆக உயர்த்திய திருத்தம் எது?",
+          "options": [
+            "60th Amendment Act, 1988 / 60வது திருத்தச் சட்டம், 1988",
+            "80th Amendment Act, 2000 / 80வது திருத்தச் சட்டம், 2000",
+            "88th Amendment Act, 2003 / 88வது திருத்தச் சட்டம், 2003",
+            "101st Amendment Act, 2016 / 101வது திருத்தச் சட்டம், 2016"
+          ],
+          "correct": 0,
+          "explanation": "The 60th Amendment (1988) raised the cap to ₹2,500 a year. The other three amendments also belong to this lesson, but for the divisible pool, service tax and GST.\n\n60வது திருத்தம் (1988) உச்சவரம்பை ஆண்டுக்கு ₹2,500 ஆக்கியது. மற்ற மூன்று திருத்தங்களும் இப்பாடத்தில் வருபவையே; ஆனால் அவை divisible pool, service tax, GST தொடர்பானவை.",
+          "source_ref": "POL-22 lesson pack, Lesson 2 (POL-22-L02), Other Key Tax Articles (Art 276)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-22-a-11",
+          "topic": "POL-22",
+          "concept": "tax_sharing",
+          "qtype": "standard",
+          "question": "Under Article 279, who ascertains and certifies the \"net proceeds\" of the taxes shared with the States?\n\nArticle 279 படி, மாநிலங்களுடன் பகிரப்படும் வரிகளின் \"net proceeds\"-ஐக் கணக்கிட்டுச் சான்றளிப்பவர் யார்?",
+          "options": [
+            "Finance Commission",
+            "GST Council",
+            "Finance Secretary",
+            "Comptroller and Auditor General"
+          ],
+          "correct": 3,
+          "explanation": "The Comptroller and Auditor General certifies the net proceeds, and that certificate is final. The Finance Commission recommends how the proceeds are shared; it does not certify the amount.\n\nNet proceeds-ஐச் சான்றளிப்பவர் Comptroller and Auditor General (CAG); அவரது சான்றிதழே இறுதி. Finance Commission பரிந்துரைப்பது பகிர்வு முறையை; தொகையைச் சான்றளிப்பது அல்ல.",
+          "source_ref": "POL-22 lesson pack, Lesson 2 (POL-22-L02), Other Key Tax Articles (Art 279); Statement Trap 3",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-22-a-12",
+          "topic": "POL-22",
+          "concept": "tax_sharing",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The certificate of the Comptroller and Auditor General on the net proceeds of a tax is final.\nReason (R): Under Article 274, a Bill affecting a tax in which the States are interested needs the prior recommendation of the President.\n\nகூற்று (Assertion - A): ஒரு வரியின் net proceeds பற்றிய Comptroller and Auditor General-ன் சான்றிதழ் இறுதியானது.\nகாரணம் (Reason - R): Article 274 படி, மாநிலங்களுக்குத் தொடர்புள்ள வரியைப் பாதிக்கும் மசோதாவுக்கு President-ன் முன் பரிந்துரை தேவை.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both are true, but they are separate rules: finality of the certificate comes from Article 279, while Article 274 is about introducing certain tax Bills. One does not explain the other.\n\nஇரண்டும் சரி; ஆனால் இவை தனித்தனி விதிகள்: சான்றிதழின் இறுதித்தன்மை Article 279-லிருந்து வருகிறது; Article 274 சில வரி மசோதாக்களை அறிமுகப்படுத்துவது பற்றியது. ஒன்று மற்றொன்றை விளக்கவில்லை.",
+          "source_ref": "POL-22 lesson pack, Lesson 2 (POL-22-L02), Other Key Tax Articles (Art 274; Art 279)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-22-a-13",
+          "topic": "POL-22",
+          "concept": "grants_immunity",
+          "qtype": "statement",
+          "question": "Consider the following statements about grants:\n1. Grants under Article 275 are charged on the Consolidated Fund of India and go to States in need on the recommendation of the Finance Commission.\n2. Grants under Article 282 can be made by the Union only, not by a State.\n3. A grant under Article 282 may be made for any public purpose, even one outside the legislative competence of the government making it.\nWhich of the statements given above is/are correct?\n\nமானியங்கள் (grants) பற்றிய கூற்றுகளைக் கவனிக்க:\n1. Article 275 மானியங்கள் Consolidated Fund of India-வின் மீது charged செய்யப்பட்டவை; Finance Commission பரிந்துரைப்படி தேவையுள்ள மாநிலங்களுக்கு வழங்கப்படும்.\n2. Article 282 மானியங்களை மத்திய அரசு மட்டுமே வழங்க முடியும்; மாநில அரசு வழங்க முடியாது.\n3. Article 282 மானியத்தை, வழங்கும் அரசின் சட்டமியற்றும் அதிகார எல்லைக்கு வெளியே உள்ளதாயினும், எந்தப் பொது நோக்கத்துக்காகவும் வழங்கலாம்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 2,
+          "explanation": "Statements 1 and 3 are correct. Statement 2 is wrong: Article 282 allows the Union or a State to make a grant for any public purpose. These are discretionary grants, unlike the statutory grants of Article 275.\n\nகூற்றுகள் 1, 3 சரி. கூற்று 2 தவறு: எந்தப் பொது நோக்கத்துக்காகவும் மத்திய அரசோ மாநில அரசோ மானியம் வழங்கலாம் என்று Article 282 கூறுகிறது. இவை discretionary grants; Article 275-ன் statutory grants போன்றவை அல்ல.",
+          "source_ref": "POL-22 lesson pack, Lesson 2 (POL-22-L02), Statutory Grants (Art 275) vs Discretionary Grants (Art 282), table",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-22-a-14",
+          "topic": "POL-22",
+          "concept": "grants_immunity",
+          "qtype": "conceptual",
+          "question": "Most of the money for Centrally Sponsored Schemes reaches the States through which Article?\n\nCentrally Sponsored Schemes-க்கான பெரும்பகுதி நிதி எந்த Article வழியாக மாநிலங்களைச் சென்றடைகிறது?",
+          "options": [
+            "Article 270",
+            "Article 275",
+            "Article 281",
+            "Article 282"
+          ],
+          "correct": 3,
+          "explanation": "The bulk of Centrally Sponsored Scheme funds flows as discretionary grants under Article 282. Article 275 covers statutory grants recommended by the Finance Commission, such as revenue-deficit grants, which is why it tempts.\n\nCentrally Sponsored Schemes நிதியின் பெரும்பகுதி Article 282-ன் கீழ் discretionary grants ஆக வருகிறது. Article 275 என்பது Finance Commission பரிந்துரைக்கும் statutory grants (revenue-deficit grants போன்றவை); அதனால்தான் அது ஈர்க்கும் விடை.",
+          "source_ref": "POL-22 lesson pack, Lesson 2 (POL-22-L02), Statutory Grants (Art 275) vs Discretionary Grants (Art 282), table: Usage",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-22-a-15",
+          "topic": "POL-22",
+          "concept": "grants_immunity",
+          "qtype": "application",
+          "question": "A municipal corporation wants to levy property tax on a building owned by the Union Government. What is the position under Article 285?\n\nஒரு மாநகராட்சி, மத்திய அரசுக்குச் சொந்தமான கட்டடத்தின் மீது சொத்து வரி விதிக்க விரும்புகிறது. Article 285 படி நிலை என்ன?",
+          "options": [
+            "It can levy the tax like on any other building / மற்ற கட்டடங்களைப் போலவே வரி விதிக்கலாம்",
+            "It can levy the tax with the Governor's permission / Governor அனுமதியுடன் வரி விதிக்கலாம்",
+            "The property is exempt, unless Parliament by law provides otherwise / Parliament சட்டம் மூலம் வேறு விதமாக வகுத்தால் தவிர, அச்சொத்துக்கு விலக்கு உண்டு",
+            "The property is exempt only if it is used for defence / பாதுகாப்புப் பணிக்குப் பயன்பட்டால் மட்டுமே விலக்கு உண்டு"
+          ],
+          "correct": 2,
+          "explanation": "Article 285 exempts the property of the Union from all taxes imposed by a State or by any local body, unless Parliament provides otherwise. The exemption does not depend on what the property is used for.\n\nமாநிலமோ உள்ளாட்சி அமைப்போ விதிக்கும் அனைத்து வரிகளிலிருந்தும் மத்திய அரசின் சொத்துக்கு Article 285 விலக்கு அளிக்கிறது; Parliament வேறு விதமாக வகுத்தால் தவிர. சொத்து எதற்குப் பயன்படுகிறது என்பதைப் பொறுத்து இவ்விலக்கு இல்லை.",
+          "source_ref": "POL-22 lesson pack, Lesson 3 (POL-22-L03), Inter-Governmental Tax Immunities (Article 285)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-22-a-16",
+          "topic": "POL-22",
+          "concept": "grants_immunity",
+          "qtype": "statement",
+          "question": "Consider the following statements about tax immunities:\n1. A State cannot tax electricity consumed by the Government of India or used for the railways.\n2. The exemption of a State's property and income from Union taxation extends to customs and excise duties.\nWhich of the statements given above is/are correct?\n\nவரி விலக்குகள் (tax immunities) பற்றிய கூற்றுகளைக் கவனிக்க:\n1. இந்திய அரசு பயன்படுத்தும் அல்லது railways-க்குப் பயன்படும் மின்சாரத்தின் மீது மாநிலம் வரி விதிக்க முடியாது.\n2. மாநிலத்தின் சொத்து, வருமானத்துக்கு மத்திய வரியிலிருந்து உள்ள விலக்கு, customs மற்றும் excise duties-க்கும் பொருந்தும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct (Article 287). Statement 2 is wrong: the exemption under Article 289 covers direct taxes on a State's property and income, not indirect taxes such as customs or excise duties.\n\nகூற்று 1 சரி (Article 287). கூற்று 2 தவறு: Article 289 விலக்கு மாநிலத்தின் சொத்து, வருமானம் மீதான நேரடி வரிகளுக்கு மட்டுமே; customs, excise போன்ற மறைமுக வரிகளுக்கு அல்ல.",
+          "source_ref": "POL-22 lesson pack, Lesson 3 (POL-22-L03), Inter-Governmental Tax Immunities (Articles 287–288; Article 289)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-22-a-17",
+          "topic": "POL-22",
+          "concept": "grants_immunity",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Parliament can by law tax a trade or business carried on by a State Government.\nReason (R): Under Article 289, the property and income of a State are exempt from Union taxation.\n\nகூற்று (Assertion - A): ஒரு மாநில அரசு நடத்தும் வணிகம் அல்லது தொழிலின் மீது Parliament சட்டம் மூலம் வரி விதிக்க முடியும்.\nகாரணம் (Reason - R): Article 289 படி, மாநிலத்தின் சொத்துக்கும் வருமானத்துக்கும் மத்திய வரியிலிருந்து விலக்கு உண்டு.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both are true, but the Reason is the general rule and the Assertion is the exception carved out of it; the exemption cannot be the explanation for a power to tax. The power comes from the exception in Article 289 for a State's trade or business.\n\nஇரண்டும் சரி; ஆனால் காரணம் பொது விதி; கூற்று அதிலிருந்து பிரிக்கப்பட்ட விதிவிலக்கு. விலக்கு என்பது வரி விதிக்கும் அதிகாரத்துக்கான விளக்கமாக இருக்க முடியாது. அந்த அதிகாரம், மாநிலத்தின் வணிகம் அல்லது தொழிலுக்கான Article 289-ன் விதிவிலக்கிலிருந்து வருகிறது.",
+          "source_ref": "POL-22 lesson pack, Lesson 3 (POL-22-L03), Inter-Governmental Tax Immunities (Article 289: Asymmetry Trap); Statement Trap 5",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-22-a-18",
+          "topic": "POL-22",
+          "concept": "devaswom_borrowing",
+          "qtype": "standard",
+          "question": "Under Article 290A, how much must Tamil Nadu pay every year from its Consolidated Fund to the Devaswom Fund?\n\nArticle 290A படி, தமிழ்நாடு தன் Consolidated Fund-லிருந்து Devaswom Fund-க்கு ஆண்டுதோறும் எவ்வளவு செலுத்த வேண்டும்?",
+          "options": [
+            "₹46.5 lakh / ₹46.5 லட்சம்",
+            "₹13.5 lakh / ₹13.5 லட்சம்",
+            "₹2,500 / ₹2,500",
+            "₹30 lakh / ₹30 லட்சம்"
+          ],
+          "correct": 1,
+          "explanation": "Tamil Nadu pays ₹13.5 lakh a year, for the temples in the areas that came to it from Travancore-Cochin (Kanyakumari and Shencottah). ₹46.5 lakh is what Kerala pays to the Travancore Devaswom Fund; the two figures are the usual swap.\n\nதமிழ்நாடு ஆண்டுக்கு ₹13.5 லட்சம் செலுத்துகிறது: Travancore-Cochin-லிருந்து வந்த பகுதிகளின் (கன்னியாகுமரி, செங்கோட்டை) கோயில்களுக்காக. ₹46.5 லட்சம் என்பது கேரளா Travancore Devaswom Fund-க்குச் செலுத்துவது; இவ்விரு எண்களையும் இடம் மாற்றுவதே வழக்கமான பொறி.",
+          "source_ref": "POL-22 lesson pack, Lesson 3 (POL-22-L03), Devaswom Payments (Art 290A)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-22-a-19",
+          "topic": "POL-22",
+          "concept": "devaswom_borrowing",
+          "qtype": "standard",
+          "question": "Article 291, which guaranteed Privy Purses to the former rulers of princely States, was omitted by which Amendment?\n\nமுன்னாள் சமஸ்தான மன்னர்களுக்கு Privy Purses-ஐ உறுதி செய்த Article 291 எந்தத் திருத்தத்தால் நீக்கப்பட்டது?",
+          "options": [
+            "7th Amendment Act, 1956 / 7வது திருத்தச் சட்டம், 1956",
+            "40th Amendment Act, 1976 / 40வது திருத்தச் சட்டம், 1976",
+            "26th Amendment Act, 1971 / 26வது திருத்தச் சட்டம், 1971",
+            "44th Amendment Act, 1978 / 44வது திருத்தச் சட்டம், 1978"
+          ],
+          "correct": 2,
+          "explanation": "The 26th Amendment (1971) omitted Article 291, after the Madhav Rao Scindia case. The 7th Amendment is tempting because it removed several other provisions on the old Part B States, but not the Privy Purses.\n\n26வது திருத்தம் (1971), Madhav Rao Scindia வழக்குக்குப் பின், Article 291-ஐ நீக்கியது. 7வது திருத்தம் ஈர்க்கும் விடை; பழைய Part B மாநிலங்கள் தொடர்பான வேறு பல பிரிவுகளை அது நீக்கியது; ஆனால் Privy Purses-ஐ அல்ல.",
+          "source_ref": "POL-22 lesson pack, Lesson 3 (POL-22-L03), Privy Purses (Omitted Art 291)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-22-a-20",
+          "topic": "POL-22",
+          "concept": "devaswom_borrowing",
+          "qtype": "statement",
+          "question": "Consider the following statements about borrowing powers:\n1. The Union can borrow within or outside India, within limits fixed by Parliament.\n2. A State can borrow within India and, with the Governor's permission, from abroad.\n3. A State that still owes a loan to the Centre needs the consent of the Government of India to raise a fresh loan.\nWhich of the statements given above is/are correct?\n\nகடன் வாங்கும் அதிகாரங்கள் பற்றிய கூற்றுகளைக் கவனிக்க:\n1. மத்திய அரசு, Parliament நிர்ணயிக்கும் வரம்புக்குள், இந்தியாவுக்குள்ளும் வெளியிலும் கடன் வாங்கலாம்.\n2. மாநிலம் இந்தியாவுக்குள் கடன் வாங்கலாம்; Governor அனுமதியுடன் வெளிநாட்டிலிருந்தும் வாங்கலாம்.\n3. மத்திய அரசுக்குக் கடன் பாக்கி வைத்துள்ள மாநிலம், புதிய கடன் வாங்க இந்திய அரசின் சம்மதத்தைப் பெற வேண்டும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1, 2 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 1,
+          "explanation": "Statements 1 and 3 are correct (Articles 292 and 293(3)). Statement 2 is wrong: under Article 293(1) a State can borrow only within India; no permission lets it raise a foreign loan directly.\n\nகூற்றுகள் 1, 3 சரி (Articles 292, 293(3)). கூற்று 2 தவறு: Article 293(1) படி மாநிலம் இந்தியாவுக்குள் மட்டுமே கடன் வாங்க முடியும்; எந்த அனுமதியும் அதை நேரடியாக வெளிநாட்டுக் கடன் வாங்க அனுமதிக்காது.",
+          "source_ref": "POL-22 lesson pack, Lesson 3 (POL-22-L03), Borrowing Powers (Arts 292–293); Statement Trap 4",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-22-a-21",
+          "topic": "POL-22",
+          "concept": "devaswom_borrowing",
+          "qtype": "application",
+          "question": "A State has not yet fully repaid a loan it took from the Central Government. It now wants to raise a new loan from the market. What does Article 293(3) require?\n\nஒரு மாநிலம் மத்திய அரசிடம் வாங்கிய கடனை இன்னும் முழுமையாகத் திருப்பிச் செலுத்தவில்லை. இப்போது சந்தையிலிருந்து புதிய கடன் வாங்க விரும்புகிறது. Article 293(3) என்ன கேட்கிறது?",
+          "options": [
+            "Nothing; borrowing is the State's own matter / எதுவும் இல்லை; கடன் வாங்குவது மாநிலத்தின் சொந்த விஷயம்",
+            "A resolution of the Rajya Sabha / Rajya Sabha தீர்மானம்",
+            "A recommendation of the Finance Commission / Finance Commission பரிந்துரை",
+            "The consent of the Government of India / இந்திய அரசின் சம்மதம்"
+          ],
+          "correct": 3,
+          "explanation": "While any part of a Central loan (or a loan guaranteed by the Centre) is outstanding, a State cannot raise a loan without the consent of the Government of India. This is the provision Kerala challenged in the Supreme Court in 2024, and the question was referred to a five-judge Constitution Bench.\n\nமத்திய அரசின் கடன் (அல்லது மத்திய அரசு உத்தரவாதம் அளித்த கடன்) பாக்கி இருக்கும் வரை, இந்திய அரசின் சம்மதம் இல்லாமல் மாநிலம் கடன் வாங்க முடியாது. இப்பிரிவையே கேரளா 2024-ல் Supreme Court-ல் எதிர்த்தது; அக்கேள்வி 5 நீதிபதிகள் கொண்ட Constitution Bench-க்கு அனுப்பப்பட்டது.",
+          "source_ref": "POL-22 lesson pack, Lesson 3 (POL-22-L03), Borrowing Powers (Art 293(3)); State of Kerala v. Union of India (2024)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-22-a-22",
+          "topic": "POL-22",
+          "concept": "devaswom_borrowing",
+          "qtype": "standard",
+          "question": "Minerals lying under the sea within India's Exclusive Economic Zone off the Tamil Nadu coast vest in whom under Article 297?\n\nதமிழ்நாட்டுக் கடற்கரைக்கு அப்பால், இந்தியாவின் Exclusive Economic Zone-க்குள் கடலடியில் உள்ள கனிமங்கள் Article 297 படி யாருக்குச் சொந்தம்?",
+          "options": [
+            "The State of Tamil Nadu / தமிழ்நாடு மாநிலத்துக்கு",
+            "The Union and Tamil Nadu jointly / மத்திய அரசுக்கும் தமிழ்நாட்டுக்கும் கூட்டாக",
+            "The Union / மத்திய அரசுக்கு (Union)",
+            "The coastal local bodies / கடலோர உள்ளாட்சி அமைப்புகளுக்கு"
+          ],
+          "correct": 2,
+          "explanation": "All lands, minerals and other things of value under the ocean within the territorial waters, the continental shelf and the Exclusive Economic Zone vest in the Union alone, not in the coastal States.\n\nTerritorial waters, continental shelf, Exclusive Economic Zone ஆகியவற்றுக்குள் கடலடியில் உள்ள அனைத்து நிலங்கள், கனிமங்கள், மதிப்புள்ள பொருள்கள் மத்திய அரசுக்கு மட்டுமே சொந்தம்; கடலோர மாநிலங்களுக்கு அல்ல.",
+          "source_ref": "POL-22 lesson pack, Lesson 3 (POL-22-L03), Property, EEZ, Contracts & Suits (Article 297); Statement Trap 4",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-22-a-23",
+          "topic": "POL-22",
+          "concept": "devaswom_borrowing",
+          "qtype": "tricky",
+          "question": "Under Article 299, a contract made in the exercise of the executive power of the Union must be expressed to be made by whom?\n\nArticle 299 படி, மத்திய அரசின் நிர்வாக அதிகாரத்தைப் பயன்படுத்திச் செய்யப்படும் ஒப்பந்தம் யாரால் செய்யப்படுவதாகக் குறிப்பிடப்பட வேண்டும்?",
+          "options": [
+            "The President / President",
+            "The Prime Minister / Prime Minister",
+            "The \"Union of India\" / \"Union of India\"",
+            "The Secretary of the Ministry concerned / சம்பந்தப்பட்ட அமைச்சகத்தின் Secretary"
+          ],
+          "correct": 0,
+          "explanation": "Government contracts are expressed in the name of the President (or the Governor for a State), and neither they nor the officer who signs is personally liable. \"Union of India\" is the name used for suits under Article 300, not for contracts.\n\nஅரசு ஒப்பந்தங்கள் President பெயரில் (மாநிலத்துக்கு Governor பெயரில்) செய்யப்படுகின்றன; அவர்களுக்கோ கையெழுத்திடும் அதிகாரிக்கோ தனிப்பட்ட பொறுப்பு இல்லை. \"Union of India\" என்பது Article 300-ன் கீழ் வழக்குகளுக்கான பெயர்; ஒப்பந்தங்களுக்கானது அல்ல.",
+          "source_ref": "POL-22 lesson pack, Lesson 3 (POL-22-L03), Property, EEZ, Contracts & Suits (Article 299; Article 300)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-22-a-24",
+          "topic": "POL-22",
+          "concept": "property",
+          "qtype": "standard",
+          "question": "Which Amendment removed the Right to Property from the Fundamental Rights and inserted Article 300A?\n\nசொத்துரிமையை Fundamental Rights-லிருந்து நீக்கி Article 300A-ஐச் சேர்த்த திருத்தம் எது?",
+          "options": [
+            "25th Amendment Act, 1971 / 25வது திருத்தச் சட்டம், 1971",
+            "42nd Amendment Act, 1976 / 42வது திருத்தச் சட்டம், 1976",
+            "26th Amendment Act, 1971 / 26வது திருத்தச் சட்டம், 1971",
+            "44th Amendment Act, 1978 / 44வது திருத்தச் சட்டம், 1978"
+          ],
+          "correct": 3,
+          "explanation": "The 44th Amendment (1978) deleted Article 19(1)(f) and Article 31 and inserted Article 300A in Part XII. The 26th Amendment in this lesson is about Privy Purses, not property as a right.\n\n44வது திருத்தம் (1978), Article 19(1)(f), Article 31 ஆகியவற்றை நீக்கி, Part XII-ல் Article 300A-ஐச் சேர்த்தது. இப்பாடத்தில் வரும் 26வது திருத்தம் Privy Purses பற்றியது; சொத்துரிமை பற்றியது அல்ல.",
+          "source_ref": "POL-22 lesson pack, Lesson 4 (POL-22-L04), Right to Property (Article 300A): 44th Amendment Act, 1978",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-22-a-25",
+          "topic": "POL-22",
+          "concept": "property",
+          "qtype": "statement",
+          "question": "Consider the following statements about the right to property under Article 300A:\n1. It is a constitutional right, not a Fundamental Right.\n2. It is available only to citizens of India.\n3. A person whose right is violated cannot move the Supreme Court directly under Article 32, but can approach the High Court under Article 226.\nWhich of the statements given above is/are correct?\n\nArticle 300A-ன் கீழான சொத்துரிமை பற்றிய கூற்றுகளைக் கவனிக்க:\n1. அது ஒரு constitutional right; Fundamental Right அல்ல.\n2. அது இந்தியக் குடிமக்களுக்கு மட்டுமே உண்டு.\n3. உரிமை மீறப்பட்டவர் Article 32-ன் கீழ் நேரடியாக Supreme Court-ஐ அணுக முடியாது; ஆனால் Article 226-ன் கீழ் High Court-ஐ அணுகலாம்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 2,
+          "explanation": "Statements 1 and 3 are correct. Statement 2 is wrong: Article 300A says \"no person\", so it protects every person, citizens and non-citizens alike.\n\nகூற்றுகள் 1, 3 சரி. கூற்று 2 தவறு: Article 300A \"no person\" என்று கூறுகிறது; எனவே குடிமக்கள், குடிமக்கள் அல்லாதவர்கள் என அனைவரையும் அது பாதுகாக்கிறது.",
+          "source_ref": "POL-22 lesson pack, Lesson 4 (POL-22-L04), Right to Property (Article 300A): Key Legal Characteristics; Statement Trap 6",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-22-a-26",
+          "topic": "POL-22",
+          "concept": "property",
+          "qtype": "standard",
+          "question": "In which case did the Supreme Court hold that a welfare State cannot claim adverse possession over a citizen's land taken without authority of law and compensation?\n\nசட்டத்தின் அதிகாரமும் இழப்பீடும் இன்றி எடுக்கப்பட்ட குடிமகனின் நிலத்தின் மீது ஒரு நலன்புரி அரசு adverse possession கோர முடியாது என்று Supreme Court எந்த வழக்கில் கூறியது?",
+          "options": [
+            "Kolkata Municipal Corporation v. Bimal Kumar Shah (2024)",
+            "Vidya Devi v. State of Himachal Pradesh (2020)",
+            "Jindal Stainless Ltd. v. State of Haryana (2016)",
+            "Madhav Rao Scindia v. Union of India"
+          ],
+          "correct": 1,
+          "explanation": "This is Vidya Devi (2020). Kolkata Municipal Corporation (2024) is the other Article 300A landmark, but its point is different: seven procedural sub-rights that must be followed in any acquisition.\n\nஇது Vidya Devi (2020). Kolkata Municipal Corporation (2024) என்பது Article 300A-ன் மற்றொரு முக்கியத் தீர்ப்பு; ஆனால் அதன் கருத்து வேறு: எந்தக் கையகப்படுத்தலிலும் பின்பற்ற வேண்டிய 7 procedural sub-rights.",
+          "source_ref": "POL-22 lesson pack, Lesson 4 (POL-22-L04), Right to Property (Article 300A): Vidya Devi v. State of Himachal Pradesh (2020)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-22-a-27",
+          "topic": "POL-22",
+          "concept": "property",
+          "qtype": "tricky",
+          "question": "Which of the following is NOT one of the seven procedural sub-rights under Article 300A laid down in Kolkata Municipal Corporation v. Bimal Kumar Shah (May 2024)?\n\nKolkata Municipal Corporation v. Bimal Kumar Shah (மே 2024) தீர்ப்பில் Article 300A-ன் கீழ் வகுக்கப்பட்ட 7 procedural sub-rights-ல் இல்லாதது எது?",
+          "options": [
+            "Right to notice / Notice பெறும் உரிமை",
+            "Right to be heard / Hearing (விசாரணை) உரிமை",
+            "Right to fair compensation / Fair compensation (நியாயமான இழப்பீடு) உரிமை",
+            "Right to alternative land of equal area / சம பரப்பளவுள்ள மாற்று நிலம் பெறும் உரிமை"
+          ],
+          "correct": 3,
+          "explanation": "The seven sub-rights are notice, hearing, a reasoned decision, acquisition only for a public purpose, fair compensation, an efficient timeline and conclusion of the proceedings. Alternative land is not among them; the right is to fair compensation.\n\nஏழு sub-rights: notice, hearing, reasoned decision, public purpose-க்காக மட்டுமே கையகப்படுத்தல், fair compensation, efficient timeline, நடவடிக்கைகளின் conclusion. மாற்று நிலம் இவற்றில் இல்லை; உரிமை இருப்பது நியாயமான இழப்பீட்டுக்கு.",
+          "source_ref": "POL-22 lesson pack, Lesson 4 (POL-22-L04), Right to Property (Article 300A): Kolkata Municipal Corporation v. Bimal Kumar Shah (May 2024)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-22-a-28",
+          "topic": "POL-22",
+          "concept": "property",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The property of a person cannot be taken away by a mere executive order.\nReason (R): Article 300A provides that no person shall be deprived of his property save by authority of law.\n\nகூற்று (Assertion - A): ஒருவரின் சொத்தை வெறும் நிர்வாக ஆணை (executive order) மூலம் பறிக்க முடியாது.\nகாரணம் (Reason - R): சட்டத்தின் அதிகாரம் இன்றி எந்த நபரின் சொத்தும் பறிக்கப்படக் கூடாது என்று Article 300A கூறுகிறது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true and the Reason explains the Assertion: \"authority of law\" means a valid statute, so an executive order without a law behind it cannot deprive anyone of property.\n\nஇரண்டும் சரி; காரணமே கூற்றை விளக்குகிறது: \"authority of law\" என்பது செல்லுபடியான சட்டம்; எனவே சட்டத்தின் பின்புலம் இல்லாத நிர்வாக ஆணை யாருடைய சொத்தையும் பறிக்க முடியாது.",
+          "source_ref": "POL-22 lesson pack, Lesson 4 (POL-22-L04), Right to Property (Article 300A): Key Legal Characteristics",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-22-a-29",
+          "topic": "POL-22",
+          "concept": "property",
+          "qtype": "application",
+          "question": "A foreign national owns a house in India. The government takes it over without any law authorising it. Can he rely on Article 300A?\n\nஒரு வெளிநாட்டவருக்கு இந்தியாவில் ஒரு வீடு உள்ளது. எந்தச் சட்டத்தின் அதிகாரமும் இன்றி அரசு அதை எடுத்துக்கொள்கிறது. அவர் Article 300A-ஐ நம்ப முடியுமா?",
+          "options": [
+            "No; Article 300A protects citizens only / முடியாது; Article 300A குடிமக்களை மட்டுமே பாதுகாக்கிறது",
+            "Yes; Article 300A protects any person / முடியும்; Article 300A எந்த நபரையும் பாதுகாக்கிறது",
+            "Only if his country has a treaty with India / அவர் நாட்டுக்கும் இந்தியாவுக்கும் ஒப்பந்தம் இருந்தால் மட்டும்",
+            "Only by a writ petition in the Supreme Court under Article 32 / Article 32-ன் கீழ் Supreme Court-ல் writ petition மூலம் மட்டும்"
+          ],
+          "correct": 1,
+          "explanation": "Article 300A protects \"any person\", so a non-citizen is covered, and property cannot be taken without a valid law. His remedy is the High Court under Article 226; Article 32 is not available because this is not a Fundamental Right.\n\nArticle 300A \"any person\"-ஐப் பாதுகாக்கிறது; எனவே குடிமகன் அல்லாதவரும் இதில் அடங்குவார்; செல்லுபடியான சட்டம் இன்றி சொத்தை எடுக்க முடியாது. அவருக்கான வழி Article 226-ன் கீழ் High Court; இது Fundamental Right அல்ல என்பதால் Article 32 கிடைக்காது.",
+          "source_ref": "POL-22 lesson pack, Lesson 4 (POL-22-L04), Right to Property (Article 300A): Key Legal Characteristics; Statement Trap 6",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-22-a-30",
+          "topic": "POL-22",
+          "concept": "trade",
+          "qtype": "standard",
+          "question": "Part XIII of the Constitution (freedom of trade, commerce and intercourse) was inspired by the Constitution of which country?\n\nஅரசியலமைப்பின் Part XIII (Freedom of Trade, Commerce and Intercourse) எந்த நாட்டின் அரசியலமைப்பிலிருந்து உந்துதல் பெற்றது?",
+          "options": [
+            "USA / அமெரிக்கா",
+            "Canada / கனடா",
+            "Australia / ஆஸ்திரேலியா",
+            "Ireland / அயர்லாந்து"
+          ],
+          "correct": 2,
+          "explanation": "Part XIII follows Section 92 of the Australian Constitution, with the aim of making India a single economic unit. The USA is tempting because its Inter-State Commerce Commission is the model for the authority mentioned in Article 307.\n\nPart XIII, ஆஸ்திரேலிய அரசியலமைப்பின் Section 92-ஐப் பின்பற்றுகிறது; இந்தியாவை ஒரே பொருளாதார அலகாக்குவதே நோக்கம். அமெரிக்கா ஈர்க்கும் விடை; ஏனெனில் Article 307-ல் குறிப்பிடப்படும் authority-க்கு மாதிரி அந்நாட்டின் Inter-State Commerce Commission.",
+          "source_ref": "POL-22 lesson pack, Lesson 4 (POL-22-L04), Freedom of Trade, Commerce & Intercourse (Part XIII)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-22-a-31",
+          "topic": "POL-22",
+          "concept": "trade",
+          "qtype": "conceptual",
+          "question": "The freedom of trade, commerce and intercourse declared by Article 301 applies to which trade?\n\nArticle 301 அறிவிக்கும் வணிக, வர்த்தக, போக்குவரத்துச் சுதந்திரம் எந்த வணிகத்துக்குப் பொருந்தும்?",
+          "options": [
+            "Inter-State trade only / Inter-State (மாநிலங்களுக்கு இடையிலான) வணிகத்துக்கு மட்டும்",
+            "Intra-State trade only / Intra-State (மாநிலத்துக்குள்ளான) வணிகத்துக்கு மட்டும்",
+            "Foreign trade only / வெளிநாட்டு வணிகத்துக்கு மட்டும்",
+            "Both inter-State and intra-State trade / Inter-State, Intra-State இரண்டுக்கும்"
+          ],
+          "correct": 3,
+          "explanation": "Article 301 says trade shall be free \"throughout the territory of India\", so it covers trade between States and trade within a State. \"Inter-State only\" is the common mistake because the Part is usually discussed with border taxes.\n\nArticle 301 \"இந்தியப் பகுதி முழுவதும்\" வணிகம் சுதந்திரமாக இருக்கும் என்கிறது; எனவே மாநிலங்களுக்கு இடையிலான வணிகமும் மாநிலத்துக்குள்ளான வணிகமும் அடங்கும். இப்பகுதி பெரும்பாலும் எல்லை வரிகளோடு பேசப்படுவதால் \"Inter-State மட்டும்\" என்பது வழக்கமான தவறு.",
+          "source_ref": "POL-22 lesson pack, Lesson 4 (POL-22-L04), Freedom of Trade, Commerce & Intercourse (Article 301)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-22-a-32",
+          "topic": "POL-22",
+          "concept": "trade",
+          "qtype": "standard",
+          "question": "Under Article 303(2), who may make a law giving preference to one State over another in order to deal with a scarcity of goods in any part of India?\n\nArticle 303(2) படி, இந்தியாவின் ஏதேனும் ஒரு பகுதியில் ஏற்படும் பொருள் பற்றாக்குறையைச் சமாளிக்க, ஒரு மாநிலத்துக்கு மற்றொன்றை விட முன்னுரிமை தரும் சட்டத்தை யார் இயற்றலாம்?",
+          "options": [
+            "Parliament only / Parliament மட்டும்",
+            "The State Legislature concerned only / சம்பந்தப்பட்ட State Legislature மட்டும்",
+            "Both Parliament and the State Legislatures / Parliament, State Legislatures இரண்டும்",
+            "Neither Parliament nor the State Legislatures / Parliament-உம் அல்ல; State Legislatures-உம் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Article 303 bars both Parliament and the States from preferring or discriminating between States, but the scarcity exception in clause (2) is given to Parliament alone. The States do not get it.\n\nமாநிலங்களுக்கிடையே முன்னுரிமையோ பாரபட்சமோ காட்டுவதை Article 303, Parliament-க்கும் மாநிலங்களுக்கும் தடுக்கிறது; ஆனால் clause (2)-ன் பற்றாக்குறை விதிவிலக்கு Parliament-க்கு மட்டுமே. மாநிலங்களுக்கு அது கிடையாது.",
+          "source_ref": "POL-22 lesson pack, Lesson 4 (POL-22-L04), Freedom of Trade, Commerce & Intercourse (Article 303)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-22-a-33",
+          "topic": "POL-22",
+          "concept": "trade",
+          "qtype": "application",
+          "question": "A State Government wants to introduce a Bill in its Legislature imposing reasonable restrictions on trade in the public interest under Article 304(b). Whose previous sanction is required?\n\nArticle 304(b)-ன் கீழ் பொது நலனுக்காக வணிகத்தின் மீது நியாயமான கட்டுப்பாடுகளை விதிக்கும் மசோதாவை ஒரு மாநில அரசு தன் Legislature-ல் அறிமுகப்படுத்த விரும்புகிறது. யாருடைய முன் அனுமதி தேவை?",
+          "options": [
+            "The Governor / Governor",
+            "The President / President",
+            "Parliament / Parliament",
+            "The Finance Commission / Finance Commission"
+          ],
+          "correct": 1,
+          "explanation": "The proviso to Article 304 clause b says no such Bill or amendment can be introduced or moved in a State Legislature without the previous sanction of the President. The Governor is the natural guess for a State Bill, and it is wrong here.\n\nPresident-ன் முன் அனுமதி இன்றி அத்தகைய மசோதாவையோ திருத்தத்தையோ State Legislature-ல் அறிமுகப்படுத்த முடியாது என்று Article 304 clause b-ன் proviso கூறுகிறது. மாநில மசோதா என்பதால் Governor என்று ஊகிப்பது இயல்பு; இங்கு அது தவறு.",
+          "source_ref": "POL-22 lesson pack, Lesson 4 (POL-22-L04), Freedom of Trade, Commerce & Intercourse (Article 304(b)); Statement Trap 7",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-22-a-34",
+          "topic": "POL-22",
+          "concept": "trade",
+          "qtype": "statement",
+          "question": "Consider the following statements about Jindal Stainless Ltd. v. State of Haryana:\n1. It was decided by a nine-judge Bench of the Supreme Court in 2016.\n2. It upheld the power of the States to levy a non-discriminatory entry tax.\n3. It affirmed the \"compensatory tax\" doctrine laid down in the 1962 Automobile Transport case.\nWhich of the statements given above is/are correct?\n\nJindal Stainless Ltd. v. State of Haryana பற்றிய கூற்றுகளைக் கவனிக்க:\n1. அது 2016-ல் Supreme Court-ன் 9 நீதிபதிகள் கொண்ட Bench வழங்கிய தீர்ப்பு.\n2. பாரபட்சமற்ற (non-discriminatory) entry tax விதிக்கும் மாநிலங்களின் அதிகாரத்தை அது உறுதி செய்தது.\n3. 1962 Automobile Transport வழக்கில் வகுக்கப்பட்ட \"compensatory tax\" கோட்பாட்டை அது உறுதிப்படுத்தியது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 0,
+          "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: the judgment overruled the compensatory tax doctrine of the 1962 Automobile Transport case and held that only discriminatory taxes offend Article 301.\n\nகூற்றுகள் 1, 2 சரி. கூற்று 3 தவறு: அத்தீர்ப்பு 1962 Automobile Transport வழக்கின் compensatory tax கோட்பாட்டை ரத்து செய்தது; பாரபட்சமான வரிகள் மட்டுமே Article 301-ஐ மீறும் என்றது.",
+          "source_ref": "POL-22 lesson pack, Lesson 4 (POL-22-L04), Freedom of Trade, Commerce & Intercourse (Jindal Stainless Ltd. v. State of Haryana, 2016)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-22-a-35",
+          "topic": "POL-22",
+          "concept": "trade",
+          "qtype": "statement",
+          "question": "Consider the following statements about Article 307:\n1. It empowers Parliament to appoint an authority for carrying out the purposes of Articles 301 to 304.\n2. An authority appointed under it has been functioning since 1956.\nWhich of the statements given above is/are correct?\n\nArticle 307 பற்றிய கூற்றுகளைக் கவனிக்க:\n1. Articles 301 முதல் 304 வரையிலான நோக்கங்களைச் செயல்படுத்த ஓர் authority-ஐ நியமிக்க அது Parliament-க்கு அதிகாரம் தருகிறது.\n2. அதன் கீழ் நியமிக்கப்பட்ட authority 1956 முதல் செயல்பட்டு வருகிறது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct. Statement 2 is wrong: Parliament has not appointed any such authority so far, so Article 307 remains unused.\n\nகூற்று 1 சரி. கூற்று 2 தவறு: Parliament இதுவரை அத்தகைய authority எதையும் நியமிக்கவில்லை; Article 307 பயன்படுத்தப்படாமலேயே உள்ளது.",
+          "source_ref": "POL-22 lesson pack, Lesson 4 (POL-22-L04), Freedom of Trade, Commerce & Intercourse (Article 307); Statement Trap 7",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-22-a-36",
+          "topic": "POL-22",
+          "concept": "trade",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Under Article 304(a), a State may impose on goods imported from other States the same tax that it imposes on similar goods produced within the State.\nReason (R): Article 301 makes trade free only between one State and another, not within a State.\n\nகூற்று (Assertion - A): Article 304(a) படி, மாநிலத்துக்குள் உற்பத்தியாகும் ஒத்த பொருள்களுக்கு விதிக்கும் அதே வரியை, பிற மாநிலங்களிலிருந்து வரும் பொருள்களுக்கும் மாநிலம் விதிக்கலாம்.\nகாரணம் (Reason - R): Article 301, ஒரு மாநிலத்துக்கும் மற்றொரு மாநிலத்துக்கும் இடையிலான வணிகத்தை மட்டுமே சுதந்திரமாக்குகிறது; மாநிலத்துக்குள்ளான வணிகத்தை அல்ல.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 2,
+          "explanation": "The Assertion is true: a State may tax goods from other States so long as it does not discriminate against them. The Reason is false: Article 301 covers trade throughout the territory of India, inter-State and intra-State.\n\nகூற்று சரி: பாரபட்சம் காட்டாத வரை, பிற மாநிலப் பொருள்களுக்கு மாநிலம் வரி விதிக்கலாம். காரணம் தவறு: Article 301 இந்தியப் பகுதி முழுவதிலுமான வணிகத்துக்குப் பொருந்தும்: Inter-State, Intra-State இரண்டுக்கும்.",
+          "source_ref": "POL-22 lesson pack, Lesson 4 (POL-22-L04), Freedom of Trade, Commerce & Intercourse (Article 301; Article 304(a))",
+          "label": "practice",
+          "origin": "new"
+        }
+      ]
+    }
+  ]
+}

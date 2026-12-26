@@ -1,0 +1,680 @@
+{
+  "code": "POL-24",
+  "title": "Elections, Special Provisions for Certain Classes & Official Language",
+  "paper": "p2",
+  "language": "ta",
+  "video_file": "POL-24-Elections-Classes-Language-Masterclass-V2-1080p.mp4",
+  "video_seconds": 1512,
+  "parts": [
+    {
+      "key": "POL-24-a",
+      "title": "தேர்தல்கள், சிறப்புப் பிரிவுகள் மற்றும் ஆட்சிமொழி (Elections, Special Provisions for Certain Classes, Official Language): Parts XV, XVI, XVII, Articles 325–351, Eighth Schedule",
+      "start_s": 0,
+      "end_s": 1512,
+      "concepts": [
+        {
+          "key": "elections",
+          "title": "Part XV தேர்தல்கள்: Articles 325–329A, 61வது திருத்தம் (1988), Ponnuswami (1952), நீக்கப்பட்ட Article 329A",
+          "start_s": 0,
+          "end_s": 230
+        },
+        {
+          "key": "seat_reservation",
+          "title": "Articles 330–334: SC/ST இட ஒதுக்கீடு, 104வது திருத்தம் (2019), Anglo-Indian நியமனம் காலாவதி",
+          "start_s": 230,
+          "end_s": 327
+        },
+        {
+          "key": "women106",
+          "title": "106வது திருத்தம் 2023 (Articles 330A, 332A, 334A, 239AA) மற்றும் Article 335 (82வது திருத்தம்)",
+          "start_s": 327,
+          "end_s": 429
+        },
+        {
+          "key": "identification",
+          "title": "Articles 339–342A: ஆணையங்கள், SC/ST பட்டியல் (Parliament மட்டுமே), Davinder Singh (2024), 102வது / 105வது திருத்தங்கள்",
+          "start_s": 429,
+          "end_s": 630
+        },
+        {
+          "key": "union_language",
+          "title": "Articles 343–347: Union ஆட்சிமொழி, தேசிய மொழி இல்லை, Official Languages Act 1963, Article 344 குழு, மாநில ஆட்சிமொழி",
+          "start_s": 630,
+          "end_s": 777
+        },
+        {
+          "key": "courts_language",
+          "title": "Article 348 (நீதிமன்ற மொழி, clause 2), Articles 350, 350A, 351",
+          "start_s": 777,
+          "end_s": 852
+        },
+        {
+          "key": "schedule8",
+          "title": "Eighth Schedule: 14-லிருந்து 22 மொழிகள் (21வது, 71வது, 92வது, 96வது திருத்தங்கள்)",
+          "start_s": 852,
+          "end_s": 952
+        },
+        {
+          "key": "classical",
+          "title": "11 செம்மொழிகள் (Classical Languages): தமிழ் முதல் (2004), அக்டோபர் 2024-ல் 5 புதியவை",
+          "start_s": 952,
+          "end_s": 1001
+        }
+      ],
+      "questions": [
+        {
+          "id": "POL-24-a-01",
+          "topic": "POL-24",
+          "concept": "elections",
+          "qtype": "standard",
+          "question": "Which Constitutional Amendment lowered the voting age from 21 to 18 years?\n\nவாக்களிக்கும் வயதை 21-லிருந்து 18-ஆகக் குறைத்த அரசியலமைப்புத் திருத்தம் எது?",
+          "options": [
+            "42nd Amendment (1976) / 42வது திருத்தம் (1976)",
+            "44th Amendment (1978) / 44வது திருத்தம் (1978)",
+            "61st Amendment (1988) / 61வது திருத்தம் (1988)",
+            "73rd Amendment (1992) / 73வது திருத்தம் (1992)"
+          ],
+          "correct": 2,
+          "explanation": "The 61st Amendment was passed in 1988 and took effect on 28 March 1989; it changed the age in Article 326 from 21 to 18. The 44th Amendment (1978) is tempting because it also touches elections in this lesson, but what it did was omit Article 329A.\n\n61வது திருத்தம் 1988-ல் இயற்றப்பட்டு 1989 மார்ச் 28 முதல் அமலானது; Article 326-ல் வயதை 21-லிருந்து 18-ஆக மாற்றியது. 44வது திருத்தம் (1978) இந்தப் பாடத்தில் தேர்தலோடு தொடர்புடையதால் குழப்பும்; ஆனால் அது செய்தது Article 329A-ஐ நீக்கியது.",
+          "source_ref": "POL-24 lesson pack, Lesson 1 (POL-24-L01), Article 326 (61st Constitutional Amendment Act, 1988)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-24-a-02",
+          "topic": "POL-24",
+          "concept": "elections",
+          "qtype": "statement",
+          "question": "Consider the following statements about Article 329:\n1. The validity of a law relating to the delimitation of constituencies cannot be questioned in any court.\n2. An election to Parliament can be challenged by a writ petition at any stage of the election process.\nWhich of the statements given above is/are correct?\n\nArticle 329 பற்றிய கூற்றுகளைக் கவனிக்க:\n1. தொகுதி மறுவரையறை (Delimitation) தொடர்பான சட்டத்தின் செல்லுபடியை எந்த நீதிமன்றத்திலும் கேள்வி கேட்க முடியாது.\n2. Parliament தேர்தலை, தேர்தல் செயல்முறையின் எந்தக் கட்டத்திலும் writ petition மூலம் எதிர்க்கலாம்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct: that is Article 329 clause a. Statement 2 is wrong: under clause b an election can be called in question only by an Election Petition presented after the election, not by a writ in the middle of the process.\n\nகூற்று 1 சரி: அது Article 329 clause a. கூற்று 2 தவறு: clause b படி தேர்தலை எதிர்க்க ஒரே வழி, தேர்தலுக்குப் பிறகு தாக்கல் செய்யும் Election Petition மட்டுமே; செயல்முறையின் நடுவில் writ போட முடியாது.",
+          "source_ref": "POL-24 lesson pack, Lesson 1 (POL-24-L01), Article 329(a) and 329(b)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-24-a-03",
+          "topic": "POL-24",
+          "concept": "elections",
+          "qtype": "application",
+          "question": "A Returning Officer rejects a candidate's nomination paper while the election process is under way. According to N. P. Ponnuswami v. Returning Officer, Namakkal (1952), what is the candidate's remedy?\n\nதேர்தல் செயல்முறை நடந்துகொண்டிருக்கும்போது Returning Officer ஒரு வேட்பாளரின் வேட்புமனுவை நிராகரிக்கிறார். N. P. Ponnuswami v. Returning Officer, Namakkal (1952) தீர்ப்பின்படி அந்த வேட்பாளருக்கு உள்ள பரிகாரம் என்ன?",
+          "options": [
+            "Move the High Court at once to stop the election / தேர்தலை நிறுத்த உடனே High Court-ஐ அணுகலாம்",
+            "File an Election Petition after the election is over / தேர்தல் முடிந்த பிறகு Election Petition தாக்கல் செய்யலாம்",
+            "Ask the President to cancel the rejection / நிராகரிப்பை ரத்து செய்ய President-இடம் முறையிடலாம்",
+            "Ask the State Legislature to order a fresh nomination / புதிய வேட்புமனுவுக்கு உத்தரவிட State Legislature-இடம் கோரலாம்"
+          ],
+          "correct": 1,
+          "explanation": "The Supreme Court held that once the election process has begun, courts cannot step in midway, even against the rejection of a nomination paper. The only remedy is an Election Petition after the election. Going to the High Court at once feels natural, and that is exactly what the judgment ruled out.\n\nதேர்தல் செயல்முறை தொடங்கிய பிறகு, வேட்புமனு நிராகரிப்புக்கு எதிராகக்கூட நீதிமன்றம் நடுவில் தலையிட முடியாது என்று Supreme Court தீர்ப்பளித்தது. ஒரே பரிகாரம் தேர்தலுக்குப் பிறகான Election Petition. உடனே High Court போவது இயல்பாகத் தோன்றும்; அதைத்தான் இந்தத் தீர்ப்பு மறுத்தது.",
+          "source_ref": "POL-24 lesson pack, Lesson 1 (POL-24-L01), Article 329(b), N. P. Ponnuswami v. Returning Officer, Namakkal (1952)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-24-a-04",
+          "topic": "POL-24",
+          "concept": "elections",
+          "qtype": "tricky",
+          "question": "Article 329A was inserted and later omitted. Which pair of amendments did this?\n\nArticle 329A சேர்க்கப்பட்டு, பின்னர் நீக்கப்பட்டது. இதைச் செய்த திருத்தங்களின் சரியான ஜோடி எது?",
+          "options": [
+            "Inserted by the 38th, omitted by the 42nd / 38வது திருத்தம் சேர்த்தது, 42வது திருத்தம் நீக்கியது",
+            "Inserted by the 42nd, omitted by the 44th / 42வது திருத்தம் சேர்த்தது, 44வது திருத்தம் நீக்கியது",
+            "Inserted by the 39th, omitted by the 43rd / 39வது திருத்தம் சேர்த்தது, 43வது திருத்தம் நீக்கியது",
+            "Inserted by the 39th, omitted by the 44th / 39வது திருத்தம் சேர்த்தது, 44வது திருத்தம் நீக்கியது"
+          ],
+          "correct": 3,
+          "explanation": "The 39th Amendment (1975) inserted Article 329A to put the elections of the Prime Minister and the Speaker beyond the courts; the 44th Amendment (1978) omitted it completely. The 42nd is the amendment students reach for whenever the Emergency years come up, but it is not the one here.\n\n39வது திருத்தம் (1975) Prime Minister, Speaker தேர்தல்களை நீதிமன்ற ஆய்வுக்கு அப்பால் வைக்க Article 329A-ஐச் சேர்த்தது; 44வது திருத்தம் (1978) அதை முழுமையாக நீக்கியது. Emergency காலம் என்றதும் மாணவர்கள் 42வது திருத்தத்தை நினைப்பார்கள்; ஆனால் இங்கே அது அல்ல.",
+          "source_ref": "POL-24 lesson pack, Lesson 1 (POL-24-L01), Omitted Article 329A (39th Amendment 1975, 44th Amendment 1978)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-24-a-05",
+          "topic": "POL-24",
+          "concept": "elections",
+          "qtype": "conceptual",
+          "question": "Under Articles 327 and 328, to what extent can a State Legislature make laws on elections to its own Legislature?\n\nArticles 327, 328-ன்படி ஒரு State Legislature தன் சட்டமன்றத் தேர்தல்கள் குறித்து எந்த அளவுக்குச் சட்டம் இயற்றலாம்?",
+          "options": [
+            "On every election matter, overriding Parliament's law / எல்லாத் தேர்தல் விஷயங்களிலும்; Parliament சட்டத்தையும் மீறி",
+            "Only with the previous consent of the President / President-ன் முன் ஒப்புதல் இருந்தால் மட்டும்",
+            "Only where Parliament has not made provision / Parliament சட்டம் இயற்றாத இடங்களில் மட்டும்",
+            "Not at all; only Parliament can legislate on elections / இயலவே இயலாது; தேர்தல் குறித்து Parliament மட்டுமே சட்டம் இயற்ற முடியும்"
+          ],
+          "correct": 2,
+          "explanation": "Article 327 gives Parliament the overriding power on election matters (the Representation of the People Acts of 1950 and 1951 were made under it). Article 328 lets a State Legislature fill only the space Parliament has left. \"Not at all\" goes too far: the State does have a residual power.\n\nArticle 327 தேர்தல் விஷயங்களில் மேலோங்கிய அதிகாரத்தை Parliament-க்குத் தருகிறது (RPA 1950, 1951 இதன் கீழ் இயற்றப்பட்டன). Article 328-ன்படி State Legislature, Parliament விட்டுவைத்த இடத்தை மட்டுமே நிரப்பலாம். \"இயலவே இயலாது\" என்பது மிகை: மாநிலத்துக்கு எஞ்சிய அதிகாரம் உண்டு.",
+          "source_ref": "POL-24 lesson pack, Lesson 1 (POL-24-L01), Articles 327 & 328",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-24-a-06",
+          "topic": "POL-24",
+          "concept": "elections",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): In Indira Nehru Gandhi v. Raj Narain (1975), the provision of Article 329A that shielded the Prime Minister's election from the courts was struck down.\nReason (R): Free and fair elections are part of the Basic Structure of the Constitution.\n\nகூற்று (Assertion - A): Indira Nehru Gandhi v. Raj Narain (1975) வழக்கில், Prime Minister தேர்தலை நீதிமன்ற ஆய்விலிருந்து பாதுகாத்த Article 329A விதி ரத்து செய்யப்பட்டது.\nகாரணம் (Reason - R): சுதந்திரமான, நியாயமான தேர்தல்கள் அரசியலமைப்பின் Basic Structure-ன் பகுதி.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true and the Reason is the ground of the decision: the Court struck the provision down because it violated the Basic Structure, of which free and fair elections are a part. The Article itself was later omitted by the 44th Amendment (1978).\n\nஇரண்டும் சரி; காரணமே தீர்ப்பின் அடிப்படை: சுதந்திரமான, நியாயமான தேர்தல் Basic Structure-ன் பகுதி என்பதால், அதை மீறிய விதியை நீதிமன்றம் ரத்து செய்தது. பின்னர் 44வது திருத்தம் (1978) அந்த Article-ஐயே நீக்கியது.",
+          "source_ref": "POL-24 lesson pack, Lesson 1 (POL-24-L01), Omitted Article 329A (Indira Nehru Gandhi v. Raj Narain, 1975)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-24-a-07",
+          "topic": "POL-24",
+          "concept": "seat_reservation",
+          "qtype": "standard",
+          "question": "Under Articles 330 and 332, seats are reserved for Scheduled Castes and Scheduled Tribes in which Houses?\n\nArticles 330, 332-ன் கீழ் SC, ST பிரிவினருக்கு எந்த அவைகளில் இடங்கள் ஒதுக்கப்பட்டுள்ளன?",
+          "options": [
+            "Lok Sabha and Rajya Sabha / Lok Sabha மற்றும் Rajya Sabha",
+            "Lok Sabha, Rajya Sabha and State Legislative Assemblies / Lok Sabha, Rajya Sabha மற்றும் State Legislative Assemblies",
+            "State Legislative Assemblies and Legislative Councils / State Legislative Assemblies மற்றும் Legislative Councils",
+            "Lok Sabha and State Legislative Assemblies / Lok Sabha மற்றும் State Legislative Assemblies"
+          ],
+          "correct": 3,
+          "explanation": "Article 330 covers the Lok Sabha and Article 332 the State Legislative Assemblies, in proportion to population. There is no SC/ST reservation in the Rajya Sabha or in State Legislative Councils; adding either of them is the standard trap.\n\nArticle 330 Lok Sabha-வுக்கும், Article 332 State Legislative Assemblies-க்கும், மக்கள்தொகை விகிதப்படி பொருந்தும். Rajya Sabha-விலும் State Legislative Councils-இலும் SC/ST இடஒதுக்கீடு இல்லை; அவற்றைச் சேர்த்துக் கொடுப்பதே வழக்கமான பொறி.",
+          "source_ref": "POL-24 lesson pack, Lesson 2 (POL-24-L02), Articles 330 & 332",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-24-a-08",
+          "topic": "POL-24",
+          "concept": "seat_reservation",
+          "qtype": "statement",
+          "question": "Consider the following statements about the 104th Constitutional Amendment Act, 2019:\n1. It extended the nomination of Anglo-Indian members for ten more years.\n2. It extended the reservation of seats for SCs and STs up to 25 January 2030.\nWhich of the statements given above is/are correct?\n\n104வது அரசியலமைப்புத் திருத்தச் சட்டம், 2019 பற்றிய கூற்றுகளைக் கவனிக்க:\n1. அது Anglo-Indian உறுப்பினர் நியமனத்தை மேலும் பத்து ஆண்டுகளுக்கு நீட்டித்தது.\n2. அது SC, ST இட ஒதுக்கீட்டை 2030 ஜனவரி 25 வரை நீட்டித்தது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 1,
+          "explanation": "Statement 2 is correct. Statement 1 is wrong: the 104th Amendment extended only the SC/ST seats and left the Anglo-Indian nominations out, so they lapsed on 25 January 2020. Treating both as extended together is the trap.\n\nகூற்று 2 சரி. கூற்று 1 தவறு: 104வது திருத்தம் SC/ST இடங்களை மட்டுமே நீட்டித்தது; Anglo-Indian நியமனத்தை நீட்டிக்கவில்லை, அதனால் அது 2020 ஜனவரி 25-ல் காலாவதியானது. இரண்டும் சேர்ந்து நீட்டிக்கப்பட்டன என்று நினைப்பதே பொறி.",
+          "source_ref": "POL-24 lesson pack, Lesson 2 (POL-24-L02), Article 334 (104th Constitutional Amendment Act, 2019)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-24-a-09",
+          "topic": "POL-24",
+          "concept": "seat_reservation",
+          "qtype": "tricky",
+          "question": "Which two Articles provided for the nomination of Anglo-Indians to the Lok Sabha and to a State Legislative Assembly respectively?\n\nLok Sabha-வுக்கும் State Legislative Assembly-க்கும் Anglo-Indian நியமனத்துக்கு வழி செய்த Articles முறையே எவை?",
+          "options": [
+            "Articles 330 and 332 / Articles 330 மற்றும் 332",
+            "Articles 331 and 333 / Articles 331 மற்றும் 333",
+            "Articles 334 and 335 / Articles 334 மற்றும் 335",
+            "Articles 336 and 337 / Articles 336 மற்றும் 337"
+          ],
+          "correct": 1,
+          "explanation": "Article 331 allowed 2 Anglo-Indians in the Lok Sabha and Article 333 allowed 1 in a State Assembly. Articles 330 and 332 sit right beside them but deal with SC/ST seats, and Articles 336 and 337 were the ten-year Anglo-Indian service and education concessions.\n\nArticle 331 Lok Sabha-வில் 2 Anglo-Indian-களையும், Article 333 State Assembly-யில் 1 Anglo-Indian-ஐயும் நியமிக்க வழி செய்தன. அருகிலேயே உள்ள Articles 330, 332 SC/ST இடங்களைப் பற்றியவை; Articles 336, 337 Anglo-Indian-களுக்கான பத்தாண்டுப் பணி, கல்விச் சலுகைகள்.",
+          "source_ref": "POL-24 lesson pack, Lesson 2 (POL-24-L02), Article 334 (Articles 331 and 333); Articles 336–337",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-24-a-10",
+          "topic": "POL-24",
+          "concept": "seat_reservation",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The nomination of Anglo-Indian members to the Lok Sabha lapsed on 25 January 2020.\nReason (R): The 104th Amendment (2019) extended the reservation of seats for SCs and STs in the Lok Sabha and State Assemblies up to 25 January 2030.\n\nகூற்று (Assertion - A): Lok Sabha-வுக்கான Anglo-Indian உறுப்பினர் நியமனம் 2020 ஜனவரி 25-ல் காலாவதியானது.\nகாரணம் (Reason - R): 104வது திருத்தம் (2019), Lok Sabha மற்றும் State Assemblies-இல் SC, ST இட ஒதுக்கீட்டை 2030 ஜனவரி 25 வரை நீட்டித்தது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both are true, but extending the SC/ST seats did not cause the lapse. The nominations ended because the same amendment did not extend Articles 331 and 333. The two are separate effects of one amendment, not cause and effect.\n\nஇரண்டும் சரி; ஆனால் SC/ST இடங்களை நீட்டித்ததால் நியமனம் காலாவதியாகவில்லை. அதே திருத்தம் Articles 331, 333-ஐ நீட்டிக்காததால்தான் நியமனம் முடிந்தது. இவை ஒரே திருத்தத்தின் இரு தனி விளைவுகள்; காரண-விளைவு அல்ல.",
+          "source_ref": "POL-24 lesson pack, Lesson 2 (POL-24-L02), Article 334 (104th Constitutional Amendment Act, 2019)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-24-a-11",
+          "topic": "POL-24",
+          "concept": "women106",
+          "qtype": "standard",
+          "question": "The 106th Constitutional Amendment Act, 2023 reserves one-third of the seats for women in which bodies?\n\n106வது அரசியலமைப்புத் திருத்தச் சட்டம், 2023 எந்த அவைகளில் பெண்களுக்கு மூன்றில் ஒரு பங்கு இடங்களை ஒதுக்குகிறது?",
+          "options": [
+            "Lok Sabha, State Legislative Assemblies and the Delhi Assembly / Lok Sabha, State Legislative Assemblies மற்றும் Delhi Assembly",
+            "Lok Sabha and Rajya Sabha / Lok Sabha மற்றும் Rajya Sabha",
+            "Lok Sabha, Rajya Sabha and State Legislative Assemblies / Lok Sabha, Rajya Sabha மற்றும் State Legislative Assemblies",
+            "State Legislative Assemblies and Legislative Councils / State Legislative Assemblies மற்றும் Legislative Councils"
+          ],
+          "correct": 0,
+          "explanation": "The reservation applies to the Lok Sabha (Article 330A), the State Legislative Assemblies (Article 332A) and the Assembly of the NCT of Delhi (Article 239AA). It does not apply to the Rajya Sabha or to Legislative Councils, which is why every option that names them is wrong.\n\nஇந்த ஒதுக்கீடு Lok Sabha (Article 330A), State Legislative Assemblies (Article 332A), NCT of Delhi Assembly (Article 239AA) ஆகியவற்றுக்குப் பொருந்தும். Rajya Sabha-வுக்கும் Legislative Councils-க்கும் பொருந்தாது; அவற்றைக் குறிப்பிடும் எல்லா விடைகளும் தவறு.",
+          "source_ref": "POL-24 lesson pack, Lesson 2 (POL-24-L02), 106th Constitutional Amendment Act, 2023 (Articles 330A, 332A, 239AA)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-24-a-12",
+          "topic": "POL-24",
+          "concept": "women106",
+          "qtype": "statement",
+          "question": "Consider the following statements about the 106th Constitutional Amendment Act, 2023:\n1. One-third of the seats reserved for SCs and STs are also reserved for women.\n2. Within the women's quota there is a separate sub-quota for OBC women.\n3. The seats reserved for women rotate after each delimitation.\nWhich of the statements given above is/are correct?\n\n106வது அரசியலமைப்புத் திருத்தச் சட்டம், 2023 பற்றிய கூற்றுகளைக் கவனிக்க:\n1. SC, ST-க்கு ஒதுக்கப்பட்ட இடங்களிலும் மூன்றில் ஒரு பங்கு பெண்களுக்கு ஒதுக்கப்படுகிறது.\n2. மகளிர் ஒதுக்கீட்டுக்குள் OBC பெண்களுக்குத் தனித் துணை ஒதுக்கீடு உண்டு.\n3. பெண்களுக்கு ஒதுக்கப்பட்ட தொகுதிகள் ஒவ்வொரு Delimitation-க்குப் பிறகும் சுழற்சி முறையில் மாறும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 மூன்றும்"
+          ],
+          "correct": 2,
+          "explanation": "Statements 1 and 3 are correct. Statement 2 is wrong: the amendment gives one-third within the SC/ST seats but has no separate OBC sub-quota. Because SC/ST women do get a share, students assume OBC women do too.\n\nகூற்றுகள் 1, 3 சரி. கூற்று 2 தவறு: SC/ST இடங்களுக்குள் மூன்றில் ஒரு பங்கு உண்டு; ஆனால் OBC-க்குத் தனித் துணை ஒதுக்கீடு இல்லை. SC/ST பெண்களுக்குப் பங்கு இருப்பதால் OBC பெண்களுக்கும் இருக்கும் என மாணவர்கள் ஊகிப்பதே பொறி.",
+          "source_ref": "POL-24 lesson pack, Lesson 2 (POL-24-L02), 106th Constitutional Amendment Act, 2023 (Key Features & Exam Traps)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-24-a-13",
+          "topic": "POL-24",
+          "concept": "women106",
+          "qtype": "conceptual",
+          "question": "Under Article 334A, when does the reservation of seats for women actually begin to operate?\n\nArticle 334A-ன்படி பெண்களுக்கான இட ஒதுக்கீடு நடைமுறையில் எப்போது செயல்படத் தொடங்கும்?",
+          "options": [
+            "From the day the President gave assent to the amendment / திருத்தத்துக்கு President ஒப்புதல் அளித்த நாளிலிருந்து",
+            "From the first general election held after the amendment / திருத்தத்துக்குப் பின் நடக்கும் முதல் பொதுத் தேர்தலிலிருந்து",
+            "After a delimitation based on the first Census taken after the amendment / திருத்தத்துக்குப் பின் எடுக்கப்படும் முதல் Census அடிப்படையிலான Delimitation-க்குப் பிறகு",
+            "After half of the State Legislatures ratify it / பாதி State Legislatures ஏற்பளித்த பிறகு"
+          ],
+          "correct": 2,
+          "explanation": "Article 334A ties the reservation to two steps: the first Census taken after the amendment, and then a delimitation based on it. Only after that delimitation are seats actually reserved, so \"the very next general election\" is the mistake of someone who knows the year 2023 but not the condition.\n\nArticle 334A இந்த ஒதுக்கீட்டை இரண்டு படிகளோடு இணைக்கிறது: திருத்தத்துக்குப் பின் எடுக்கப்படும் முதல் Census, பிறகு அதன் அடிப்படையிலான Delimitation. அந்த Delimitation முடிந்த பிறகே இடங்கள் ஒதுக்கப்படும்; \"அடுத்த பொதுத் தேர்தலிலேயே\" என்பது 2023 என்ற ஆண்டை மட்டும் அறிந்து நிபந்தனையை அறியாதவர் செய்யும் தவறு.",
+          "source_ref": "POL-24 lesson pack, Lesson 2 (POL-24-L02), 106th Constitutional Amendment Act, 2023, Key Features & Commencement (Article 334A)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-24-a-14",
+          "topic": "POL-24",
+          "concept": "women106",
+          "qtype": "standard",
+          "question": "For how long is the women's reservation under the 106th Amendment valid from its commencement, unless Parliament extends it by law?\n\n106வது திருத்தத்தின் கீழான மகளிர் இட ஒதுக்கீடு, Parliament சட்டம் மூலம் நீட்டிக்காவிட்டால், அமலான நாளிலிருந்து எத்தனை ஆண்டுகள் செல்லும்?",
+          "options": [
+            "10 years / 10 ஆண்டுகள்",
+            "15 years / 15 ஆண்டுகள்",
+            "20 years / 20 ஆண்டுகள்",
+            "25 years / 25 ஆண்டுகள்"
+          ],
+          "correct": 1,
+          "explanation": "Article 334A makes it valid for 15 years from commencement, and Parliament may extend it by law. Ten years is the tempting figure because SC/ST seat reservation has always been extended in blocks of ten years.\n\nArticle 334A-ன்படி அமலான நாளிலிருந்து 15 ஆண்டுகள் செல்லும்; Parliament சட்டம் மூலம் நீட்டிக்கலாம். SC/ST இட ஒதுக்கீடு எப்போதும் பத்துப் பத்து ஆண்டுகளாக நீட்டிக்கப்படுவதால் \"10 ஆண்டுகள்\" என்பது கவர்ச்சியான தவறான விடை.",
+          "source_ref": "POL-24 lesson pack, Lesson 2 (POL-24-L02), 106th Constitutional Amendment Act, 2023, Key Features & Commencement (Article 334A)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-24-a-15",
+          "topic": "POL-24",
+          "concept": "women106",
+          "qtype": "standard",
+          "question": "What did the 82nd Constitutional Amendment Act, 2000 add to Article 335?\n\n82வது அரசியலமைப்புத் திருத்தச் சட்டம், 2000 Article 335-ல் எதைச் சேர்த்தது?",
+          "options": [
+            "A fixed percentage of posts for SCs and STs in all public services / அனைத்து அரசுப் பணிகளிலும் SC, ST-க்கு நிலையான சதவீத இடங்கள்",
+            "Reservation of seats for SCs and STs in the Rajya Sabha / Rajya Sabha-வில் SC, ST-க்கு இட ஒதுக்கீடு",
+            "A separate commission for the Scheduled Tribes / Scheduled Tribes-க்குத் தனி ஆணையம்",
+            "Relaxation in qualifying marks and standards of evaluation in promotion / பதவி உயர்வில் தகுதி மதிப்பெண், மதிப்பீட்டுத் தரத்தில் தளர்வு"
+          ],
+          "correct": 3,
+          "explanation": "Article 335 says the claims of SCs and STs to public services are considered consistently with efficiency of administration. The 82nd Amendment added a proviso allowing relaxation in qualifying marks and evaluation standards in matters of promotion. It did not fix any percentage of posts.\n\nஅரசுப் பணிகளில் SC, ST உரிமைக்கோரல்கள் நிர்வாகத் திறனோடு இணங்கக் கருதப்படும் என்கிறது Article 335. 82வது திருத்தம், பதவி உயர்வில் தகுதி மதிப்பெண், மதிப்பீட்டுத் தரத்தில் தளர்வு அளிக்க ஒரு proviso சேர்த்தது. அது எந்தச் சதவீதத்தையும் நிர்ணயிக்கவில்லை.",
+          "source_ref": "POL-24 lesson pack, Lesson 2 (POL-24-L02), Article 335 (82nd Amendment Act, 2000)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-24-a-16",
+          "topic": "POL-24",
+          "concept": "identification",
+          "qtype": "standard",
+          "question": "Who headed the first Backward Classes Commission appointed under Article 340 in 1953?\n\nArticle 340-ன் கீழ் 1953-ல் அமைக்கப்பட்ட முதல் பிற்படுத்தப்பட்டோர் ஆணையத்தின் (Backward Classes Commission) தலைவர் யார்?",
+          "options": [
+            "B. P. Mandal / பி. பி. மண்டல்",
+            "Kaka Kalelkar / காகா கலேல்கர்",
+            "U. N. Dhebar / யு. என். தேபர்",
+            "Dilip Singh Bhuria / திலீப் சிங் பூரியா"
+          ],
+          "correct": 1,
+          "explanation": "Kaka Kalelkar headed the first commission (1953). B. P. Mandal headed the second (1979), which led to 27% OBC reservation. Dhebar (1960) and Bhuria (2002) headed commissions under Article 339 on Scheduled Areas and tribal welfare, a different Article.\n\nமுதல் ஆணையத்துக்கு (1953) தலைமை தாங்கியவர் Kaka Kalelkar. இரண்டாவது ஆணையம் (1979) B. P. Mandal தலைமையிலானது; அதன் விளைவே 27% OBC இட ஒதுக்கீடு. Dhebar (1960), Bhuria (2002) ஆகியோர் Article 339-ன் கீழான Scheduled Areas, பழங்குடியினர் நல ஆணையங்களின் தலைவர்கள்; அது வேறு Article.",
+          "source_ref": "POL-24 lesson pack, Lesson 3 (POL-24-L03), Articles 339 & 340",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-24-a-17",
+          "topic": "POL-24",
+          "concept": "identification",
+          "qtype": "statement",
+          "question": "Consider the following statements about the Scheduled Castes list under Article 341:\n1. The President notifies the first list for a State after consulting its Governor.\n2. The President can later add a caste to that list by issuing a fresh notification.\n3. A State Legislature can remove a caste from that list by passing a law.\nWhich of the statements given above is/are correct?\n\nArticle 341-ன் கீழான Scheduled Castes பட்டியல் பற்றிய கூற்றுகளைக் கவனிக்க:\n1. ஒரு மாநிலத்துக்கான முதல் பட்டியலை, அதன் Governor-ஐக் கலந்தாலோசித்து President அறிவிக்கிறார்.\n2. பின்னர் President புதிய அறிவிப்பு வெளியிட்டு அந்தப் பட்டியலில் ஒரு சாதியைச் சேர்க்கலாம்.\n3. State Legislature சட்டம் இயற்றி அந்தப் பட்டியலிலிருந்து ஒரு சாதியை நீக்கலாம்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 மூன்றும்"
+          ],
+          "correct": 0,
+          "explanation": "Only statement 1 is correct. Once the first list is notified, any inclusion or exclusion can be made only by Parliament by law: not by the President through a second notification, and not by a State Legislature.\n\nகூற்று 1 மட்டுமே சரி. முதல் பட்டியல் அறிவிக்கப்பட்ட பிறகு, எந்தச் சேர்ப்பும் நீக்கமும் Parliament சட்டம் மூலம் மட்டுமே முடியும்: President இரண்டாவது அறிவிப்பு மூலமும் அல்ல, State Legislature மூலமும் அல்ல.",
+          "source_ref": "POL-24 lesson pack, Lesson 3 (POL-24-L03), Articles 341 & 342 (SC & ST Lists)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-24-a-18",
+          "topic": "POL-24",
+          "concept": "identification",
+          "qtype": "standard",
+          "question": "Which earlier judgment was overruled by the seven-judge Bench in State of Punjab v. Davinder Singh (August 2024)?\n\nState of Punjab v. Davinder Singh (ஆகஸ்ட் 2024) வழக்கில் ஏழு நீதிபதிகள் அமர்வு எந்த முந்தைய தீர்ப்பை ரத்து (overrule) செய்தது?",
+          "options": [
+            "Indra Sawhney (1992) / Indra Sawhney (1992) தீர்ப்பு",
+            "N. P. Ponnuswami (1952) / N. P. Ponnuswami (1952) தீர்ப்பு",
+            "E. V. Chinnaiah (2004) / E. V. Chinnaiah (2004) தீர்ப்பு",
+            "Jaishri Laxmanrao Patil (2021) / Jaishri Laxmanrao Patil (2021) தீர்ப்பு"
+          ],
+          "correct": 2,
+          "explanation": "By 6:1 the Court overruled E. V. Chinnaiah (2004) and held that States may sub-classify the Scheduled Castes. Jaishri Laxmanrao Patil (2021) is the Maratha quota case about OBC lists; it was answered by the 105th Amendment, not overruled here.\n\n6:1 என்ற பெரும்பான்மையில் நீதிமன்றம் E. V. Chinnaiah (2004) தீர்ப்பை ரத்து செய்து, மாநிலங்கள் SC பிரிவுக்குள் உள் ஒதுக்கீடு (sub-classification) செய்யலாம் என்றது. Jaishri Laxmanrao Patil (2021) என்பது OBC பட்டியல் பற்றிய Maratha இட ஒதுக்கீட்டு வழக்கு; அதற்குப் பதில் 105வது திருத்தம், இங்கே அது overrule ஆகவில்லை.",
+          "source_ref": "POL-24 lesson pack, Lesson 3 (POL-24-L03), State of Punjab v. Davinder Singh (August 2024)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-24-a-19",
+          "topic": "POL-24",
+          "concept": "identification",
+          "qtype": "application",
+          "question": "Tamil Nadu gives a 3% internal reservation to Arunthathiyars within its 18% Scheduled Caste quota. On what footing does Davinder Singh (2024) uphold such a measure?\n\nதமிழ்நாடு தன் 18% SC ஒதுக்கீட்டுக்குள் அருந்ததியர்களுக்கு 3% உள் ஒதுக்கீடு வழங்குகிறது. Davinder Singh (2024) தீர்ப்பு இத்தகைய நடவடிக்கையை எந்த அடிப்படையில் ஏற்கிறது?",
+          "options": [
+            "A State may add new castes to the Presidential SC list / மாநிலம் President-ன் SC பட்டியலில் புதிய சாதிகளைச் சேர்க்கலாம்",
+            "Sub-classification is valid only if Parliament makes a law for that State / அந்த மாநிலத்துக்காக Parliament சட்டம் இயற்றினால் மட்டுமே உள் ஒதுக்கீடு செல்லும்",
+            "A State may sub-classify SCs on the basis of data on backwardness / பின்தங்கிய நிலை குறித்த தரவுகளின் அடிப்படையில் மாநிலம் SC பிரிவை உள் வகைப்படுத்தலாம்",
+            "The Governor may alter the SC list with the President's consent / President ஒப்புதலுடன் Governor SC பட்டியலை மாற்றலாம்"
+          ],
+          "correct": 2,
+          "explanation": "The judgment holds that States are constitutionally empowered to sub-classify the Scheduled Castes, on quantifiable data of backwardness. That is different from changing the list itself: adding or removing a caste under Article 341 remains with Parliament alone.\n\nபின்தங்கிய நிலை குறித்த அளவிடக்கூடிய தரவுகளின் அடிப்படையில் மாநிலங்கள் SC பிரிவை உள் வகைப்படுத்த அரசியலமைப்புப்படி அதிகாரம் உண்டு என்கிறது தீர்ப்பு. இது பட்டியலையே மாற்றுவதிலிருந்து வேறுபட்டது: Article 341-ன் கீழ் சாதியைச் சேர்ப்பதும் நீக்குவதும் Parliament-க்கு மட்டுமே உரியது.",
+          "source_ref": "POL-24 lesson pack, Lesson 3 (POL-24-L03), State of Punjab v. Davinder Singh (August 2024), Tamil Nadu Impact; Articles 341 & 342",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-24-a-20",
+          "topic": "POL-24",
+          "concept": "identification",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The 105th Constitutional Amendment Act, 2021 restored the power of States and Union Territories to maintain their own lists of backward classes.\nReason (R): In the Maratha quota judgment of 2021, the Supreme Court held that the 102nd Amendment had taken away the States' power to identify backward classes.\n\nகூற்று (Assertion - A): 105வது அரசியலமைப்புத் திருத்தச் சட்டம், 2021 மாநிலங்களும் Union Territories-உம் தமக்கெனத் தனி OBC பட்டியல் வைத்துக்கொள்ளும் அதிகாரத்தை மீட்டுக் கொடுத்தது.\nகாரணம் (Reason - R): 2021 Maratha இட ஒதுக்கீட்டுத் தீர்ப்பில், 102வது திருத்தம் OBC-களை அடையாளம் காணும் மாநிலங்களின் அதிகாரத்தைப் பறித்துவிட்டது என்று Supreme Court கூறியது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true and the Reason explains the Assertion: Parliament passed the 105th Amendment in direct response to that reading of the 102nd Amendment, amending Article 342A so that States could again keep their own lists.\n\nஇரண்டும் சரி; காரணம் கூற்றை விளக்குகிறது: 102வது திருத்தத்துக்கு நீதிமன்றம் அளித்த அந்த விளக்கத்துக்கு நேரடிப் பதிலாகவே Parliament 105வது திருத்தத்தை இயற்றி, Article 342A-ஐத் திருத்தி, மாநிலங்கள் மீண்டும் தம் பட்டியலை வைத்துக்கொள்ள வழி செய்தது.",
+          "source_ref": "POL-24 lesson pack, Lesson 3 (POL-24-L03), Article 342A (102nd & 105th Amendments)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-24-a-21",
+          "topic": "POL-24",
+          "concept": "union_language",
+          "qtype": "conceptual",
+          "question": "What status does Article 343 give to Hindi in the Devanagari script?\n\nDevanagari எழுத்து வடிவிலான இந்திக்கு Article 343 அளிக்கும் நிலை என்ன?",
+          "options": [
+            "The national language of India / இந்தியாவின் தேசிய மொழி (National Language)",
+            "The official language of the Union / Union-ன் ஆட்சிமொழி (Official Language)",
+            "The only language of the Supreme Court / Supreme Court-ன் ஒரே மொழி",
+            "The compulsory official language of every State / ஒவ்வொரு மாநிலத்தின் கட்டாய ஆட்சிமொழி"
+          ],
+          "correct": 1,
+          "explanation": "Article 343 makes Hindi in Devanagari script the official language of the Union. The Constitution declares no national language at all; calling Hindi the \"national language\" is the most common wrong statement on this Part.\n\nArticle 343, Devanagari எழுத்திலான இந்தியை Union-ன் Official Language ஆக்குகிறது. அரசியலமைப்பு எந்த மொழியையும் National Language என அறிவிக்கவில்லை; இந்தியை \"தேசிய மொழி\" என்பதே இந்தப் பகுதியில் மிக அதிகம் வரும் தவறான கூற்று.",
+          "source_ref": "POL-24 lesson pack, Lesson 4 (POL-24-L04), Article 343 (Official Language of Union)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-24-a-22",
+          "topic": "POL-24",
+          "concept": "union_language",
+          "qtype": "standard",
+          "question": "How is the Parliamentary Committee on Official Language under Article 344 composed?\n\nArticle 344-ன் கீழான ஆட்சிமொழிப் பாராளுமன்றக் குழு (Parliamentary Committee on Official Language) எவ்வாறு அமைகிறது?",
+          "options": [
+            "30 members: 15 from the Lok Sabha and 15 from the Rajya Sabha / 30 உறுப்பினர்கள்: Lok Sabha 15, Rajya Sabha 15",
+            "22 members: 15 from the Lok Sabha and 7 from the Rajya Sabha / 22 உறுப்பினர்கள்: Lok Sabha 15, Rajya Sabha 7",
+            "45 members: 30 from the Lok Sabha and 15 from the Rajya Sabha / 45 உறுப்பினர்கள்: Lok Sabha 30, Rajya Sabha 15",
+            "30 members: 20 from the Lok Sabha and 10 from the Rajya Sabha / 30 உறுப்பினர்கள்: Lok Sabha 20, Rajya Sabha 10"
+          ],
+          "correct": 3,
+          "explanation": "The committee has 30 MPs: 20 from the Lok Sabha and 10 from the Rajya Sabha, elected by proportional representation. The equal 15 and 15 split is the near-miss: the total is right but the shares are not.\n\nகுழுவில் 30 MP-க்கள்: Lok Sabha-விலிருந்து 20, Rajya Sabha-விலிருந்து 10; விகிதாச்சாரப் பிரதிநிதித்துவ முறையில் தேர்வு. 15, 15 என்ற சமப் பங்கீடு நெருங்கிய தவறு: மொத்தம் சரி, பங்கு தவறு.",
+          "source_ref": "POL-24 lesson pack, Lesson 4 (POL-24-L04), Article 344",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-24-a-23",
+          "topic": "POL-24",
+          "concept": "union_language",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Article 343 continued the use of English for 15 years from 1950, that is, until 1965.\n2. The Official Languages Act, 1963 allowed English to continue alongside Hindi even after 1965.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Article 343, 1950-லிருந்து 15 ஆண்டுகளுக்கு, அதாவது 1965 வரை, ஆங்கிலப் பயன்பாட்டைத் தொடர்ந்தது.\n2. Official Languages Act, 1963, 1965-க்குப் பிறகும் இந்தியோடு ஆங்கிலம் தொடர வழி செய்தது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 2,
+          "explanation": "Both are correct. The Constitution itself gave English 15 years, and Parliament then used its power to pass the Official Languages Act, 1963 (amended in 1967), which continues English indefinitely along with Hindi. The Act did not end English in 1965.\n\nஇரண்டும் சரி. அரசியலமைப்பே ஆங்கிலத்துக்கு 15 ஆண்டுகள் அளித்தது; பிறகு Parliament தன் அதிகாரத்தைப் பயன்படுத்தி Official Languages Act, 1963-ஐ (1967-ல் திருத்தம்) இயற்றியது; அது இந்தியோடு ஆங்கிலத்தைக் காலவரையின்றித் தொடர்கிறது. அந்தச் சட்டம் 1965-ல் ஆங்கிலத்தை முடிவுக்குக் கொண்டுவரவில்லை.",
+          "source_ref": "POL-24 lesson pack, Lesson 4 (POL-24-L04), Article 343 (Official Languages Act, 1963)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-24-a-24",
+          "topic": "POL-24",
+          "concept": "union_language",
+          "qtype": "application",
+          "question": "A State Legislature wants to adopt English as the State's official language, although English is not listed in the Eighth Schedule. Is this permitted under Article 345?\n\nஒரு State Legislature, Eighth Schedule-ல் இடம்பெறாத ஆங்கிலத்தைத் தன் மாநில ஆட்சிமொழியாக ஏற்க விரும்புகிறது. Article 345-ன்படி இது அனுமதிக்கப்படுமா?",
+          "options": [
+            "No; a State may adopt only a language listed in the Eighth Schedule / இல்லை; Eighth Schedule-ல் உள்ள மொழியை மட்டுமே மாநிலம் ஏற்க முடியும்",
+            "No; a State must adopt Hindi along with its regional language / இல்லை; மாநிலம் தன் வட்டார மொழியோடு இந்தியையும் ஏற்றாக வேண்டும்",
+            "Yes, but only after Parliament amends the Eighth Schedule / ஆம்; ஆனால் Parliament Eighth Schedule-ஐத் திருத்திய பிறகே",
+            "Yes; the language need not be in the Eighth Schedule / ஆம்; அந்த மொழி Eighth Schedule-ல் இருக்க வேண்டிய அவசியம் இல்லை"
+          ],
+          "correct": 3,
+          "explanation": "Article 345 lets a State Legislature adopt any language in use in the State, or Hindi. It does not require the language to be in the Eighth Schedule; English is the official language of Nagaland, Meghalaya and Arunachal Pradesh. Linking State official languages to the Eighth Schedule is the trap.\n\nArticle 345-ன்படி State Legislature, மாநிலத்தில் வழக்கிலுள்ள எந்த மொழியையும் அல்லது இந்தியையும் ஏற்கலாம். அந்த மொழி Eighth Schedule-ல் இருக்க வேண்டும் என்ற நிபந்தனை இல்லை; Nagaland, Meghalaya, Arunachal Pradesh மாநிலங்களின் ஆட்சிமொழி ஆங்கிலம். மாநில ஆட்சிமொழியை Eighth Schedule-ஓடு இணைப்பதே பொறி.",
+          "source_ref": "POL-24 lesson pack, Lesson 4 (POL-24-L04), Articles 345–347",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-24-a-25",
+          "topic": "POL-24",
+          "concept": "courts_language",
+          "qtype": "statement",
+          "question": "Consider the following statements about Article 348:\n1. Until Parliament provides otherwise, proceedings in the Supreme Court and in every High Court are in English.\n2. A Governor needs the previous consent of the President to authorise the State's official language in High Court proceedings.\n3. Hindi has been permitted in High Court proceedings in Uttar Pradesh, Madhya Pradesh, Bihar and Rajasthan.\nWhich of the statements given above is/are correct?\n\nArticle 348 பற்றிய கூற்றுகளைக் கவனிக்க:\n1. Parliament வேறு சட்டம் இயற்றும் வரை, Supreme Court மற்றும் அனைத்து High Court நடவடிக்கைகளும் ஆங்கிலத்தில் இருக்கும்.\n2. High Court நடவடிக்கைகளில் மாநில ஆட்சிமொழியை அனுமதிக்க Governor-க்கு President-ன் முன் ஒப்புதல் (previous consent) தேவை.\n3. Uttar Pradesh, Madhya Pradesh, Bihar, Rajasthan மாநில High Court நடவடிக்கைகளில் இந்தி அனுமதிக்கப்பட்டுள்ளது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 மூன்றும்"
+          ],
+          "correct": 3,
+          "explanation": "All three are correct. English is the rule under Article 348; clause 2 lets a Governor, with the President's previous consent, authorise Hindi or the State's official language in the High Court, and that route was used in the four States named.\n\nமூன்றும் சரி. Article 348-ன்படி ஆங்கிலமே பொது விதி; clause 2-ன்படி Governor, President-ன் முன் ஒப்புதலுடன், High Court-ல் இந்தியையோ மாநில ஆட்சிமொழியையோ அனுமதிக்கலாம்; குறிப்பிட்ட நான்கு மாநிலங்களில் இந்த வழி பயன்படுத்தப்பட்டது.",
+          "source_ref": "POL-24 lesson pack, Lesson 4 (POL-24-L04), Article 348 (Language of Courts & Laws), Article 348(2)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-24-a-26",
+          "topic": "POL-24",
+          "concept": "courts_language",
+          "qtype": "application",
+          "question": "Tamil Nadu wants Tamil to be used in the proceedings of the Madras High Court. What does Article 348 clause 2 require for this?\n\nMadras High Court நடவடிக்கைகளில் தமிழைப் பயன்படுத்தத் தமிழ்நாடு விரும்புகிறது. இதற்கு Article 348 clause 2 எதை வேண்டுகிறது?",
+          "options": [
+            "A resolution of the State Assembly is enough by itself / State Assembly தீர்மானம் மட்டுமே போதும்",
+            "An order of the Chief Justice of the High Court / High Court Chief Justice-ன் உத்தரவு",
+            "Authorisation by the Governor with the previous consent of the President / President-ன் முன் ஒப்புதலுடன் Governor அளிக்கும் அனுமதி",
+            "Authorisation by the Governor acting on his own / Governor தாமாகவே அளிக்கும் அனுமதி"
+          ],
+          "correct": 2,
+          "explanation": "Clause 2 needs the Governor's authorisation given with the previous consent of the President. The Tamil Nadu Assembly has passed resolutions asking for Tamil in the Madras High Court, but a resolution by itself does not change the court's language, and the Governor cannot act without the President's consent.\n\nClause 2-ன்படி President-ன் முன் ஒப்புதலுடன் Governor அனுமதி அளிக்க வேண்டும். Madras High Court-ல் தமிழ் வேண்டும் என்று Tamil Nadu Assembly தீர்மானங்கள் நிறைவேற்றியுள்ளது; ஆனால் தீர்மானம் மட்டுமே நீதிமன்ற மொழியை மாற்றாது; President ஒப்புதல் இல்லாமல் Governor-ஆலும் முடியாது.",
+          "source_ref": "POL-24 lesson pack, Lesson 4 (POL-24-L04), Article 348(2)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-24-a-27",
+          "topic": "POL-24",
+          "concept": "courts_language",
+          "qtype": "standard",
+          "question": "Article 350A, added by the 7th Amendment (1956), provides for which of the following?\n\n7வது திருத்தம் (1956) சேர்த்த Article 350A எதற்கு வழி செய்கிறது?",
+          "options": [
+            "The right to submit a grievance in any language used in the Union or a State / Union அல்லது மாநிலத்தில் வழங்கும் எந்த மொழியிலும் குறைதீர் மனு அளிக்கும் உரிமை",
+            "A directive to promote the spread of Hindi / இந்தி வளர்ச்சிக்கான வழிகாட்டுதல்",
+            "The language for communication between the Union and a State / Union–மாநிலத் தொடர்பு மொழி",
+            "Instruction in the mother tongue at the primary stage for children of linguistic minorities / மொழிச் சிறுபான்மைக் குழந்தைகளுக்குத் தொடக்கக் கல்வியில் தாய்மொழி வழிக் கல்வி"
+          ],
+          "correct": 3,
+          "explanation": "Article 350A is about mother-tongue instruction at the primary stage for children of linguistic minority groups. The grievance petition is Article 350, without the \"A\", and the directive for Hindi is Article 351; the three sit together and are easily swapped.\n\nArticle 350A, மொழிச் சிறுபான்மைக் குழந்தைகளுக்குத் தொடக்க நிலையில் தாய்மொழி வழிக் கல்வி பற்றியது. குறைதீர் மனு என்பது \"A\" இல்லாத Article 350; இந்தி வளர்ச்சி வழிகாட்டுதல் Article 351. மூன்றும் அடுத்தடுத்து இருப்பதால் எளிதில் மாறிவிடும்.",
+          "source_ref": "POL-24 lesson pack, Lesson 4 (POL-24-L04), Articles 350, 350A, 350B & 351",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-24-a-28",
+          "topic": "POL-24",
+          "concept": "schedule8",
+          "qtype": "standard",
+          "question": "Which four languages were added to the Eighth Schedule by the 92nd Amendment (2003)?\n\n92வது திருத்தம் (2003) Eighth Schedule-ல் சேர்த்த நான்கு மொழிகள் எவை?",
+          "options": [
+            "Konkani, Manipuri, Nepali and Sindhi / Konkani, Manipuri, Nepali, Sindhi",
+            "Bodo, Dogri, Manipuri and Santhali / Bodo, Dogri, Manipuri, Santhali",
+            "Bodo, Dogri, Maithili and Santhali / Bodo, Dogri, Maithili, Santhali",
+            "Bodo, Dogri, Maithili and Sindhi / Bodo, Dogri, Maithili, Sindhi"
+          ],
+          "correct": 2,
+          "explanation": "The 92nd Amendment added Bodo, Dogri, Maithili and Santhali, taking the count from 18 to 22. Manipuri came earlier with Konkani and Nepali (71st Amendment, 1992), and Sindhi earlier still (21st Amendment, 1967).\n\n92வது திருத்தம் Bodo, Dogri, Maithili, Santhali ஆகியவற்றைச் சேர்த்து எண்ணிக்கையை 18-லிருந்து 22 ஆக்கியது. Manipuri அதற்கு முன்பே Konkani, Nepali-யோடு (71வது திருத்தம், 1992) சேர்ந்தது; Sindhi அதற்கும் முன் (21வது திருத்தம், 1967).",
+          "source_ref": "POL-24 lesson pack, Lesson 4 (POL-24-L04), Eighth Schedule (22 Languages), 92nd Amendment (2003)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-24-a-29",
+          "topic": "POL-24",
+          "concept": "schedule8",
+          "qtype": "statement",
+          "question": "Consider the following statements about the Eighth Schedule:\n1. Sindhi was added by the 71st Amendment (1992).\n2. Konkani, Manipuri and Nepali were added by the 71st Amendment (1992).\n3. English is one of the 22 languages listed in it.\nWhich of the statements given above is/are correct?\n\nEighth Schedule பற்றிய கூற்றுகளைக் கவனிக்க:\n1. Sindhi மொழி 71வது திருத்தம் (1992) மூலம் சேர்க்கப்பட்டது.\n2. Konkani, Manipuri, Nepali ஆகியவை 71வது திருத்தம் (1992) மூலம் சேர்க்கப்பட்டன.\n3. அதில் உள்ள 22 மொழிகளில் ஆங்கிலமும் ஒன்று.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "2 only / 2 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 மூன்றும்"
+          ],
+          "correct": 0,
+          "explanation": "Only statement 2 is correct. Sindhi was added by the 21st Amendment (1967), not the 71st. English is not in the Eighth Schedule at all, and neither is Rajasthani.\n\nகூற்று 2 மட்டுமே சரி. Sindhi-யைச் சேர்த்தது 21வது திருத்தம் (1967); 71வது அல்ல. ஆங்கிலம் Eighth Schedule-ல் இல்லவே இல்லை; Rajasthani-யும் இல்லை.",
+          "source_ref": "POL-24 lesson pack, Lesson 4 (POL-24-L04), Eighth Schedule (22 Languages), 21st and 71st Amendments; Exam Trap (English and Rajasthani)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-24-a-30",
+          "topic": "POL-24",
+          "concept": "schedule8",
+          "qtype": "tricky",
+          "question": "Which of the following languages is NOT in the Eighth Schedule?\n\nபின்வருவனவற்றுள் Eighth Schedule-ல் இடம்பெறாத மொழி எது?",
+          "options": [
+            "Sindhi / சிந்தி",
+            "Nepali / நேபாளி",
+            "Rajasthani / ராஜஸ்தானி",
+            "Santhali / சந்தாலி"
+          ],
+          "correct": 2,
+          "explanation": "Rajasthani is not in the Eighth Schedule, and neither is English. Sindhi (21st Amendment), Nepali (71st Amendment) and Santhali (92nd Amendment) were all added later and feel less familiar, which is why they make good distractors.\n\nRajasthani Eighth Schedule-ல் இல்லை; ஆங்கிலமும் இல்லை. Sindhi (21வது திருத்தம்), Nepali (71வது திருத்தம்), Santhali (92வது திருத்தம்) ஆகியவை பின்னர் சேர்க்கப்பட்டவை; அதிகம் பழக்கமில்லாத பெயர்கள் என்பதால் குழப்பும்.",
+          "source_ref": "POL-24 lesson pack, Lesson 4 (POL-24-L04), Eighth Schedule (22 Languages), Exam Trap (English and Rajasthani)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-24-a-31",
+          "topic": "POL-24",
+          "concept": "schedule8",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The 96th Amendment (2011) did not increase the number of languages in the Eighth Schedule.\nReason (R): The 96th Amendment only changed the name \"Oriya\" to \"Odia\".\n\nகூற்று (Assertion - A): 96வது திருத்தம் (2011) Eighth Schedule-ல் உள்ள மொழிகளின் எண்ணிக்கையை உயர்த்தவில்லை.\nகாரணம் (Reason - R): 96வது திருத்தம் \"Oriya\" என்ற பெயரை \"Odia\" என மாற்றியது மட்டுமே.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true and the Reason explains the Assertion. The count went from 14 to 22 through three amendments (the 21st, 71st and 92nd); the 96th was a renaming and added nothing, so the number stayed at 22.\n\nஇரண்டும் சரி; காரணம் கூற்றை விளக்குகிறது. எண்ணிக்கை 14-லிருந்து 22 ஆனது மூன்று திருத்தங்களால் (21வது, 71வது, 92வது); 96வது திருத்தம் பெயர் மாற்றம் மட்டுமே, எதையும் சேர்க்கவில்லை; எனவே எண்ணிக்கை 22-லேயே நின்றது.",
+          "source_ref": "POL-24 lesson pack, Lesson 4 (POL-24-L04), Eighth Schedule (22 Languages), 96th Amendment (2011)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-24-a-32",
+          "topic": "POL-24",
+          "concept": "classical",
+          "qtype": "standard",
+          "question": "Which language was the first to be declared a Classical Language of India, and in which year?\n\nஇந்தியாவின் முதல் செம்மொழியாக (Classical Language) அறிவிக்கப்பட்ட மொழி எது, எந்த ஆண்டு?",
+          "options": [
+            "Sanskrit, 2004 / சமஸ்கிருதம், 2004",
+            "Tamil, 2004 / தமிழ், 2004",
+            "Tamil, 2005 / தமிழ், 2005",
+            "Kannada, 2008 / கன்னடம், 2008"
+          ],
+          "correct": 1,
+          "explanation": "Tamil was declared the first Classical Language in 2004. Sanskrit followed in 2005, so pairing Sanskrit with 2004 or Tamil with 2005 swaps the two neighbours. Kannada and Telugu came in 2008.\n\nதமிழ் 2004-ல் முதல் செம்மொழியாக அறிவிக்கப்பட்டது. சமஸ்கிருதம் 2005-ல் வந்தது; சமஸ்கிருதத்தை 2004-ஓடும் தமிழை 2005-ஓடும் இணைப்பது அடுத்தடுத்த இரண்டையும் மாற்றுவதாகும். கன்னடமும் தெலுங்கும் 2008-ல்.",
+          "source_ref": "POL-24 lesson pack, Lesson 4 (POL-24-L04), 11 Classical Languages of India",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-24-a-33",
+          "topic": "POL-24",
+          "concept": "classical",
+          "qtype": "tricky",
+          "question": "Which of the following was NOT among the five languages given Classical status in October 2024?\n\n2024 அக்டோபரில் செம்மொழி அந்தஸ்து பெற்ற ஐந்து மொழிகளில் இடம்பெறாதது எது?",
+          "options": [
+            "Marathi / மராத்தி",
+            "Pali / பாலி",
+            "Bengali / வங்காளி",
+            "Odia / ஒடியா"
+          ],
+          "correct": 3,
+          "explanation": "The five of October 2024 were Marathi, Pali, Prakrit, Assamese and Bengali. Odia was already a Classical Language from 2014, the sixth and last of the earlier group.\n\n2024 அக்டோபரின் ஐந்து மொழிகள்: மராத்தி, பாலி, பிராகிருதம், அசாமி, வங்காளி. ஒடியா 2014-லேயே செம்மொழி ஆனது; முந்தைய குழுவின் ஆறாவதும் கடைசியுமான மொழி.",
+          "source_ref": "POL-24 lesson pack, Lesson 4 (POL-24-L04), 11 Classical Languages of India",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-24-a-34",
+          "topic": "POL-24",
+          "concept": "classical",
+          "qtype": "standard",
+          "question": "After the additions of October 2024, how many Classical Languages does India have?\n\n2024 அக்டோபர் சேர்ப்புகளுக்குப் பிறகு இந்தியாவில் மொத்தம் எத்தனை செம்மொழிகள் உள்ளன?",
+          "options": [
+            "6 / 6 மொழிகள்",
+            "11 / 11 மொழிகள்",
+            "14 / 14 மொழிகள்",
+            "22 / 22 மொழிகள்"
+          ],
+          "correct": 1,
+          "explanation": "Six languages had the status up to 2014 and five were added in October 2024, giving 11. The number 22 belongs to the Eighth Schedule and 14 to the original Eighth Schedule of 1950; neither counts Classical Languages.\n\n2014 வரை ஆறு மொழிகளுக்கு இந்த அந்தஸ்து இருந்தது; 2024 அக்டோபரில் ஐந்து சேர்ந்து 11 ஆனது. 22 என்பது Eighth Schedule-ன் எண்ணிக்கை; 14 என்பது 1950 மூல Eighth Schedule-ன் எண்ணிக்கை; இரண்டும் செம்மொழிகளின் எண்ணிக்கை அல்ல.",
+          "source_ref": "POL-24 lesson pack, Lesson 4 (POL-24-L04), 11 Classical Languages of India; Eighth Schedule (22 Languages)",
+          "label": "practice",
+          "origin": "new"
+        }
+      ]
+    }
+  ]
+}

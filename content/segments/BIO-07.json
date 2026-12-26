@@ -1,0 +1,554 @@
+{
+  "code": "BIO-07",
+  "title": "Biomolecules, Vitamins and Nutrition",
+  "paper": "p2",
+  "language": "ta",
+  "video_file": "BIO-07-Biomolecules-Vitamins-Nutrition-Masterclass-V2-1080p.mp4",
+  "video_seconds": 1124,
+  "parts": [
+    {
+      "key": "BIO-07-a",
+      "title": "Biomolecules, Vitamins and Nutrition",
+      "start_s": 0,
+      "end_s": 1124,
+      "concepts": [
+        {
+          "key": "carbohydrates",
+          "title": "Carbohydrates: glucose (blood sugar), Glycogenesis, Monosaccharides / Oligosaccharides / Polysaccharides, Cellulose roughage",
+          "start_s": 0,
+          "end_s": 137
+        },
+        {
+          "key": "proteins_lipids",
+          "title": "Proteins (Kwashiorkor, Marasmus) மற்றும் Lipids (Fats, Oils, saturated fats, Blubber)",
+          "start_s": 137,
+          "end_s": 261
+        },
+        {
+          "key": "fat_vitamins",
+          "title": "Vitamins கண்டுபிடிப்பு (Hopkins, Funk), Fat soluble vitamins A, D, E, K, Hypervitaminosis",
+          "start_s": 261,
+          "end_s": 380
+        },
+        {
+          "key": "water_vitamins",
+          "title": "Water soluble vitamins: B Complex (B1 முதல் B12 வரை) மற்றும் Vitamin C, Balanced diet",
+          "start_s": 380,
+          "end_s": 523
+        },
+        {
+          "key": "skin_macro",
+          "title": "Human Skin மூன்று layers (Epidermis, Dermis, Hypodermis) மற்றும் 7 Macronutrient minerals",
+          "start_s": 523,
+          "end_s": 667
+        },
+        {
+          "key": "trace_water",
+          "title": "Micronutrient trace minerals (Fe, F, Zn, Cu, I, Mn, Cr, Co) மற்றும் உடலின் Water balance",
+          "start_s": 667,
+          "end_s": 791
+        },
+        {
+          "key": "adulteration",
+          "title": "Food Adulteration table, ISI Mark மற்றும் AGMARK",
+          "start_s": 791,
+          "end_s": 887
+        },
+        {
+          "key": "diseases",
+          "title": "Diseases வகைப்பாடு: Congenital vs Acquired, Communicable vs Non Communicable",
+          "start_s": 887,
+          "end_s": 986
+        }
+      ],
+      "questions": [
+        {
+          "id": "BIO-07-a-01",
+          "topic": "BIO-07",
+          "concept": "carbohydrates",
+          "qtype": "standard",
+          "question": "Extra glucose in the blood is converted into glycogen in the liver. What is this process called?\n\nஇரத்தத்தில் உள்ள கூடுதல் glucose, liver-ல் glycogen-ஆக மாற்றப்படுகிறது. இந்த process-ன் பெயர் என்ன?",
+          "options": [
+            "Glycolysis",
+            "Hydrolysis",
+            "Glycogenesis",
+            "Oxidation"
+          ],
+          "correct": 2,
+          "explanation": "The conversion of extra glucose into glycogen in the liver is Glycogenesis. Oxidation is the tempting wrong answer because the lesson also talks of glucose being oxidised, but oxidation breaks glucose down to CO2 and water to release energy; it does not store it.\n\nகூடுதல் glucose, liver-ல் glycogen-ஆக மாறுவதே Glycogenesis. Oxidation என்பது ஏமாற்றும் தவறான விடை: பாடத்தில் glucose oxidise ஆவதும் சொல்லப்படுகிறது, ஆனால் oxidation என்பது glucose-ஐ CO2 மற்றும் தண்ணீராக உடைத்து energy தருவது; சேமித்து வைப்பது அல்ல.",
+          "source_ref": "BIO-07 learning package fact 24 [GV Kaksha Biology p.72]; BIO-07 narration block_001",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-07-a-02",
+          "topic": "BIO-07",
+          "concept": "carbohydrates",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Monosaccharides such as glucose and fructose are simple sugars that cannot be hydrolysed further.\n2. Cellulose is a polysaccharide and has a sweet taste.\n3. Raffinose is a trisaccharide.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Glucose, fructose போன்ற Monosaccharides என்பவை மேலும் hydrolyse செய்ய முடியாத simple sugars ஆகும்.\n2. Cellulose என்பது ஒரு Polysaccharide; அது இனிப்புச் சுவை கொண்டது.\n3. Raffinose என்பது ஒரு Trisaccharide ஆகும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1, 2 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 1,
+          "explanation": "Statements 1 and 3 are correct: monosaccharides cannot be hydrolysed further, and raffinose is the trisaccharide named in the lesson. Statement 2 is wrong in one detail: cellulose is indeed a polysaccharide, but polysaccharides (cellulose, glycogen, starch) are non-sugars and do not taste sweet.\n\nகூற்று 1, 3 சரி: Monosaccharides-ஐ மேலும் hydrolyse செய்ய முடியாது; Raffinose என்பது பாடத்தில் சொல்லப்பட்ட Trisaccharide. கூற்று 2-ல் ஒரே ஒரு விவரம் தவறு: Cellulose ஒரு Polysaccharide என்பது சரி, ஆனால் Polysaccharides (Cellulose, Glycogen, Starch) non-sugars; அவற்றுக்கு இனிப்புச் சுவை இல்லை.",
+          "source_ref": "BIO-07 learning package fact 23, 26, 28 [GV Kaksha Biology p.72]; BIO-07 narration block_001",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-07-a-03",
+          "topic": "BIO-07",
+          "concept": "carbohydrates",
+          "qtype": "tricky",
+          "question": "What role does cellulose play in the human diet?\n\nமனிதனின் உணவில் Cellulose என்ன பங்கு வகிக்கிறது?",
+          "options": [
+            "It is not digested and acts as roughage / அது செரிக்கப்படுவதில்லை; roughage-ஆகச் செயல்படுகிறது",
+            "It is digested to glucose and gives instant energy / அது glucose-ஆகச் செரிக்கப்பட்டு உடனடி energy தருகிறது",
+            "It is stored in the liver as reserve food / அது liver-ல் reserve food-ஆகச் சேமிக்கப்படுகிறது",
+            "It is the sugar that circulates in blood / அது இரத்தத்தில் சுற்றும் sugar ஆகும்"
+          ],
+          "correct": 0,
+          "explanation": "Cellulose of the plant cell wall is digested by ruminants such as the cow and goat, but not by human beings, so for us it is only roughage. The trap is to treat every carbohydrate as an energy source: glucose gives the energy and glycogen is the liver store, not cellulose.\n\nPlant cell wall-ல் உள்ள Cellulose-ஐ மாடு, ஆடு போன்ற ruminants செரிக்கும்; மனிதனால் செரிக்க முடியாது. எனவே நமக்கு அது roughage மட்டுமே. எல்லா carbohydrate-ம் energy தரும் என்று நினைப்பதுதான் பொறி: energy தருவது glucose, liver-ல் சேமிக்கப்படுவது glycogen; cellulose அல்ல.",
+          "source_ref": "BIO-07 learning package fact 29 [GV Kaksha Biology p.72]; BIO-07 narration block_001",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-07-a-04",
+          "topic": "BIO-07",
+          "concept": "carbohydrates",
+          "qtype": "standard",
+          "question": "Which is the sweetest of all sugars, found in fruit juice and honey?\n\nபழச்சாறு மற்றும் தேனில் காணப்படும், எல்லா sugars-லும் மிக இனிப்பானது எது?",
+          "options": [
+            "Glucose",
+            "Sucrose",
+            "Lactose",
+            "D-Fructose"
+          ],
+          "correct": 3,
+          "explanation": "D-Fructose is the sweetest of all sugars and is found in fruit juice and honey. Sucrose, the table sugar, is the tempting wrong answer; on hydrolysis it only gives glucose and fructose, and it is fructose that is the sweetest.\n\nD-Fructose தான் எல்லா sugars-லும் மிக இனிப்பானது; அது பழச்சாறு, தேன் ஆகியவற்றில் உள்ளது. நாம் பயன்படுத்தும் சர்க்கரையான Sucrose ஏமாற்றும் தவறான விடை; அது hydrolysis-ல் glucose, fructose ஆகப் பிரியும்; அவற்றில் மிக இனிப்பானது fructose தான்.",
+          "source_ref": "BIO-07 learning package fact 25, 27 [GV Kaksha Biology p.72]; BIO-07 narration block_001",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-07-a-05",
+          "topic": "BIO-07",
+          "concept": "proteins_lipids",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Kwashiorkor occurs in children between 1 and 5 years of age.\n2. Marasmus occurs in children below 1 year of age.\n3. Both Kwashiorkor and Marasmus are caused by deficiency of fats.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Kwashiorkor என்பது 1 முதல் 5 வயது வரையுள்ள குழந்தைகளுக்கு வருகிறது.\n2. Marasmus என்பது 1 வயதுக்குட்பட்ட குழந்தைகளுக்கு வருகிறது.\n3. Kwashiorkor, Marasmus இரண்டும் fats குறைபாட்டால் வருகின்றன.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 0,
+          "explanation": "Statements 1 and 2 give the correct age groups: Kwashiorkor between 1 and 5 years, Marasmus below 1 year. Statement 3 is wrong because both are protein deficiency diseases; deficiency of fat is taught as causing dry skin and weight loss.\n\nகூற்று 1, 2 சரியான வயது வரம்புகளைச் சொல்கின்றன: Kwashiorkor 1 முதல் 5 வயது, Marasmus 1 வயதுக்குக் கீழ். கூற்று 3 தவறு: இரண்டும் protein குறைபாட்டு நோய்கள்; fat குறைபாட்டால் வருவது dry skin மற்றும் எடை குறைவு என்றே பாடம் சொல்கிறது.",
+          "source_ref": "BIO-07 learning package fact 35, 36, 46 [GV Kaksha Biology p.73]; BIO-07 narration block_002",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-07-a-06",
+          "topic": "BIO-07",
+          "concept": "proteins_lipids",
+          "qtype": "application",
+          "question": "A three-year-old child has thin hands and legs but a swollen, protruding belly. Which deficiency disease does this picture match?\n\nமூன்று வயதுக் குழந்தை ஒன்றுக்குக் கை, கால்கள் மெலிந்தும், வயிறு வீங்கி முன்னே தள்ளியும் உள்ளது. இது எந்தக் குறைபாட்டு நோயின் அடையாளம்?",
+          "options": [
+            "Marasmus",
+            "Kwashiorkor",
+            "Beriberi",
+            "Scurvy"
+          ],
+          "correct": 1,
+          "explanation": "Slim hands and legs with a protruding stomach in a child between 1 and 5 years is Kwashiorkor, a protein deficiency disease. Marasmus is the near miss: it is also a protein deficiency disease, but it is seen below 1 year and shows loosened muscles, not a swollen belly.\n\n1 முதல் 5 வயதுக்குள் உள்ள குழந்தைக்கு மெலிந்த கை கால்களும் முன்தள்ளிய வயிறும் இருந்தால் அது protein குறைபாட்டு நோயான Kwashiorkor. Marasmus தான் குழப்பும் விடை: அதுவும் protein குறைபாடுதான், ஆனால் 1 வயதுக்குக் கீழ் வரும்; அதில் தசைகள் தளர்ந்து போகும், வயிறு வீங்காது.",
+          "source_ref": "BIO-07 learning package fact 35, 36 [GV Kaksha Biology p.73]; BIO-07 narration block_002",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-07-a-07",
+          "topic": "BIO-07",
+          "concept": "proteins_lipids",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Fats provide about twice the energy that carbohydrates provide.\nReason (R): Fat that remains under the skin prevents the loss of heat from the body.\n\nகூற்று (Assertion - A): Carbohydrates தரும் energy-யைப் போல் சுமார் இரு மடங்கு energy-யை Fats தருகின்றன.\nகாரணம் (Reason - R): தோலுக்கு அடியில் இருக்கும் fat, உடலிலிருந்து வெப்பம் வெளியேறுவதைத் தடுக்கிறது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both are true functions of lipids taught in the lesson: they give twice the energy of carbohydrates, and the layer under the skin stops heat loss. But one does not explain the other. Insulation is a separate job of fat; it is not the reason fat is energy rich.\n\nஇரண்டும் பாடத்தில் சொல்லப்பட்ட lipids-ன் உண்மையான பணிகள்: carbohydrates-ஐ விட இரு மடங்கு energy தருவது, தோலுக்கு அடியில் இருந்து வெப்ப இழப்பைத் தடுப்பது. ஆனால் ஒன்று மற்றொன்றுக்குக் காரணம் அல்ல. வெப்பக் காப்பு என்பது fat-ன் தனிப் பணி; fat அதிக energy தருவதற்கு அது காரணம் அல்ல.",
+          "source_ref": "BIO-07 learning package fact 44, 45 [GV Kaksha Biology p.73]; BIO-07 narration block_002",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-07-a-08",
+          "topic": "BIO-07",
+          "concept": "proteins_lipids",
+          "qtype": "conceptual",
+          "question": "Which element is present in proteins but is not listed for fats (lipids)?\n\nProteins-ல் இருந்து, Fats (Lipids)-ல் குறிப்பிடப்படாத தனிமம் எது?",
+          "options": [
+            "Carbon / கார்பன்",
+            "Hydrogen / ஹைட்ரஜன்",
+            "Nitrogen / நைட்ரஜன்",
+            "Oxygen / ஆக்ஸிஜன்"
+          ],
+          "correct": 2,
+          "explanation": "Proteins are compounds of carbon, hydrogen, oxygen, nitrogen and sulphur, while fats are compounds of carbon, hydrogen and oxygen only. So nitrogen marks out a protein. Carbon, hydrogen and oxygen are common to both.\n\nProteins என்பவை carbon, hydrogen, oxygen, nitrogen, sulphur ஆகியவற்றின் சேர்மங்கள்; Fats-ல் carbon, hydrogen, oxygen மட்டுமே உள்ளன. எனவே nitrogen தான் protein-ஐ வேறுபடுத்துகிறது. Carbon, hydrogen, oxygen மூன்றும் இரண்டிலும் பொதுவானவை.",
+          "source_ref": "BIO-07 learning package fact 31, 32, 37 [GV Kaksha Biology p.73]; BIO-07 narration block_002",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-07-a-09",
+          "topic": "BIO-07",
+          "concept": "fat_vitamins",
+          "qtype": "standard",
+          "question": "Who coined the term \"vitamin\"?\n\n\"Vitamin\" என்ற சொல்லை உருவாக்கியவர் யார்?",
+          "options": [
+            "Casimir Funk",
+            "F. G. Hopkins",
+            "Louis Pasteur",
+            "Robert Hooke"
+          ],
+          "correct": 0,
+          "explanation": "The term vitamin was coined by C. Funk. F. G. Hopkins is the tempting wrong answer: he is credited with first discovering vitamins, not with naming them. Discovery and naming belong to two different people.\n\nVitamin என்ற சொல்லை உருவாக்கியவர் C. Funk. F. G. Hopkins ஏமாற்றும் தவறான விடை: அவர் vitamins-ஐ முதலில் கண்டுபிடித்தவர், பெயர் வைத்தவர் அல்ல. கண்டுபிடித்தவரும் பெயர் சூட்டியவரும் வெவ்வேறு நபர்கள்.",
+          "source_ref": "BIO-07 learning package fact 49 [GV Kaksha Biology p.74]; BIO-07 narration block_003",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-07-a-10",
+          "topic": "BIO-07",
+          "concept": "fat_vitamins",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Vitamins A, D, E and K are fat soluble.\n2. Vitamins are a rich source of calories for the body.\n3. Vitamin K is synthesised in our colon by bacteria.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Vitamin A, D, E, K ஆகியவை fat soluble vitamins ஆகும்.\n2. Vitamins உடலுக்கு அதிக calories தரும் மூலமாகும்.\n3. Vitamin K நம் colon-ல் bacteria-வால் உற்பத்தி செய்யப்படுகிறது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 2,
+          "explanation": "Statements 1 and 3 are correct: A, D, E and K are the fat soluble group, and vitamin K is made in the colon by bacteria. Statement 2 is wrong: vitamins provide no calories; they only regulate the chemical reactions of metabolism.\n\nகூற்று 1, 3 சரி: A, D, E, K ஆகியவை fat soluble; Vitamin K, colon-ல் bacteria-வால் உருவாகிறது. கூற்று 2 தவறு: vitamins எந்த calories-ம் தருவதில்லை; அவை metabolism-ன் chemical reactions-ஐ ஒழுங்குபடுத்த மட்டுமே செய்கின்றன.",
+          "source_ref": "BIO-07 learning package fact 52, 54, 56 [GV Kaksha Biology p.74]; BIO-07 narration block_003",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-07-a-11",
+          "topic": "BIO-07",
+          "concept": "fat_vitamins",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Water soluble vitamins normally do not show hypervitaminosis.\nReason (R): The excess of water soluble vitamins is normally excreted through urine.\n\nகூற்று (Assertion - A): Water soluble vitamins பொதுவாக Hypervitaminosis-ஐ ஏற்படுத்துவதில்லை.\nகாரணம் (Reason - R): Water soluble vitamins-ன் கூடுதல் அளவு பொதுவாக சிறுநீர் வழியாக வெளியேறிவிடுகிறது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true and the reason is the cause. Hypervitaminosis comes from excess intake of a vitamin; with vitamins B and C the excess leaves the body in urine, so it does not build up. Fat soluble vitamins are different, which is why hypervitaminosis A and D are listed.\n\nஇரண்டும் சரி; காரணமே கூற்றை விளக்குகிறது. ஒரு vitamin அளவுக்கு மீறி உடலில் சேர்வதால் Hypervitaminosis வருகிறது; Vitamin B, C ஆகியவற்றின் கூடுதல் அளவு சிறுநீரில் வெளியேறுவதால் அவை உடலில் தேங்குவதில்லை. Fat soluble vitamins அப்படி அல்ல; அதனால்தான் Hypervitaminosis A, D பட்டியலில் உள்ளன.",
+          "source_ref": "BIO-07 learning package fact 57 (also 2, 10) [GV Kaksha Biology p.74]; BIO-07 narration block_003",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-07-a-12",
+          "topic": "BIO-07",
+          "concept": "fat_vitamins",
+          "qtype": "tricky",
+          "question": "Deficiency of which vitamin leads to bleeding diathesis, a failure of normal blood clotting?\n\nஎந்த vitamin குறைபாடு, இரத்தம் உறையாமல் போகும் bleeding diathesis-ஐ ஏற்படுத்துகிறது?",
+          "options": [
+            "Vitamin A (Retinol)",
+            "Vitamin D (Cholecalciferol)",
+            "Vitamin E (Tocopherol)",
+            "Vitamin K (Phylloquinone)"
+          ],
+          "correct": 3,
+          "explanation": "Bleeding diathesis is the deficiency disease of vitamin K (Phylloquinone). Vitamin E is the usual wrong pick because its deficiency is also a blood condition, but that one is mild hemolytic anemia in infants, not a clotting failure.\n\nBleeding diathesis என்பது Vitamin K (Phylloquinone) குறைபாட்டு நோய். Vitamin E வழக்கமான தவறான தேர்வு; அதன் குறைபாடும் இரத்தம் சார்ந்ததுதான், ஆனால் அது குழந்தைகளில் வரும் mild hemolytic anemia; இரத்தம் உறையாமை அல்ல.",
+          "source_ref": "BIO-07 learning package fact 11, 12 [GV Kaksha Biology p.71]; BIO-07 narration block_003",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-07-a-13",
+          "topic": "BIO-07",
+          "concept": "water_vitamins",
+          "qtype": "standard",
+          "question": "Beriberi is caused by the deficiency of which vitamin?\n\nBeriberi எந்த vitamin குறைபாட்டால் ஏற்படுகிறது?",
+          "options": [
+            "Vitamin B2 (Riboflavin)",
+            "Vitamin B1 (Thiamine)",
+            "Vitamin B3 (Niacin)",
+            "Vitamin B12 (Cyanocobalamin)"
+          ],
+          "correct": 1,
+          "explanation": "Beriberi is the deficiency disease of vitamin B1, Thiamine, whose source in the lesson is rice bran. Vitamin B3 is the tempting wrong answer, but Niacin deficiency gives Pellagra. The B numbers are easy to swap, so fix B1 with Beriberi.\n\nBeriberi என்பது Vitamin B1 (Thiamine) குறைபாட்டு நோய்; பாடத்தில் அதன் source rice bran. Vitamin B3 ஏமாற்றும் தவறான விடை; Niacin குறைபாட்டால் வருவது Pellagra. B எண்களை மாற்றிப் போடுவது எளிது; B1 என்றால் Beriberi என்று நினைவில் வையுங்கள்.",
+          "source_ref": "BIO-07 learning package fact 3, 4 [GV Kaksha Biology p.71]; BIO-07 narration block_004",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-07-a-14",
+          "topic": "BIO-07",
+          "concept": "water_vitamins",
+          "qtype": "standard",
+          "question": "A diet lacking Ascorbic Acid leads to which disease?\n\nAscorbic Acid இல்லாத உணவு எந்த நோயை ஏற்படுத்தும்?",
+          "options": [
+            "Rickets",
+            "Night blindness",
+            "Scurvy",
+            "Pellagra"
+          ],
+          "correct": 2,
+          "explanation": "Ascorbic Acid is vitamin C, found in citrus fruits and fresh foods, and its deficiency disease is Scurvy. The question hides the vitamin behind its chemical name; Rickets belongs to vitamin D and night blindness to vitamin A.\n\nAscorbic Acid என்பது Vitamin C; அது citrus பழங்களிலும் fresh foods-லும் உள்ளது; அதன் குறைபாட்டு நோய் Scurvy. கேள்வி vitamin-ஐ அதன் chemical name-ல் மறைத்துக் கேட்கிறது; Rickets என்பது Vitamin D-க்கும், Night blindness என்பது Vitamin A-க்கும் உரியவை.",
+          "source_ref": "BIO-07 learning package fact 9 (also 2, 10) [GV Kaksha Biology p.71]; BIO-07 narration block_004",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-07-a-15",
+          "topic": "BIO-07",
+          "concept": "water_vitamins",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Vitamin B12 (Cyanocobalamin) contains cobalt.\n2. Pellagra is caused by deficiency of Vitamin B3 (Niacin).\n3. Folic Acid is the chemical name of Vitamin B6.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Vitamin B12 (Cyanocobalamin)-ல் cobalt உள்ளது.\n2. Pellagra என்பது Vitamin B3 (Niacin) குறைபாட்டால் வருகிறது.\n3. Folic Acid என்பது Vitamin B6-ன் chemical name ஆகும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1, 2 மட்டும்",
+            "1 only / 1 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 0,
+          "explanation": "Statements 1 and 2 are correct: B12 contains cobalt, and Niacin (B3) deficiency causes Pellagra. Statement 3 changes only the number: Folic Acid is vitamin B9, while vitamin B6 is Pyridoxine.\n\nகூற்று 1, 2 சரி: B12-ல் cobalt உள்ளது; Niacin (B3) குறைபாடு Pellagra-வை ஏற்படுத்துகிறது. கூற்று 3-ல் எண் மட்டும் மாற்றப்பட்டுள்ளது: Folic Acid என்பது Vitamin B9; Vitamin B6 என்பது Pyridoxine.",
+          "source_ref": "BIO-07 learning package fact 4, 5, 7, 56 [GV Kaksha Biology p.71, 74]; BIO-07 narration block_004",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-07-a-16",
+          "topic": "BIO-07",
+          "concept": "water_vitamins",
+          "qtype": "tricky",
+          "question": "Megaloblastic anaemia is listed as the deficiency disease of which pair of vitamins?\n\nMegaloblastic anaemia எந்த இரு vitamins-ன் குறைபாட்டு நோயாகக் குறிப்பிடப்படுகிறது?",
+          "options": [
+            "Vitamin B1 and Vitamin B2",
+            "Vitamin B9 and Vitamin B12",
+            "Vitamin B3 and Vitamin B5",
+            "Vitamin B6 and Vitamin B7"
+          ],
+          "correct": 1,
+          "explanation": "Megaloblastic anaemia appears against both vitamin B9 (Folic Acid) and vitamin B12 (Cyanocobalamin); excess folic acid may even mask the symptoms of B12 deficiency. Vitamin B6 is the near miss because its deficiency also shows anemia, but with peripheral neuropathy and not the megaloblastic type.\n\nMegaloblastic anaemia என்பது Vitamin B9 (Folic Acid), Vitamin B12 (Cyanocobalamin) இரண்டுக்கும் எதிரே குறிப்பிடப்படுகிறது; கூடுதல் folic acid, B12 குறைபாட்டின் அறிகுறிகளை மறைக்கவும் கூடும். Vitamin B6 குழப்பும் விடை: அதன் குறைபாட்டிலும் anemia உண்டு, ஆனால் அது peripheral neuropathy-யுடன் வருவது; megaloblastic வகை அல்ல.",
+          "source_ref": "BIO-07 learning package fact 5, 7, 8 [GV Kaksha Biology p.71]; BIO-07 narration block_004",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-07-a-17",
+          "topic": "BIO-07",
+          "concept": "skin_macro",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. The protein keratin stiffens epidermal tissue to form fingernails.\n2. The hypodermis is made up of adipose tissue.\n3. Mineral nutrients constitute about 40% of the total body weight.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Keratin என்ற protein, epidermal tissue-வை இறுக்கி விரல் நகங்களை உருவாக்குகிறது.\n2. Hypodermis என்பது adipose tissue-வால் ஆனது.\n3. Mineral nutrients உடலின் மொத்த எடையில் சுமார் 40% ஆகும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்"
+          ],
+          "correct": 3,
+          "explanation": "Statements 1 and 2 are correct: keratin forms the fingernails and the hypodermis is adipose (fat) tissue. Statement 3 is wrong only in the figure: minerals make up about 4% of the total body weight, not 40%.\n\nகூற்று 1, 2 சரி: keratin நகங்களை உருவாக்குகிறது; hypodermis என்பது adipose (fat) tissue. கூற்று 3-ல் எண் மட்டும் தவறு: minerals உடலின் மொத்த எடையில் சுமார் 4% மட்டுமே; 40% அல்ல.",
+          "source_ref": "BIO-07 learning package fact 61, 62, 71 [GV Kaksha Biology p.74, 75]; BIO-07 narration block_005",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-07-a-18",
+          "topic": "BIO-07",
+          "concept": "skin_macro",
+          "qtype": "tricky",
+          "question": "Tetany and rickets are given as the deficiency diseases of which two macronutrient minerals?\n\nTetany மற்றும் Rickets எந்த இரு Macronutrient minerals-ன் குறைபாட்டு நோய்களாகக் கொடுக்கப்பட்டுள்ளன?",
+          "options": [
+            "Sodium and Potassium / சோடியம், பொட்டாசியம்",
+            "Sulphur and Magnesium / சல்ஃபர், மெக்னீசியம்",
+            "Calcium and Phosphorus / கால்சியம், பாஸ்பரஸ்",
+            "Sodium and Chlorine / சோடியம், குளோரின்"
+          ],
+          "correct": 2,
+          "explanation": "Both calcium and phosphorus build bone, and the lesson gives tetany and rickets as the deficiency disease of each. Sodium and potassium are the tempting pair because they also act on muscle and nerve, but their deficiency shows as cramps, nervous disorder and paralysis.\n\nCalcium, Phosphorus இரண்டும் எலும்பை உருவாக்குகின்றன; இரண்டின் குறைபாட்டு நோயாகவும் பாடம் Tetany மற்றும் Rickets-ஐச் சொல்கிறது. Sodium, Potassium ஏமாற்றும் ஜோடி: அவையும் தசை, நரம்பு செயல்பாட்டில் பங்கு வகிக்கின்றன; ஆனால் அவற்றின் குறைபாடு cramps, நரம்புக் கோளாறு, paralysis ஆக வெளிப்படும்.",
+          "source_ref": "BIO-07 learning package fact 75, 76, 77, 78 [GV Kaksha Biology p.75]; BIO-07 narration block_005",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-07-a-19",
+          "topic": "BIO-07",
+          "concept": "skin_macro",
+          "qtype": "conceptual",
+          "question": "Which layer of the human skin is made up of epithelial cells and contains no blood vessels?\n\nமனிதத் தோலின் எந்த layer, epithelial cells-ஆல் ஆனது மற்றும் blood vessels இல்லாதது?",
+          "options": [
+            "Epidermis",
+            "Dermis",
+            "Hypodermis",
+            "Both Dermis and Hypodermis / Dermis, Hypodermis இரண்டும்"
+          ],
+          "correct": 0,
+          "explanation": "The epidermis, the top layer, is made of epithelial cells and has no blood vessels. The dermis below it is the layer that gives elasticity and resists wrinkling and sagging, and the hypodermis is adipose tissue.\n\nமேல் layer ஆன Epidermis, epithelial cells-ஆல் ஆனது; அதில் blood vessels இல்லை. அதன் கீழுள்ள Dermis தோலுக்கு elasticity தந்து சுருக்கம், தொய்வு ஆகியவற்றைத் தடுக்கிறது; Hypodermis என்பது adipose tissue.",
+          "source_ref": "BIO-07 learning package fact 60, 61, 62 [GV Kaksha Biology p.74]; BIO-07 narration block_005",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-07-a-20",
+          "topic": "BIO-07",
+          "concept": "trace_water",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Deficiency of cobalt in the diet can lead to anaemia.\nReason (R): Cobalt is needed for the synthesis of vitamin B12 and the formation of red blood cells.\n\nகூற்று (Assertion - A): உணவில் cobalt குறைந்தால் anaemia ஏற்படலாம்.\nகாரணம் (Reason - R): Vitamin B12 உற்பத்திக்கும் red blood cells உருவாக்கத்துக்கும் cobalt தேவை.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true and the reason explains the assertion. Cobalt goes into vitamin B12 and into the making of red blood cells, so too little cobalt means too few healthy red cells, which is anaemia. Iron deficiency also causes anaemia, but through haemoglobin.\n\nஇரண்டும் சரி; காரணம் கூற்றை விளக்குகிறது. Cobalt, Vitamin B12 உற்பத்திக்கும் red blood cells உருவாக்கத்துக்கும் பயன்படுகிறது; எனவே cobalt குறைந்தால் ஆரோக்கியமான red cells குறையும்; அதுவே anaemia. Iron குறைபாடும் anaemia தரும், ஆனால் அது haemoglobin வழியாக.",
+          "source_ref": "BIO-07 learning package fact 86 (also 81) [GV Kaksha Biology p.76]; BIO-07 narration block_006",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-07-a-21",
+          "topic": "BIO-07",
+          "concept": "trace_water",
+          "qtype": "tricky",
+          "question": "Mottling of teeth is caused by:\n\nபற்களில் mottling (கறை படிதல்) ஏற்படக் காரணம்:",
+          "options": [
+            "Deficiency of fluorine / Fluorine குறைபாடு",
+            "Excess of fluorine / Fluorine அதிகமாதல்",
+            "Deficiency of calcium / Calcium குறைபாடு",
+            "Excess of iodine / Iodine அதிகமாதல்"
+          ],
+          "correct": 1,
+          "explanation": "Fluorine gives resistance to tooth decay, and its deficiency gives weak teeth; but when it is present in excess it causes mottling of teeth. The trap is the direction: mottling is from too much fluorine, not too little.\n\nFluorine பல் சொத்தையைத் தடுக்கிறது; அது குறைந்தால் பற்கள் பலவீனமாகும்; ஆனால் அது அளவுக்கு மீறினால் பற்களில் mottling ஏற்படும். பொறி திசையில்தான் உள்ளது: mottling வருவது fluorine அதிகமானால்; குறைந்தால் அல்ல.",
+          "source_ref": "BIO-07 learning package fact 82, 83 [GV Kaksha Biology p.76]; BIO-07 narration block_006",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-07-a-22",
+          "topic": "BIO-07",
+          "concept": "trace_water",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Iodine is needed for the production of thyroxine, and its deficiency causes goitre.\n2. About two-thirds of the water in the human body lies outside the cells, in tissue fluid and blood plasma.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Thyroxine உற்பத்திக்கு iodine தேவை; அதன் குறைபாடு Goitre-ஐ ஏற்படுத்துகிறது.\n2. மனித உடலில் உள்ள நீரில் சுமார் மூன்றில் இரண்டு பங்கு cells-க்கு வெளியே, tissue fluid மற்றும் blood plasma-வில் உள்ளது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "1 only / 1 மட்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 2,
+          "explanation": "Statement 1 is correct: iodine makes thyroxine, and its deficiency disease is goitre. Statement 2 reverses the shares: two-thirds of the body water is inside the cells, and only one-third is outside, in tissue fluid and blood plasma.\n\nகூற்று 1 சரி: iodine, thyroxine-ஐ உருவாக்குகிறது; அதன் குறைபாட்டு நோய் Goitre. கூற்று 2 பங்குகளைத் தலைகீழாக்குகிறது: உடல் நீரில் மூன்றில் இரண்டு பங்கு cells-க்கு உள்ளே உள்ளது; மூன்றில் ஒரு பங்கு மட்டுமே வெளியே, tissue fluid மற்றும் blood plasma-வில் உள்ளது.",
+          "source_ref": "BIO-07 learning package fact 84, 87 [GV Kaksha Biology p.76]; BIO-07 narration block_006",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-07-a-23",
+          "topic": "BIO-07",
+          "concept": "adulteration",
+          "qtype": "standard",
+          "question": "Which adulterant is commonly mixed in haldi (turmeric) powder?\n\nHaldi (மஞ்சள்) தூளில் பொதுவாகக் கலக்கப்படும் adulterant எது?",
+          "options": [
+            "Metanil yellow",
+            "Argemone oil",
+            "Saccharin",
+            "Lead chromate"
+          ],
+          "correct": 3,
+          "explanation": "Haldi powder is adulterated with lead chromate. Metanil yellow is the tempting wrong answer because it is also a yellow colour, but it is the adulterant of pulses. Argemone oil goes into edible oils and saccharin into sweets.\n\nHaldi தூளில் கலக்கப்படுவது lead chromate. Metanil yellow ஏமாற்றும் தவறான விடை; அதுவும் மஞ்சள் நிறம்தான், ஆனால் அது pulses-ல் கலக்கப்படுவது. Argemone oil, edible oils-லும்; saccharin, sweets-லும் கலக்கப்படுகின்றன.",
+          "source_ref": "BIO-07 learning package fact 90, 91, 92 [GV Kaksha Biology p.77]; BIO-07 narration block_007",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-07-a-24",
+          "topic": "BIO-07",
+          "concept": "adulteration",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Pulses are adulterated with metanil yellow.\n2. Black pepper is adulterated with papaya seeds.\n3. Edible oils are adulterated with vanaspati.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Pulses-ல் metanil yellow கலப்படம் செய்யப்படுகிறது.\n2. Black pepper-ல் papaya seeds கலப்படம் செய்யப்படுகிறது.\n3. Edible oils-ல் vanaspati கலப்படம் செய்யப்படுகிறது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 1,
+          "explanation": "Statements 1 and 2 are correct pairs. Statement 3 moves an adulterant to the wrong food: vanaspati (with animal fats) is the adulterant of ghee, while edible oils are adulterated with argemone oil.\n\nகூற்று 1, 2 சரியான ஜோடிகள். கூற்று 3 ஒரு adulterant-ஐத் தவறான உணவுடன் சேர்க்கிறது: vanaspati (மற்றும் animal fats) என்பது ghee-ல் கலக்கப்படுவது; edible oils-ல் கலக்கப்படுவது argemone oil.",
+          "source_ref": "BIO-07 learning package fact 90, 91, 92 [GV Kaksha Biology p.77]; BIO-07 narration block_007",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-07-a-25",
+          "topic": "BIO-07",
+          "concept": "diseases",
+          "qtype": "standard",
+          "question": "Down's syndrome, Klinefelter's syndrome and Turner's syndrome are congenital diseases caused by:\n\nDown's syndrome, Klinefelter's syndrome, Turner's syndrome ஆகிய congenital diseases எதனால் ஏற்படுகின்றன?",
+          "options": [
+            "A single gene mutation / ஒற்றை gene mutation",
+            "Environmental factors / சுற்றுச்சூழல் காரணிகள்",
+            "Chromosomal aberrations / Chromosomal aberrations (குரோமோசோம் பிறழ்வுகள்)",
+            "Pathogenic micro-organisms / நோய்க்கிருமிகள்"
+          ],
+          "correct": 2,
+          "explanation": "These three syndromes come from chromosomal aberrations. Single gene mutation is the tempting wrong answer, but that group holds alkaptonuria, phenylketonuria, albinism, sickle-cell anaemia, haemophilia and colour blindness. Micro-organisms cause communicable diseases, which are acquired, not congenital.\n\nஇந்த மூன்று syndromes-ம் chromosomal aberrations-ஆல் வருகின்றன. Single gene mutation ஏமாற்றும் தவறான விடை; அந்தப் பிரிவில் alkaptonuria, phenylketonuria, albinism, sickle-cell anaemia, haemophilia, colour blindness ஆகியவை உள்ளன. Micro-organisms ஏற்படுத்துவது communicable diseases; அவை acquired, congenital அல்ல.",
+          "source_ref": "BIO-07 learning package fact 95, 96, 99, 100 [GV Kaksha Biology p.77]; BIO-07 narration block_008",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-07-a-26",
+          "topic": "BIO-07",
+          "concept": "diseases",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Haemophilia and colour blindness are congenital diseases caused by a single gene mutation.\n2. Cleft palate and harelip, being present from birth, are transmitted to the children of the affected person.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Haemophilia, colour blindness ஆகியவை single gene mutation-ஆல் வரும் congenital diseases ஆகும்.\n2. Cleft palate, harelip ஆகியவை பிறப்பிலேயே இருப்பதால், பாதிக்கப்பட்டவரின் குழந்தைகளுக்கும் கடத்தப்படுகின்றன.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct. Statement 2 is wrong: cleft palate and harelip are congenital, but they are caused by environmental factors, and such abnormalities, unlike gene and chromosome induced defects, are not transmitted to the children. Present from birth does not mean inherited.\n\nகூற்று 1 சரி. கூற்று 2 தவறு: cleft palate, harelip ஆகியவை congenital தான், ஆனால் அவை environmental factors-ஆல் வருபவை; gene, chromosome காரணமான குறைபாடுகளைப் போல் இவை குழந்தைகளுக்குக் கடத்தப்படுவதில்லை. பிறப்பிலேயே இருப்பது என்பதற்கு மரபு வழி வருவது என்று பொருள் அல்ல.",
+          "source_ref": "BIO-07 learning package fact 94, 95, 97 [GV Kaksha Biology p.77]; BIO-07 narration block_008",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-07-a-27",
+          "topic": "BIO-07",
+          "concept": "diseases",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Albinism is an acquired disease.\nReason (R): Acquired diseases are those that develop after birth.\n\nகூற்று (Assertion - A): Albinism என்பது ஒரு acquired disease ஆகும்.\nகாரணம் (Reason - R): Acquired diseases என்பவை பிறந்த பிறகு உருவாகும் நோய்கள் ஆகும்.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 3,
+          "explanation": "The assertion is false: albinism is a congenital disease, present from birth and caused by a single gene mutation. The reason is a true definition: acquired diseases develop after birth and are further divided into communicable and non-communicable.\n\nகூற்று தவறு: albinism என்பது பிறப்பிலேயே இருக்கும், single gene mutation-ஆல் வரும் congenital disease. காரணம் சரியான வரையறை: acquired diseases பிறந்த பிறகு உருவாகின்றன; அவை communicable, non-communicable என மேலும் இரண்டாகப் பிரிக்கப்படுகின்றன.",
+          "source_ref": "BIO-07 learning package fact 94, 95, 98 [GV Kaksha Biology p.77]; BIO-07 narration block_008",
+          "label": "practice",
+          "origin": "new"
+        }
+      ]
+    }
+  ]
+}

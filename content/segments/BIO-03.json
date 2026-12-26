@@ -1,0 +1,428 @@
+{
+  "code": "BIO-03",
+  "title": "Plant Kingdom",
+  "paper": "p2",
+  "language": "ta",
+  "video_file": "BIO-03-Plant-Kingdom-Masterclass-V2-1080p.mp4",
+  "video_seconds": 870,
+  "parts": [
+    {
+      "key": "BIO-03-a",
+      "title": "Plant Kingdom",
+      "start_s": 0,
+      "end_s": 870,
+      "concepts": [
+        {
+          "key": "plantae_overview",
+          "title": "Kingdom Plantae பொது அம்சங்கள்; Cryptogamae vs Phanerogamae",
+          "start_s": 0,
+          "end_s": 88
+        },
+        {
+          "key": "thallophyta",
+          "title": "Thallophyta: algae, differentiated structure இல்லை; Spirogyra, Ulothrix, Cladophora, Ulva, Chara",
+          "start_s": 88,
+          "end_s": 182
+        },
+        {
+          "key": "bryophyta",
+          "title": "Bryophyta: 2வது division, root மற்றும் shoot differentiation-ன் தொடக்கம்; Funaria, Marchantia",
+          "start_s": 182,
+          "end_s": 273
+        },
+        {
+          "key": "pteridophyta",
+          "title": "Pteridophyta: roots, stems, leaves-ன் proper differentiation; Marsilea, ferns, horsetails",
+          "start_s": 273,
+          "end_s": 372
+        },
+        {
+          "key": "gymnosperms",
+          "title": "Phanerogamae மற்றும் Gymnosperms: naked seeds; pines, deodar, Cycas",
+          "start_s": 372,
+          "end_s": 462
+        },
+        {
+          "key": "angiosperms",
+          "title": "Angiosperms: flowers, fruits, seeds; Cotyledons",
+          "start_s": 462,
+          "end_s": 553
+        },
+        {
+          "key": "dicot_monocot",
+          "title": "Dicots vs Monocots: cotyledons, root system, leaf venation, எடுத்துக்காட்டுகள்",
+          "start_s": 553,
+          "end_s": 654
+        },
+        {
+          "key": "animalia_porifera",
+          "title": "Kingdom Animalia அம்சங்கள், body symmetry, Phylum Porifera (sponges)",
+          "start_s": 654,
+          "end_s": 753
+        }
+      ],
+      "questions": [
+        {
+          "id": "BIO-03-a-01",
+          "topic": "BIO-03",
+          "concept": "plantae_overview",
+          "qtype": "statement",
+          "question": "Consider the following statements about Kingdom Plantae:\n1. All plants are autotrophic, with chloroplast in their cells.\n2. The cell wall of plants is made up of chitin.\n3. Phanerogams are plants that produce seeds for reproduction.\nWhich of the statements given above is/are correct?\n\nKingdom Plantae பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. அனைத்து plants-உம் autotrophic; அவற்றின் cells-ல் chloroplast உண்டு.\n2. Plants-ன் cell wall, chitin-ஆல் ஆனது.\n3. Phanerogams என்பவை reproduction-க்காக seeds உருவாக்கும் plants.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 1,
+          "explanation": "Statements 1 and 3 are correct. Statement 2 changes one word: the cell wall of plants is made up of cellulose. Chitin is the cell wall material of most fungi, the kingdom recalled at the start of this lesson, which is why the swap is tempting.\n\nகூற்றுகள் 1, 3 சரி. கூற்று 2-ல் ஒரே ஒரு சொல் மாற்றப்பட்டுள்ளது: plants-ன் cell wall, cellulose-ஆல் ஆனது. Chitin என்பது பெரும்பாலான Fungi-ன் cell wall பொருள்; இந்தப் பாடத்தின் தொடக்கத்திலேயே Fungi நினைவூட்டப்படுவதால்தான் இந்த மாற்றம் ஏமாற்றுகிறது.",
+          "source_ref": "BIO-03 learning package, fact 4 (GV Kaksha Biology p.17), facts 7 and 8, and fact 14 (p.18); BIO-03 narration block_001",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-03-a-02",
+          "topic": "BIO-03",
+          "concept": "plantae_overview",
+          "qtype": "conceptual",
+          "question": "What is the basic difference between Cryptogams and Phanerogams?\n\nCryptogams-க்கும் Phanerogams-க்கும் உள்ள அடிப்படை வேறுபாடு என்ன?",
+          "options": [
+            "Cryptogams reproduce by seeds, Phanerogams by spores / Cryptogams seeds மூலம், Phanerogams spores மூலம் reproduce ஆகின்றன",
+            "Cryptogams are heterotrophic, Phanerogams are autotrophic / Cryptogams heterotrophic, Phanerogams autotrophic",
+            "Cryptogams have a cell wall, Phanerogams do not / Cryptogams-க்கு cell wall உண்டு, Phanerogams-க்கு இல்லை",
+            "Cryptogams reproduce by spores, Phanerogams by seeds / Cryptogams spores மூலம், Phanerogams seeds மூலம் reproduce ஆகின்றன"
+          ],
+          "correct": 3,
+          "explanation": "Cryptogams, the plants with hidden reproductive parts, produce spores instead of seeds; Phanerogams produce seeds. The reversed option is the tempting one. Nutrition and cell wall do not separate the two: all plants are autotrophic and have a cellulose cell wall.\n\nமறைந்த reproductive parts கொண்ட Cryptogams, seeds-க்குப் பதிலாக spores உருவாக்குகின்றன; Phanerogams seeds உருவாக்குகின்றன. இதைத் தலைகீழாகச் சொல்லும் விடைதான் ஏமாற்றும். Nutrition, cell wall ஆகியவை இவ்விரண்டையும் பிரிப்பதில்லை: அனைத்து plants-உம் autotrophic, cellulose cell wall கொண்டவை.",
+          "source_ref": "BIO-03 learning package, fact 9 to 11 (GV Kaksha Biology p.17) and fact 14 (p.18); BIO-03 narration block_001",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-03-a-03",
+          "topic": "BIO-03",
+          "concept": "thallophyta",
+          "qtype": "standard",
+          "question": "Thallophyta, the first division of the plant kingdom, consists of:\n\nPlant kingdom-ன் முதல் division ஆன Thallophyta-வில் அடங்குபவை எவை?",
+          "options": [
+            "Red, green and brown algae / Red, green மற்றும் brown algae",
+            "Ferns and horsetails / Ferns மற்றும் horsetails",
+            "Pines and deodar / Pines மற்றும் deodar",
+            "Wheat, maize and rice / Wheat, maize மற்றும் rice"
+          ],
+          "correct": 0,
+          "explanation": "Thallophyta is made up of the red, green and brown algae, which do not have much differentiated structure. Ferns and horsetails are the tempting wrong answer because they are also cryptogams, but they belong to Pteridophyta, the third division.\n\nThallophyta என்பது red, green, brown algae-ஐக் கொண்டது; இவற்றுக்குப் பெரிய differentiated structure இல்லை. Ferns, horsetails-உம் Cryptogams என்பதால் ஏமாற்றும்; ஆனால் அவை மூன்றாவது division ஆன Pteridophyta-வைச் சேர்ந்தவை.",
+          "source_ref": "BIO-03 learning package, fact 18 to 20 (GV Kaksha Biology p.18) and fact 27; BIO-03 narration block_002",
+          "label": "practice",
+          "origin": "rewritten:Q-BIO-03-09"
+        },
+        {
+          "id": "BIO-03-a-04",
+          "topic": "BIO-03",
+          "concept": "thallophyta",
+          "qtype": "tricky",
+          "question": "Which one of the following is NOT an example of Thallophyta?\n\nபின்வருவனவற்றில் Thallophyta-வின் எடுத்துக்காட்டு அல்லாதது எது?",
+          "options": [
+            "Cladophora",
+            "Chara",
+            "Cycas",
+            "Ulothrix"
+          ],
+          "correct": 2,
+          "explanation": "Cycas is a gymnosperm, a seed-producing plant. Its name sounds much like Chara, which is the trap. The examples of Thallophyta are Spirogyra, Ulothrix, Cladophora, Ulva and Chara.\n\nCycas என்பது seeds உருவாக்கும் Gymnosperm. அதன் பெயர் Chara போல ஒலிப்பதுதான் பொறி. Thallophyta-வின் எடுத்துக்காட்டுகள்: Spirogyra, Ulothrix, Cladophora, Ulva, Chara.",
+          "source_ref": "BIO-03 learning package, fact 21 (GV Kaksha Biology p.18) and fact 31; BIO-03 narration block_002",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-03-a-05",
+          "topic": "BIO-03",
+          "concept": "bryophyta",
+          "qtype": "standard",
+          "question": "Funaria and Marchantia are examples of which division of the plant kingdom?\n\nFunaria, Marchantia ஆகியவை plant kingdom-ன் எந்த division-க்கு எடுத்துக்காட்டுகள்?",
+          "options": [
+            "Thallophyta",
+            "Bryophyta",
+            "Pteridophyta",
+            "Gymnosperms"
+          ],
+          "correct": 1,
+          "explanation": "Funaria and Marchantia are bryophytes, the second division of the plant kingdom. Pteridophyta is the tempting wrong answer: its examples are Marsilea, ferns and horsetails, and Marsilea is easily mixed up with Marchantia.\n\nFunaria, Marchantia ஆகியவை plant kingdom-ன் இரண்டாவது division ஆன Bryophyta-வைச் சேர்ந்தவை. Pteridophyta ஏமாற்றும் விடை: அதன் எடுத்துக்காட்டுகள் Marsilea, ferns, horsetails; Marsilea-வை Marchantia-வுடன் குழப்பிக்கொள்வது எளிது.",
+          "source_ref": "BIO-03 learning package, fact 22 to 24 (GV Kaksha Biology p.18) and fact 27; BIO-03 narration block_003",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-03-a-06",
+          "topic": "BIO-03",
+          "concept": "bryophyta",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Bryophyta is the second division of the plant kingdom.\nReason (R): Bryophytes are cryptogams, so they reproduce by spores and not by seeds.\n\nகூற்று (Assertion - A): Bryophyta என்பது plant kingdom-ன் இரண்டாவது division.\nகாரணம் (Reason - R): Bryophytes என்பவை Cryptogams; எனவே அவை seeds மூலம் அல்ல, spores மூலம் reproduce ஆகின்றன.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both are true. But reproducing by spores is common to all three groups of cryptogams, thallophytes and pteridophytes included, so it cannot be the reason why Bryophyta comes second. The reason is a true fact that does not explain the assertion.\n\nஇரண்டும் சரி. ஆனால் spores மூலம் reproduce ஆவது thallophytes, pteridophytes உட்பட மூன்று Cryptogams பிரிவுகளுக்கும் பொதுவானது; எனவே Bryophyta இரண்டாவது இடத்தில் இருப்பதற்கு அது காரணம் ஆகாது. காரணம் சரியான fact; ஆனால் கூற்றை விளக்கவில்லை.",
+          "source_ref": "BIO-03 learning package, fact 11 (GV Kaksha Biology p.17), fact 13 and fact 22 (p.18); BIO-03 narration block_003",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-03-a-07",
+          "topic": "BIO-03",
+          "concept": "pteridophyta",
+          "qtype": "conceptual",
+          "question": "Which division of the plant kingdom has proper differentiation of roots, stems and leaves, yet is still a cryptogam that reproduces by spores?\n\nRoots, stems, leaves ஆகியவற்றின் proper differentiation இருந்தும், spores மூலம் reproduce ஆகும் Cryptogam ஆகவே உள்ள plant kingdom division எது?",
+          "options": [
+            "Thallophyta",
+            "Bryophyta",
+            "Pteridophyta",
+            "Angiosperms"
+          ],
+          "correct": 2,
+          "explanation": "Pteridophyta, the third division, has proper roots, stems and leaves but is still a cryptogam. Bryophyta is the tempting wrong answer: differentiation only begins there, and it is not yet the proper root, stem and leaf of pteridophytes. Angiosperms have all three organs too, but they produce seeds.\n\nமூன்றாவது division ஆன Pteridophyta-வில் proper roots, stems, leaves உண்டு; இருந்தும் அது Cryptogam-தான். Bryophyta ஏமாற்றும் விடை: அங்கு differentiation தொடங்குகிறது, அவ்வளவே; Pteridophyta-வில் உள்ளது போன்ற proper root, stem, leaf இன்னும் இல்லை. Angiosperms-க்கும் மூன்று உறுப்புகளும் உண்டு; ஆனால் அவை seeds உருவாக்குகின்றன.",
+          "source_ref": "BIO-03 learning package, fact 13 (GV Kaksha Biology p.17), fact 23, fact 25 and fact 26 (p.18); BIO-03 narration block_004",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-03-a-08",
+          "topic": "BIO-03",
+          "concept": "pteridophyta",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Thallophytes do not have a lot of differentiated structure.\n2. Pteridophyta is the 3rd division of the plant kingdom.\n3. Marsilea, ferns and horsetails are examples of bryophytes.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Thallophytes-க்குப் பெரிய differentiated structure இல்லை.\n2. Pteridophyta என்பது plant kingdom-ன் 3வது division.\n3. Marsilea, ferns, horsetails ஆகியவை bryophytes-ன் எடுத்துக்காட்டுகள்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 0,
+          "explanation": "Statements 1 and 2 are correct. Statement 3 puts the right examples under the wrong division: Marsilea, ferns and horsetails are pteridophytes. The examples of bryophytes are Funaria and Marchantia.\n\nகூற்றுகள் 1, 2 சரி. கூற்று 3-ல் சரியான எடுத்துக்காட்டுகள் தவறான division-ன் கீழ் வைக்கப்பட்டுள்ளன: Marsilea, ferns, horsetails ஆகியவை pteridophytes. Bryophytes-ன் எடுத்துக்காட்டுகள் Funaria, Marchantia.",
+          "source_ref": "BIO-03 learning package, fact 20 (GV Kaksha Biology p.18), fact 24, fact 25 and fact 27; BIO-03 narration block_004",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-03-a-09",
+          "topic": "BIO-03",
+          "concept": "gymnosperms",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Gymnosperms are called plants with naked seeds.\nReason (R): The seeds of gymnosperms are not enclosed in a fruit.\n\nகூற்று (Assertion - A): Gymnosperms, naked seeds கொண்ட plants என்று அழைக்கப்படுகின்றன.\nகாரணம் (Reason - R): Gymnosperms-ன் seeds எந்த fruit-க்குள்ளும் மூடப்பட்டிருப்பதில்லை.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true, and the reason explains the assertion: gymnosperm stands for naked seed, and the seed is called naked because no fruit encloses it. In angiosperms the seeds are found inside the fruit.\n\nஇரண்டும் சரி; காரணமே கூற்றை விளக்குகிறது: Gymnosperm என்றால் naked seed; seed-ஐ எந்த fruit-உம் மூடாததால்தான் அது naked எனப்படுகிறது. Angiosperms-ல் seeds, fruit-க்குள் இருக்கும்.",
+          "source_ref": "BIO-03 learning package, fact 29 (GV Kaksha Biology p.18), fact 30 and fact 33; BIO-03 narration block_005",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-03-a-10",
+          "topic": "BIO-03",
+          "concept": "gymnosperms",
+          "qtype": "statement",
+          "question": "Consider the following statements about Phanerogams:\n1. They are further classified as gymnosperms and angiosperms.\n2. All phanerogams produce flowers.\nWhich of the statements given above is/are correct?\n\nPhanerogams பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. இவை gymnosperms, angiosperms என மேலும் வகைப்படுத்தப்படுகின்றன.\n2. அனைத்து Phanerogams-உம் flowers உருவாக்குகின்றன.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct. Statement 2 says \"all\" where the truth is \"some\": every phanerogam produces seeds, but some of them do not produce flowers while the others do. Seeds, not flowers, are what all phanerogams share.\n\nகூற்று 1 சரி. கூற்று 2-ல் \"சில\" என்பதற்குப் பதில் \"அனைத்தும்\" என்று உள்ளது: எல்லா Phanerogams-உம் seeds உருவாக்கும்; ஆனால் அவற்றில் சில flowers உருவாக்குவதில்லை, மற்றவை உருவாக்கும். Phanerogams அனைத்துக்கும் பொதுவானது seeds, flowers அல்ல.",
+          "source_ref": "BIO-03 learning package, fact 14 to 16 (GV Kaksha Biology p.18); BIO-03 narration block_005",
+          "label": "practice",
+          "origin": "rewritten:Q-BIO-03-08"
+        },
+        {
+          "id": "BIO-03-a-11",
+          "topic": "BIO-03",
+          "concept": "gymnosperms",
+          "qtype": "standard",
+          "question": "Which one of the following is a gymnosperm?\n\nபின்வருவனவற்றில் Gymnosperm எது?",
+          "options": [
+            "Marsilea",
+            "Funaria",
+            "Maize",
+            "Deodar"
+          ],
+          "correct": 3,
+          "explanation": "Pines, deodar and Cycas are the gymnosperms of the lesson. Maize is the tempting wrong answer because it also bears seeds, but it is an angiosperm, a monocot grain. Marsilea is a pteridophyte and Funaria is a bryophyte.\n\nபாடத்தில் தரப்பட்ட Gymnosperms: pines, deodar, Cycas. Maize-உம் seeds உருவாக்குவதால் ஏமாற்றும்; ஆனால் அது Angiosperm, ஒரு monocot தானியம். Marsilea ஒரு pteridophyte; Funaria ஒரு bryophyte.",
+          "source_ref": "BIO-03 learning package, fact 24 (GV Kaksha Biology p.18), fact 27, fact 31 and fact 41 (p.19); BIO-03 narration block_005",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-03-a-12",
+          "topic": "BIO-03",
+          "concept": "angiosperms",
+          "qtype": "conceptual",
+          "question": "What is the function of cotyledons in a seed?\n\nSeed-ல் உள்ள cotyledons-ன் பணி என்ன?",
+          "options": [
+            "To absorb water and minerals from the soil / மண்ணிலிருந்து நீரையும் கனிமங்களையும் உறிஞ்சுதல்",
+            "To give nutrition during germination, when leaves are not yet developed / இலைகள் இன்னும் வளராத germination காலத்தில் nutrition அளித்தல்",
+            "To produce spores for reproduction / Reproduction-க்காக spores உருவாக்குதல்",
+            "To enclose the seed inside the fruit / Seed-ஐ fruit-க்குள் மூடி வைத்தல்"
+          ],
+          "correct": 1,
+          "explanation": "Cotyledons are structures present in the seed that give nutrition during germination, before the leaves develop. Absorbing water from the soil is the work of roots, and it is the fruit, not the cotyledon, that encloses the seed in angiosperms.\n\nCotyledons என்பவை seed-ல் உள்ள அமைப்புகள்; இலைகள் வளர்வதற்கு முன், germination காலத்தில் nutrition அளிக்கின்றன. மண்ணிலிருந்து நீரை உறிஞ்சுவது வேர்களின் வேலை; Angiosperms-ல் seed-ஐ மூடுவது fruit, cotyledon அல்ல.",
+          "source_ref": "BIO-03 learning package, fact 34 (GV Kaksha Biology p.19) and fact 33 (p.18); BIO-03 narration block_006",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-03-a-13",
+          "topic": "BIO-03",
+          "concept": "angiosperms",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The seeds of angiosperms are naked, that is, not enclosed in a fruit.\nReason (R): Angiosperms bear flowers and fruits.\n\nகூற்று (Assertion - A): Angiosperms-ன் seeds naked ஆனவை; அதாவது எந்த fruit-க்குள்ளும் மூடப்படாதவை.\nகாரணம் (Reason - R): Angiosperms, flowers மற்றும் fruits உருவாக்குகின்றன.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 3,
+          "explanation": "The assertion is false: naked seeds are the mark of gymnosperms. In angiosperms the seeds are found inside the fruit. The reason is true: angiosperms bear flowers and fruits.\n\nகூற்று தவறு: naked seeds என்பது Gymnosperms-ன் அடையாளம். Angiosperms-ல் seeds, fruit-க்குள் இருக்கும். காரணம் சரி: Angiosperms, flowers மற்றும் fruits உருவாக்குகின்றன.",
+          "source_ref": "BIO-03 learning package, fact 30 (GV Kaksha Biology p.18), fact 32 and fact 33; BIO-03 narration block_006",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-03-a-14",
+          "topic": "BIO-03",
+          "concept": "angiosperms",
+          "qtype": "standard",
+          "question": "Angiosperms are further classified into dicots and monocots on the basis of:\n\nAngiosperms எதன் அடிப்படையில் dicots, monocots என மேலும் வகைப்படுத்தப்படுகின்றன?",
+          "options": [
+            "The presence or absence of flowers / Flowers உள்ளனவா இல்லையா என்பது",
+            "Whether the seed is enclosed in a fruit / Seed, fruit-க்குள் மூடப்பட்டுள்ளதா என்பது",
+            "The number of cotyledons in the seed / Seed-ல் உள்ள cotyledons-ன் எண்ணிக்கை",
+            "Whether they reproduce by spores or seeds / Spores மூலமா seeds மூலமா reproduce ஆகின்றன என்பது"
+          ],
+          "correct": 2,
+          "explanation": "The number of cotyledons decides it: two cotyledons make a dicot and one makes a monocot. A seed enclosed in a fruit is the tempting wrong answer, but that separates angiosperms from gymnosperms, one level higher.\n\nCotyledons-ன் எண்ணிக்கையே அடிப்படை: இரண்டு cotyledons இருந்தால் dicot; ஒன்று இருந்தால் monocot. Seed, fruit-க்குள் மூடப்பட்டிருப்பது என்பது ஏமாற்றும் விடை; அது Angiosperms-ஐ Gymnosperms-லிருந்து பிரிக்கும் அம்சம், ஒரு படி மேலே உள்ளது.",
+          "source_ref": "BIO-03 learning package, fact 35 and 36 (GV Kaksha Biology p.19); BIO-03 narration block_006",
+          "label": "practice",
+          "origin": "rewritten:Q-BIO-03-18"
+        },
+        {
+          "id": "BIO-03-a-15",
+          "topic": "BIO-03",
+          "concept": "dicot_monocot",
+          "qtype": "application",
+          "question": "A student uproots a plant and finds a fibrous root system; its leaves show parallel venation. What will its seed be like?\n\nஒரு மாணவர் ஒரு செடியைப் பிடுங்கிப் பார்க்கும்போது fibrous root system இருக்கிறது; அதன் இலைகளில் parallel venation உள்ளது. அதன் seed எப்படி இருக்கும்?",
+          "options": [
+            "One cotyledon; the plant is a monocot / ஒரு cotyledon; அது monocot",
+            "Two cotyledons; the plant is a dicot / இரண்டு cotyledons; அது dicot",
+            "One cotyledon; the plant is a dicot / ஒரு cotyledon; அது dicot",
+            "Two cotyledons; the plant is a monocot / இரண்டு cotyledons; அது monocot"
+          ],
+          "correct": 0,
+          "explanation": "A fibrous root system and parallel venation are the marks of monocots, whose seeds have only one cotyledon. Dicots have two cotyledons, a tap root system and reticulate venation. The options that join one cotyledon to \"dicot\" test whether the meaning of the names is known: mono is one, di is two.\n\nFibrous root system, parallel venation ஆகியவை monocots-ன் அடையாளங்கள்; அவற்றின் seeds-ல் ஒரே ஒரு cotyledon. Dicots-க்கு இரண்டு cotyledons, tap root system, reticulate venation. ஒரு cotyledon-ஐ \"dicot\" உடன் இணைக்கும் விடைகள், பெயர்களின் பொருள் தெரியுமா என்பதைச் சோதிக்கின்றன: mono என்றால் ஒன்று, di என்றால் இரண்டு.",
+          "source_ref": "BIO-03 learning package, fact 37 to 40 (GV Kaksha Biology p.19); BIO-03 narration block_007",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-03-a-16",
+          "topic": "BIO-03",
+          "concept": "dicot_monocot",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Wheat, maize and rice are dicots.\n2. Dicots have a tap root system and reticulate venation.\n3. The seeds of mango, pea and beans have two cotyledons.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Wheat, maize, rice ஆகியவை dicots.\n2. Dicots-க்கு tap root system மற்றும் reticulate venation உண்டு.\n3. Mango, pea, beans ஆகியவற்றின் seeds-ல் இரண்டு cotyledons உள்ளன.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 2,
+          "explanation": "Statements 2 and 3 are correct. Statement 1 is wrong: all grains such as wheat, maize and rice are monocots, with one cotyledon, a fibrous root system and parallel venation. Mango, pea and beans are the dicot examples.\n\nகூற்றுகள் 2, 3 சரி. கூற்று 1 தவறு: wheat, maize, rice போன்ற அனைத்து தானியங்களும் monocots; ஒரு cotyledon, fibrous root system, parallel venation கொண்டவை. Mango, pea, beans ஆகியவை dicot எடுத்துக்காட்டுகள்.",
+          "source_ref": "BIO-03 learning package, fact 37 to 41 (GV Kaksha Biology p.19); BIO-03 narration block_007",
+          "label": "practice",
+          "origin": "rewritten:Q-BIO-03-19"
+        },
+        {
+          "id": "BIO-03-a-17",
+          "topic": "BIO-03",
+          "concept": "dicot_monocot",
+          "qtype": "tricky",
+          "question": "Which one of the following pairs is INCORRECTLY matched?\n\nபின்வரும் இணைகளில் தவறாகப் பொருத்தப்பட்டது எது?",
+          "options": [
+            "Rice : fibrous root system",
+            "Pea : parallel venation",
+            "Mango : reticulate venation",
+            "Wheat : one cotyledon"
+          ],
+          "correct": 1,
+          "explanation": "Pea is a dicot, so its leaves show reticulate venation; parallel venation belongs to monocots. The other three pairs are right: rice and wheat are monocots with a fibrous root system and one cotyledon, and mango is a dicot with reticulate venation.\n\nPea ஒரு dicot; எனவே அதன் இலைகளில் reticulate venation இருக்கும்; parallel venation என்பது monocots-க்கு உரியது. மற்ற மூன்று இணைகளும் சரி: rice, wheat ஆகியவை fibrous root system, ஒரு cotyledon கொண்ட monocots; mango, reticulate venation கொண்ட dicot.",
+          "source_ref": "BIO-03 learning package, fact 38 to 41 (GV Kaksha Biology p.19); BIO-03 narration block_007",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-03-a-18",
+          "topic": "BIO-03",
+          "concept": "animalia_porifera",
+          "qtype": "standard",
+          "question": "The body pores of sponges, through which water from outside enters the body, are called:\n\nவெளியிலிருந்து நீர் உடலுக்குள் நுழையும் sponges-ன் உடல் துளைகள் எவ்வாறு அழைக்கப்படுகின்றன?",
+          "options": [
+            "Ostia",
+            "Spicules",
+            "Stomata",
+            "Cotyledons"
+          ],
+          "correct": 0,
+          "explanation": "Sponges have pores all over the body, called ostia, and water enters through them. Spicules are the tempting wrong answer because they also belong to sponges, but they are the minute skeletal pieces of silica or calcium carbonate, not openings.\n\nSponges-ன் உடல் முழுவதும் துளைகள் உள்ளன; அவை Ostia எனப்படும்; நீர் அவற்றின் வழியே உள்ளே வருகிறது. Spicules-உம் sponges-க்கு உரியவை என்பதால் ஏமாற்றும்; ஆனால் அவை silica அல்லது calcium carbonate-ஆல் ஆன நுண்ணிய எலும்புக்கூட்டுத் துண்டுகள், துளைகள் அல்ல.",
+          "source_ref": "BIO-03 learning package, fact 53 to 55 (GV Kaksha Biology p.19) and fact 57; BIO-03 narration block_008",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-03-a-19",
+          "topic": "BIO-03",
+          "concept": "animalia_porifera",
+          "qtype": "statement",
+          "question": "Consider the following statements about sponges (Phylum Porifera):\n1. They are mostly marine, and very few live in fresh water.\n2. They are motile and move about freely in search of food.\n3. Their spicules are made up of chitin.\nWhich of the statements given above is/are correct?\n\nSponges (Phylum Porifera) பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. இவை பெரும்பாலும் marine; மிகச் சிலவே freshwater-ல் வாழ்கின்றன.\n2. இவை motile; உணவு தேடிச் சுதந்திரமாக நகர்கின்றன.\n3. இவற்றின் spicules, chitin-ஆல் ஆனவை.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "2 only / 2 மட்டும்",
+            "3 only / 3 மட்டும்",
+            "1 only / 1 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்"
+          ],
+          "correct": 2,
+          "explanation": "Only statement 1 is correct. Statement 2 is wrong: most animals are motile, but all sponges are sessile, fixed in one place. Statement 3 is wrong: the spicules are made up of silica or calcium carbonate; chitin is the cell wall material of fungi.\n\nகூற்று 1 மட்டுமே சரி. கூற்று 2 தவறு: பெரும்பாலான animals motile; ஆனால் sponges அனைத்தும் sessile, ஒரே இடத்தில் நிலைத்திருப்பவை. கூற்று 3 தவறு: spicules, silica அல்லது calcium carbonate-ஆல் ஆனவை; chitin என்பது Fungi-ன் cell wall பொருள்.",
+          "source_ref": "BIO-03 learning package, fact 45 (GV Kaksha Biology p.19), facts 49, 50, 53 and 57, and fact 4 (p.17); BIO-03 narration block_008",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-03-a-20",
+          "topic": "BIO-03",
+          "concept": "animalia_porifera",
+          "qtype": "conceptual",
+          "question": "According to the lesson, which animals are radially symmetrical?\n\nபாடத்தின்படி, radially symmetrical ஆன animals எவை?",
+          "options": [
+            "The primitive animals such as sponges / Sponges போன்ற primitive animals",
+            "Most of the animals / பெரும்பாலான animals",
+            "Only the sessile animals / Sessile animals மட்டும்",
+            "Cnidarians and echinoderms / Cnidarians மற்றும் echinoderms"
+          ],
+          "correct": 3,
+          "explanation": "Cnidarians and echinoderms are radially symmetrical. Most animals are bilaterally symmetrical, and the primitive animals are asymmetrical. Three kinds of symmetry go with three groups, and the question checks that they are not interchanged.\n\nCnidarians, echinoderms ஆகியவை radially symmetrical. பெரும்பாலான animals bilaterally symmetrical; primitive animals asymmetrical. மூன்று வகை symmetry-உம் மூன்று குழுக்களுக்கு உரியவை; அவை இடம் மாறாமல் நினைவில் உள்ளனவா என்பதையே இந்தக் கேள்வி சோதிக்கிறது.",
+          "source_ref": "BIO-03 learning package, fact 47 (GV Kaksha Biology p.19); BIO-03 narration block_008",
+          "label": "practice",
+          "origin": "new"
+        }
+      ]
+    }
+  ]
+}

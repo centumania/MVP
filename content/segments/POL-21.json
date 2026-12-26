@@ -1,0 +1,806 @@
+{
+  "code": "POL-21",
+  "title": "Centre–State Relations",
+  "paper": "p2",
+  "language": "ta",
+  "video_file": "POL-21-Centre-State-Relations-Masterclass-V2-1080p.mp4",
+  "video_seconds": 1778,
+  "parts": [
+    {
+      "key": "POL-21-a",
+      "title": "மத்திய–மாநில மற்றும் மாநிலங்களுக்கு இடையிலான உறவுகள் (Centre–State & Inter-State Relations): Part XI, Articles 245–263, Seventh Schedule",
+      "start_s": 0,
+      "end_s": 1778,
+      "concepts": [
+        {
+          "key": "lists",
+          "title": "Article 245 (Extra-Territorial, Territorial Nexus) மற்றும் Seventh Schedule மூன்று பட்டியல்கள் (Article 246), 42வது திருத்தம்: 5 துறைகள்",
+          "start_s": 0,
+          "end_s": 225
+        },
+        {
+          "key": "gst_residuary",
+          "title": "Article 246A (101வது திருத்தம், Mohit Minerals 2022), Article 247, Residuary Powers (Article 248), மூன்று Doctrines",
+          "start_s": 225,
+          "end_s": 407
+        },
+        {
+          "key": "state_field",
+          "title": "State List-ல் Parliament சட்டம் இயற்றும் 5 சூழ்நிலைகள்: Articles 249, 250, 251, 252, 253, 356",
+          "start_s": 407,
+          "end_s": 595
+        },
+        {
+          "key": "repugnancy",
+          "title": "Repugnancy (Article 254 clause 1, clause 2, Proviso), ஜல்லிக்கட்டு தீர்ப்பு 2023, Article 255",
+          "start_s": 595,
+          "end_s": 776
+        },
+        {
+          "key": "admin",
+          "title": "நிர்வாக உறவுகள்: Articles 256–257, Article 365, நீக்கப்பட்ட 257A / 259, Articles 258 / 258A, Articles 260–261",
+          "start_s": 776,
+          "end_s": 1015
+        },
+        {
+          "key": "water",
+          "title": "நதிநீர்த் தாவாக்கள் (Article 262), 1956 சட்டங்கள், காவிரி வழக்கு",
+          "start_s": 1015,
+          "end_s": 1134
+        },
+        {
+          "key": "councils",
+          "title": "Inter-State Council (Article 263) vs Zonal Councils (States Reorganisation Act 1956), North-Eastern Council",
+          "start_s": 1134,
+          "end_s": 1221
+        },
+        {
+          "key": "commissions",
+          "title": "மத்திய–மாநில உறவுக் குழுக்கள்: First ARC, Rajamannar, Sarkaria, Punchhi",
+          "start_s": 1264,
+          "end_s": 1403
+        }
+      ],
+      "questions": [
+        {
+          "id": "POL-21-a-01",
+          "topic": "POL-21",
+          "concept": "lists",
+          "qtype": "standard",
+          "question": "Under Article 245, who can make a law that operates outside the territory of India (extra-territorial legislation)?\n\nArticle 245 படி, இந்தியாவுக்கு வெளியே செயல்படும் சட்டத்தை (Extra-Territorial Legislation) யார் இயற்ற முடியும்?",
+          "options": [
+            "Parliament only / Parliament மட்டும்",
+            "State Legislatures only / State Legislatures மட்டும்",
+            "Both Parliament and State Legislatures / Parliament, State Legislatures இரண்டும்",
+            "The President, by executive order / President, நிர்வாக ஆணை மூலம்"
+          ],
+          "correct": 0,
+          "explanation": "Only Parliament can make laws that operate outside India, for Indian citizens and their property abroad. A State Legislature can make laws only for the whole or a part of that State, so \"both\" is wrong.\n\nஇந்தியாவுக்கு வெளியே உள்ள இந்தியக் குடிமக்கள், அவர்களின் சொத்துகள் தொடர்பாகச் சட்டம் இயற்ற Parliament-க்கு மட்டுமே அதிகாரம் உண்டு. State Legislature தன் மாநிலத்தின் முழுப் பகுதிக்கோ ஒரு பகுதிக்கோ மட்டுமே சட்டம் இயற்ற முடியும்; அதனால் \"இரண்டும்\" என்பது தவறு.",
+          "source_ref": "POL-21 lesson pack, Lesson 1 (POL-21-L01), Territorial Extent of Laws (Article 245), Art 245(2)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-21-a-02",
+          "topic": "POL-21",
+          "concept": "lists",
+          "qtype": "application",
+          "question": "A State law taxes a business that is run from outside the State but has a sufficient real connection with the State. On which doctrine can such a State law be upheld?\n\nஒரு மாநிலச் சட்டம், மாநிலத்துக்கு வெளியிலிருந்து நடத்தப்படும், ஆனால் அந்த மாநிலத்தோடு போதுமான உண்மையான தொடர்பு கொண்ட ஒரு தொழிலுக்கு வரி விதிக்கிறது. எந்தக் கோட்பாட்டின் அடிப்படையில் இச்சட்டம் செல்லுபடியாகும்?",
+          "options": [
+            "Doctrine of Pith and Substance",
+            "Doctrine of Colourable Legislation",
+            "Doctrine of Territorial Nexus",
+            "Doctrine of Harmonious Construction"
+          ],
+          "correct": 2,
+          "explanation": "A State law normally does not apply outside the State, but it does where there is a sufficient real connection (nexus) between the State and the thing taxed or regulated: State of Bombay v. R.M.D. Chamarbaugwala (1957). Pith and Substance is about which List a law truly belongs to, not about territory.\n\nமாநிலச் சட்டம் பொதுவாக மாநிலத்துக்கு வெளியே பொருந்தாது; ஆனால் மாநிலத்துக்கும் வரி விதிக்கப்படும் பொருளுக்கும் இடையே போதுமான உண்மையான தொடர்பு (nexus) இருந்தால் பொருந்தும்: State of Bombay v. R.M.D. Chamarbaugwala (1957). Pith and Substance என்பது ஒரு சட்டம் உண்மையில் எந்த List-ஐச் சேர்ந்தது என்பதைப் பற்றியது; எல்லைப் பரப்பைப் பற்றியது அல்ல.",
+          "source_ref": "POL-21 lesson pack, Lesson 1 (POL-21-L01), Territorial Extent of Laws (Article 245), Doctrine of Territorial Nexus",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-21-a-03",
+          "topic": "POL-21",
+          "concept": "lists",
+          "qtype": "statement",
+          "question": "Consider the following statements about the three Lists of the Seventh Schedule:\n1. The Union List had 97 subjects in the original Constitution.\n2. The State List originally had 66 subjects and now has 59.\n3. The Concurrent List originally had 52 subjects and now has 47.\nWhich of the statements given above is/are correct?\n\nSeventh Schedule-ன் மூன்று பட்டியல்கள் பற்றிய கூற்றுகளைக் கவனிக்க:\n1. மூல அரசியலமைப்பில் Union List-ல் 97 துறைகள் இருந்தன.\n2. State List-ல் முதலில் 66 துறைகள் இருந்தன; இப்போது 59 உள்ளன.\n3. Concurrent List-ல் முதலில் 52 துறைகள் இருந்தன; இப்போது 47 உள்ளன.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 1,
+          "explanation": "Statements 1 and 2 are correct. Statement 3 reverses the numbers: the Concurrent List grew from 47 to 52, because the 42nd Amendment moved subjects into it from the State List, which is also why the State List shrank.\n\nகூற்றுகள் 1, 2 சரி. கூற்று 3 எண்களைத் தலைகீழாக்குகிறது: Concurrent List 47-லிருந்து 52 ஆக உயர்ந்தது; 42வது திருத்தம் State List-லிருந்து துறைகளை அதற்கு மாற்றியதே காரணம். அதனால்தான் State List குறைந்தது.",
+          "source_ref": "POL-21 lesson pack, Lesson 1 (POL-21-L01), Three-Fold Distribution & Seventh Schedule (Article 246), table of Lists",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-21-a-04",
+          "topic": "POL-21",
+          "concept": "lists",
+          "qtype": "tricky",
+          "question": "Which of the following subjects was NOT shifted from the State List to the Concurrent List by the 42nd Amendment Act, 1976?\n\n42வது திருத்தச் சட்டம், 1976 மூலம் State List-லிருந்து Concurrent List-க்கு மாற்றப்படாத துறை எது?",
+          "options": [
+            "Education / கல்வி (Education)",
+            "Forests / காடுகள் (Forests)",
+            "Police / காவல்துறை (Police)",
+            "Weights and Measures / எடைகள் மற்றும் அளவைகள் (Weights and Measures)"
+          ],
+          "correct": 2,
+          "explanation": "The five subjects moved were Education, Forests, Weights and Measures, Protection of Wild Animals and Birds, and Administration of Justice (courts other than the Supreme Court and High Courts). Police, like Agriculture, stays in the State List.\n\nமாற்றப்பட்ட 5 துறைகள்: Education, Forests, Weights and Measures, Protection of Wild Animals and Birds, Administration of Justice (Supreme Court, High Courts தவிர மற்ற நீதிமன்றங்கள்). Police, Agriculture போலவே, State List-லேயே உள்ளது.",
+          "source_ref": "POL-21 lesson pack, Lesson 1 (POL-21-L01), 42nd Constitutional Amendment Act, 1976 — 5 Subjects Shifted; Statement Trap 2",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-21-a-05",
+          "topic": "POL-21",
+          "concept": "lists",
+          "qtype": "statement",
+          "question": "Consider the following statements about the 42nd Amendment Act, 1976:\n1. It shifted five subjects from the State List to the Concurrent List.\n2. Under it, the constitution and organisation of all courts, including the High Courts, moved to the Concurrent List.\nWhich of the statements given above is/are correct?\n\n42வது திருத்தச் சட்டம், 1976 பற்றிய கூற்றுகளைக் கவனிக்க:\n1. அது State List-லிருந்து Concurrent List-க்கு 5 துறைகளை மாற்றியது.\n2. அதன்படி High Courts உட்பட அனைத்து நீதிமன்றங்களின் அமைப்பும் Concurrent List-க்கு மாறியது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct. Statement 2 is wrong: the entry moved was the administration of justice and the constitution and organisation of all courts except the Supreme Court and the High Courts. Turning \"except\" into \"including\" is the trap.\n\nகூற்று 1 சரி. கூற்று 2 தவறு: மாற்றப்பட்டது நீதி நிர்வாகம் மற்றும் Supreme Court, High Courts தவிர மற்ற அனைத்து நீதிமன்றங்களின் அமைப்பு. \"தவிர\" என்பதை \"உட்பட\" என மாற்றுவதே பொறி.",
+          "source_ref": "POL-21 lesson pack, Lesson 1 (POL-21-L01), 42nd Constitutional Amendment Act, 1976 — 5 Subjects Shifted (item 5)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-21-a-06",
+          "topic": "POL-21",
+          "concept": "gst_residuary",
+          "qtype": "standard",
+          "question": "Article 246A, the special provision on Goods and Services Tax, was inserted by which Constitutional Amendment?\n\nGoods and Services Tax (GST) பற்றிய சிறப்புப் பிரிவான Article 246A எந்த அரசியலமைப்புத் திருத்தத்தால் சேர்க்கப்பட்டது?",
+          "options": [
+            "42nd Amendment Act, 1976 / 42வது திருத்தச் சட்டம், 1976",
+            "101st Amendment Act, 2016 / 101வது திருத்தச் சட்டம், 2016",
+            "44th Amendment Act, 1978 / 44வது திருத்தச் சட்டம், 1978",
+            "7th Amendment Act, 1956 / 7வது திருத்தச் சட்டம், 1956"
+          ],
+          "correct": 1,
+          "explanation": "Article 246A came in with the 101st Amendment Act, 2016, which introduced GST. The same amendment made Articles 246, 248, 249 and 250 subject to Article 246A. The 42nd Amendment changed the Lists, not GST.\n\nGST-ஐக் கொண்டுவந்த 101வது திருத்தச் சட்டம், 2016 தான் Article 246A-ஐச் சேர்த்தது. அதே திருத்தம் Articles 246, 248, 249, 250 ஆகியவற்றை Article 246A-க்கு உட்பட்டதாக்கியது. 42வது திருத்தம் மாற்றியது பட்டியல்களை; GST-ஐ அல்ல.",
+          "source_ref": "POL-21 lesson pack, Lesson 1 (POL-21-L01), Special GST Legislative Provision (Article 246A)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-21-a-07",
+          "topic": "POL-21",
+          "concept": "gst_residuary",
+          "qtype": "conceptual",
+          "question": "Under Article 246A, who has the power to make laws on GST where the supply takes place in the course of inter-State trade or commerce (IGST)?\n\nArticle 246A படி, மாநிலங்களுக்கு இடையிலான வர்த்தகத்தில் நடைபெறும் supply மீதான GST (IGST) பற்றிச் சட்டம் இயற்றும் அதிகாரம் யாருக்கு உண்டு?",
+          "options": [
+            "Parliament exclusively / Parliament-க்கு மட்டும்",
+            "Parliament and State Legislatures simultaneously / Parliament, State Legislatures இரண்டுக்கும் ஒரே நேரத்தில்",
+            "The State Legislatures concerned / சம்பந்தப்பட்ட State Legislatures-க்கு",
+            "The GST Council / GST Council-க்கு"
+          ],
+          "correct": 0,
+          "explanation": "Parliament alone can legislate on inter-State GST. The simultaneous power of Parliament and the State Legislatures applies to GST within a State; mixing the two is the common mistake. The GST Council recommends; it does not legislate.\n\nமாநிலங்களுக்கு இடையிலான GST பற்றி Parliament மட்டுமே சட்டம் இயற்ற முடியும். Parliament, State Legislatures இரண்டுக்கும் உள்ள simultaneous power மாநிலத்துக்குள்ளான GST-க்கு மட்டும்; இரண்டையும் குழப்புவதே வழக்கமான தவறு. GST Council பரிந்துரைக்கும்; சட்டம் இயற்றாது.",
+          "source_ref": "POL-21 lesson pack, Lesson 1 (POL-21-L01), Special GST Legislative Provision (Article 246A), IGST",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-21-a-08",
+          "topic": "POL-21",
+          "concept": "gst_residuary",
+          "qtype": "tricky",
+          "question": "In Union of India v. Mohit Minerals (2022), what did the Supreme Court hold about the recommendations of the GST Council?\n\nUnion of India v. Mohit Minerals (2022) வழக்கில், GST Council-ன் பரிந்துரைகள் பற்றி Supreme Court என்ன தீர்ப்பளித்தது?",
+          "options": [
+            "They bind Parliament but not the State Legislatures / அவை Parliament-ஐக் கட்டுப்படுத்தும்; State Legislatures-ஐ அல்ல",
+            "They bind the State Legislatures but not Parliament / அவை State Legislatures-ஐக் கட்டுப்படுத்தும்; Parliament-ஐ அல்ல",
+            "They bind both Parliament and the State Legislatures / அவை Parliament, State Legislatures இரண்டையும் கட்டுப்படுத்தும்",
+            "They are persuasive and bind neither Parliament nor the State Legislatures / அவை ஆலோசனை மட்டுமே; Parliament-ஐயும் State Legislatures-ஐயும் கட்டுப்படுத்தாது"
+          ],
+          "correct": 3,
+          "explanation": "The Court held that Article 246A gives the Union and the States equal, simultaneous legislative power, so the GST Council's recommendations are persuasive and not binding on either. \"Binding on both\" sounds natural for a constitutional body, which is why it tempts.\n\nArticle 246A மத்திய, மாநில அரசுகளுக்குச் சமமான, ஒரே நேரத்திலான சட்டமியற்றும் அதிகாரம் தருவதால், GST Council-ன் பரிந்துரைகள் ஆலோசனை மட்டுமே; இரண்டையும் கட்டுப்படுத்தாது என்று நீதிமன்றம் கூறியது. அரசியலமைப்பு அமைப்பு என்பதால் \"இரண்டையும் கட்டுப்படுத்தும்\" என்பது இயல்பாகத் தோன்றும்; அதுவே பொறி.",
+          "source_ref": "POL-21 lesson pack, Lesson 1 (POL-21-L01), Special GST Legislative Provision (Article 246A), Union of India v. Mohit Minerals (2022 SC)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-21-a-09",
+          "topic": "POL-21",
+          "concept": "gst_residuary",
+          "qtype": "statement",
+          "question": "Consider the following statements about residuary powers of legislation:\n1. In India, Article 248 gives the residuary powers exclusively to Parliament.\n2. In this matter India follows the Canadian model.\n3. In the USA and Australia, the residuary powers rest with the Centre.\nWhich of the statements given above is/are correct?\n\nResiduary Powers of Legislation பற்றிய கூற்றுகளைக் கவனிக்க:\n1. இந்தியாவில் Article 248, Residuary Powers-ஐ Parliament-க்கு மட்டுமே வழங்குகிறது.\n2. இதில் இந்தியா கனடா மாதிரியைப் பின்பற்றுகிறது.\n3. அமெரிக்கா, ஆஸ்திரேலியாவில் Residuary Powers மத்திய அரசிடம் உள்ளன.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 3 only / 1, 3 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்",
+            "1 and 2 only / 1, 2 மட்டும்"
+          ],
+          "correct": 3,
+          "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: in the USA and Australia the residuary powers rest with the States. India and Canada are the pair where they rest with the Centre.\n\nகூற்றுகள் 1, 2 சரி. கூற்று 3 தவறு: அமெரிக்கா, ஆஸ்திரேலியாவில் Residuary Powers மாநிலங்களிடம் உள்ளன. மத்தியிடம் இருப்பது இந்தியா, கனடா ஆகிய இரண்டில்.",
+          "source_ref": "POL-21 lesson pack, Lesson 1 (POL-21-L01), Residuary Powers of Legislation (Article 248), Comparative Constitutional Fact; Statement Trap 1",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-21-a-10",
+          "topic": "POL-21",
+          "concept": "gst_residuary",
+          "qtype": "application",
+          "question": "Suppose a new kind of tax is proposed that is not mentioned in the State List or the Concurrent List. Who has the power to impose it?\n\nState List-லும் Concurrent List-லும் குறிப்பிடப்படாத ஒரு புதிய வகை வரி முன்மொழியப்படுகிறது என்று வைத்துக்கொள்வோம். அதை விதிக்கும் அதிகாரம் யாருக்கு உண்டு?",
+          "options": [
+            "The State Legislatures, since taxation is close to the people / State Legislatures-க்கு; வரி மக்களுக்கு நெருக்கமானது என்பதால்",
+            "Parliament exclusively, under Article 248 / Article 248 படி Parliament-க்கு மட்டும்",
+            "Parliament and the State Legislatures concurrently / Parliament, State Legislatures இரண்டுக்கும்",
+            "No one, until the Constitution is amended / அரசியலமைப்பு திருத்தப்படும் வரை யாருக்கும் இல்லை"
+          ],
+          "correct": 1,
+          "explanation": "Article 248 gives Parliament exclusive power over any matter not enumerated in the State or Concurrent List, and this expressly includes any tax not mentioned in either List (Entry 97 of the Union List). No amendment is needed.\n\nState List, Concurrent List இரண்டிலும் இல்லாத எந்த விஷயத்திலும் Parliament-க்கு மட்டுமே அதிகாரம் என்று Article 248 கூறுகிறது; இரண்டிலும் குறிப்பிடப்படாத எந்த வரியும் இதில் அடங்கும் (Union List Entry 97). திருத்தம் தேவையில்லை.",
+          "source_ref": "POL-21 lesson pack, Lesson 1 (POL-21-L01), Residuary Powers of Legislation (Article 248), Entry 97 of List I",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-21-a-11",
+          "topic": "POL-21",
+          "concept": "gst_residuary",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): A law that in its true nature falls within a legislature's own List is not invalid merely because it incidentally touches a subject in another List.\nReason (R): The Doctrine of Colourable Legislation tests the competence of the legislature, not its motive.\n\nகூற்று (Assertion - A): உண்மையான தன்மையில் ஒரு சட்டமன்றத்தின் சொந்த List-க்குள் வரும் சட்டம், வேறொரு List-ன் துறையைத் தற்செயலாகத் தொடுகிறது என்பதற்காக மட்டும் செல்லாததாகாது.\nகாரணம் (Reason - R): Doctrine of Colourable Legislation சட்டமன்றத்தின் அதிகாரத்தைச் சோதிக்கிறது; அதன் நோக்கத்தை அல்ல.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both are true, but they are two separate doctrines. The Assertion is the Doctrine of Pith and Substance (F.N. Balsara, 1951); the Reason describes Colourable Legislation, which does not explain why an incidental encroachment is allowed.\n\nஇரண்டும் சரி; ஆனால் இவை இரு தனித்தனிக் கோட்பாடுகள். கூற்று சொல்வது Doctrine of Pith and Substance (F.N. Balsara, 1951); காரணம் விவரிப்பது Colourable Legislation. தற்செயலான தலையீடு ஏன் அனுமதிக்கப்படுகிறது என்பதை அது விளக்கவில்லை.",
+          "source_ref": "POL-21 lesson pack, Lesson 1 (POL-21-L01), Key Judicial Doctrines for Interpreting the Three Lists (Pith and Substance; Colourable Legislation)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-21-a-12",
+          "topic": "POL-21",
+          "concept": "state_field",
+          "qtype": "standard",
+          "question": "For Parliament to legislate on a State List subject in the national interest under Article 249, which resolution is required?\n\nArticle 249 படி தேசிய நலனுக்காக State List துறையில் Parliament சட்டம் இயற்ற, எந்தத் தீர்மானம் தேவை?",
+          "options": [
+            "Lok Sabha resolution by 2/3 of members present and voting / Lok Sabha தீர்மானம்: வந்து வாக்களித்தவர்களில் 2/3",
+            "Rajya Sabha resolution by 2/3 of members present and voting / Rajya Sabha தீர்மானம்: வந்து வாக்களித்தவர்களில் 2/3",
+            "Rajya Sabha resolution by a majority of total membership and 2/3 of members present and voting / Rajya Sabha தீர்மானம்: மொத்த உறுப்பினர்களில் பெரும்பான்மை மற்றும் வந்து வாக்களித்தவர்களில் 2/3",
+            "Resolutions of both Houses by simple majority / இரு அவைகளின் தீர்மானம்: simple majority"
+          ],
+          "correct": 1,
+          "explanation": "Article 249 needs a Rajya Sabha resolution supported by two-thirds of the members present and voting, and nothing more. Adding \"a majority of the total membership\" turns it into the special majority used elsewhere, and that is the trap.\n\nArticle 249-க்கு Rajya Sabha-வில் வந்து வாக்களித்த உறுப்பினர்களில் மூன்றில் இரண்டு பங்கு ஆதரவுள்ள தீர்மானம் போதும். \"மொத்த உறுப்பினர்களில் பெரும்பான்மை\" என்பதைச் சேர்த்தால் அது வேறு இடங்களில் பயன்படும் special majority ஆகிவிடும்; அதுவே பொறி.",
+          "source_ref": "POL-21 lesson pack, Lesson 2 (POL-21-L02), Five Extraordinary Circumstances (Art 249); Statement Trap 3",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-21-a-13",
+          "topic": "POL-21",
+          "concept": "state_field",
+          "qtype": "statement",
+          "question": "Consider the following statements about a resolution under Article 249:\n1. It remains in force for one year at a time and can be renewed any number of times.\n2. A law made by Parliament on its strength ceases to have effect one year after the resolution expires.\nWhich of the statements given above is/are correct?\n\nArticle 249 தீர்மானம் பற்றிய கூற்றுகளைக் கவனிக்க:\n1. அது ஒரு முறைக்கு ஓர் ஆண்டு செல்லும்; எத்தனை முறை வேண்டுமானாலும் நீட்டிக்கலாம்.\n2. அதன் அடிப்படையில் Parliament இயற்றிய சட்டம், தீர்மானம் முடிந்து ஓர் ஆண்டில் காலாவதியாகும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct. Statement 2 is wrong: the law ceases to have effect six months after the resolution expires. One year is the life of the resolution, six months is the afterlife of the law; the two periods are easily swapped.\n\nகூற்று 1 சரி. கூற்று 2 தவறு: தீர்மானம் முடிந்து 6 மாதங்களில் சட்டம் காலாவதியாகும். ஓர் ஆண்டு என்பது தீர்மானத்தின் காலம்; 6 மாதம் என்பது சட்டம் அதன் பின் நீடிக்கும் காலம்; இவ்விரண்டும் எளிதில் மாறிவிடும்.",
+          "source_ref": "POL-21 lesson pack, Lesson 2 (POL-21-L02), Five Extraordinary Circumstances (Art 249: Duration & Repeal Rule)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-21-a-14",
+          "topic": "POL-21",
+          "concept": "state_field",
+          "qtype": "tricky",
+          "question": "Parliament has made a law under Article 252 at the request of two State Legislatures. Who can amend or repeal that law?\n\nஇரண்டு State Legislatures கேட்டுக்கொண்டதன் பேரில் Parliament, Article 252-ன் கீழ் ஒரு சட்டம் இயற்றியுள்ளது. அச்சட்டத்தை யார் திருத்தவோ ரத்து செய்யவோ முடியும்?",
+          "options": [
+            "The two State Legislatures that asked for it / அதைக் கேட்ட இரண்டு State Legislatures",
+            "Any State Legislature that later adopted it / பின்னர் அதை ஏற்றுக்கொண்ட எந்த State Legislature-உம்",
+            "Either Parliament or the State Legislatures concerned / Parliament அல்லது சம்பந்தப்பட்ட State Legislatures",
+            "Parliament only / Parliament மட்டும்"
+          ],
+          "correct": 3,
+          "explanation": "Once the States hand the subject to Parliament under Article 252, only Parliament can amend or repeal the law. It feels natural that the States that asked for the law could change it, but they cannot.\n\nArticle 252-ன் கீழ் மாநிலங்கள் அத்துறையை Parliament-இடம் ஒப்படைத்தபின், அச்சட்டத்தைத் திருத்தவோ ரத்து செய்யவோ Parliament-ஆல் மட்டுமே முடியும். சட்டத்தைக் கேட்ட மாநிலங்களே அதை மாற்றலாம் என்று தோன்றும்; ஆனால் முடியாது.",
+          "source_ref": "POL-21 lesson pack, Lesson 2 (POL-21-L02), Five Extraordinary Circumstances (Art 252); Statement Trap 4",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-21-a-15",
+          "topic": "POL-21",
+          "concept": "state_field",
+          "qtype": "application",
+          "question": "India signs an international convention, and Parliament wants to make a law on a State List subject to implement it. What consent of the States is needed?\n\nஇந்தியா ஒரு சர்வதேச உடன்படிக்கையில் கையெழுத்திடுகிறது; அதைச் செயல்படுத்த State List துறையில் Parliament சட்டம் இயற்ற விரும்புகிறது. மாநிலங்களின் எந்த சம்மதம் தேவை?",
+          "options": [
+            "None; Parliament can act alone under Article 253 / எதுவும் தேவையில்லை; Article 253 படி Parliament தனியாகச் செய்யலாம்",
+            "Resolutions of two or more State Legislatures / இரண்டு அல்லது அதற்கு மேற்பட்ட State Legislatures-ன் தீர்மானம்",
+            "Ratification by half of the States / பாதி மாநிலங்களின் ஏற்பு (ratification)",
+            "Consent of the Governor of every affected State / பாதிக்கப்படும் ஒவ்வொரு மாநில Governor-ன் சம்மதம்"
+          ],
+          "correct": 0,
+          "explanation": "Under Article 253 Parliament can make a law for the whole or any part of India to implement a treaty, agreement or convention, without the consent of any State. Resolutions of two or more States belong to Article 252, a different route.\n\nArticle 253 படி, ஒரு treaty, agreement அல்லது convention-ஐச் செயல்படுத்த Parliament எந்த மாநிலத்தின் சம்மதமும் இல்லாமல் இந்தியா முழுவதற்கும் அல்லது ஒரு பகுதிக்குச் சட்டம் இயற்றலாம். இரண்டு அல்லது அதற்கு மேற்பட்ட மாநிலங்களின் தீர்மானம் என்பது Article 252; அது வேறு வழி.",
+          "source_ref": "POL-21 lesson pack, Lesson 2 (POL-21-L02), Five Extraordinary Circumstances (Art 253)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-21-a-16",
+          "topic": "POL-21",
+          "concept": "state_field",
+          "qtype": "statement",
+          "question": "Consider the following statements about laws made by Parliament on State List subjects:\n1. A law made under Article 250 ceases to have effect six months after the National Emergency ends.\n2. A law made by Parliament for a State during President's Rule automatically ends six months after President's Rule ends.\n3. Even while Article 249 or 250 is in operation, the State Legislature can make a law on the subject, but Parliament's law prevails in a conflict.\nWhich of the statements given above is/are correct?\n\nState List துறைகளில் Parliament இயற்றும் சட்டங்கள் பற்றிய கூற்றுகளைக் கவனிக்க:\n1. Article 250-ன் கீழ் இயற்றிய சட்டம், National Emergency முடிந்து 6 மாதங்களில் காலாவதியாகும்.\n2. President's Rule-ன் போது ஒரு மாநிலத்துக்காக Parliament இயற்றிய சட்டம், President's Rule முடிந்து 6 மாதங்களில் தானாகவே முடிவடையும்.\n3. Article 249 அல்லது 250 நடைமுறையில் இருக்கும்போதும் State Legislature அத்துறையில் சட்டம் இயற்றலாம்; ஆனால் முரண்பாட்டில் Parliament சட்டமே செல்லும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1, 2 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 1,
+          "explanation": "Statements 1 and 3 are correct (statement 3 is Article 251). Statement 2 is wrong: a law made during President's Rule continues even after President's Rule ends, until the State Legislature repeals or alters it. The six-month rule of Article 250 does not carry over to it.\n\nகூற்றுகள் 1, 3 சரி (கூற்று 3 என்பது Article 251). கூற்று 2 தவறு: President's Rule-ன் போது இயற்றிய சட்டம், President's Rule முடிந்த பின்னும், State Legislature அதை ரத்து செய்யும் அல்லது மாற்றும் வரை தொடரும். Article 250-ன் 6 மாத விதி இதற்குப் பொருந்தாது.",
+          "source_ref": "POL-21 lesson pack, Lesson 2 (POL-21-L02), Five Extraordinary Circumstances (Art 250, Art 251, Art 356 cross-reference)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-21-a-17",
+          "topic": "POL-21",
+          "concept": "state_field",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Once Parliament makes a law on a State List subject under Article 249, the State Legislature is barred from making any law on that subject.\nReason (R): Under Article 251, if a State law conflicts with a law made by Parliament under Article 249 or 250, the law made by Parliament prevails.\n\nகூற்று (Assertion - A): Article 249-ன் கீழ் State List துறையில் Parliament சட்டம் இயற்றிவிட்டால், State Legislature அத்துறையில் எந்தச் சட்டமும் இயற்றத் தடை உண்டு.\nகாரணம் (Reason - R): Article 251 படி, Article 249 அல்லது 250-ன் கீழ் Parliament இயற்றிய சட்டத்தோடு மாநிலச் சட்டம் முரண்பட்டால், Parliament இயற்றிய சட்டமே செல்லும்.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 3,
+          "explanation": "The Assertion is false: the State Legislature is not barred and can still legislate on the subject. The Reason is true: Article 251 only says that, in a conflict, Parliament's law prevails over the State law.\n\nகூற்று தவறு: State Legislature-க்குத் தடை இல்லை; அத்துறையில் தொடர்ந்து சட்டம் இயற்றலாம். காரணம் சரி: முரண்பாடு வந்தால் Parliament சட்டம் மாநிலச் சட்டத்தை விட மேலோங்கும் என்று மட்டுமே Article 251 கூறுகிறது.",
+          "source_ref": "POL-21 lesson pack, Lesson 2 (POL-21-L02), Five Extraordinary Circumstances (Art 249, Art 250: \"State can still legislate, but Parliament prevails (Art 251)\")",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-21-a-18",
+          "topic": "POL-21",
+          "concept": "repugnancy",
+          "qtype": "standard",
+          "question": "Under Article 254(1), when a State law on a Concurrent List subject conflicts with a law made by Parliament, what happens to the State law?\n\nArticle 254(1) படி, Concurrent List துறையில் ஒரு மாநிலச் சட்டம் Parliament இயற்றிய சட்டத்தோடு முரண்பட்டால், மாநிலச் சட்டத்துக்கு என்ன ஆகும்?",
+          "options": [
+            "The whole State law becomes void / மாநிலச் சட்டம் முழுவதும் செல்லாததாகும்",
+            "It is void to the extent of the repugnancy / முரண்படும் அளவுக்கு மட்டும் செல்லாததாகும்",
+            "It prevails if it was passed later than the Central law / மத்தியச் சட்டத்துக்குப் பின் இயற்றப்பட்டிருந்தால் அதுவே செல்லும்",
+            "Both laws stay suspended until the Supreme Court decides / Supreme Court முடிவு செய்யும் வரை இரு சட்டங்களும் நிறுத்தி வைக்கப்படும்"
+          ],
+          "correct": 1,
+          "explanation": "The Central law prevails and the State law is void only to the extent of the repugnancy, not as a whole. It does not matter whether Parliament's law was made before or after the State law.\n\nமத்தியச் சட்டம் மேலோங்கும்; மாநிலச் சட்டம் முரண்படும் அளவுக்கு மட்டுமே செல்லாது; முழுவதுமாக அல்ல. Parliament சட்டம் மாநிலச் சட்டத்துக்கு முன் இயற்றப்பட்டதா பின் இயற்றப்பட்டதா என்பது பொருட்டல்ல.",
+          "source_ref": "POL-21 lesson pack, Lesson 2 (POL-21-L02), Repugnancy (Article 254), General Rule (Art 254(1))",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-21-a-19",
+          "topic": "POL-21",
+          "concept": "repugnancy",
+          "qtype": "application",
+          "question": "A State wants its own law on a Concurrent List subject to prevail within the State even though it conflicts with an earlier Central law. What must happen?\n\nConcurrent List துறையில் தன் சட்டம், முன்பே உள்ள மத்தியச் சட்டத்தோடு முரண்பட்டாலும், தன் மாநிலத்துக்குள் செல்லுபடியாக வேண்டும் என ஒரு மாநிலம் விரும்புகிறது. அதற்கு என்ன நடக்க வேண்டும்?",
+          "options": [
+            "The Governor must give assent to the Bill / Governor அந்த மசோதாவுக்கு ஒப்புதல் அளிக்க வேண்டும்",
+            "The Rajya Sabha must pass a resolution by a two-thirds majority / Rajya Sabha மூன்றில் இரண்டு பங்கு பெரும்பான்மையுடன் தீர்மானம் நிறைவேற்ற வேண்டும்",
+            "The law must be reserved for the President and receive the President's assent / அச்சட்டம் President-ன் பரிசீலனைக்கு ஒதுக்கப்பட்டு, President-ன் ஒப்புதலைப் பெற வேண்டும்",
+            "The High Court of the State must certify the law / அம்மாநில High Court அச்சட்டத்தைச் சான்றளிக்க வேண்டும்"
+          ],
+          "correct": 2,
+          "explanation": "Article 254(2) is the exception: a State law on a Concurrent subject that has been reserved for the President's consideration and has received the President's assent prevails in that State. The Governor's assent alone does not cure the repugnancy.\n\nArticle 254(2) தான் விதிவிலக்கு: Concurrent துறையிலான மாநிலச் சட்டம் President-ன் பரிசீலனைக்கு ஒதுக்கப்பட்டு President-ன் ஒப்புதலைப் பெற்றால், அந்த மாநிலத்தில் அதுவே செல்லும். Governor-ன் ஒப்புதல் மட்டும் முரண்பாட்டைச் சரி செய்யாது.",
+          "source_ref": "POL-21 lesson pack, Lesson 2 (POL-21-L02), Repugnancy (Article 254), Exception (Art 254(2))",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-21-a-20",
+          "topic": "POL-21",
+          "concept": "repugnancy",
+          "qtype": "statement",
+          "question": "Consider the following statements about Tamil Nadu's Jallikattu law:\n1. The Prevention of Cruelty to Animals (Tamil Nadu Amendment) Act, 2017 received the President's assent under Article 254(2).\n2. In May 2023 a five-judge Constitution Bench of the Supreme Court unanimously upheld it.\n3. The Central law with which it was repugnant was the Wildlife Protection Act, 1972.\nWhich of the statements given above is/are correct?\n\nதமிழ்நாட்டின் ஜல்லிக்கட்டுச் சட்டம் பற்றிய கூற்றுகளைக் கவனிக்க:\n1. Prevention of Cruelty to Animals (Tamil Nadu Amendment) Act, 2017, Article 254(2)-ன் கீழ் President-ன் ஒப்புதலைப் பெற்றது.\n2. மே 2023-ல் Supreme Court-ன் 5 நீதிபதிகள் கொண்ட Constitution Bench அதை ஒருமனதாக உறுதி செய்தது.\n3. அது முரண்பட்ட மத்தியச் சட்டம் Wildlife Protection Act, 1972 ஆகும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 2,
+          "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: the Central law was the Prevention of Cruelty to Animals Act, 1960. The Wildlife Protection Act, 1972 belongs to another part of this lesson, as an example of an Article 252 law.\n\nகூற்றுகள் 1, 2 சரி. கூற்று 3 தவறு: அந்த மத்தியச் சட்டம் Prevention of Cruelty to Animals Act, 1960. Wildlife Protection Act, 1972 இப்பாடத்தின் வேறு பகுதியைச் சேர்ந்தது: Article 252 சட்டத்துக்கான எடுத்துக்காட்டு.",
+          "source_ref": "POL-21 lesson pack, Lesson 2 (POL-21-L02), Repugnancy (Article 254), Animal Welfare Board of India v. Union of India (May 2023, Jallikattu Case)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-21-a-21",
+          "topic": "POL-21",
+          "concept": "repugnancy",
+          "qtype": "tricky",
+          "question": "A State law has received the President's assent under Article 254(2). Can Parliament afterwards override it?\n\nஒரு மாநிலச் சட்டம் Article 254(2)-ன் கீழ் President-ன் ஒப்புதலைப் பெற்றுவிட்டது. அதன் பிறகு Parliament அதை மீற முடியுமா?",
+          "options": [
+            "No; the President's assent makes the State law final / முடியாது; President-ன் ஒப்புதல் மாநிலச் சட்டத்தை இறுதியாக்குகிறது",
+            "Only with the consent of that State's Legislature / அந்த State Legislature-ன் சம்மதத்துடன் மட்டும்",
+            "Only during a National Emergency / National Emergency-ன் போது மட்டும்",
+            "Yes; Parliament can later make a law adding to, amending, varying or repealing it / முடியும்; Parliament பின்னர் சட்டம் இயற்றி அதில் சேர்க்கலாம், திருத்தலாம், மாற்றலாம், ரத்து செய்யலாம்"
+          ],
+          "correct": 3,
+          "explanation": "The proviso to Article 254(2) keeps Parliament's power intact: it can later enact a law adding to, amending, varying or repealing the State law. The President's assent gives the State law priority, not finality.\n\nArticle 254(2)-ன் proviso, Parliament-ன் அதிகாரத்தை அப்படியே வைத்திருக்கிறது: பின்னர் சட்டம் இயற்றி அந்த மாநிலச் சட்டத்தில் சேர்க்கவோ, திருத்தவோ, மாற்றவோ, ரத்து செய்யவோ முடியும். President-ன் ஒப்புதல் மாநிலச் சட்டத்துக்கு முன்னுரிமை தருகிறது; இறுதித்தன்மையை அல்ல.",
+          "source_ref": "POL-21 lesson pack, Lesson 2 (POL-21-L02), Repugnancy (Article 254), Proviso to Art 254(2); Statement Trap 5",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-21-a-22",
+          "topic": "POL-21",
+          "concept": "repugnancy",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Tamil Nadu's 2017 Jallikattu law is valid in Tamil Nadu even though it differs from the Central Prevention of Cruelty to Animals Act, 1960.\nReason (R): The Tamil Nadu law was reserved for the President and received the President's assent under Article 254(2).\n\nகூற்று (Assertion - A): மத்திய Prevention of Cruelty to Animals Act, 1960-லிருந்து மாறுபட்டாலும், தமிழ்நாட்டின் 2017 ஜல்லிக்கட்டுச் சட்டம் தமிழ்நாட்டில் செல்லுபடியாகும்.\nகாரணம் (Reason - R): தமிழ்நாட்டுச் சட்டம் President-ன் பரிசீலனைக்கு ஒதுக்கப்பட்டு, Article 254(2)-ன் கீழ் President-ன் ஒப்புதலைப் பெற்றது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true and the Reason explains the Assertion: the Supreme Court held in May 2023 that the President's assent under Article 254(2) cured the repugnancy with the Central Act, so the State law prevails in Tamil Nadu.\n\nஇரண்டும் சரி; காரணமே கூற்றை விளக்குகிறது: Article 254(2)-ன் கீழ் கிடைத்த President-ன் ஒப்புதல் மத்தியச் சட்டத்துடனான முரண்பாட்டைச் சரி செய்தது என்று Supreme Court மே 2023-ல் கூறியது; எனவே தமிழ்நாட்டில் மாநிலச் சட்டமே செல்லும்.",
+          "source_ref": "POL-21 lesson pack, Lesson 2 (POL-21-L02), Repugnancy (Article 254), Animal Welfare Board of India v. Union of India (May 2023, Jallikattu Case)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-21-a-23",
+          "topic": "POL-21",
+          "concept": "repugnancy",
+          "qtype": "conceptual",
+          "question": "A Bill needed the prior recommendation of the President, which was not obtained, but the President later gave assent to it. Under Article 255, what is the position of the Act?\n\nஒரு மசோதாவுக்கு President-ன் முன் பரிந்துரை தேவைப்பட்டது; அது பெறப்படவில்லை; ஆனால் பின்னர் President அதற்கு ஒப்புதல் அளித்தார். Article 255 படி அச்சட்டத்தின் நிலை என்ன?",
+          "options": [
+            "It is void from the beginning / அது தொடக்கத்திலிருந்தே செல்லாது",
+            "It must be passed again with the recommendation / பரிந்துரையுடன் அதை மீண்டும் நிறைவேற்ற வேண்டும்",
+            "It is not invalid; the later assent cures the omission / அது செல்லாததாகாது; பின்னர் கிடைத்த ஒப்புதல் அக்குறையைச் சரி செய்கிறது",
+            "It is valid only for six months / அது 6 மாதங்களுக்கு மட்டுமே செல்லும்"
+          ],
+          "correct": 2,
+          "explanation": "Article 255 treats a missing previous sanction or recommendation as a procedural defect only: if the required assent is given afterwards, the Act is not invalid. The \"six months\" option borrows a period from Articles 249 and 250, which has nothing to do with this.\n\nவிடுபட்ட முன் அனுமதி அல்லது பரிந்துரையை Article 255 வெறும் நடைமுறைக் குறையாகவே கருதுகிறது: பின்னர் தேவையான ஒப்புதல் கிடைத்தால் சட்டம் செல்லாததாகாது. \"6 மாதம்\" என்ற விடை Articles 249, 250-ன் காலத்தை இங்கே கொண்டு வருகிறது; அதற்கும் இதற்கும் தொடர்பில்லை.",
+          "source_ref": "POL-21 lesson pack, Lesson 2 (POL-21-L02), Procedural Cure (Article 255)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-21-a-24",
+          "topic": "POL-21",
+          "concept": "admin",
+          "qtype": "conceptual",
+          "question": "A State fails to comply with a direction given by the Union under Article 256. Which Article makes it lawful for the President to hold that the government of that State cannot be carried on in accordance with the Constitution?\n\nArticle 256-ன் கீழ் மத்திய அரசு வழங்கிய direction-ஐ ஒரு மாநிலம் நிறைவேற்றத் தவறுகிறது. அந்த மாநிலத்தில் அரசியலமைப்புப்படி ஆட்சி நடக்க முடியவில்லை என்று President கருதுவதைச் சட்டப்பூர்வமாக்கும் Article எது?",
+          "options": [
+            "Article 255",
+            "Article 263",
+            "Article 352",
+            "Article 365"
+          ],
+          "correct": 3,
+          "explanation": "Article 365 is the sanction behind Union directions: on failure to comply, the President may hold that the constitutional machinery has failed, which opens the way to President's Rule under Article 356. Article 352 is National Emergency, a different thing.\n\nமத்திய directions-க்குப் பின்னால் உள்ள பலம் Article 365: நிறைவேற்றத் தவறினால், அரசியலமைப்பு இயந்திரம் செயலிழந்ததாக President கருதலாம்; அது Article 356 President's Rule-க்கு வழி திறக்கும். Article 352 என்பது National Emergency; அது வேறு.",
+          "source_ref": "POL-21 lesson pack, Lesson 3 (POL-21-L03), Executive Control & Constitutional Directions (Article 365: Sanction Behind Directions)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-21-a-25",
+          "topic": "POL-21",
+          "concept": "admin",
+          "qtype": "tricky",
+          "question": "Who can confer powers or impose duties relating to Union subjects on the officers of a State even without the consent of that State?\n\nமாநிலத்தின் சம்மதம் இல்லாமலேயே, மத்தியத் துறைகள் தொடர்பான அதிகாரங்களையோ கடமைகளையோ மாநில அதிகாரிகள் மீது யார் சுமத்த முடியும்?",
+          "options": [
+            "The President, by executive order under Article 258(1) / President, Article 258(1)-ன் கீழ் நிர்வாக ஆணை மூலம்",
+            "The Governor, under Article 258A / Governor, Article 258A-ன் கீழ்",
+            "Parliament, by law under Article 258(2) / Parliament, Article 258(2)-ன் கீழ் சட்டம் மூலம்",
+            "The Inter-State Council / Inter-State Council"
+          ],
+          "correct": 2,
+          "explanation": "Parliament can do this by law under Article 258(2), with no consent of the State. The President's route under Article 258(1) looks similar but works only with the consent of the State Government.\n\nArticle 258(2)-ன் கீழ் Parliament சட்டம் மூலம் இதைச் செய்யலாம்; மாநிலத்தின் சம்மதம் தேவையில்லை. Article 258(1)-ன் கீழ் President-ன் வழி ஒத்ததாகத் தோன்றும்; ஆனால் அது State Government-ன் சம்மதத்துடன் மட்டுமே இயங்கும்.",
+          "source_ref": "POL-21 lesson pack, Lesson 3 (POL-21-L03), Mutual Delegation of Executive Functions (Arts 258 & 258A)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-21-a-26",
+          "topic": "POL-21",
+          "concept": "admin",
+          "qtype": "statement",
+          "question": "Consider the following statements about mutual delegation of executive functions:\n1. Under Article 258(1), the President may entrust Union functions to a State only with the consent of the State Government.\n2. Article 258A was inserted by the 7th Amendment Act, 1956.\n3. Under Article 258A, the Governor may entrust State functions to the Union even without the consent of the Union Government.\nWhich of the statements given above is/are correct?\n\nநிர்வாகப் பணிகளின் பரஸ்பர ஒப்படைப்பு (Mutual Delegation) பற்றிய கூற்றுகளைக் கவனிக்க:\n1. Article 258(1) படி, President மத்தியப் பணிகளை State Government-ன் சம்மதத்துடன் மட்டுமே மாநிலத்திடம் ஒப்படைக்கலாம்.\n2. Article 258A, 7வது திருத்தச் சட்டம், 1956 மூலம் சேர்க்கப்பட்டது.\n3. Article 258A படி, Governor மாநிலப் பணிகளை மத்திய அரசின் சம்மதம் இல்லாமலும் மத்திய அரசிடம் ஒப்படைக்கலாம்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 0,
+          "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: under Article 258A the Governor can entrust State functions to the Union only with the consent of the Union Government. Delegation without consent exists only for Parliament acting by law under Article 258(2).\n\nகூற்றுகள் 1, 2 சரி. கூற்று 3 தவறு: Article 258A படி Governor மாநிலப் பணிகளை மத்திய அரசின் சம்மதத்துடன் மட்டுமே ஒப்படைக்க முடியும். சம்மதம் இல்லாமல் ஒப்படைப்பது Article 258(2)-ன் கீழ் சட்டம் மூலம் செயல்படும் Parliament-க்கு மட்டுமே உண்டு.",
+          "source_ref": "POL-21 lesson pack, Lesson 3 (POL-21-L03), Mutual Delegation of Executive Functions (Arts 258 & 258A)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-21-a-27",
+          "topic": "POL-21",
+          "concept": "admin",
+          "qtype": "application",
+          "question": "A civil court in Tamil Nadu passes a final decree for payment of money. The losing party's property is in Gujarat. What does Article 261 provide?\n\nதமிழ்நாட்டில் ஒரு civil court பணம் செலுத்துமாறு இறுதித் தீர்ப்பு (decree) வழங்குகிறது. தோற்ற தரப்பின் சொத்து குஜராத்தில் உள்ளது. Article 261 என்ன கூறுகிறது?",
+          "options": [
+            "The decree can be executed only inside Tamil Nadu / அத்தீர்ப்பைத் தமிழ்நாட்டுக்குள் மட்டுமே நிறைவேற்ற முடியும்",
+            "The decree can be executed anywhere in India / அத்தீர்ப்பை இந்தியாவில் எங்கும் நிறைவேற்றலாம்",
+            "A fresh suit must be filed in Gujarat / குஜராத்தில் புதிதாக வழக்குத் தொடர வேண்டும்",
+            "It can be executed only if the Supreme Court confirms it / Supreme Court உறுதி செய்தால் மட்டுமே நிறைவேற்ற முடியும்"
+          ],
+          "correct": 1,
+          "explanation": "Under the Full Faith and Credit clause (Article 261), final civil judgments and orders of any court in India are executable anywhere in India. This covers civil judgments only, not the criminal or penal judgments of another State.\n\nFull Faith and Credit clause (Article 261) படி, இந்தியாவின் எந்த நீதிமன்றத்தின் இறுதி civil தீர்ப்புகளும் ஆணைகளும் இந்தியாவில் எங்கும் நிறைவேற்றப்படலாம். இது civil தீர்ப்புகளுக்கு மட்டுமே; மற்றொரு மாநிலத்தின் criminal தண்டனைத் தீர்ப்புகளுக்கு அல்ல.",
+          "source_ref": "POL-21 lesson pack, Lesson 3 (POL-21-L03), Mutual Delegation & Comity (Article 261, Full Faith and Credit Clause)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-21-a-28",
+          "topic": "POL-21",
+          "concept": "admin",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Article 257A, which allowed the Union to deploy armed forces in a State, was inserted by the 44th Amendment and omitted by the 42nd Amendment.\n2. When a State carries out Union directions under Article 257 on communications or railways, the Union must reimburse the extra cost to the State.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. மாநிலத்தில் மத்திய ஆயுதப் படைகளை அனுப்ப மத்திய அரசுக்கு அதிகாரம் தந்த Article 257A, 44வது திருத்தத்தால் சேர்க்கப்பட்டு 42வது திருத்தத்தால் நீக்கப்பட்டது.\n2. தகவல் தொடர்பு அல்லது railways தொடர்பான Article 257 directions-ஐ ஒரு மாநிலம் நிறைவேற்றும்போது, அதற்கான கூடுதல் செலவை மத்திய அரசு மாநிலத்துக்குத் திருப்பித் தர வேண்டும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 1,
+          "explanation": "Statement 2 is correct. Statement 1 swaps the two amendments: Article 257A was inserted by the 42nd Amendment (1976) and omitted by the 44th Amendment (1978).\n\nகூற்று 2 சரி. கூற்று 1 இரு திருத்தங்களையும் இடம் மாற்றுகிறது: Article 257A, 42வது திருத்தத்தால் (1976) சேர்க்கப்பட்டு 44வது திருத்தத்தால் (1978) நீக்கப்பட்டது.",
+          "source_ref": "POL-21 lesson pack, Lesson 3 (POL-21-L03), Executive Control & Constitutional Directions (Article 257; Omitted Article 257A)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-21-a-29",
+          "topic": "POL-21",
+          "concept": "water",
+          "qtype": "standard",
+          "question": "Under Article 262(2), who can bar the Supreme Court and other courts from exercising jurisdiction over an inter-State river water dispute?\n\nArticle 262(2) படி, மாநிலங்களுக்கு இடையிலான நதிநீர்த் தாவாவில் Supreme Court மற்றும் பிற நீதிமன்றங்கள் தலையிடுவதை யார் தடுக்க முடியும்?",
+          "options": [
+            "The President, by order / President, ஆணை மூலம்",
+            "The Inter-State Council / Inter-State Council",
+            "The Water Disputes Tribunal itself / Water Disputes Tribunal தானே",
+            "Parliament, by law / Parliament, சட்டம் மூலம்"
+          ],
+          "correct": 3,
+          "explanation": "Article 262(2) lets Parliament, by law, exclude the jurisdiction of the Supreme Court and every other court over such disputes. It is a power of Parliament exercised through legislation, not an executive order of the President.\n\nஇத்தகைய தாவாக்களில் Supreme Court உட்பட எந்த நீதிமன்றத்தின் அதிகார வரம்பையும் Parliament சட்டம் மூலம் விலக்கலாம் என்று Article 262(2) கூறுகிறது. இது சட்டம் மூலம் செயல்படுத்தப்படும் Parliament-ன் அதிகாரம்; President-ன் நிர்வாக ஆணை அல்ல.",
+          "source_ref": "POL-21 lesson pack, Lesson 3 (POL-21-L03), Inter-State River Water Disputes (Article 262(2))",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-21-a-30",
+          "topic": "POL-21",
+          "concept": "water",
+          "qtype": "tricky",
+          "question": "In the Cauvery water dispute, which route to the Supreme Court was held to remain open against the Tribunal's award despite Article 262?\n\nகாவிரி நதிநீர் வழக்கில், Article 262 இருந்தபோதிலும், Tribunal-ன் தீர்ப்புக்கு எதிராக Supreme Court-ஐ அணுக எந்த வழி திறந்தே உள்ளது என்று கூறப்பட்டது?",
+          "options": [
+            "An original suit under Article 131 / Article 131-ன் கீழ் original suit",
+            "A Special Leave Petition under Article 136 / Article 136-ன் கீழ் Special Leave Petition (SLP)",
+            "An advisory reference under Article 143 / Article 143-ன் கீழ் advisory reference",
+            "No route at all / எந்த வழியும் இல்லை"
+          ],
+          "correct": 1,
+          "explanation": "The Supreme Court held that Article 262 read with the Inter-State Water Disputes Act bars an original suit under Article 131, but its appellate jurisdiction by Special Leave Petition under Article 136 against a Tribunal award is maintainable. \"No route at all\" is what a reader of Article 262(2) alone would say.\n\nArticle 262-உம் Inter-State Water Disputes Act-உம் சேர்ந்து Article 131-ன் கீழான original suit-ஐத் தடுக்கின்றன; ஆனால் Tribunal தீர்ப்புக்கு எதிராக Article 136 Special Leave Petition மூலம் மேல்முறையீட்டு அதிகாரம் செல்லும் என்று Supreme Court கூறியது. \"எந்த வழியும் இல்லை\" என்பது Article 262(2)-ஐ மட்டும் படித்தவர் சொல்வது.",
+          "source_ref": "POL-21 lesson pack, Lesson 3 (POL-21-L03), Inter-State River Water Disputes (Article 262) & Cauvery Landmark; Statement Trap 7",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-21-a-31",
+          "topic": "POL-21",
+          "concept": "water",
+          "qtype": "statement",
+          "question": "Consider the following statements about the two laws Parliament made in 1956 on inter-State rivers:\n1. The River Boards Act, 1956 provides for River Boards that are advisory in nature.\n2. The Inter-State Water Disputes Act, 1956 empowers the Centre to set up an ad hoc Tribunal whose decision is final and binding.\nWhich of the statements given above is/are correct?\n\nமாநிலங்களுக்கு இடையிலான நதிகள் தொடர்பாக 1956-ல் Parliament இயற்றிய இரு சட்டங்கள் பற்றிய கூற்றுகளைக் கவனிக்க:\n1. River Boards Act, 1956, ஆலோசனைத் தன்மை கொண்ட River Boards-க்கு வழி செய்கிறது.\n2. Inter-State Water Disputes Act, 1956, இறுதியானதும் கட்டுப்படுத்துவதுமான முடிவைத் தரும் ad hoc Tribunal-ஐ அமைக்க மத்திய அரசுக்கு அதிகாரம் தருகிறது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 2,
+          "explanation": "Both statements are correct. The pair is easy to mix up: the River Boards are advisory, while the Tribunal under the Inter-State Water Disputes Act gives a decision that is final and binding.\n\nஇரு கூற்றுகளும் சரி. இந்த ஜோடி எளிதில் குழம்பும்: River Boards ஆலோசனை அமைப்புகள்; Inter-State Water Disputes Act-ன் கீழான Tribunal தரும் முடிவு இறுதியானது, கட்டுப்படுத்துவது.",
+          "source_ref": "POL-21 lesson pack, Lesson 3 (POL-21-L03), Inter-State River Water Disputes (Article 262), Two Laws Enacted by Parliament in 1956",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-21-a-32",
+          "topic": "POL-21",
+          "concept": "water",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): A State cannot file an original suit in the Supreme Court under Article 131 over an inter-State river water dispute.\nReason (R): Under Article 262(2), Parliament may by law bar the jurisdiction of the Supreme Court and other courts over such disputes, and it has done so.\n\nகூற்று (Assertion - A): மாநிலங்களுக்கு இடையிலான நதிநீர்த் தாவா தொடர்பாக ஒரு மாநிலம் Article 131-ன் கீழ் Supreme Court-ல் original suit தொடர முடியாது.\nகாரணம் (Reason - R): Article 262(2) படி, இத்தகைய தாவாக்களில் Supreme Court மற்றும் பிற நீதிமன்றங்களின் அதிகார வரம்பை Parliament சட்டம் மூலம் தடுக்கலாம்; அவ்வாறு தடுத்தும் உள்ளது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true and the Reason explains the Assertion: the bar on Article 131 suits comes from Article 262 read with the Inter-State Water Disputes Act, 1956. Only the appeal by special leave under Article 136 survives.\n\nஇரண்டும் சரி; காரணமே கூற்றை விளக்குகிறது: Article 131 வழக்குகளுக்கான தடை, Article 262-உம் Inter-State Water Disputes Act, 1956-உம் சேர்ந்து வருவது. Article 136 special leave மேல்முறையீடு மட்டுமே எஞ்சுகிறது.",
+          "source_ref": "POL-21 lesson pack, Lesson 3 (POL-21-L03), Inter-State River Water Disputes (Article 262(2)) & Cauvery Landmark (Art 262 + Sec 11 of ISWD Act)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-21-a-33",
+          "topic": "POL-21",
+          "concept": "councils",
+          "qtype": "standard",
+          "question": "Who is the Chairman of the Inter-State Council set up under Article 263?\n\nArticle 263-ன் கீழ் அமைக்கப்பட்ட Inter-State Council-ன் தலைவர் யார்?",
+          "options": [
+            "The President / President",
+            "The Union Home Minister / Union Home Minister",
+            "The Prime Minister / Prime Minister",
+            "The Vice-President / Vice-President"
+          ],
+          "correct": 2,
+          "explanation": "The Prime Minister chairs the Inter-State Council. The Union Home Minister is the tempting answer because the Home Minister chairs the Zonal Councils and is also one of the six Union Cabinet Ministers who are members of the Inter-State Council.\n\nInter-State Council-க்குத் தலைவர் Prime Minister. Union Home Minister என்ற விடை ஈர்க்கும்; ஏனெனில் Zonal Councils-க்குத் தலைவர் அவரே; Inter-State Council-ல் உறுப்பினராக உள்ள 6 Union Cabinet Ministers-ல் அவரும் ஒருவர்.",
+          "source_ref": "POL-21 lesson pack, Lesson 3 (POL-21-L03), Inter-State Council (Article 263) vs Zonal Councils (SRA 1956), table: Chairman",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-21-a-34",
+          "topic": "POL-21",
+          "concept": "councils",
+          "qtype": "standard",
+          "question": "The Inter-State Council was established in May 1990 on the recommendation of which body?\n\nInter-State Council மே 1990-ல் எந்த அமைப்பின் பரிந்துரையின் பேரில் அமைக்கப்பட்டது?",
+          "options": [
+            "Rajamannar Committee",
+            "Sarkaria Commission",
+            "Punchhi Commission",
+            "States Reorganisation Commission"
+          ],
+          "correct": 1,
+          "explanation": "It was set up in May 1990, during the V.P. Singh government, on the advice of the Sarkaria Commission. The Rajamannar Committee had also asked for such a Council, but the Centre did not act on that report.\n\nV.P. Singh அரசின் காலத்தில், மே 1990-ல், Sarkaria Commission-ன் பரிந்துரைப்படி இது அமைக்கப்பட்டது. Rajamannar Committee-யும் இத்தகைய Council-ஐக் கேட்டது; ஆனால் மத்திய அரசு அந்த அறிக்கையின் மீது செயல்படவில்லை.",
+          "source_ref": "POL-21 lesson pack, Lesson 3 (POL-21-L03), Inter-State Council (Article 263) vs Zonal Councils (SRA 1956), table: Established; Major Centre–State Relations Commissions (Sarkaria)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-21-a-35",
+          "topic": "POL-21",
+          "concept": "councils",
+          "qtype": "statement",
+          "question": "Consider the following statements about the Zonal Councils:\n1. They are statutory bodies created by the States Reorganisation Act, 1956.\n2. Each of them is chaired by the Prime Minister.\n3. The headquarters of the Southern Zonal Council is at Chennai.\nWhich of the statements given above is/are correct?\n\nZonal Councils பற்றிய கூற்றுகளைக் கவனிக்க:\n1. அவை States Reorganisation Act, 1956 மூலம் உருவாக்கப்பட்ட statutory bodies.\n2. ஒவ்வொன்றுக்கும் தலைவர் Prime Minister.\n3. Southern Zonal Council-ன் தலைமையகம் சென்னையில் உள்ளது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 2,
+          "explanation": "Statements 1 and 3 are correct. Statement 2 is wrong: the Zonal Councils are chaired by the Union Home Minister. The Prime Minister chairs the Inter-State Council, which is the constitutional body under Article 263.\n\nகூற்றுகள் 1, 3 சரி. கூற்று 2 தவறு: Zonal Councils-க்குத் தலைவர் Union Home Minister. Prime Minister தலைமை தாங்குவது Article 263-ன் கீழான constitutional body ஆகிய Inter-State Council-க்கு.",
+          "source_ref": "POL-21 lesson pack, Lesson 3 (POL-21-L03), Inter-State Council (Article 263) vs Zonal Councils (SRA 1956), table; Statement Trap 6",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-21-a-36",
+          "topic": "POL-21",
+          "concept": "councils",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The decisions of the Inter-State Council are not binding on the Union or the States.\nReason (R): The Inter-State Council is a constitutional body under Article 263.\n\nகூற்று (Assertion - A): Inter-State Council-ன் முடிவுகள் மத்திய அரசையோ மாநிலங்களையோ கட்டுப்படுத்தாது.\nகாரணம் (Reason - R): Inter-State Council என்பது Article 263-ன் கீழான ஒரு constitutional body.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both are true, but one does not explain the other. Its decisions are non-binding because the Council is advisory in nature; being a constitutional body does not make a body advisory, and the statutory Zonal Councils are advisory too.\n\nஇரண்டும் சரி; ஆனால் ஒன்று மற்றொன்றை விளக்கவில்லை. Council ஆலோசனைத் தன்மை கொண்டது என்பதால்தான் அதன் முடிவுகள் கட்டுப்படுத்தாது; constitutional body என்பதால் ஓர் அமைப்பு ஆலோசனை அமைப்பாகிவிடாது; statutory அமைப்புகளான Zonal Councils-உம் ஆலோசனை அமைப்புகளே.",
+          "source_ref": "POL-21 lesson pack, Lesson 3 (POL-21-L03), Inter-State Council (Article 263) vs Zonal Councils (SRA 1956), table: Status; Nature of Decisions",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-21-a-37",
+          "topic": "POL-21",
+          "concept": "commissions",
+          "qtype": "standard",
+          "question": "Which government appointed the Rajamannar Committee in 1969?\n\n1969-ல் Rajamannar Committee-ஐ நியமித்த அரசு எது?",
+          "options": [
+            "The Government of Tamil Nadu / தமிழ்நாடு அரசு",
+            "The Government of India / இந்திய அரசு (மத்திய அரசு)",
+            "The Government of Kerala / கேரள அரசு",
+            "The Government of West Bengal / மேற்கு வங்க அரசு"
+          ],
+          "correct": 0,
+          "explanation": "The Rajamannar Committee was appointed by the Tamil Nadu Government (DMK), not by the Centre, under Dr. P.V. Rajamannar. The Sarkaria and Punchhi Commissions are the ones the Central Government appointed in this lesson.\n\nRajamannar Committee-ஐ நியமித்தது மத்திய அரசு அல்ல; தமிழ்நாடு அரசு (DMK); தலைவர் Dr. P.V. Rajamannar. இப்பாடத்தில் மத்திய அரசு நியமித்தவை Sarkaria, Punchhi Commissions.",
+          "source_ref": "POL-21 lesson pack, Lesson 3 (POL-21-L03), Major Centre–State Relations Commissions (Rajamannar Committee, 1969–1971)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-21-a-38",
+          "topic": "POL-21",
+          "concept": "commissions",
+          "qtype": "statement",
+          "question": "Consider the following statements about the recommendations of the Rajamannar Committee:\n1. It recommended abolishing the All-India Services.\n2. It recommended omitting Articles 356, 357 and 365.\n3. It recommended that the residuary powers should continue with Parliament.\nWhich of the statements given above is/are correct?\n\nRajamannar Committee-ன் பரிந்துரைகள் பற்றிய கூற்றுகளைக் கவனிக்க:\n1. All-India Services-ஐ ஒழிக்க வேண்டும் என்று பரிந்துரைத்தது.\n2. Articles 356, 357, 365 ஆகியவற்றை நீக்க வேண்டும் என்று பரிந்துரைத்தது.\n3. Residuary Powers தொடர்ந்து Parliament-இடமே இருக்க வேண்டும் என்று பரிந்துரைத்தது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 1,
+          "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: the Committee wanted the residuary powers vested in the States, the opposite of what Article 248 provides.\n\nகூற்றுகள் 1, 2 சரி. கூற்று 3 தவறு: Residuary Powers மாநிலங்களிடம் இருக்க வேண்டும் என்று Committee கேட்டது; இது Article 248 கூறுவதற்கு நேர் எதிரானது.",
+          "source_ref": "POL-21 lesson pack, Lesson 3 (POL-21-L03), Major Centre–State Relations Commissions (Rajamannar Committee: Bold recommendations)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-21-a-39",
+          "topic": "POL-21",
+          "concept": "commissions",
+          "qtype": "standard",
+          "question": "Which body rejected the demand to abolish the All-India Services and recommended that Article 356 be used only as a last resort?\n\nAll-India Services-ஐ ஒழிக்க வேண்டும் என்ற கோரிக்கையை நிராகரித்து, Article 356-ஐக் கடைசி வழியாக மட்டுமே பயன்படுத்த வேண்டும் என்று பரிந்துரைத்த அமைப்பு எது?",
+          "options": [
+            "Rajamannar Committee",
+            "First Administrative Reforms Commission",
+            "Sarkaria Commission",
+            "Swaran Singh Committee"
+          ],
+          "correct": 2,
+          "explanation": "The Sarkaria Commission (chaired by Justice R.S. Sarkaria, 247 recommendations) wanted a strong Centre retained, Article 356 used strictly as a last resort, and the All-India Services kept. The demand to abolish those Services had come from the Rajamannar Committee.\n\nSarkaria Commission (தலைவர் Justice R.S. Sarkaria, 247 பரிந்துரைகள்) வலுவான மத்திய அரசு தொடர வேண்டும், Article 356 கடைசி வழியாக மட்டுமே பயன்பட வேண்டும், All-India Services தொடர வேண்டும் என்றது. அப்பணிகளை ஒழிக்கும் கோரிக்கை Rajamannar Committee-யிடமிருந்து வந்தது.",
+          "source_ref": "POL-21 lesson pack, Lesson 3 (POL-21-L03), Major Centre–State Relations Commissions (Sarkaria Commission)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-21-a-40",
+          "topic": "POL-21",
+          "concept": "commissions",
+          "qtype": "standard",
+          "question": "Which body recommended the idea of a \"localised emergency\" confined to a district or a specific area?\n\nஒரு மாவட்டம் அல்லது குறிப்பிட்ட பகுதிக்கு மட்டுமான \"localised emergency\" என்ற கருத்தைப் பரிந்துரைத்த அமைப்பு எது?",
+          "options": [
+            "Sarkaria Commission",
+            "Punchhi Commission",
+            "Rajamannar Committee",
+            "First Administrative Reforms Commission"
+          ],
+          "correct": 1,
+          "explanation": "The Punchhi Commission (chaired by Justice Madan Mohan Punchhi) recommended a localised emergency under Articles 355 and 356, along with a fixed five-year tenure for Governors. Sarkaria's line on Article 356 was different: use it only as a last resort.\n\nPunchhi Commission (தலைவர் Justice Madan Mohan Punchhi), Articles 355, 356-ன் கீழ் localised emergency-ஐயும், Governors-க்கு 5 ஆண்டு நிலையான பதவிக்காலத்தையும் பரிந்துரைத்தது. Article 356 பற்றி Sarkaria சொன்னது வேறு: கடைசி வழியாக மட்டுமே பயன்படுத்த வேண்டும்.",
+          "source_ref": "POL-21 lesson pack, Lesson 3 (POL-21-L03), Major Centre–State Relations Commissions (Punchhi Commission)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-21-a-41",
+          "topic": "POL-21",
+          "concept": "commissions",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The Rajamannar Committee recommended that the All-India Services be retained and strengthened.\nReason (R): The Sarkaria Commission recommended that the Chief Minister of the State be consulted before a Governor is appointed.\n\nகூற்று (Assertion - A): All-India Services தொடர்ந்து வலுப்படுத்தப்பட வேண்டும் என்று Rajamannar Committee பரிந்துரைத்தது.\nகாரணம் (Reason - R): Governor நியமனத்துக்கு முன் அம்மாநில Chief Minister-ஐக் கலந்தாலோசிக்க வேண்டும் என்று Sarkaria Commission பரிந்துரைத்தது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 3,
+          "explanation": "The Assertion is false: the Rajamannar Committee recommended abolishing the All-India Services (IAS, IPS, IFS); it was the Sarkaria Commission that wanted them kept. The Reason is a true Sarkaria recommendation.\n\nகூற்று தவறு: Rajamannar Committee, All-India Services-ஐ (IAS, IPS, IFS) ஒழிக்கப் பரிந்துரைத்தது; அவை தொடர வேண்டும் என்றது Sarkaria Commission. காரணம் Sarkaria-வின் உண்மையான பரிந்துரை.",
+          "source_ref": "POL-21 lesson pack, Lesson 3 (POL-21-L03), Major Centre–State Relations Commissions (Rajamannar Committee; Sarkaria Commission)",
+          "label": "practice",
+          "origin": "new"
+        }
+      ]
+    }
+  ]
+}

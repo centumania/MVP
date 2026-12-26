@@ -1,0 +1,590 @@
+{
+  "code": "POL-23",
+  "title": "Civil Services & Tribunals",
+  "paper": "p2",
+  "language": "ta",
+  "video_file": "POL-23-Civil-Services-Tribunals-Masterclass-V2-1080p.mp4",
+  "video_seconds": 1311,
+  "parts": [
+    {
+      "key": "POL-23-a",
+      "title": "குடிமைப் பணிகள் மற்றும் தீர்ப்பாயங்கள் (Civil Services & Tribunals): Part XIV Articles 308–314, Part XIV-A Articles 323A–323B",
+      "start_s": 0,
+      "end_s": 1311,
+      "concepts": [
+        {
+          "key": "pleasure",
+          "title": "Service Rules (Articles 308–309, 313) மற்றும் Doctrine of Pleasure (Article 310), விதிவிலக்குகள்",
+          "start_s": 0,
+          "end_s": 181
+        },
+        {
+          "key": "art311",
+          "title": "Article 311 பாதுகாப்புகள்: clause 1, clause 2, 42வது திருத்தம், 3 Proviso விதிவிலக்குகள், Tulsiram Patel (1985)",
+          "start_s": 181,
+          "end_s": 344
+        },
+        {
+          "key": "ais",
+          "title": "All-India Services (Article 312): Rajya Sabha அதிகாரம், IAS / IPS / Indian Forest Service, AIJS, Dual Control, 28வது திருத்தம் (312A, 314)",
+          "start_s": 344,
+          "end_s": 521
+        },
+        {
+          "key": "tribunals",
+          "title": "Part XIV-A தீர்ப்பாயங்கள்: Swaran Singh Committee, Article 323A vs 323B, Central Administrative Tribunal (1985)",
+          "start_s": 521,
+          "end_s": 709
+        },
+        {
+          "key": "judgments",
+          "title": "L. Chandra Kumar (1997) மற்றும் Madras Bar Association வழக்குகள்",
+          "start_s": 709,
+          "end_s": 848
+        }
+      ],
+      "questions": [
+        {
+          "id": "POL-23-a-01",
+          "topic": "POL-23",
+          "concept": "pleasure",
+          "qtype": "standard",
+          "question": "The Doctrine of Pleasure in Article 310 was borrowed from which source?\n\nArticle 310-ல் உள்ள Doctrine of Pleasure எதிலிருந்து எடுக்கப்பட்டது?",
+          "options": [
+            "The Constitution of the USA / அமெரிக்க அரசியலமைப்பு",
+            "The Constitution of Ireland / அயர்லாந்து அரசியலமைப்பு",
+            "British Common Law / British Common Law",
+            "The Constitution of Canada / கனடா அரசியலமைப்பு"
+          ],
+          "correct": 2,
+          "explanation": "The doctrine comes from British Common Law: a servant of the Crown holds office during the Crown's pleasure. In India the pleasure is that of the President for Union services and of the Governor for State services.\n\nஇக்கோட்பாடு British Common Law-விலிருந்து வந்தது: அரசரின் ஊழியர் அரசரின் விருப்பம் உள்ளவரை பதவியில் இருப்பார். இந்தியாவில் மத்தியப் பணிகளுக்கு President-ன் விருப்பம்; மாநிலப் பணிகளுக்கு Governor-ன் விருப்பம்.",
+          "source_ref": "POL-23 lesson pack, Lesson 1 (POL-23-L01), Doctrine of Pleasure (Article 310)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-23-a-02",
+          "topic": "POL-23",
+          "concept": "pleasure",
+          "qtype": "tricky",
+          "question": "Which of the following does NOT hold office during the pleasure of the President?\n\nபின்வருவோரில் President-ன் விருப்பம் (pleasure) உள்ளவரை பதவி வகிப்பவர் அல்லாதவர் யார்?",
+          "options": [
+            "A member of a civil service of the Union / மத்திய குடிமைப் பணி (civil service) உறுப்பினர்",
+            "A member of the defence forces / பாதுகாப்புப் படை (defence forces) உறுப்பினர்",
+            "A holder of a civil post under the Union / மத்திய அரசின் கீழ் civil post வகிப்பவர்",
+            "The Comptroller and Auditor General / Comptroller and Auditor General (CAG)"
+          ],
+          "correct": 3,
+          "explanation": "The CAG is one of the constitutional exceptions, along with Supreme Court and High Court Judges, the Chief Election Commissioner and the Chairman and Members of the Public Service Commissions. Defence personnel do hold office during the President's pleasure, which is why that option tempts.\n\nCAG அரசியலமைப்பு விதிவிலக்குகளில் ஒருவர்; Supreme Court, High Court நீதிபதிகள், Chief Election Commissioner, Public Service Commissions-ன் Chairman மற்றும் Members ஆகியோரும் அவ்வாறே. பாதுகாப்புப் படையினர் President-ன் விருப்பம் உள்ளவரைதான் பதவியில் இருப்பர்; அதனால்தான் அந்த விடை ஈர்க்கும்.",
+          "source_ref": "POL-23 lesson pack, Lesson 1 (POL-23-L01), Doctrine of Pleasure (Article 310): Constitutional Exceptions",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-23-a-03",
+          "topic": "POL-23",
+          "concept": "pleasure",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Until the appropriate legislature makes a law under Article 309, the President or the Governor may make rules on recruitment and conditions of service.\n2. Members of a State civil service hold office during the pleasure of the President.\n3. Under Article 313, service laws in force before the Constitution continue until they are altered.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Article 309-ன் கீழ் உரிய சட்டமன்றம் சட்டம் இயற்றும் வரை, ஆட்சேர்ப்பு மற்றும் பணி நிபந்தனைகள் பற்றி President அல்லது Governor விதிகளை உருவாக்கலாம்.\n2. மாநில குடிமைப் பணி உறுப்பினர்கள் President-ன் விருப்பம் உள்ளவரை பதவி வகிக்கின்றனர்.\n3. Article 313 படி, அரசியலமைப்புக்கு முன் நடைமுறையில் இருந்த பணிச் சட்டங்கள் மாற்றப்படும் வரை தொடரும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 2,
+          "explanation": "Statements 1 and 3 are correct. Statement 2 is wrong: State civil servants hold office during the pleasure of the Governor; it is the Union's civil servants and defence personnel who hold office during the pleasure of the President.\n\nகூற்றுகள் 1, 3 சரி. கூற்று 2 தவறு: மாநில குடிமைப் பணியாளர்கள் Governor-ன் விருப்பம் உள்ளவரை பதவி வகிக்கின்றனர்; President-ன் விருப்பம் உள்ளவரை பதவி வகிப்பவர்கள் மத்திய குடிமைப் பணியாளர்களும் பாதுகாப்புப் படையினரும்.",
+          "source_ref": "POL-23 lesson pack, Lesson 1 (POL-23-L01), Scope & Service Rules (Arts 308–309 & 313); Doctrine of Pleasure (Article 310)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-23-a-04",
+          "topic": "POL-23",
+          "concept": "pleasure",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Members of the defence forces are not entitled to the safeguards of Article 311.\nReason (R): Members of the defence forces hold office during the pleasure of the President under Article 310.\n\nகூற்று (Assertion - A): பாதுகாப்புப் படை உறுப்பினர்களுக்கு Article 311-ன் பாதுகாப்புகள் கிடையாது.\nகாரணம் (Reason - R): பாதுகாப்புப் படை உறுப்பினர்கள் Article 310-ன் கீழ் President-ன் விருப்பம் உள்ளவரை பதவி வகிக்கின்றனர்.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both are true, but the Reason does not explain the Assertion: Union civil servants also hold office during the President's pleasure and still get Article 311. Defence personnel are outside Article 311 because that Article applies only to civil servants.\n\nஇரண்டும் சரி; ஆனால் காரணம் கூற்றை விளக்கவில்லை: மத்திய குடிமைப் பணியாளர்களும் President-ன் விருப்பம் உள்ளவரைதான் பதவியில் இருக்கின்றனர்; இருந்தும் அவர்களுக்கு Article 311 உண்டு. Article 311 குடிமைப் பணியாளர்களுக்கு மட்டுமே பொருந்துவதால்தான் பாதுகாப்புப் படையினர் அதற்கு வெளியே உள்ளனர்.",
+          "source_ref": "POL-23 lesson pack, Lesson 1 (POL-23-L01), Doctrine of Pleasure (Article 310): CRITICAL DISTINCTION; Statement Trap 1",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-23-a-05",
+          "topic": "POL-23",
+          "concept": "art311",
+          "qtype": "application",
+          "question": "A Union civil servant was appointed by a Head of Department. An officer junior to that Head of Department passes an order dismissing him after a full inquiry. What is the position under Article 311?\n\nஒரு மத்திய குடிமைப் பணியாளர் Head of Department ஒருவரால் நியமிக்கப்பட்டார். அந்த Head of Department-ஐ விடக் கீழ்நிலையில் உள்ள அதிகாரி, முழு விசாரணைக்குப் பின், அவரைப் பணிநீக்கம் (dismiss) செய்து ஆணையிடுகிறார். Article 311 படி நிலை என்ன?",
+          "options": [
+            "The order is valid because an inquiry was held / விசாரணை நடந்ததால் ஆணை செல்லும்",
+            "The order is bad: an authority subordinate to the appointing authority cannot dismiss / ஆணை செல்லாது: நியமித்த அதிகாரியை விடக் கீழ்நிலை அதிகாரி பணிநீக்கம் செய்ய முடியாது",
+            "The order is valid if the President approves it later / President பின்னர் ஒப்புதல் அளித்தால் ஆணை செல்லும்",
+            "The order is bad only if no second notice on the penalty was given / தண்டனை பற்றி இரண்டாவது notice தரப்படாவிட்டால் மட்டுமே ஆணை செல்லாது"
+          ],
+          "correct": 1,
+          "explanation": "Article 311 gives two separate safeguards. The first is that no civil servant can be dismissed or removed by an authority subordinate to the one that appointed him; holding an inquiry satisfies only the second safeguard and does not cure a breach of the first.\n\nArticle 311 இரு தனித்தனிப் பாதுகாப்புகளைத் தருகிறது. முதலாவது: நியமித்த அதிகாரியை விடக் கீழ்நிலை அதிகாரி எந்தக் குடிமைப் பணியாளரையும் dismiss அல்லது remove செய்ய முடியாது. விசாரணை நடத்துவது இரண்டாவது பாதுகாப்பை மட்டுமே நிறைவு செய்யும்; முதலாவதன் மீறலைச் சரி செய்யாது.",
+          "source_ref": "POL-23 lesson pack, Lesson 1 (POL-23-L01), Constitutional Safeguards for Civil Servants (Art 311(1): No Subordinate Dismissal)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-23-a-06",
+          "topic": "POL-23",
+          "concept": "art311",
+          "qtype": "standard",
+          "question": "Which Amendment abolished the civil servant's second opportunity to make a representation on the proposed penalty under Article 311(2)?\n\nArticle 311(2)-ன் கீழ், விதிக்கப்படவுள்ள தண்டனை பற்றி விளக்கம் அளிக்கும் இரண்டாவது வாய்ப்பை (second opportunity) நீக்கிய திருத்தம் எது?",
+          "options": [
+            "7th Amendment Act, 1956 / 7வது திருத்தச் சட்டம், 1956",
+            "28th Amendment Act, 1972 / 28வது திருத்தச் சட்டம், 1972",
+            "42nd Amendment Act, 1976 / 42வது திருத்தச் சட்டம், 1976",
+            "44th Amendment Act, 1978 / 44வது திருத்தச் சட்டம், 1978"
+          ],
+          "correct": 2,
+          "explanation": "The 42nd Amendment (1976) removed the second opportunity, and Tulsiram Patel (1985) upheld the change. The 28th Amendment belongs to this lesson too, but it dealt with the privileges of the former ICS officers.\n\n42வது திருத்தம் (1976) இரண்டாவது வாய்ப்பை நீக்கியது; Tulsiram Patel (1985) தீர்ப்பு அம்மாற்றத்தை உறுதி செய்தது. 28வது திருத்தமும் இப்பாடத்தில் வருகிறது; ஆனால் அது முன்னாள் ICS அதிகாரிகளின் சலுகைகள் பற்றியது.",
+          "source_ref": "POL-23 lesson pack, Lesson 1 (POL-23-L01), Constitutional Safeguards for Civil Servants (15th Amendment (1963) & 42nd Amendment (1976)); Statement Trap 2",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-23-a-07",
+          "topic": "POL-23",
+          "concept": "art311",
+          "qtype": "statement",
+          "question": "The inquiry under Article 311(2) can be dispensed with in which of the following cases?\n1. Where the civil servant is dismissed on the ground of conduct that led to his conviction on a criminal charge.\n2. Where the disciplinary authority records in writing that it is not reasonably practicable to hold the inquiry.\n3. Where the Chief Minister is satisfied that, in the interest of the security of the State, it is not expedient to hold the inquiry.\nWhich of the statements given above is/are correct?\n\nபின்வரும் எந்தச் சூழ்நிலைகளில் Article 311(2)-ன் விசாரணை (inquiry) இல்லாமலேயே நடவடிக்கை எடுக்கலாம்?\n1. குற்றவியல் வழக்கில் தண்டிக்கப்பட்டதற்குக் காரணமான நடத்தையின் அடிப்படையில் குடிமைப் பணியாளர் பணிநீக்கம் செய்யப்படும்போது.\n2. விசாரணை நடத்துவது நடைமுறையில் சாத்தியமில்லை என்று disciplinary authority எழுத்துப்பூர்வமாகப் பதிவு செய்யும்போது.\n3. State-ன் பாதுகாப்பு நலன் கருதி விசாரணை நடத்துவது உகந்ததல்ல என்று Chief Minister திருப்தியடையும்போது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 1,
+          "explanation": "Cases 1 and 2 are two of the three proviso exceptions. Case 3 changes the authority: the satisfaction on the security of the State must be that of the President or the Governor, not the Chief Minister.\n\nசூழ்நிலைகள் 1, 2 ஆகியவை மூன்று proviso விதிவிலக்குகளில் இரண்டு. சூழ்நிலை 3 அதிகாரியை மாற்றுகிறது: State-ன் பாதுகாப்பு பற்றிய திருப்தி President அல்லது Governor-உடையதாக இருக்க வேண்டும்; Chief Minister-உடையதாக அல்ல.",
+          "source_ref": "POL-23 lesson pack, Lesson 1 (POL-23-L01), Constitutional Safeguards for Civil Servants (3 Proviso Exceptions)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-23-a-08",
+          "topic": "POL-23",
+          "concept": "art311",
+          "qtype": "tricky",
+          "question": "To which of the following do the safeguards of Article 311 apply?\n\nபின்வருவோரில் யாருக்கு Article 311-ன் பாதுகாப்புகள் பொருந்தும்?",
+          "options": [
+            "A soldier of the Indian Army / இந்திய ராணுவ வீரர்",
+            "An employee of a public sector undertaking / பொதுத்துறை நிறுவன (PSU) ஊழியர்",
+            "A member of a State civil service / மாநில குடிமைப் பணி உறுப்பினர்",
+            "An officer of the Indian Navy / இந்தியக் கடற்படை அதிகாரி"
+          ],
+          "correct": 2,
+          "explanation": "Article 311 protects only civil servants of the Union, the States and the All-India Services. Defence personnel are outside it, and so are employees of statutory corporations and public sector undertakings, even though they too work for the government.\n\nArticle 311 மத்திய, மாநில, All-India Services-ன் குடிமைப் பணியாளர்களை மட்டுமே பாதுகாக்கிறது. பாதுகாப்புப் படையினர் அதற்கு வெளியே; statutory corporations, PSU ஊழியர்களும் அவ்வாறே; அவர்களும் அரசுக்காகப் பணியாற்றினாலும்.",
+          "source_ref": "POL-23 lesson pack, Lesson 1 (POL-23-L01), Constitutional Safeguards for Civil Servants (Article 311): scope",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-23-a-09",
+          "topic": "POL-23",
+          "concept": "art311",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): A civil servant today has no constitutional right to a second opportunity to make a representation on the penalty proposed after the inquiry.\nReason (R): The 42nd Amendment Act, 1976 abolished that second opportunity in Article 311(2).\n\nகூற்று (Assertion - A): விசாரணைக்குப் பின் விதிக்கப்படவுள்ள தண்டனை பற்றி விளக்கம் அளிக்க இரண்டாவது வாய்ப்பைக் கோரும் அரசியலமைப்பு உரிமை இன்று குடிமைப் பணியாளருக்கு இல்லை.\nகாரணம் (Reason - R): 42வது திருத்தச் சட்டம், 1976, Article 311(2)-ல் இருந்த அந்த இரண்டாவது வாய்ப்பை நீக்கியது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true and the Reason is the cause: the right existed until the 42nd Amendment removed it, and the Supreme Court upheld the removal in Tulsiram Patel (1985). The inquiry itself, with a reasonable opportunity of being heard, remains.\n\nஇரண்டும் சரி; காரணமே அதற்கான விளக்கம்: 42வது திருத்தம் நீக்கும் வரை அவ்வுரிமை இருந்தது; அந்த நீக்கத்தை Supreme Court, Tulsiram Patel (1985) தீர்ப்பில் உறுதி செய்தது. Reasonable opportunity of being heard உடனான விசாரணை மட்டும் தொடர்கிறது.",
+          "source_ref": "POL-23 lesson pack, Lesson 1 (POL-23-L01), Constitutional Safeguards for Civil Servants (42nd Amendment (1976)); Union of India v. Tulsiram Patel (1985)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-23-a-10",
+          "topic": "POL-23",
+          "concept": "art311",
+          "qtype": "conceptual",
+          "question": "A civil servant is dismissed without inquiry under one of the provisos to Article 311(2). According to Union of India v. Tulsiram Patel (1985), what remains open to him?\n\nArticle 311(2)-ன் proviso ஒன்றின் கீழ் ஒரு குடிமைப் பணியாளர் விசாரணையின்றிப் பணிநீக்கம் செய்யப்படுகிறார். Union of India v. Tulsiram Patel (1985) தீர்ப்பின்படி அவருக்கு எந்த வழி திறந்துள்ளது?",
+          "options": [
+            "Nothing; the order is final and cannot be questioned / எதுவும் இல்லை; ஆணை இறுதியானது, கேள்வி கேட்க முடியாது",
+            "A mandatory second inquiry by a higher authority / உயர் அதிகாரியால் கட்டாய இரண்டாவது விசாரணை",
+            "A second show-cause notice on the penalty / தண்டனை பற்றி இரண்டாவது show-cause notice",
+            "Judicial review, if the order is arbitrary, mala fide or based on extraneous grounds / ஆணை தன்னிச்சையானது, உள்நோக்கம் கொண்டது அல்லது தொடர்பில்லாத காரணங்களின் அடிப்படையிலானது எனில் judicial review"
+          ],
+          "correct": 3,
+          "explanation": "The five-judge Bench upheld the three provisos and the removal of the second show-cause notice, but it kept judicial review open where the order is arbitrary, mala fide or rests on extraneous grounds. So the order is not beyond question.\n\n5 நீதிபதிகள் கொண்ட Bench மூன்று provisos-ஐயும், இரண்டாவது show-cause notice நீக்கத்தையும் உறுதி செய்தது; ஆனால் ஆணை தன்னிச்சையானது, உள்நோக்கம் கொண்டது அல்லது தொடர்பில்லாத காரணங்களைச் சார்ந்தது எனில் judicial review உண்டு என்றது. எனவே ஆணை கேள்விக்கு அப்பாற்பட்டது அல்ல.",
+          "source_ref": "POL-23 lesson pack, Lesson 1 (POL-23-L01), Constitutional Safeguards for Civil Servants: Union of India v. Tulsiram Patel (1985, 5-Judge Bench)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-23-a-11",
+          "topic": "POL-23",
+          "concept": "ais",
+          "qtype": "standard",
+          "question": "Who is known as the \"Father of All-India Services\" and called them the \"Steel Frame of India\"?\n\n\"Father of All-India Services\" என அழைக்கப்படுபவரும், அப்பணிகளை \"Steel Frame of India\" என்று குறிப்பிட்டவரும் யார்?",
+          "options": [
+            "Jawaharlal Nehru",
+            "Sardar Vallabhbhai Patel",
+            "Dr. B.R. Ambedkar",
+            "C. Rajagopalachari"
+          ],
+          "correct": 1,
+          "explanation": "Sardar Vallabhbhai Patel is called the Father of All-India Services; he saw them as the steel frame that keeps the administration of the country united.\n\nSardar Vallabhbhai Patel தான் Father of All-India Services; நாட்டின் நிர்வாகத்தை ஒன்றிணைத்து வைத்திருக்கும் எஃகுக் கட்டமைப்பாக அவர் அப்பணிகளைக் கண்டார்.",
+          "source_ref": "POL-23 lesson pack, Lesson 1 (POL-23-L01), All-India Services (Article 312): Sardar Vallabhbhai Patel",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-23-a-12",
+          "topic": "POL-23",
+          "concept": "ais",
+          "qtype": "statement",
+          "question": "Consider the following statements about creating a new All-India Service under Article 312:\n1. The Rajya Sabha must first pass a resolution supported by not less than two-thirds of the members present and voting.\n2. After that resolution, the President creates the new service by an executive order.\nWhich of the statements given above is/are correct?\n\nArticle 312-ன் கீழ் புதிய All-India Service உருவாக்குவது பற்றிய கூற்றுகளைக் கவனிக்க:\n1. முதலில் Rajya Sabha, வந்து வாக்களித்த உறுப்பினர்களில் மூன்றில் இரண்டு பங்குக்குக் குறையாத ஆதரவுடன் தீர்மானம் நிறைவேற்ற வேண்டும்.\n2. அத்தீர்மானத்துக்குப் பின், President நிர்வாக ஆணை மூலம் புதிய பணியை உருவாக்குகிறார்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct. Statement 2 is wrong: after the Rajya Sabha resolution, it is Parliament that creates the service by law. The Rajya Sabha opens the door; Parliament, not the President, walks through it.\n\nகூற்று 1 சரி. கூற்று 2 தவறு: Rajya Sabha தீர்மானத்துக்குப் பின், புதிய பணியை உருவாக்குவது Parliament; அதுவும் சட்டம் மூலம். Rajya Sabha வழியைத் திறக்கிறது; அதில் செல்வது Parliament; President அல்ல.",
+          "source_ref": "POL-23 lesson pack, Lesson 1 (POL-23-L01), All-India Services (Article 312): Exclusive Rajya Sabha Power (Art 312(1))",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-23-a-13",
+          "topic": "POL-23",
+          "concept": "ais",
+          "qtype": "tricky",
+          "question": "Which of the following is NOT an All-India Service?\n\nபின்வருவனவற்றில் All-India Service அல்லாதது எது?",
+          "options": [
+            "Indian Administrative Service",
+            "Indian Police Service",
+            "Indian Forest Service",
+            "Indian Foreign Service"
+          ],
+          "correct": 3,
+          "explanation": "The three All-India Services are the Indian Administrative Service, the Indian Police Service and the Indian Forest Service. The Indian Foreign Service is a Central Service; the shared abbreviation with the Forest Service is what makes this a trap.\n\nமூன்று All-India Services: Indian Administrative Service, Indian Police Service, Indian Forest Service. Indian Foreign Service ஒரு Central Service; Forest Service-ஓடு ஒரே சுருக்கப் பெயர் இருப்பதே இதைப் பொறியாக்குகிறது.",
+          "source_ref": "POL-23 lesson pack, Lesson 1 (POL-23-L01), All-India Services (Article 312): 3 Existing All-India Services; Statement Trap 3",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-23-a-14",
+          "topic": "POL-23",
+          "concept": "ais",
+          "qtype": "standard",
+          "question": "In which year was the Indian Forest Service created as the third All-India Service?\n\nமூன்றாவது All-India Service ஆக Indian Forest Service எந்த ஆண்டு உருவாக்கப்பட்டது?",
+          "options": [
+            "1966",
+            "1950",
+            "1972",
+            "1976"
+          ],
+          "correct": 0,
+          "explanation": "The Indian Forest Service was created in 1966. 1950 is the year from which the Indian Administrative Service and the Indian Police Service are deemed to have been created by Parliament.\n\nIndian Forest Service 1966-ல் உருவாக்கப்பட்டது. 1950 என்பது Indian Administrative Service, Indian Police Service ஆகியவை Parliament-ஆல் உருவாக்கப்பட்டதாகக் கருதப்படும் ஆண்டு.",
+          "source_ref": "POL-23 lesson pack, Lesson 1 (POL-23-L01), All-India Services (Article 312): 3 Existing All-India Services",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-23-a-15",
+          "topic": "POL-23",
+          "concept": "ais",
+          "qtype": "application",
+          "question": "An IAS officer is serving in Tamil Nadu. Who has the power to dismiss or remove him from service?\n\nஒரு IAS அதிகாரி தமிழ்நாட்டில் பணியாற்றுகிறார். அவரைப் பணியிலிருந்து dismiss அல்லது remove செய்யும் அதிகாரம் யாருக்கு உண்டு?",
+          "options": [
+            "The Central Government (the President) only / மத்திய அரசுக்கு (President) மட்டும்",
+            "The Government of Tamil Nadu / தமிழ்நாடு அரசுக்கு",
+            "The Governor of Tamil Nadu, on the Chief Minister's advice / Chief Minister ஆலோசனையின் பேரில் தமிழ்நாடு Governor-க்கு",
+            "The Tamil Nadu Public Service Commission / Tamil Nadu Public Service Commission-க்கு"
+          ],
+          "correct": 0,
+          "explanation": "All-India Services are under dual control. The State where the officer is posted has immediate control, but ultimate control, meaning dismissal or removal, rests only with the Central Government. A State cannot dismiss an IAS officer.\n\nAll-India Services இரட்டைக் கட்டுப்பாட்டில் (dual control) உள்ளன. அதிகாரி பணியாற்றும் மாநிலத்துக்கு immediate control உண்டு; ஆனால் ultimate control, அதாவது dismissal அல்லது removal, மத்திய அரசிடம் மட்டுமே. மாநிலம் ஒரு IAS அதிகாரியைப் பணிநீக்கம் செய்ய முடியாது.",
+          "source_ref": "POL-23 lesson pack, Lesson 1 (POL-23-L01), All-India Services (Article 312): Dual Control of AIS; Statement Trap 4",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-23-a-16",
+          "topic": "POL-23",
+          "concept": "ais",
+          "qtype": "statement",
+          "question": "Consider the following statements about the All-India Judicial Service:\n1. The provision for it was added to Article 312 by the 42nd Amendment Act, 1976.\n2. It is meant for posts not inferior to that of a District Judge.\n3. It has been functioning since 1976.\nWhich of the statements given above is/are correct?\n\nAll-India Judicial Service பற்றிய கூற்றுகளைக் கவனிக்க:\n1. அதற்கான வழிவகை 42வது திருத்தச் சட்டம், 1976 மூலம் Article 312-ல் சேர்க்கப்பட்டது.\n2. அது District Judge நிலைக்குக் குறையாத பதவிகளுக்கானது.\n3. அது 1976 முதல் செயல்பட்டு வருகிறது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 2,
+          "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: the Constitution only enables such a service; it has not been created so far.\n\nகூற்றுகள் 1, 2 சரி. கூற்று 3 தவறு: அரசியலமைப்பு அத்தகைய பணிக்கு வழிவகை மட்டுமே செய்துள்ளது; அது இதுவரை உருவாக்கப்படவில்லை.",
+          "source_ref": "POL-23 lesson pack, Lesson 1 (POL-23-L01), All-India Services (Article 312): All-India Judicial Service (AIJS); Statement Trap 4",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-23-a-17",
+          "topic": "POL-23",
+          "concept": "ais",
+          "qtype": "standard",
+          "question": "Which Amendment omitted Article 314, which protected the privileges of the former ICS officers, and inserted Article 312A?\n\nமுன்னாள் ICS அதிகாரிகளின் சலுகைகளைப் பாதுகாத்த Article 314-ஐ நீக்கி, Article 312A-ஐச் சேர்த்த திருத்தம் எது?",
+          "options": [
+            "15th Amendment Act, 1963 / 15வது திருத்தச் சட்டம், 1963",
+            "28th Amendment Act, 1972 / 28வது திருத்தச் சட்டம், 1972",
+            "42nd Amendment Act, 1976 / 42வது திருத்தச் சட்டம், 1976",
+            "75th Amendment Act, 1994 / 75வது திருத்தச் சட்டம், 1994"
+          ],
+          "correct": 1,
+          "explanation": "The 28th Amendment (1972) omitted Article 314 and inserted Article 312A, which lets Parliament vary or revoke the service conditions of those officers. The 42nd Amendment touches this lesson at other points: Article 311(2), the All-India Judicial Service and Part XIV-A.\n\n28வது திருத்தம் (1972), Article 314-ஐ நீக்கி, அந்த அதிகாரிகளின் பணி நிபந்தனைகளை மாற்றவோ ரத்து செய்யவோ Parliament-க்கு அதிகாரம் தரும் Article 312A-ஐச் சேர்த்தது. 42வது திருத்தம் இப்பாடத்தில் வேறு இடங்களில் வருகிறது: Article 311(2), All-India Judicial Service, Part XIV-A.",
+          "source_ref": "POL-23 lesson pack, Lesson 1 (POL-23-L01), All-India Services: 28th Amendment Act, 1972 (Art 312A & Omitted Art 314)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-23-a-18",
+          "topic": "POL-23",
+          "concept": "ais",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The State Government exercises immediate control over an All-India Service officer posted in that State.\nReason (R): Officers of the All-India Services are recruited and trained by the Centre.\n\nகூற்று (Assertion - A): ஒரு மாநிலத்தில் பணியமர்த்தப்பட்ட All-India Service அதிகாரி மீது அம்மாநில அரசு immediate control செலுத்துகிறது.\nகாரணம் (Reason - R): All-India Services அதிகாரிகளை ஆட்சேர்ப்பு செய்து பயிற்சி அளிப்பது மத்திய அரசு.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both are true: they are two sides of the dual control of these services. But recruitment by the Centre is not the reason the State has immediate control; the State has it because the officer is serving under that State.\n\nஇரண்டும் சரி: இவை இப்பணிகளின் dual control-ன் இரு பக்கங்கள். ஆனால் மத்திய அரசு ஆட்சேர்ப்பு செய்வது, மாநிலத்துக்கு immediate control இருப்பதற்கான காரணம் அல்ல; அதிகாரி அம்மாநிலத்தின் கீழ் பணியாற்றுவதால்தான் மாநிலத்துக்கு அக்கட்டுப்பாடு.",
+          "source_ref": "POL-23 lesson pack, Lesson 1 (POL-23-L01), All-India Services (Article 312): Dual Control of AIS",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-23-a-19",
+          "topic": "POL-23",
+          "concept": "tribunals",
+          "qtype": "standard",
+          "question": "Part XIV-A (Tribunals) was inserted by the 42nd Amendment Act, 1976 on the recommendation of which Committee?\n\nPart XIV-A (Tribunals), 42வது திருத்தச் சட்டம், 1976 மூலம் எந்தக் குழுவின் பரிந்துரையின் பேரில் சேர்க்கப்பட்டது?",
+          "options": [
+            "Swaran Singh Committee",
+            "Sarkaria Commission",
+            "Rajamannar Committee",
+            "Santhanam Committee"
+          ],
+          "correct": 0,
+          "explanation": "Part XIV-A, with Articles 323A and 323B, came in on the recommendation of the Swaran Singh Committee, to reduce the backlog in courts and give speedy, specialised justice. The original Constitution had no provision on tribunals.\n\nArticles 323A, 323B அடங்கிய Part XIV-A, Swaran Singh Committee-ன் பரிந்துரைப்படி சேர்க்கப்பட்டது: நீதிமன்றங்களின் வழக்குச் சுமையைக் குறைக்கவும் விரைவான, சிறப்பு நீதி வழங்கவும். மூல அரசியலமைப்பில் தீர்ப்பாயங்கள் பற்றி எந்தப் பிரிவும் இல்லை.",
+          "source_ref": "POL-23 lesson pack, Lesson 2 (POL-23-L02), Origin & Constitutional Basis (42nd Amendment Act, 1976)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-23-a-20",
+          "topic": "POL-23",
+          "concept": "tribunals",
+          "qtype": "tricky",
+          "question": "Who can establish administrative tribunals under Article 323A?\n\nArticle 323A-ன் கீழ் administrative tribunals-ஐ யார் அமைக்க முடியும்?",
+          "options": [
+            "Parliament and the State Legislatures, each for its own services / Parliament, State Legislatures: அவரவர் பணிகளுக்கு",
+            "The State Legislatures only / State Legislatures மட்டும்",
+            "The President, by order / President, ஆணை மூலம்",
+            "Parliament only / Parliament மட்டும்"
+          ],
+          "correct": 3,
+          "explanation": "Only Parliament can provide for tribunals under Article 323A. \"Each for its own services\" sounds fair and is the trap: that shared power belongs to Article 323B, where both Parliament and the State Legislatures can act within their own fields.\n\nArticle 323A-ன் கீழ் தீர்ப்பாயங்களுக்கு வழி செய்ய Parliament-ஆல் மட்டுமே முடியும். \"அவரவர் பணிகளுக்கு\" என்பது நியாயமாகத் தோன்றும்; அதுவே பொறி: அந்தப் பகிர்ந்த அதிகாரம் Article 323B-க்கு உரியது; அங்கு Parliament, State Legislatures இரண்டும் தத்தம் எல்லைக்குள் செயல்படலாம்.",
+          "source_ref": "POL-23 lesson pack, Lesson 2 (POL-23-L02), Master Comparison: Article 323A vs Article 323B (Who Can Establish?); Statement Trap 5",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-23-a-21",
+          "topic": "POL-23",
+          "concept": "tribunals",
+          "qtype": "statement",
+          "question": "Consider the following statements about Articles 323A and 323B:\n1. Article 323A deals only with public service matters.\n2. Tribunals under Article 323B can be established by both Parliament and the State Legislatures, within their legislative competence.\n3. A hierarchy of tribunals may be created under Article 323A, but not under Article 323B.\nWhich of the statements given above is/are correct?\n\nArticles 323A, 323B பற்றிய கூற்றுகளைக் கவனிக்க:\n1. Article 323A, public service matters-ஐ மட்டுமே கையாள்கிறது.\n2. Article 323B தீர்ப்பாயங்களை Parliament, State Legislatures இரண்டும் தத்தம் சட்டமியற்றும் அதிகார எல்லைக்குள் அமைக்கலாம்.\n3. Article 323A-ன் கீழ் தீர்ப்பாயங்களின் hierarchy அமைக்கலாம்; Article 323B-ன் கீழ் அமைக்க முடியாது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 0,
+          "explanation": "Statements 1 and 2 are correct. Statement 3 reverses the two Articles: there is no hierarchy under Article 323A (one tribunal for the Centre and one for each State), while a hierarchy of tribunals may be created under Article 323B.\n\nகூற்றுகள் 1, 2 சரி. கூற்று 3 இரு பிரிவுகளையும் தலைகீழாக்குகிறது: Article 323A-ல் hierarchy இல்லை (மத்திய அரசுக்கு ஒன்று, ஒவ்வொரு மாநிலத்துக்கும் ஒன்று); Article 323B-ன் கீழ் தீர்ப்பாயங்களின் hierarchy அமைக்கலாம்.",
+          "source_ref": "POL-23 lesson pack, Lesson 2 (POL-23-L02), Master Comparison: Article 323A vs Article 323B (table)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-23-a-22",
+          "topic": "POL-23",
+          "concept": "tribunals",
+          "qtype": "conceptual",
+          "question": "A tribunal for which of the following matters falls under Article 323B and not under Article 323A?\n\nபின்வரும் எந்த விவகாரத்துக்கான தீர்ப்பாயம் Article 323A-ன் கீழ் அல்லாமல் Article 323B-ன் கீழ் வரும்?",
+          "options": [
+            "Recruitment to the civil services of the Union / மத்திய குடிமைப் பணிகளுக்கான ஆட்சேர்ப்பு",
+            "Conditions of service of State Government employees / மாநில அரசு ஊழியர்களின் பணி நிபந்தனைகள்",
+            "Land reforms / நிலச் சீர்திருத்தம் (Land reforms)",
+            "Service matters of employees of a local authority / உள்ளாட்சி அமைப்பு ஊழியர்களின் பணி விவகாரங்கள்"
+          ],
+          "correct": 2,
+          "explanation": "Article 323B covers \"other matters\" such as taxation, foreign exchange, industrial and labour disputes, land reforms, urban property ceiling, elections, foodstuffs, and rent and tenancy. The other three options are all public service matters, which belong to Article 323A.\n\nArticle 323B என்பது \"பிற விவகாரங்கள்\": taxation, foreign exchange, industrial and labour disputes, land reforms, urban property ceiling, elections, foodstuffs, rent and tenancy. மற்ற மூன்று விடைகளும் public service matters; அவை Article 323A-க்கு உரியவை.",
+          "source_ref": "POL-23 lesson pack, Lesson 2 (POL-23-L02), Master Comparison: Article 323A vs Article 323B (Subject Scope)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-23-a-23",
+          "topic": "POL-23",
+          "concept": "tribunals",
+          "qtype": "conceptual",
+          "question": "By what is the Central Administrative Tribunal guided in its procedure?\n\nCentral Administrative Tribunal (CAT) தன் நடைமுறையில் எதனால் வழிநடத்தப்படுகிறது?",
+          "options": [
+            "The Code of Civil Procedure, 1908 / Code of Civil Procedure, 1908",
+            "The principles of natural justice / Principles of natural justice (இயற்கை நீதிக் கோட்பாடுகள்)",
+            "The rules of procedure of the Lok Sabha / Lok Sabha நடைமுறை விதிகள்",
+            "The service rules made under Article 309 / Article 309-ன் கீழ் உருவாக்கப்பட்ட service rules"
+          ],
+          "correct": 1,
+          "explanation": "The Tribunal is not bound by the Code of Civil Procedure, 1908; it is guided by the principles of natural justice. Since it decides civil-type disputes, the Code is the answer most people expect, and it is wrong.\n\nCAT, Code of Civil Procedure, 1908-க்குக் கட்டுப்பட்டதல்ல; principles of natural justice-ஆல் வழிநடத்தப்படுகிறது. அது civil வகைத் தகராறுகளைத் தீர்ப்பதால் பலரும் அந்த Code-ஐயே விடையாக எதிர்பார்ப்பர்; அது தவறு.",
+          "source_ref": "POL-23 lesson pack, Lesson 2 (POL-23-L02), Central Administrative Tribunal (CAT): Procedure; Statement Trap 6",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-23-a-24",
+          "topic": "POL-23",
+          "concept": "tribunals",
+          "qtype": "tricky",
+          "question": "Whose service matters fall within the jurisdiction of the Central Administrative Tribunal?\n\nபின்வருவோரில் யாருடைய பணி விவகாரங்கள் Central Administrative Tribunal (CAT)-ன் அதிகார வரம்புக்குள் வரும்?",
+          "options": [
+            "A member of the Indian Air Force / இந்திய விமானப்படை உறுப்பினர்",
+            "An officer of the Supreme Court / Supreme Court அதிகாரி",
+            "A member of the secretarial staff of Parliament / Parliament செயலகப் பணியாளர்",
+            "A civil servant of the Union Government / மத்திய அரசின் குடிமைப் பணியாளர்"
+          ],
+          "correct": 3,
+          "explanation": "The Tribunal deals with the service matters of the Union's civil servants. Three groups are kept out: members of the defence forces, officers and servants of the Supreme Court and High Courts, and the secretarial staff of Parliament.\n\nCAT மத்திய அரசின் குடிமைப் பணியாளர்களின் பணி விவகாரங்களைக் கையாள்கிறது. மூன்று பிரிவினர் விலக்கப்பட்டுள்ளனர்: பாதுகாப்புப் படை உறுப்பினர்கள், Supreme Court மற்றும் High Courts-ன் அதிகாரிகள், ஊழியர்கள், Parliament செயலகப் பணியாளர்கள்.",
+          "source_ref": "POL-23 lesson pack, Lesson 2 (POL-23-L02), Central Administrative Tribunal (CAT): Exclusions; Statement Trap 6",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-23-a-25",
+          "topic": "POL-23",
+          "concept": "tribunals",
+          "qtype": "application",
+          "question": "A State wants a State Administrative Tribunal for its employees. How is such a tribunal set up?\n\nஒரு மாநிலம் தன் ஊழியர்களுக்காக State Administrative Tribunal வேண்டும் என விரும்புகிறது. அத்தகைய தீர்ப்பாயம் எவ்வாறு அமைக்கப்படுகிறது?",
+          "options": [
+            "By an Act of that State's Legislature under Article 323A / Article 323A-ன் கீழ் அம்மாநில Legislature இயற்றும் சட்டத்தால்",
+            "By the Centre, at the request of the State, under Parliament's 1985 Act / மாநிலத்தின் கோரிக்கையின் பேரில், Parliament-ன் 1985 சட்டத்தின் கீழ், மத்திய அரசால்",
+            "By an order of the Governor / Governor-ன் ஆணையால்",
+            "By the High Court of the State / அம்மாநில High Court-ஆல்"
+          ],
+          "correct": 1,
+          "explanation": "Since only Parliament can legislate under Article 323A, even a State Administrative Tribunal is set up by the Centre on the State's request under the Administrative Tribunals Act, 1985. The State Legislature cannot create it directly.\n\nArticle 323A-ன் கீழ் Parliament மட்டுமே சட்டம் இயற்ற முடியும் என்பதால், State Administrative Tribunal கூட, மாநிலத்தின் கோரிக்கையின் பேரில், Administrative Tribunals Act, 1985-ன் கீழ் மத்திய அரசால் அமைக்கப்படுகிறது. State Legislature அதை நேரடியாக உருவாக்க முடியாது.",
+          "source_ref": "POL-23 lesson pack, Lesson 2 (POL-23-L02), Master Comparison: Article 323A vs Article 323B (Who Can Establish?)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-23-a-26",
+          "topic": "POL-23",
+          "concept": "judgments",
+          "qtype": "standard",
+          "question": "In which case did the Supreme Court hold that the power of judicial review of the High Courts and the Supreme Court is part of the basic structure, and strike down the clauses that shut out the High Courts from tribunal matters?\n\nHigh Courts, Supreme Court ஆகியவற்றின் judicial review அதிகாரம் basic structure-ன் பகுதி என்று கூறி, தீர்ப்பாய விவகாரங்களிலிருந்து High Courts-ஐ விலக்கிய உட்பிரிவுகளை Supreme Court ரத்து செய்த வழக்கு எது?",
+          "options": [
+            "Union of India v. Tulsiram Patel (1985)",
+            "L. Chandra Kumar v. Union of India (1997)",
+            "Madras Bar Association v. Union of India (2014)",
+            "Madras Bar Association v. Union of India (2021)"
+          ],
+          "correct": 1,
+          "explanation": "This is L. Chandra Kumar (1997), decided by a seven-judge Constitution Bench. The Madras Bar Association cases came later and dealt with the National Tax Tribunal and with the tenure and appointment of tribunal members.\n\nஇது L. Chandra Kumar (1997): 7 நீதிபதிகள் கொண்ட Constitution Bench வழங்கிய தீர்ப்பு. Madras Bar Association வழக்குகள் பின்னர் வந்தவை; அவை National Tax Tribunal, தீர்ப்பாய உறுப்பினர்களின் பதவிக்காலம், நியமனம் ஆகியவை பற்றியவை.",
+          "source_ref": "POL-23 lesson pack, Lesson 2 (POL-23-L02), Two Landmark Supreme Court Verdicts on Tribunals: L. Chandra Kumar v. Union of India (1997)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-23-a-27",
+          "topic": "POL-23",
+          "concept": "judgments",
+          "qtype": "application",
+          "question": "A Union Government employee is aggrieved by an order of the Central Administrative Tribunal. Where must he go first?\n\nCentral Administrative Tribunal-ன் ஆணையால் பாதிக்கப்பட்ட ஒரு மத்திய அரசு ஊழியர் முதலில் எங்கே செல்ல வேண்டும்?",
+          "options": [
+            "A single Judge of the High Court / High Court-ன் single Judge",
+            "The Supreme Court, by special leave under Article 136 / Supreme Court: Article 136 special leave மூலம்",
+            "The President of India / President",
+            "A Division Bench of the High Court concerned / சம்பந்தப்பட்ட High Court-ன் Division Bench"
+          ],
+          "correct": 3,
+          "explanation": "After L. Chandra Kumar, a challenge to a tribunal's decision lies first before a Division Bench of the High Court concerned under Articles 226 and 227. Going straight to the Supreme Court was what the original scheme provided, and it is no longer allowed.\n\nL. Chandra Kumar தீர்ப்புக்குப் பின், தீர்ப்பாயத்தின் முடிவை எதிர்ப்பவர் முதலில் Articles 226, 227-ன் கீழ் சம்பந்தப்பட்ட High Court-ன் Division Bench-ஐ அணுக வேண்டும். நேரடியாக Supreme Court செல்வது மூலத் திட்டத்தில் இருந்தது; இப்போது அது அனுமதிக்கப்படுவதில்லை.",
+          "source_ref": "POL-23 lesson pack, Lesson 2 (POL-23-L02), Two Landmark Supreme Court Verdicts on Tribunals: L. Chandra Kumar (Rule); Statement Trap 7",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-23-a-28",
+          "topic": "POL-23",
+          "concept": "judgments",
+          "qtype": "tricky",
+          "question": "After L. Chandra Kumar (1997), what is the role of tribunals in the matters assigned to them?\n\nL. Chandra Kumar (1997) தீர்ப்புக்குப் பின், தமக்கு ஒதுக்கப்பட்ட விவகாரங்களில் தீர்ப்பாயங்களின் பங்கு என்ன?",
+          "options": [
+            "They are substitutes for the High Courts / அவை High Courts-க்கு மாற்று அமைப்புகள்",
+            "They act as courts of first instance / அவை முதல் நிலை நீதிமன்றங்களாக (courts of first instance) செயல்படுகின்றன",
+            "They are only advisory bodies / அவை ஆலோசனை அமைப்புகள் மட்டுமே",
+            "They are appellate bodies above the High Courts / அவை High Courts-க்கு மேலான மேல்முறையீட்டு அமைப்புகள்"
+          ],
+          "correct": 1,
+          "explanation": "The Court held that tribunals act as courts of first instance, with their decisions open to scrutiny by the High Court. \"Substitutes for the High Courts\" is what the 42nd Amendment had intended, and that is exactly what the judgment rejected.\n\nதீர்ப்பாயங்கள் முதல் நிலை நீதிமன்றங்களாகச் செயல்படும்; அவற்றின் முடிவுகளை High Court ஆய்வு செய்யலாம் என்று நீதிமன்றம் கூறியது. \"High Courts-க்கு மாற்று\" என்பது 42வது திருத்தத்தின் நோக்கம்; அதையே இத்தீர்ப்பு நிராகரித்தது.",
+          "source_ref": "POL-23 lesson pack, Lesson 2 (POL-23-L02), Two Landmark Supreme Court Verdicts on Tribunals: L. Chandra Kumar (Rule)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-23-a-29",
+          "topic": "POL-23",
+          "concept": "judgments",
+          "qtype": "statement",
+          "question": "Consider the following statements about the Madras Bar Association cases:\n1. In 2014 a five-judge Bench struck down the National Tax Tribunal Act, 2005.\n2. The Supreme Court upheld a four-year tenure for tribunal members as adequate.\n3. The Supreme Court struck down the minimum age of 50 years fixed for appointment to tribunals.\nWhich of the statements given above is/are correct?\n\nMadras Bar Association வழக்குகள் பற்றிய கூற்றுகளைக் கவனிக்க:\n1. 2014-ல் 5 நீதிபதிகள் கொண்ட Bench, National Tax Tribunal Act, 2005-ஐ ரத்து செய்தது.\n2. தீர்ப்பாய உறுப்பினர்களுக்கு 4 ஆண்டு பதவிக்காலம் போதுமானது என்று Supreme Court உறுதி செய்தது.\n3. தீர்ப்பாய நியமனத்துக்கு நிர்ணயிக்கப்பட்ட குறைந்தபட்ச வயது 50 என்பதை Supreme Court ரத்து செய்தது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1, 2 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 1,
+          "explanation": "Statements 1 and 3 are correct. Statement 2 is wrong: the Court struck down the short four-year tenure and insisted on a minimum of five years, to protect judicial independence.\n\nகூற்றுகள் 1, 3 சரி. கூற்று 2 தவறு: 4 ஆண்டு என்ற குறுகிய பதவிக்காலத்தை நீதிமன்றம் ரத்து செய்தது; நீதித்துறை சுதந்திரத்தைக் காக்க, குறைந்தபட்சம் 5 ஆண்டுகள் வேண்டும் என்றது.",
+          "source_ref": "POL-23 lesson pack, Lesson 2 (POL-23-L02), Two Landmark Supreme Court Verdicts on Tribunals: Madras Bar Association Cases",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-23-a-30",
+          "topic": "POL-23",
+          "concept": "judgments",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): A decision of a tribunal cannot be taken straight to the Supreme Court, bypassing the High Court.\nReason (R): In L. Chandra Kumar (1997), the Supreme Court held that the power of judicial review of the High Courts under Articles 226 and 227 is part of the basic structure of the Constitution.\n\nகூற்று (Assertion - A): தீர்ப்பாயத்தின் முடிவை, High Court-ஐத் தவிர்த்து, நேரடியாக Supreme Court-க்கு எடுத்துச் செல்ல முடியாது.\nகாரணம் (Reason - R): L. Chandra Kumar (1997) தீர்ப்பில், Articles 226, 227-ன் கீழான High Courts-ன் judicial review அதிகாரம் அரசியலமைப்பின் basic structure-ன் பகுதி என்று Supreme Court கூறியது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true and the Reason explains the Assertion: because the High Courts' judicial review cannot be taken away, the Court required that tribunal decisions be tested first before a Division Bench of the High Court.\n\nஇரண்டும் சரி; காரணமே கூற்றை விளக்குகிறது: High Courts-ன் judicial review-ஐப் பறிக்க முடியாது என்பதால், தீர்ப்பாய முடிவுகள் முதலில் High Court-ன் Division Bench முன் சோதிக்கப்பட வேண்டும் என்று நீதிமன்றம் வகுத்தது.",
+          "source_ref": "POL-23 lesson pack, Lesson 2 (POL-23-L02), Two Landmark Supreme Court Verdicts on Tribunals: L. Chandra Kumar v. Union of India (1997)",
+          "label": "practice",
+          "origin": "new"
+        }
+      ]
+    }
+  ]
+}

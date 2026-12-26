@@ -1,0 +1,458 @@
+{
+  "code": "BIO-09",
+  "title": "Plant Physiology: Transport in Plants",
+  "paper": "p2",
+  "language": "ta",
+  "video_file": "BIO-09-Plant-Physiology-Transport-in-Plants-Masterclass-V2-1080p.mp4",
+  "video_seconds": 956,
+  "parts": [
+    {
+      "key": "BIO-09-a",
+      "title": "Plant Physiology: Transport in Plants",
+      "start_s": 0,
+      "end_s": 956,
+      "concepts": [
+        {
+          "key": "vascular",
+          "title": "Vascular tissues: Xylem vs Phloem (components, dead / living, unidirectional / bidirectional)",
+          "start_s": 0,
+          "end_s": 110
+        },
+        {
+          "key": "water_ascent",
+          "title": "Xylem-ல் தண்ணீர் மேலேறுதல்: Imbibition, Osmosis, Root Pressure, Transpirational Pull",
+          "start_s": 110,
+          "end_s": 216
+        },
+        {
+          "key": "translocation",
+          "title": "Phloem Translocation: source to sink, ATP loading, osmotic pressure, Mass Flow",
+          "start_s": 216,
+          "end_s": 308
+        },
+        {
+          "key": "respiration",
+          "title": "Respiration: Plants (Stomata, Lenticels), Lower animals, Muscles-ல் lactic acid, ATP",
+          "start_s": 308,
+          "end_s": 424
+        },
+        {
+          "key": "excretion_hormones",
+          "title": "Excretion (plants, unicellular organisms) மற்றும் ஐந்து Plant Hormones",
+          "start_s": 424,
+          "end_s": 535
+        },
+        {
+          "key": "nastic_tropic",
+          "title": "Plant movements: Nastic (growth independent) vs Tropic (growth related)",
+          "start_s": 535,
+          "end_s": 627
+        },
+        {
+          "key": "tropisms",
+          "title": "ஐந்து Tropisms: Geotropism, Phototropism, Hydrotropism, Chemotropism, Thigmotropism",
+          "start_s": 627,
+          "end_s": 736
+        }
+      ],
+      "questions": [
+        {
+          "id": "BIO-09-a-01",
+          "topic": "BIO-09",
+          "concept": "vascular",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Xylem carries water and minerals, while phloem carries sugar and amino acids.\n2. The flow through xylem is in all directions, while the flow through phloem is only upward.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Xylem தண்ணீரையும் minerals-ஐயும் கடத்துகிறது; Phloem, sugar மற்றும் amino acids-ஐக் கடத்துகிறது.\n2. Xylem வழியான ஓட்டம் எல்லாத் திசைகளிலும் நடக்கிறது; Phloem வழியான ஓட்டம் மேல்நோக்கி மட்டுமே நடக்கிறது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct. Statement 2 swaps the two tissues: the flow of water and minerals through xylem is always unidirectional, upward from the roots, while the flow of material through phloem is bidirectional, in all directions.\n\nகூற்று 1 சரி. கூற்று 2 இரு tissues-ஐயும் மாற்றிச் சொல்கிறது: Xylem வழியாகத் தண்ணீரும் minerals-ம் எப்போதும் unidirectional-ஆக, வேரிலிருந்து மேல்நோக்கிச் செல்கின்றன; Phloem வழியான ஓட்டம் bidirectional, அதாவது எல்லாத் திசைகளிலும் நடக்கிறது.",
+          "source_ref": "BIO-09 learning package fact 16, 17, 55, 64 [GV Kaksha Biology p.10, 46]; BIO-09 narration block_001",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-09-a-02",
+          "topic": "BIO-09",
+          "concept": "vascular",
+          "qtype": "standard",
+          "question": "Which of the following is NOT a component of xylem?\n\nபின்வருவனவற்றில் எது Xylem-ன் component அல்ல?",
+          "options": [
+            "Tracheids",
+            "Vessels",
+            "Sieve tubes",
+            "Xylem parenchyma"
+          ],
+          "correct": 2,
+          "explanation": "Sieve tubes belong to phloem, along with companion cells, phloem fibres and phloem parenchyma. Xylem is made up of tracheids, vessels, xylem fibres and xylem parenchyma. Both tissues have a parenchyma and fibres, so the names are easy to mix.\n\nSieve tubes என்பது Phloem-க்கு உரியது; அதனுடன் companion cells, phloem fibres, phloem parenchyma ஆகியவையும் Phloem-ல் உள்ளன. Xylem என்பது tracheids, vessels, xylem fibres, xylem parenchyma ஆகியவற்றால் ஆனது. இரண்டிலும் parenchyma, fibres இருப்பதால் பெயர்கள் எளிதில் குழம்பும்.",
+          "source_ref": "BIO-09 learning package fact 5, 54, 63 [GV Kaksha Biology p.9, 46]; BIO-09 narration block_001",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-09-a-03",
+          "topic": "BIO-09",
+          "concept": "water_ascent",
+          "qtype": "application",
+          "question": "Dry seeds soaked in water overnight take up water and swell. Which process is this an example of?\n\nஉலர்ந்த விதைகளை இரவு முழுவதும் தண்ணீரில் ஊற வைத்தால் அவை தண்ணீரை உறிஞ்சி உப்புகின்றன. இது எந்த process-க்கு உதாரணம்?",
+          "options": [
+            "Transpiration",
+            "Imbibition",
+            "Root pressure",
+            "Translocation"
+          ],
+          "correct": 1,
+          "explanation": "Imbibition is the process in which water is absorbed by solids, and soaked seeds taking up water is the example given. Transpiration is the opposite kind of event, the loss of water as vapour, and translocation is the transport of food through phloem.\n\nதிடப்பொருள்கள் தண்ணீரை உறிஞ்சும் process தான் Imbibition; ஊற வைத்த விதைகள் தண்ணீரை உறிஞ்சுவதே அதற்கான உதாரணம். Transpiration என்பது இதற்கு நேர்மாறானது; தண்ணீர் நீராவியாக வெளியேறுவது. Translocation என்பது Phloem வழியாக உணவு கடத்தப்படுவது.",
+          "source_ref": "BIO-09 learning package fact 44, 56, 71 [GV Kaksha Biology p.40, 46, 47]; BIO-09 narration block_002",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-09-a-04",
+          "topic": "BIO-09",
+          "concept": "water_ascent",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Transpiration helps in the transport of water from the roots to the upper parts of the plant.\nReason (R): The continuous loss of water from the leaves acts like a straw and pulls the water column upwards.\n\nகூற்று (Assertion - A): வேரிலிருந்து தாவரத்தின் மேல் பகுதிகளுக்குத் தண்ணீர் கடத்தப்பட Transpiration உதவுகிறது.\nகாரணம் (Reason - R): இலைகளிலிருந்து தொடர்ந்து தண்ணீர் வெளியேறுவது ஒரு straw போலச் செயல்பட்டு water column-ஐ மேல்நோக்கி இழுக்கிறது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true and the reason is the explanation. This is the transpirational pull theory: as water is lost from the leaves, a straw effect is created that pulls water up from the roots.\n\nஇரண்டும் சரி; காரணமே கூற்றை விளக்குகிறது. இதுவே transpirational pull theory: இலைகளிலிருந்து தண்ணீர் வெளியேறும்போது straw effect உருவாகி, வேரிலிருந்து தண்ணீரை மேலே இழுக்கிறது.",
+          "source_ref": "BIO-09 learning package fact 46, 47, 76, 77 [GV Kaksha Biology p.40, 47]; BIO-09 narration block_002",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-09-a-05",
+          "topic": "BIO-09",
+          "concept": "water_ascent",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Root pressure is the osmotic pressure within the cells of the root system that causes sap to rise.\n2. Root pressure helps in the initial transport of water up the roots.\n3. Root cells take up ions from the soil by a passive process.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Root pressure என்பது root system-ன் cells-க்குள் உருவாகும், sap-ஐ மேலேற்றும் osmotic pressure ஆகும்.\n2. Root pressure, தண்ணீரின் ஆரம்ப நிலை மேலேற்றத்துக்கு உதவுகிறது.\n3. Root cells மண்ணிலிருந்து ions-ஐ passive process மூலம் எடுத்துக்கொள்கின்றன.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்"
+          ],
+          "correct": 3,
+          "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong in one word: root cells take up ions by an active process. That uptake creates the difference in concentration which makes water move into the root cells by osmosis, and this is what builds root pressure.\n\nகூற்று 1, 2 சரி. கூற்று 3-ல் ஒரே ஒரு சொல் தவறு: root cells, ions-ஐ active process மூலம் எடுத்துக்கொள்கின்றன. அதனால் உருவாகும் concentration வேறுபாடுதான் osmosis மூலம் தண்ணீரை root cells-க்குள் செலுத்துகிறது; அதுவே root pressure-ஐ உருவாக்குகிறது.",
+          "source_ref": "BIO-09 learning package fact 67, 68, 73, 74, 75 [GV Kaksha Biology p.47]; BIO-09 narration block_002",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-09-a-06",
+          "topic": "BIO-09",
+          "concept": "water_ascent",
+          "qtype": "standard",
+          "question": "The loss of water in the form of water vapour from the aerial parts of a plant is called:\n\nதாவரத்தின் தரைக்கு மேலுள்ள பகுதிகளிலிருந்து தண்ணீர் நீராவியாக வெளியேறுவது எவ்வாறு அழைக்கப்படுகிறது?",
+          "options": [
+            "Translocation",
+            "Imbibition",
+            "Excretion",
+            "Transpiration"
+          ],
+          "correct": 3,
+          "explanation": "Transpiration is the loss of water as water vapour from the aerial parts of the plant, mainly through the stomata. Translocation sounds similar but is the transport of food through the phloem.\n\nதாவரத்தின் மேல் பகுதிகளிலிருந்து, முக்கியமாக stomata வழியாக, தண்ணீர் நீராவியாக வெளியேறுவதே Transpiration. Translocation என்ற பெயர் ஒத்திருந்தாலும், அது Phloem வழியாக உணவு கடத்தப்படுவதைக் குறிக்கிறது.",
+          "source_ref": "BIO-09 learning package fact 44, 45, 56 [GV Kaksha Biology p.40, 46]; BIO-09 narration block_002",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-09-a-07",
+          "topic": "BIO-09",
+          "concept": "translocation",
+          "qtype": "conceptual",
+          "question": "In translocation through the phloem, food moves from:\n\nPhloem வழியான Translocation-ல் உணவு எங்கிருந்து எங்கு செல்கிறது?",
+          "options": [
+            "Sink cells (areas of growth and storage) to source tissues (mature leaves) / Sink cells-லிருந்து (வளர்ச்சி, சேமிப்புப் பகுதிகள்) source tissues-க்கு (mature leaves)",
+            "Source tissues (mature leaves) to sink cells (areas of growth and storage) / Source tissues-லிருந்து (mature leaves) sink cells-க்கு (வளர்ச்சி, சேமிப்புப் பகுதிகள்)",
+            "The soil to the root cells / மண்ணிலிருந்து root cells-க்கு",
+            "The roots to the leaves only / வேர்களிலிருந்து இலைகளுக்கு மட்டும்"
+          ],
+          "correct": 1,
+          "explanation": "Photosynthates move from the source tissues, the mature leaves that make the food, to the sink cells, the areas of growth and storage. The reversed option is the trap: the source is where food is made, the sink is where it is used or stored. Roots to leaves only describes water in xylem.\n\nPhotosynthates, உணவைத் தயாரிக்கும் mature leaves ஆன source tissues-லிருந்து, வளர்ச்சி மற்றும் சேமிப்புப் பகுதிகளான sink cells-க்குச் செல்கின்றன. தலைகீழாக்கப்பட்ட option தான் பொறி: உணவு தயாராகும் இடம் source; அது பயன்படும் அல்லது சேமிக்கப்படும் இடம் sink. வேரிலிருந்து இலைக்கு மட்டும் என்பது Xylem-ல் தண்ணீருக்குப் பொருந்தும்.",
+          "source_ref": "BIO-09 learning package fact 57, 62, 64 [GV Kaksha Biology p.46]; BIO-09 narration block_003",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-09-a-08",
+          "topic": "BIO-09",
+          "concept": "translocation",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Sucrose is loaded from the leaves into the phloem using the energy of ATP.\nReason (R): The flow of material through the phloem is bidirectional.\n\nகூற்று (Assertion - A): இலைகளிலிருந்து Phloem-க்குள் sucrose, ATP energy-யைப் பயன்படுத்தி ஏற்றப்படுகிறது.\nகாரணம் (Reason - R): Phloem வழியான பொருள் ஓட்டம் bidirectional ஆகும்.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both are true facts about the phloem, but the second does not explain the first. Loading needs ATP because it is an active step; the two-way flow is a separate feature, decided by where the food is needed.\n\nஇரண்டும் Phloem பற்றிய உண்மைகள்; ஆனால் இரண்டாவது முதலாவதை விளக்குவதில்லை. Loading ஒரு active படி என்பதால்தான் ATP தேவைப்படுகிறது; இரு திசை ஓட்டம் என்பது உணவு எங்கு தேவை என்பதைப் பொறுத்த தனி அம்சம்.",
+          "source_ref": "BIO-09 learning package fact 55, 58 [GV Kaksha Biology p.46]; BIO-09 narration block_003",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-09-a-09",
+          "topic": "BIO-09",
+          "concept": "translocation",
+          "qtype": "standard",
+          "question": "In which component of the phloem does translocation occur?\n\nPhloem-ன் எந்த component-ல் Translocation நடக்கிறது?",
+          "options": [
+            "Sieve tubes",
+            "Companion cells",
+            "Phloem fibres",
+            "Phloem parenchyma"
+          ],
+          "correct": 0,
+          "explanation": "Translocation occurs in the sieve tubes. Companion cells, phloem fibres and phloem parenchyma are the other three components of phloem, which is why they are tempting, but the food stream itself runs through the sieve tubes.\n\nTranslocation நடப்பது sieve tubes-ல். Companion cells, phloem fibres, phloem parenchyma ஆகியவை Phloem-ன் மற்ற மூன்று components; அதனால் அவை குழப்பும்; ஆனால் உணவு ஓட்டம் செல்வது sieve tubes வழியாகவே.",
+          "source_ref": "BIO-09 learning package fact 13, 54 [GV Kaksha Biology p.10, 46]; BIO-09 narration block_003",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-09-a-10",
+          "topic": "BIO-09",
+          "concept": "respiration",
+          "qtype": "standard",
+          "question": "Through which structure do insects carry out gaseous exchange?\n\nபூச்சிகள் (insects) எதன் மூலம் வாயுப் பரிமாற்றம் செய்கின்றன?",
+          "options": [
+            "Gills",
+            "Moist skin / ஈரமான தோல்",
+            "Tracheal system",
+            "Lungs"
+          ],
+          "correct": 2,
+          "explanation": "Insects have a tracheal system, a network of tubes through which air circulates and gases are exchanged. Gills belong to fishes and the skin to earthworms; these three are asked as a matching set.\n\nபூச்சிகளுக்கு tracheal system உள்ளது; அது காற்று சுற்றி வந்து வாயுக்கள் பரிமாறப்படும் குழாய்களின் வலையமைப்பு. Gills மீன்களுக்கும், தோல் மண்புழுவுக்கும் உரியவை; இம்மூன்றும் பொருத்துக கேள்வியாகக் கேட்கப்படும்.",
+          "source_ref": "BIO-09 learning package fact 26, 27, 28 [GV Kaksha Biology p.40]; BIO-09 narration block_004",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-09-a-11",
+          "topic": "BIO-09",
+          "concept": "respiration",
+          "qtype": "tricky",
+          "question": "How does a frog breathe in water and on land?\n\nதவளை தண்ணீரிலும் நிலத்திலும் எவ்வாறு சுவாசிக்கிறது?",
+          "options": [
+            "Gills in water, lungs on land / தண்ணீரில் gills, நிலத்தில் lungs",
+            "Lungs in water, skin on land / தண்ணீரில் lungs, நிலத்தில் தோல்",
+            "Gills in water, skin on land / தண்ணீரில் gills, நிலத்தில் தோல்",
+            "Skin in water, lungs on land / தண்ணீரில் தோல், நிலத்தில் lungs"
+          ],
+          "correct": 3,
+          "explanation": "Frogs breathe through their skin when in water and through their lungs when on land. Gills in water is the tempting wrong answer because that is how fishes breathe; the lesson gives the frog skin, not gills, for water.\n\nதவளை தண்ணீரில் இருக்கும்போது தோல் வழியாகவும், நிலத்தில் இருக்கும்போது lungs வழியாகவும் சுவாசிக்கிறது. தண்ணீரில் gills என்பது ஏமாற்றும் தவறான விடை; அது மீன்களின் சுவாச முறை. தவளைக்குத் தண்ணீரில் தோல் என்றே பாடம் சொல்கிறது; gills அல்ல.",
+          "source_ref": "BIO-09 learning package fact 27, 29 [GV Kaksha Biology p.40]; BIO-09 narration block_004",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-09-a-12",
+          "topic": "BIO-09",
+          "concept": "respiration",
+          "qtype": "application",
+          "question": "After a fast sprint, a runner's leg muscles feel sore. The accumulation of which substance in the muscles causes this?\n\nவேகமாக ஓடிய பிறகு ஓட்டப்பந்தய வீரரின் கால் தசைகளில் வலி ஏற்படுகிறது. தசைகளில் எந்தப் பொருள் சேர்வதால் இது ஏற்படுகிறது?",
+          "options": [
+            "Glucose",
+            "Lactic acid",
+            "ATP",
+            "Sucrose"
+          ],
+          "correct": 1,
+          "explanation": "When the muscles do not get enough oxygen their respiration becomes anaerobic, and the lactic acid formed accumulates and makes the muscles sore. This is lactic acid fermentation. Glucose is what gets broken down, not what builds up.\n\nதசைகளுக்குப் போதிய oxygen கிடைக்காதபோது respiration, anaerobic ஆகிறது; அப்போது உருவாகும் lactic acid தசைகளில் சேர்ந்து வலியை ஏற்படுத்துகிறது. இதுவே lactic acid fermentation. Glucose என்பது உடைக்கப்படும் பொருள்; சேரும் பொருள் அல்ல.",
+          "source_ref": "BIO-09 learning package fact 31, 33, 34 [GV Kaksha Biology p.40]; BIO-09 narration block_004",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-09-a-13",
+          "topic": "BIO-09",
+          "concept": "respiration",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. In plants, stomata present in leaves and lenticels present in stems are involved in the exchange of gases.\n2. Compared to animals, plant roots, stems and leaves respire at a much higher rate.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. தாவரங்களில் இலைகளில் உள்ள stomata-வும் தண்டுகளில் உள்ள lenticels-ம் வாயுப் பரிமாற்றத்தில் ஈடுபடுகின்றன.\n2. விலங்குகளுடன் ஒப்பிடும்போது தாவரத்தின் வேர், தண்டு, இலைகள் மிக அதிக வேகத்தில் respire செய்கின்றன.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "1 only / 1 மட்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 2,
+          "explanation": "Statement 1 is correct: stomata are in the leaves and lenticels in the stems. Statement 2 reverses the comparison: plant roots, stems and leaves respire at a very lower rate than animals.\n\nகூற்று 1 சரி: stomata இலைகளிலும் lenticels தண்டுகளிலும் உள்ளன. கூற்று 2 ஒப்பீட்டைத் தலைகீழாக்குகிறது: விலங்குகளை விடத் தாவரத்தின் வேர், தண்டு, இலைகள் மிகக் குறைந்த வேகத்திலேயே respire செய்கின்றன.",
+          "source_ref": "BIO-09 learning package fact 42, 43 [GV Kaksha Biology p.40]; BIO-09 narration block_004",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-09-a-14",
+          "topic": "BIO-09",
+          "concept": "excretion_hormones",
+          "qtype": "standard",
+          "question": "Which plant hormone is a gas and causes the ripening of fruits?\n\nவாயு நிலையில் உள்ளதும் பழங்களைப் பழுக்க வைப்பதுமான plant hormone எது?",
+          "options": [
+            "Auxin",
+            "Cytokinin",
+            "Abscisic acid",
+            "Ethylene"
+          ],
+          "correct": 3,
+          "explanation": "Ethylene is the gaseous hormone that causes the ripening of fruits. Abscisic acid is the usual wrong pick because it is the other \"odd\" hormone, but its mark is that it inhibits growth, causes wilting of leaves and promotes dormancy.\n\nபழங்களைப் பழுக்க வைக்கும் வாயு hormone Ethylene. Abscisic acid வழக்கமான தவறான தேர்வு; அதுவும் தனித்துவமான hormone தான், ஆனால் அதன் அடையாளம் வளர்ச்சியைத் தடுப்பது, இலைகளை வாட வைப்பது, dormancy-யை ஊக்குவிப்பது.",
+          "source_ref": "BIO-09 learning package fact 89, 90 [GV Kaksha Biology p.55]; BIO-09 narration block_005",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-09-a-15",
+          "topic": "BIO-09",
+          "concept": "excretion_hormones",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Cytokinin promotes cell division and delays the ageing of cells.\n2. Gibberellins help in the growth of stems and initiate seed germination.\n3. Abscisic acid promotes growth and breaks the dormancy of buds and seeds.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Cytokinin, cell division-ஐ ஊக்குவித்து cells முதுமையடைவதைத் தாமதப்படுத்துகிறது.\n2. Gibberellins தண்டு வளர்ச்சிக்கு உதவி, விதை முளைத்தலைத் தொடங்கி வைக்கிறது.\n3. Abscisic acid வளர்ச்சியை ஊக்குவித்து buds, seeds ஆகியவற்றின் dormancy-யை முறிக்கிறது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 0,
+          "explanation": "Statements 1 and 2 are correct. Statement 3 turns abscisic acid upside down: it inhibits growth, causes wilting of leaves and promotes the dormancy of buds and seeds. It is the growth inhibitor among the five hormones.\n\nகூற்று 1, 2 சரி. கூற்று 3, Abscisic acid-ஐத் தலைகீழாகச் சொல்கிறது: அது வளர்ச்சியைத் தடுக்கிறது, இலைகளை வாட வைக்கிறது, buds மற்றும் seeds-ன் dormancy-யை ஊக்குவிக்கிறது. ஐந்து hormones-ல் அதுவே growth inhibitor.",
+          "source_ref": "BIO-09 learning package fact 87, 88, 89 [GV Kaksha Biology p.55]; BIO-09 narration block_005",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-09-a-16",
+          "topic": "BIO-09",
+          "concept": "excretion_hormones",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Excretion in plants is not as complex as it is in animals.\nReason (R): Plants do not have special organs for excretion.\n\nகூற்று (Assertion - A): தாவரங்களில் excretion, விலங்குகளில் உள்ளது போல் சிக்கலானது அல்ல.\nகாரணம் (Reason - R): தாவரங்களுக்கு excretion-க்கான சிறப்பு உறுப்புகள் இல்லை.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true and the reason explains the assertion. Animals have an advanced and specialised system for excretion; plants lack such a system and have no special organs for it, and that is why excretion in plants is simple.\n\nஇரண்டும் சரி; காரணம் கூற்றை விளக்குகிறது. விலங்குகளுக்கு excretion-க்கான மேம்பட்ட, சிறப்பு அமைப்பு உண்டு; தாவரங்களுக்கு அத்தகைய அமைப்போ சிறப்பு உறுப்புகளோ இல்லை; அதனால்தான் தாவரங்களில் excretion எளிமையானது.",
+          "source_ref": "BIO-09 learning package fact 80, 81, 82 [GV Kaksha Biology p.47]; BIO-09 narration block_005",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-09-a-17",
+          "topic": "BIO-09",
+          "concept": "nastic_tropic",
+          "qtype": "tricky",
+          "question": "The folding of the leaves of the touch-me-not plant when touched is an example of:\n\nதொட்டாற்சிணுங்கி (touch-me-not) செடியின் இலைகள் தொட்டவுடன் மூடிக்கொள்வது எதற்கு உதாரணம்?",
+          "options": [
+            "Thigmotropic movement",
+            "Chemotropic movement",
+            "Thigmonastic movement",
+            "Hydrotropic movement"
+          ],
+          "correct": 2,
+          "explanation": "It is a thigmonastic movement: a response to touch that is not growth related and whose direction does not depend on the direction of the stimulus. Thigmotropic is the trap, since both names mean a response to touch, but a tropic movement is growth related and directional, as when a tendril winds around a support.\n\nஇது thigmonastic movement: தொடுதலுக்கான response; அது growth சார்ந்ததல்ல; அதன் திசை stimulus-ன் திசையைச் சார்ந்ததும் அல்ல. Thigmotropic என்பதே பொறி; இரண்டு பெயர்களும் தொடுதலுக்கான response-ஐக் குறிக்கின்றன; ஆனால் tropic movement என்பது growth சார்ந்தது, திசை சார்ந்தது; tendril ஒரு பற்றுக்கோலைச் சுற்றி வளர்வது அதற்கு உதாரணம்.",
+          "source_ref": "BIO-09 learning package fact 91, 92, 93, 94, 120 [GV Kaksha Biology p.55, 56]; BIO-09 narration block_006",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-09-a-18",
+          "topic": "BIO-09",
+          "concept": "nastic_tropic",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Nastic movements are not growth related.\n2. In nastic movements, the direction of the response depends on the direction of the stimulus.\n3. Tropic movements are growth related.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Nastic movements என்பவை growth சார்ந்தவை அல்ல.\n2. Nastic movements-ல் response-ன் திசை stimulus-ன் திசையைச் சார்ந்துள்ளது.\n3. Tropic movements என்பவை growth சார்ந்தவை.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1, 2 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 1,
+          "explanation": "Statements 1 and 3 are correct. Statement 2 gives the nastic movement the property of a tropic one: it is in tropic movements that the direction of the response depends on the direction of the stimulus. In nastic movements it does not.\n\nகூற்று 1, 3 சரி. கூற்று 2, tropic movement-ன் பண்பை nastic movement-க்குக் கொடுக்கிறது: response-ன் திசை stimulus-ன் திசையைச் சார்ந்திருப்பது tropic movements-ல் தான்; nastic movements-ல் அப்படி இல்லை.",
+          "source_ref": "BIO-09 learning package fact 91, 93, 94 [GV Kaksha Biology p.55]; BIO-09 narration block_006",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-09-a-19",
+          "topic": "BIO-09",
+          "concept": "tropisms",
+          "qtype": "standard",
+          "question": "The growth of the pollen tube towards the ovule is an example of:\n\nPollen tube, ovule-ஐ நோக்கி வளர்வது எதற்கு உதாரணம்?",
+          "options": [
+            "Positive hydrotropism",
+            "Positive chemotropism",
+            "Positive thigmotropism",
+            "Negative geotropism"
+          ],
+          "correct": 1,
+          "explanation": "The pollen tube grows towards the ovule in response to chemical stimuli, so it is positive chemotropism. Positive hydrotropism is growth towards water, as in roots, and positive thigmotropism is growth in response to touch, as in tendrils.\n\nPollen tube, chemical stimuli-க்கு response-ஆக ovule-ஐ நோக்கி வளர்கிறது; எனவே அது positive chemotropism. Positive hydrotropism என்பது வேர்கள் தண்ணீரை நோக்கி வளர்வது; positive thigmotropism என்பது tendrils போலத் தொடுதலுக்கு response-ஆக வளர்வது.",
+          "source_ref": "BIO-09 learning package fact 111, 113, 116, 120 [GV Kaksha Biology p.56]; BIO-09 narration block_007",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-09-a-20",
+          "topic": "BIO-09",
+          "concept": "tropisms",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The stem of a plant shows negative phototropism.\nReason (R): Stems move towards light and roots move away from light.\n\nகூற்று (Assertion - A): தாவரத்தின் தண்டு negative phototropism-ஐக் காட்டுகிறது.\nகாரணம் (Reason - R): தண்டுகள் ஒளியை நோக்கியும், வேர்கள் ஒளியிலிருந்து விலகியும் நகர்கின்றன.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 3,
+          "explanation": "The assertion is false: movement towards light is positive phototropism, and that is what the stem shows. The reason is true as stated, and it is the very fact that makes the assertion wrong; negative phototropism belongs to the roots.\n\nகூற்று தவறு: ஒளியை நோக்கி நகர்வது positive phototropism; தண்டு காட்டுவது அதுவே. காரணம் சரியான உண்மை; அதுவே கூற்றைத் தவறாக்குகிறது; negative phototropism வேர்களுக்கு உரியது.",
+          "source_ref": "BIO-09 learning package fact 105, 106, 107 [GV Kaksha Biology p.56]; BIO-09 narration block_007",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-09-a-21",
+          "topic": "BIO-09",
+          "concept": "tropisms",
+          "qtype": "tricky",
+          "question": "Which pair correctly describes the movement of a root?\n\nவேரின் (root) இயக்கத்தைச் சரியாக விவரிக்கும் ஜோடி எது?",
+          "options": [
+            "Positive geotropism and positive phototropism / Positive geotropism மற்றும் positive phototropism",
+            "Negative geotropism and positive phototropism / Negative geotropism மற்றும் positive phototropism",
+            "Positive geotropism and negative phototropism / Positive geotropism மற்றும் negative phototropism",
+            "Negative geotropism and negative phototropism / Negative geotropism மற்றும் negative phototropism"
+          ],
+          "correct": 2,
+          "explanation": "The root grows towards gravity (positive geotropism) and moves away from light (negative phototropism). The shoot is the exact opposite: away from gravity and towards light. Mixing one sign from each is the common mistake.\n\nவேர் gravity-யை நோக்கி வளர்கிறது (positive geotropism); ஒளியிலிருந்து விலகுகிறது (negative phototropism). Shoot இதற்கு நேர் எதிர்: gravity-க்கு எதிராகவும் ஒளியை நோக்கியும் வளர்கிறது. ஒவ்வொன்றிலிருந்தும் ஒரு குறியை மாற்றிச் சேர்ப்பதே வழக்கமான தவறு.",
+          "source_ref": "BIO-09 learning package fact 101, 102, 103, 105, 106, 107 [GV Kaksha Biology p.56]; BIO-09 narration block_007",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-09-a-22",
+          "topic": "BIO-09",
+          "concept": "tropisms",
+          "qtype": "application",
+          "question": "The tendril of a climber touches a stick and then winds around it as it grows. This movement is:\n\nஒரு கொடியின் tendril ஒரு குச்சியைத் தொட்டு, வளர வளர அதைச் சுற்றிக்கொள்கிறது. இந்த இயக்கம்:",
+          "options": [
+            "Positive thigmotropism",
+            "Thigmonastic movement",
+            "Positive chemotropism",
+            "Negative thigmotropism"
+          ],
+          "correct": 0,
+          "explanation": "Movement of tendrils around a support is positive thigmotropism: a growth-related response towards touch. Thigmonastic movement is the near miss; that is the touch-me-not plant, where the response is not growth related and has no fixed direction.\n\nTendrils ஒரு பற்றுக்கோலைச் சுற்றி வளர்வது positive thigmotropism: தொடுதலை நோக்கிய, growth சார்ந்த response. Thigmonastic movement குழப்பும் விடை; அது தொட்டாற்சிணுங்கிச் செடிக்கு உரியது; அங்கு response, growth சார்ந்ததும் அல்ல, குறிப்பிட்ட திசை கொண்டதும் அல்ல.",
+          "source_ref": "BIO-09 learning package fact 91, 92, 117, 118, 120 [GV Kaksha Biology p.55, 56]; BIO-09 narration block_007",
+          "label": "practice",
+          "origin": "new"
+        }
+      ]
+    }
+  ]
+}

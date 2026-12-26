@@ -1,0 +1,464 @@
+{
+  "code": "BIO-08",
+  "title": "Cell Cycle and Cell Division",
+  "paper": "p2",
+  "language": "ta",
+  "video_file": "BIO-08-Cell-Cycle-and-Cell-Division-Masterclass-V2-1080p.mp4",
+  "video_seconds": 936,
+  "parts": [
+    {
+      "key": "BIO-08-a",
+      "title": "Cell Cycle and Cell Division",
+      "start_s": 0,
+      "end_s": 936,
+      "concepts": [
+        {
+          "key": "organelles_types",
+          "title": "Organelle recap (Plastids, Vacuoles, Centrioles), Plant vs Animal cell, Cell Division இரண்டு வகைகள்",
+          "start_s": 0,
+          "end_s": 103
+        },
+        {
+          "key": "mitosis",
+          "title": "Mitosis: somatic cells, ஒரே division, இரண்டு diploid daughter cells, PMATI, பயன்கள்",
+          "start_s": 103,
+          "end_s": 212
+        },
+        {
+          "key": "meiosis_compare",
+          "title": "Meiosis: sex cells, இரண்டு divisions, நான்கு haploid cells; Mitosis vs Meiosis ஒப்பீடு",
+          "start_s": 212,
+          "end_s": 322
+        },
+        {
+          "key": "asexual",
+          "title": "Asexual Reproduction: Budding, Regeneration, Fragmentation, Spore Formation",
+          "start_s": 322,
+          "end_s": 419
+        },
+        {
+          "key": "vegetative",
+          "title": "Vegetative Propagation: Natural (leaves, stem, runners, bulbs) மற்றும் Artificial methods",
+          "start_s": 419,
+          "end_s": 520
+        },
+        {
+          "key": "male_main",
+          "title": "Human Male Reproductive System: Testes, Scrotal sacs, Seminiferous tubules, Epididymis, Leydig cells",
+          "start_s": 520,
+          "end_s": 628
+        },
+        {
+          "key": "male_accessory",
+          "title": "Accessory organs மற்றும் ducts: Vas deferens, Prostate gland, Seminal vesicles, Urethra, Penis",
+          "start_s": 628,
+          "end_s": 715
+        },
+        {
+          "key": "numericals",
+          "title": "Mitosis / Meiosis கணக்குகள்: எத்தனை divisions, எத்தனை cells",
+          "start_s": 715,
+          "end_s": 803
+        }
+      ],
+      "questions": [
+        {
+          "id": "BIO-08-a-01",
+          "topic": "BIO-08",
+          "concept": "organelles_types",
+          "qtype": "standard",
+          "question": "Which cell organelle is concerned with cell division and initiates it?\n\nCell division-உடன் தொடர்புடையதும் அதைத் தொடங்கி வைப்பதுமான cell organelle எது?",
+          "options": [
+            "Vacuoles",
+            "Centrioles",
+            "Leucoplasts",
+            "Chromoplasts"
+          ],
+          "correct": 1,
+          "explanation": "Centrioles are concerned with cell division and initiate it. The other three have different jobs: vacuoles hold water or air and give rigidity, leucoplasts store starch, oil and protein, and chromoplasts give colour to flowers and fruits.\n\nCentrioles தான் cell division-உடன் தொடர்புடையவை; அதைத் தொடங்கி வைப்பவை. மற்ற மூன்றின் பணிகள் வேறு: vacuoles நீர் அல்லது காற்றைத் தேக்கி cell-க்கு உறுதி தருகின்றன; leucoplasts, starch, oil, protein-ஐச் சேமிக்கின்றன; chromoplasts பூக்களுக்கும் பழங்களுக்கும் நிறம் தருகின்றன.",
+          "source_ref": "BIO-08 learning package fact 2, 3, 4, 5 [GV Kaksha Biology p.6]; BIO-08 narration block_001",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-08-a-02",
+          "topic": "BIO-08",
+          "concept": "organelles_types",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Leucoplasts are colourless plastids that store starch, oil and protein granules.\n2. Chromoplasts impart colour to flowers and fruits.\n3. In animal cells the nucleus lies at the periphery of the cell.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Leucoplasts என்பவை starch, oil, protein granules-ஐச் சேமிக்கும் நிறமற்ற plastids ஆகும்.\n2. Chromoplasts பூக்களுக்கும் பழங்களுக்கும் நிறம் தருகின்றன.\n3. Animal cells-ல் nucleus, cell-ன் ஓரத்தில் (periphery) அமைந்துள்ளது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 0,
+          "explanation": "Statements 1 and 2 are correct. Statement 3 swaps the two kinds of cell: the nucleus is at the centre in animal cells and at the periphery in plant cells, where the large vacuole pushes it aside.\n\nகூற்று 1, 2 சரி. கூற்று 3 இரு வகை cells-ஐ மாற்றிச் சொல்கிறது: animal cells-ல் nucleus மையத்தில் உள்ளது; plant cells-ல் தான் அது ஓரத்தில் உள்ளது; அங்கு பெரிய vacuole அதை ஓரமாகத் தள்ளுகிறது.",
+          "source_ref": "BIO-08 learning package fact 2, 3, 10, 11 [GV Kaksha Biology p.6]; BIO-08 narration block_001",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-08-a-03",
+          "topic": "BIO-08",
+          "concept": "organelles_types",
+          "qtype": "tricky",
+          "question": "Which of the following is NOT a correct difference between plant cells and animal cells?\n\nPlant cells-க்கும் Animal cells-க்கும் இடையிலான வேறுபாடுகளில் தவறானது எது?",
+          "options": [
+            "Plant cells have a cell wall; animal cells do not / Plant cells-ல் cell wall உண்டு; animal cells-ல் இல்லை",
+            "Plant cells have chloroplasts; animal cells do not / Plant cells-ல் chloroplast உண்டு; animal cells-ல் இல்லை",
+            "Plant cells have large vacuoles; in animal cells they are very small or absent / Plant cells-ல் பெரிய vacuoles உண்டு; animal cells-ல் அவை மிகச் சிறியவை அல்லது இல்லை",
+            "Vacuoles are common in animal cells and rare in plant cells / Vacuoles, animal cells-ல் பொதுவானவை; plant cells-ல் அரிதானவை"
+          ],
+          "correct": 3,
+          "explanation": "The wrong one says vacuoles are common in animal cells. It is the reverse: vacuoles are common and large in plant cells, and in animals they are either very small or absent. The other three are the differences the lesson lists: cell wall, chloroplast and large vacuoles belong to plant cells.\n\nVacuoles, animal cells-ல் பொதுவானவை என்று சொல்வதே தவறான கூற்று. உண்மை அதற்கு நேர்மாறு: vacuoles, plant cells-ல் பொதுவானவை, பெரியவை; animal cells-ல் அவை மிகச் சிறியவை அல்லது இல்லை. மற்ற மூன்றும் பாடம் சொல்லும் வேறுபாடுகள்: cell wall, chloroplast, பெரிய vacuoles ஆகியவை plant cells-க்கு உரியவை.",
+          "source_ref": "BIO-08 learning package fact 5, 10, 11 [GV Kaksha Biology p.6]; BIO-08 narration block_001",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-08-a-04",
+          "topic": "BIO-08",
+          "concept": "mitosis",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Mitosis involves one cell division.\n2. Mitosis maintains the chromosome number.\n3. Mitosis produces four haploid daughter cells.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Mitosis-ல் ஒரே ஒரு cell division நடக்கிறது.\n2. Mitosis, chromosome எண்ணிக்கையை மாறாமல் வைக்கிறது.\n3. Mitosis நான்கு haploid daughter cells-ஐ உருவாக்குகிறது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 2,
+          "explanation": "Statements 1 and 2 are correct: mitosis has one division and keeps the chromosome number the same. Statement 3 gives the result of meiosis; mitosis produces two diploid daughter cells, not four haploid ones.\n\nகூற்று 1, 2 சரி: Mitosis-ல் ஒரே division; chromosome எண்ணிக்கை மாறுவதில்லை. கூற்று 3 சொல்வது Meiosis-ன் விளைவு; Mitosis உருவாக்குவது இரண்டு diploid daughter cells; நான்கு haploid cells அல்ல.",
+          "source_ref": "BIO-08 learning package fact 9, 29, 30, 34 [GV Kaksha Biology p.6, 59, 60]; BIO-08 narration block_002",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-08-a-05",
+          "topic": "BIO-08",
+          "concept": "mitosis",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The two daughter cells formed by mitosis carry the same genetic code as the parent cell.\nReason (R): In mitosis the cell duplicates its DNA before it divides into two.\n\nகூற்று (Assertion - A): Mitosis-ல் உருவாகும் இரண்டு daughter cells-ம் parent cell-ன் அதே genetic code-ஐக் கொண்டுள்ளன.\nகாரணம் (Reason - R): Mitosis-ல் cell இரண்டாகப் பிரியும் முன் தன் DNA-வை இரட்டிப்பாக்குகிறது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true and the reason explains the assertion. Because the DNA is duplicated first, each of the two new cells can receive a full copy, and so both have the same pieces and the same genetic code as the parent.\n\nஇரண்டும் சரி; காரணம் கூற்றை விளக்குகிறது. DNA முதலில் இரட்டிப்பாவதால், இரு புதிய cells-க்கும் முழுப் பிரதி கிடைக்கிறது; எனவே இரண்டும் parent cell-ன் அதே genetic code-ஐப் பெறுகின்றன.",
+          "source_ref": "BIO-08 learning package fact 7 [GV Kaksha Biology p.6]; BIO-08 narration block_002",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-08-a-06",
+          "topic": "BIO-08",
+          "concept": "mitosis",
+          "qtype": "conceptual",
+          "question": "Mitosis is NOT required for which of the following?\n\nபின்வருவனவற்றில் எதற்கு Mitosis தேவையில்லை?",
+          "options": [
+            "Growth and development / வளர்ச்சி மற்றும் மேம்பாடு",
+            "Asexual reproduction / Asexual reproduction (பாலிலா இனப்பெருக்கம்)",
+            "Gamete formation / Gamete உருவாக்கம்",
+            "Cell replacement and regeneration / Cell மாற்றீடு மற்றும் regeneration"
+          ],
+          "correct": 2,
+          "explanation": "Gamete formation is the work of meiosis, which takes place in sex cells. Mitosis is required for asexual reproduction, development and growth, cell replacement and regeneration, which is why the other three are all true of it.\n\nGamete உருவாக்கம் என்பது sex cells-ல் நடக்கும் Meiosis-ன் பணி. Mitosis தேவைப்படுவது asexual reproduction, வளர்ச்சி, cell மாற்றீடு, regeneration ஆகியவற்றுக்கு; எனவே மற்ற மூன்றும் Mitosis-க்கு உரியவை.",
+          "source_ref": "BIO-08 learning package fact 31, 35 [GV Kaksha Biology p.59, 60]; BIO-08 narration block_002",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-08-a-07",
+          "topic": "BIO-08",
+          "concept": "meiosis_compare",
+          "qtype": "standard",
+          "question": "What does one meiotic division of a parent cell produce?\n\nஒரு parent cell-ன் Meiosis என்ன உருவாக்குகிறது?",
+          "options": [
+            "Two diploid daughter cells / இரண்டு diploid daughter cells",
+            "Two haploid daughter cells / இரண்டு haploid daughter cells",
+            "Four diploid daughter cells / நான்கு diploid daughter cells",
+            "Four haploid daughter cells / நான்கு haploid daughter cells"
+          ],
+          "correct": 3,
+          "explanation": "Meiosis produces four haploid daughter cells, because it reduces the chromosome number by half. Two diploid daughter cells is the tempting wrong answer; that is the result of mitosis.\n\nMeiosis, chromosome எண்ணிக்கையைப் பாதியாகக் குறைப்பதால் நான்கு haploid daughter cells-ஐ உருவாக்குகிறது. இரண்டு diploid daughter cells என்பது ஏமாற்றும் தவறான விடை; அது Mitosis-ன் விளைவு.",
+          "source_ref": "BIO-08 learning package fact 30, 33, 34 [GV Kaksha Biology p.59, 60]; BIO-08 narration block_003",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-08-a-08",
+          "topic": "BIO-08",
+          "concept": "meiosis_compare",
+          "qtype": "tricky",
+          "question": "How many cell divisions take place in mitosis and in meiosis respectively?\n\nMitosis-லும் Meiosis-லும் முறையே எத்தனை cell divisions நடக்கின்றன?",
+          "options": [
+            "One and one / ஒன்று, ஒன்று",
+            "One and two / ஒன்று, இரண்டு",
+            "Two and one / இரண்டு, ஒன்று",
+            "Two and four / இரண்டு, நான்கு"
+          ],
+          "correct": 1,
+          "explanation": "Mitosis has one division and meiosis has two cell divisions. \"Two and four\" is the trap: those are the numbers of daughter cells produced (two in mitosis, four in meiosis), not the number of divisions.\n\nMitosis-ல் ஒரு division; Meiosis-ல் இரண்டு cell divisions. \"இரண்டு, நான்கு\" என்பதே பொறி: அவை உருவாகும் daughter cells-ன் எண்ணிக்கை (Mitosis-ல் இரண்டு, Meiosis-ல் நான்கு); divisions-ன் எண்ணிக்கை அல்ல.",
+          "source_ref": "BIO-08 learning package fact 8, 9, 30, 34 [GV Kaksha Biology p.6, 59, 60]; BIO-08 narration block_003",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-08-a-09",
+          "topic": "BIO-08",
+          "concept": "meiosis_compare",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Meiosis takes place in sex cells.\nReason (R): Meiosis produces four haploid daughter cells.\n\nகூற்று (Assertion - A): Meiosis, sex cells-ல் நடக்கிறது.\nகாரணம் (Reason - R): Meiosis நான்கு haploid daughter cells-ஐ உருவாக்குகிறது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both statements are true features of meiosis from the comparison table. But the number of cells produced does not explain where meiosis takes place; one is about the result, the other about the location. They are two separate facts.\n\nஇரண்டும் ஒப்பீட்டு அட்டவணையில் உள்ள Meiosis-ன் உண்மையான அம்சங்கள். ஆனால் உருவாகும் cells-ன் எண்ணிக்கை, Meiosis எங்கு நடக்கிறது என்பதை விளக்குவதில்லை; ஒன்று விளைவைப் பற்றியது, மற்றொன்று நடக்கும் இடத்தைப் பற்றியது. இவை இரண்டும் தனித்தனி உண்மைகள்.",
+          "source_ref": "BIO-08 learning package fact 32, 34 [GV Kaksha Biology p.60]; BIO-08 narration block_003",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-08-a-10",
+          "topic": "BIO-08",
+          "concept": "asexual",
+          "qtype": "standard",
+          "question": "In budding, in which organism does the bud separate from the parent and become a new individual?\n\nBudding-ல், எந்த உயிரினத்தில் bud, parent-இடமிருந்து பிரிந்து தனி உயிரியாகிறது?",
+          "options": [
+            "Hydra",
+            "Yeast",
+            "Lizard / பல்லி",
+            "Bryophyllum"
+          ],
+          "correct": 0,
+          "explanation": "In Hydra the bud separates and becomes a new individual. Yeast is the tempting wrong answer: it also reproduces by budding, but there the bud may remain attached to the parent.\n\nHydra-வில் bud பிரிந்து புதிய உயிரியாகிறது. Yeast ஏமாற்றும் தவறான விடை: அதுவும் budding மூலம்தான் இனப்பெருக்கம் செய்கிறது, ஆனால் அதில் bud, parent-உடன் ஒட்டியே இருக்கலாம்.",
+          "source_ref": "BIO-08 learning package fact 12, 13 [GV Kaksha Biology p.59]; BIO-08 narration block_004",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-08-a-11",
+          "topic": "BIO-08",
+          "concept": "asexual",
+          "qtype": "application",
+          "question": "A lizard loses its tail and later grows the tail back. This process is called:\n\nஒரு பல்லி தன் வாலை இழந்து, பின்னர் அதை மீண்டும் வளர்த்துக்கொள்கிறது. இந்த process-ன் பெயர்:",
+          "options": [
+            "Fragmentation",
+            "Budding",
+            "Regeneration",
+            "Spore formation"
+          ],
+          "correct": 2,
+          "explanation": "Growing back a lost organ or body part is regeneration, and the lizard is the example given. Fragmentation is the near miss: there the organism breaks into pieces and each piece grows into a whole new organism, which does not happen with a lizard tail.\n\nஇழந்த organ அல்லது உடல் பாகத்தை மீண்டும் வளர்த்துக்கொள்வது Regeneration; அதற்கான உதாரணம் பல்லி. Fragmentation குழப்பும் விடை: அதில் உயிரினம் துண்டுகளாக உடைந்து, ஒவ்வொரு துண்டும் முழு புதிய உயிரினமாக வளர்கிறது; பல்லியின் வாலில் அப்படி நடப்பதில்லை.",
+          "source_ref": "BIO-08 learning package fact 15, 16 [GV Kaksha Biology p.59]; BIO-08 narration block_004",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-08-a-12",
+          "topic": "BIO-08",
+          "concept": "asexual",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The spores of fungi can survive adverse conditions.\nReason (R): Spores are covered by a thick outer layer.\n\nகூற்று (Assertion - A): Fungi-ன் spores சாதகமற்ற சூழ்நிலைகளிலும் உயிர் பிழைக்கின்றன.\nகாரணம் (Reason - R): Spores ஒரு தடிமனான வெளிப்புற அடுக்கால் மூடப்பட்டுள்ளன.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true and the reason is the cause: the thick outer layer is what protects the spores in adverse conditions. When they get suitable conditions they germinate and begin to grow.\n\nஇரண்டும் சரி; காரணமே கூற்றுக்குக் காரணம்: அந்தத் தடிமனான வெளிப்புற அடுக்குதான் சாதகமற்ற சூழ்நிலைகளில் spores-ஐப் பாதுகாக்கிறது. ஏற்ற சூழ்நிலை கிடைத்ததும் அவை germinate ஆகி வளரத் தொடங்குகின்றன.",
+          "source_ref": "BIO-08 learning package fact 19, 20 [GV Kaksha Biology p.59]; BIO-08 narration block_004",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-08-a-13",
+          "topic": "BIO-08",
+          "concept": "vegetative",
+          "qtype": "standard",
+          "question": "Bryophyllum propagates naturally through its:\n\nBryophyllum இயற்கையாக எதன் மூலம் propagate ஆகிறது?",
+          "options": [
+            "Stem / தண்டு",
+            "Leaves / இலைகள்",
+            "Runners / Runners (ஓடு தண்டுகள்)",
+            "Bulbs / Bulbs (குமிழ்கள்)"
+          ],
+          "correct": 1,
+          "explanation": "Bryophyllum is the example of natural vegetative propagation through leaves. Stem is the example for turmeric and ginger, runners for grass and strawberry, and bulbs for onion and lily.\n\nBryophyllum என்பது இலைகள் மூலம் நடக்கும் natural vegetative propagation-க்கான உதாரணம். Stem-க்கு உதாரணம் turmeric, ginger; runners-க்கு grass, strawberry; bulbs-க்கு onion, lily.",
+          "source_ref": "BIO-08 learning package fact 25 [GV Kaksha Biology p.59]; BIO-08 narration block_005",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-08-a-14",
+          "topic": "BIO-08",
+          "concept": "vegetative",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Turmeric and ginger propagate through the stem.\n2. Strawberry propagates through runners (stolons).\n3. Onion propagates through leaves.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Turmeric, ginger ஆகியவை stem மூலம் propagate ஆகின்றன.\n2. Strawberry, runners (stolons) மூலம் propagate ஆகிறது.\n3. Onion, இலைகள் மூலம் propagate ஆகிறது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்"
+          ],
+          "correct": 3,
+          "explanation": "Statements 1 and 2 are correct pairs. Statement 3 gives the onion the wrong plant part: onion and lily propagate through bulbs, while propagation through leaves is the mark of bryophyllum.\n\nகூற்று 1, 2 சரியான ஜோடிகள். கூற்று 3, onion-க்குத் தவறான பாகத்தைச் சொல்கிறது: onion, lily ஆகியவை bulbs மூலம் propagate ஆகின்றன; இலைகள் மூலம் propagate ஆவது bryophyllum.",
+          "source_ref": "BIO-08 learning package fact 25 [GV Kaksha Biology p.59]; BIO-08 narration block_005",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-08-a-15",
+          "topic": "BIO-08",
+          "concept": "vegetative",
+          "qtype": "tricky",
+          "question": "Which of the following is NOT an artificial method of vegetative propagation?\n\nபின்வருவனவற்றில் எது artificial vegetative propagation முறை அல்ல?",
+          "options": [
+            "Cutting",
+            "Grafting",
+            "Runners",
+            "Layering"
+          ],
+          "correct": 2,
+          "explanation": "Runners (as in grass and strawberry) are a natural way of vegetative propagation. The artificial methods are cutting, grafting, layering and plant tissue culture. The trap is that all four sound like garden work, but a runner grows on its own.\n\nRunners (grass, strawberry போன்றவற்றில்) என்பது natural vegetative propagation. Artificial முறைகள்: cutting, grafting, layering, plant tissue culture. நான்கும் தோட்ட வேலை போலத் தோன்றுவதே பொறி; ஆனால் runner தானாகவே வளர்கிறது.",
+          "source_ref": "BIO-08 learning package fact 24, 25, 26 [GV Kaksha Biology p.59]; BIO-08 narration block_005",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-08-a-16",
+          "topic": "BIO-08",
+          "concept": "male_main",
+          "qtype": "standard",
+          "question": "Which cells secrete the hormone testosterone?\n\nTestosterone hormone-ஐச் சுரக்கும் cells எவை?",
+          "options": [
+            "Cells of the epididymis / Epididymis cells",
+            "Cells of the prostate gland / Prostate gland cells",
+            "Cells of the seminal vesicles / Seminal vesicle cells",
+            "Leydig (interstitial) cells / Leydig (interstitial) cells"
+          ],
+          "correct": 3,
+          "explanation": "Leydig cells, also called interstitial cells, lie in between the seminiferous tubules and secrete testosterone. The epididymis is where sperms mature, and the prostate gland and seminal vesicles make semen; none of them secretes the hormone.\n\nInterstitial cells என்றும் அழைக்கப்படும் Leydig cells, seminiferous tubules-க்கு இடையே அமைந்து testosterone-ஐச் சுரக்கின்றன. Epididymis என்பது sperms முதிர்ச்சியடையும் இடம்; prostate gland, seminal vesicles ஆகியவை semen-ஐ உருவாக்குகின்றன; இவை எதுவும் அந்த hormone-ஐச் சுரப்பதில்லை.",
+          "source_ref": "BIO-08 learning package fact 44, 45, 48 [GV Kaksha Biology p.60]; BIO-08 narration block_006",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-08-a-17",
+          "topic": "BIO-08",
+          "concept": "male_main",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Seminiferous tubules are the structural and functional unit of the testes.\n2. Sperms are produced in the epididymis and mature in the seminiferous tubules.\n3. The testes are present in scrotal sacs outside the body.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Seminiferous tubules என்பவை testes-ன் structural and functional unit ஆகும்.\n2. Sperms, epididymis-ல் உற்பத்தியாகி seminiferous tubules-ல் முதிர்ச்சியடைகின்றன.\n3. Testes உடலுக்கு வெளியே scrotal sacs-ல் அமைந்துள்ளன.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1, 2 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "3 only / 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 1,
+          "explanation": "Statements 1 and 3 are correct. Statement 2 swaps the two places: sperms are produced by the seminiferous tubules and mature in the epididymis, not the other way round.\n\nகூற்று 1, 3 சரி. கூற்று 2 இரு இடங்களையும் மாற்றிச் சொல்கிறது: sperms உற்பத்தியாவது seminiferous tubules-ல்; முதிர்ச்சியடைவது epididymis-ல்.",
+          "source_ref": "BIO-08 learning package fact 43, 44 [GV Kaksha Biology p.60]; BIO-08 narration block_006",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-08-a-18",
+          "topic": "BIO-08",
+          "concept": "male_main",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The testes produce both the male sex cells (sperms) and the male sex hormone testosterone.\nReason (R): The testes are located inside the abdominal cavity of the body.\n\nகூற்று (Assertion - A): Testes, ஆண் sex cells ஆன sperms-ஐயும் ஆண் sex hormone ஆன testosterone-ஐயும் உற்பத்தி செய்கின்றன.\nகாரணம் (Reason - R): Testes உடலின் வயிற்றுக் குழிக்கு (abdominal cavity) உள்ளே அமைந்துள்ளன.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 2,
+          "explanation": "The assertion is true: a pair of testes is the main male reproductive organ and it produces sperms as well as testosterone. The reason is false, since the testes are present in scrotal sacs outside the body, not inside the abdomen.\n\nகூற்று சரி: ஒரு ஜோடி testes தான் ஆணின் முதன்மை இனப்பெருக்க உறுப்பு; அது sperms-ஐயும் testosterone-ஐயும் உற்பத்தி செய்கிறது. காரணம் தவறு: testes உடலுக்கு வெளியே scrotal sacs-ல் உள்ளன; வயிற்றுக்குள் அல்ல.",
+          "source_ref": "BIO-08 learning package fact 39, 40, 41, 43 [GV Kaksha Biology p.60]; BIO-08 narration block_006",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-08-a-19",
+          "topic": "BIO-08",
+          "concept": "male_accessory",
+          "qtype": "standard",
+          "question": "In males, which duct acts as a common passage for both semen and urine?\n\nஆண்களில் semen, urine இரண்டுக்கும் பொதுவான பாதையாகச் செயல்படும் duct எது?",
+          "options": [
+            "Urethra",
+            "Vas deferens",
+            "Epididymis",
+            "Seminiferous tubule"
+          ],
+          "correct": 0,
+          "explanation": "The urethra is the common passage for semen and urine. The vas deferens is the tempting wrong answer: it is also a main duct, but it only carries sperms from the testis up to the urethra.\n\nSemen, urine இரண்டுக்கும் பொதுவான பாதை urethra. Vas deferens ஏமாற்றும் தவறான விடை: அதுவும் முக்கிய duct தான், ஆனால் அது sperms-ஐ testis-லிருந்து urethra வரை கொண்டு செல்வது மட்டுமே.",
+          "source_ref": "BIO-08 learning package fact 50, 51, 52 [GV Kaksha Biology p.60]; BIO-08 narration block_007",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-08-a-20",
+          "topic": "BIO-08",
+          "concept": "male_accessory",
+          "qtype": "conceptual",
+          "question": "What is the role of the prostate gland and the seminal vesicles?\n\nProstate gland மற்றும் seminal vesicles-ன் பணி என்ன?",
+          "options": [
+            "They produce the sperms / அவை sperms-ஐ உற்பத்தி செய்கின்றன",
+            "They make semen and nourish the sperm / அவை semen-ஐ உருவாக்கி sperm-க்கு ஊட்டம் தருகின்றன",
+            "They secrete testosterone / அவை testosterone-ஐச் சுரக்கின்றன",
+            "They store sperms until they mature / sperms முதிர்ச்சியடையும் வரை அவற்றைச் சேமிக்கின்றன"
+          ],
+          "correct": 1,
+          "explanation": "The prostate gland and the seminal vesicles are the accessory glands that make semen and nourish the sperm. Producing sperms is the work of the seminiferous tubules, testosterone comes from the Leydig cells, and sperms mature in the epididymis.\n\nProstate gland, seminal vesicles ஆகியவை semen-ஐ உருவாக்கி sperm-க்கு ஊட்டம் தரும் accessory glands. Sperms-ஐ உற்பத்தி செய்வது seminiferous tubules; testosterone-ஐச் சுரப்பது Leydig cells; sperms முதிர்ச்சியடைவது epididymis-ல்.",
+          "source_ref": "BIO-08 learning package fact 44, 45, 48 [GV Kaksha Biology p.60]; BIO-08 narration block_007",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-08-a-21",
+          "topic": "BIO-08",
+          "concept": "numericals",
+          "qtype": "application",
+          "question": "One cell undergoes three successive mitotic divisions. How many cells are present at the end?\n\nஒரு cell தொடர்ந்து மூன்று முறை Mitosis அடைகிறது. இறுதியில் எத்தனை cells இருக்கும்?",
+          "options": [
+            "3",
+            "6",
+            "8",
+            "12"
+          ],
+          "correct": 2,
+          "explanation": "Each mitosis turns one cell into two, so the count doubles every time: 1 becomes 2, then 4, then 8. Six is the usual slip, got by multiplying 3 divisions by 2 cells instead of doubling three times.\n\nஒவ்வொரு Mitosis-லும் ஒரு cell இரண்டாகிறது; எனவே எண்ணிக்கை ஒவ்வொரு முறையும் இரட்டிப்பாகும்: 1 என்பது 2, பின் 4, பின் 8. ஆறு என்பது வழக்கமான தவறு; மூன்று முறை இரட்டிப்பாக்குவதற்குப் பதில் 3 divisions-ஐ 2-ஆல் பெருக்குவதால் அது வருகிறது.",
+          "source_ref": "BIO-08 learning package fact 30 [GV Kaksha Biology p.59]; BIO-08 narration block_008",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-08-a-22",
+          "topic": "BIO-08",
+          "concept": "numericals",
+          "qtype": "application",
+          "question": "Ten parent sex cells each complete meiosis. How many haploid daughter cells are formed in all?\n\nபத்து parent sex cells ஒவ்வொன்றும் Meiosis-ஐ முடிக்கின்றன. மொத்தம் எத்தனை haploid daughter cells உருவாகும்?",
+          "options": [
+            "10",
+            "20",
+            "80",
+            "40"
+          ],
+          "correct": 3,
+          "explanation": "One meiosis gives four haploid daughter cells, so ten parent cells give 10 x 4 = 40. Twenty is the trap: it uses the mitosis figure of two daughter cells per division.\n\nஒரு Meiosis நான்கு haploid daughter cells-ஐத் தருகிறது; எனவே பத்து parent cells 10 x 4 = 40 cells-ஐத் தரும். இருபது என்பதே பொறி: அது ஒரு division-க்கு இரண்டு daughter cells என்ற Mitosis கணக்கைப் பயன்படுத்துகிறது.",
+          "source_ref": "BIO-08 learning package fact 34 [GV Kaksha Biology p.60]; BIO-08 narration block_008",
+          "label": "practice",
+          "origin": "new"
+        }
+      ]
+    }
+  ]
+}

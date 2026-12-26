@@ -1,0 +1,386 @@
+{
+  "code": "BIO-02",
+  "title": "Biological Classification (5 Kingdoms)",
+  "paper": "p2",
+  "language": "ta",
+  "video_file": "BIO-02-Biological-Classification-5-Kingdoms-Masterclass-V2-1080p.mp4",
+  "video_seconds": 825,
+  "parts": [
+    {
+      "key": "BIO-02-a",
+      "title": "Biological Classification (5 Kingdoms)",
+      "start_s": 0,
+      "end_s": 825,
+      "concepts": [
+        {
+          "key": "kingdom_matrix",
+          "title": "R. H. Whittaker-ன் Five Kingdom Classification மற்றும் ஒப்பீட்டு அட்டவணை: cell type, cell wall, body organisation, nutrition",
+          "start_s": 0,
+          "end_s": 183
+        },
+        {
+          "key": "monera",
+          "title": "Kingdom Monera: Prokaryotes, Archaebacteria, Eubacteria",
+          "start_s": 183,
+          "end_s": 267
+        },
+        {
+          "key": "gram_stain",
+          "title": "Gram Positive vs Gram Negative bacteria: cell wall தடிமன் மற்றும் நிறம்",
+          "start_s": 267,
+          "end_s": 352
+        },
+        {
+          "key": "protista",
+          "title": "Kingdom Protista: unicellular eukaryotes, Protozoans, diffusion, yeast விதிவிலக்கு",
+          "start_s": 352,
+          "end_s": 449
+        },
+        {
+          "key": "fungi",
+          "title": "Kingdom Fungi: saprophytic nutrition, chitin cell wall",
+          "start_s": 449,
+          "end_s": 534
+        },
+        {
+          "key": "plantae",
+          "title": "Kingdom Plantae: chloroplast, cellulose cell wall, Cryptogams மற்றும் Phanerogams",
+          "start_s": 534,
+          "end_s": 624
+        },
+        {
+          "key": "animalia_traps",
+          "title": "Kingdom Animalia சுருக்கம் மற்றும் 5 exam traps",
+          "start_s": 624,
+          "end_s": 721
+        }
+      ],
+      "questions": [
+        {
+          "id": "BIO-02-a-01",
+          "topic": "BIO-02",
+          "concept": "kingdom_matrix",
+          "qtype": "standard",
+          "question": "The Five Kingdom Classification of R. H. Whittaker solved most of the issues in taxonomy related to the placement of which two groups?\n\nR. H. Whittaker-ன் Five Kingdom Classification, taxonomy-ல் எந்த இரண்டு குழுக்களை எங்கு வைப்பது என்ற சிக்கல்களில் பெரும்பாலானவற்றைத் தீர்த்தது?",
+          "options": [
+            "Bacteria and fungi / Bacteria மற்றும் Fungi",
+            "Algae and ferns / Algae மற்றும் Ferns",
+            "Protozoans and sponges / Protozoans மற்றும் Sponges",
+            "Mosses and algae / Mosses மற்றும் Algae"
+          ],
+          "correct": 0,
+          "explanation": "Whittaker's system is the most accepted one because it settled where bacteria and fungi belong: bacteria went to Monera and fungi got a kingdom of their own. With only plants and animals as groups, neither of the two fitted properly.\n\nBacteria, fungi ஆகியவற்றின் இடத்தைத் தீர்மானித்ததால்தான் Whittaker-ன் system மிகவும் ஏற்றுக்கொள்ளப்பட்டது: bacteria, Monera-வுக்குச் சென்றன; fungi-க்குத் தனி kingdom கிடைத்தது. Plants, Animals என்ற இரண்டே பிரிவுகள் இருந்தபோது இவை இரண்டும் எதிலும் சரியாகப் பொருந்தவில்லை.",
+          "source_ref": "BIO-02 learning package, fact 14 to 16 (GV Kaksha Biology p.15); BIO-02 narration block_001",
+          "label": "practice",
+          "origin": "rewritten:Q-BIO-02-07"
+        },
+        {
+          "id": "BIO-02-a-02",
+          "topic": "BIO-02",
+          "concept": "kingdom_matrix",
+          "qtype": "statement",
+          "question": "Consider the following statements about the five kingdoms:\n1. Monera is the only kingdom in which the nuclear membrane is absent.\n2. The body organisation of Animalia reaches the organ system level.\n3. The organisms of Protista are exclusively heterotrophic.\nWhich of the statements given above is/are correct?\n\nFive kingdoms பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Nuclear membrane இல்லாத ஒரே kingdom Monera.\n2. Animalia-வின் body organisation, organ system level வரை செல்கிறது.\n3. Protista-வின் organisms முழுக்க heterotrophic மட்டுமே.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 1,
+          "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong because of the word \"exclusively\": Protista, like Monera, has both autotrophic and heterotrophic organisms. The kingdoms that are only heterotrophic are Fungi and Animalia.\n\nகூற்றுகள் 1, 2 சரி. கூற்று 3-ல் \"மட்டுமே\" என்ற சொல்தான் தவறு: Monera போலவே Protista-விலும் autotrophic, heterotrophic இரண்டு வகை organisms-உம் உண்டு. Heterotrophic மட்டுமே கொண்ட kingdoms: Fungi மற்றும் Animalia.",
+          "source_ref": "BIO-02 learning package, fact 8 to 11 (GV Kaksha Biology p.15); BIO-02 narration block_002",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-02-a-03",
+          "topic": "BIO-02",
+          "concept": "kingdom_matrix",
+          "qtype": "conceptual",
+          "question": "In the five kingdom comparison, which two kingdoms show both autotrophic and heterotrophic modes of nutrition?\n\nFive kingdom ஒப்பீட்டில், autotrophic மற்றும் heterotrophic ஆகிய இரண்டு mode of nutrition-உம் காணப்படும் இரண்டு kingdoms எவை?",
+          "options": [
+            "Fungi and Plantae",
+            "Protista and Fungi",
+            "Monera and Protista",
+            "Plantae and Animalia"
+          ],
+          "correct": 2,
+          "explanation": "Monera and Protista each have autotrophic as well as heterotrophic organisms. Fungi are heterotrophic, Plantae are autotrophic and Animalia are heterotrophic. Pairing Protista with Fungi is the tempting mistake, because Fungi stand next to Protista in the table.\n\nMonera, Protista ஆகிய இரண்டிலும் autotrophic, heterotrophic organisms இரண்டும் உண்டு. Fungi heterotrophic; Plantae autotrophic; Animalia heterotrophic. அட்டவணையில் Protista-வுக்கு அடுத்து Fungi வருவதால், Protista-வுடன் Fungi-ஐ இணைப்பதுதான் ஏமாற்றும் தவறு.",
+          "source_ref": "BIO-02 learning package, fact 10 and 11 (GV Kaksha Biology p.15); BIO-02 narration block_002",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-02-a-04",
+          "topic": "BIO-02",
+          "concept": "monera",
+          "qtype": "standard",
+          "question": "Which category of Kingdom Monera consists of organisms that survive in extremely hot conditions?\n\nமிக அதிக வெப்பமான சூழலிலும் உயிர்வாழும் organisms கொண்ட Kingdom Monera-வின் பிரிவு எது?",
+          "options": [
+            "Eubacteria",
+            "Protozoans",
+            "Cyanobacteria",
+            "Archaebacteria"
+          ],
+          "correct": 3,
+          "explanation": "Archaebacteria, the ancient cousins of bacteria, live in extremely hot conditions where other organisms cannot. Eubacteria is the tempting wrong answer, but it holds the bacteria of normal environments. Protozoans are not in Monera at all; they belong to Protista.\n\nBacteria-வின் ancient cousins ஆன Archaebacteria, மற்ற organisms வாழ முடியாத மிக வெப்பமான சூழலிலும் வாழ்கின்றன. Eubacteria ஏமாற்றும் விடை; ஆனால் அதில் இருப்பவை normal environment-ல் வாழும் bacteria. Protozoans, Monera-விலேயே இல்லை; அவை Protista.",
+          "source_ref": "BIO-02 learning package, fact 18 (GV Kaksha Biology p.16), fact 21 and fact 23; BIO-02 narration block_003",
+          "label": "practice",
+          "origin": "rewritten:Q-BIO-02-10"
+        },
+        {
+          "id": "BIO-02-a-05",
+          "topic": "BIO-02",
+          "concept": "monera",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. All the prokaryotic organisms are placed in Kingdom Monera.\n2. All the major helpful and pathogenic bacteria known today fall under Archaebacteria.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. அனைத்து prokaryotic organisms-உம் Kingdom Monera-வில் வைக்கப்பட்டுள்ளன.\n2. இன்று நாம் அறிந்த முக்கியமான நன்மை தரும் (helpful) மற்றும் நோய் உண்டாக்கும் (pathogenic) bacteria அனைத்தும் Archaebacteria பிரிவில் அடங்கும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct. Statement 2 names the wrong group: the major helpful and pathogenic bacteria fall under Eubacteria, the bacteria of normal environments. Archaebacteria are the ones that live in extreme conditions.\n\nகூற்று 1 சரி. கூற்று 2-ல் பிரிவின் பெயர் தவறு: முக்கியமான helpful மற்றும் pathogenic bacteria அனைத்தும் normal environment-ல் வாழும் Eubacteria-வில் அடங்கும். Extreme conditions-ல் வாழ்பவைதான் Archaebacteria.",
+          "source_ref": "BIO-02 learning package, fact 17 (GV Kaksha Biology p.16), fact 23 and fact 24; BIO-02 narration block_003",
+          "label": "practice",
+          "origin": "rewritten:Q-BIO-02-12"
+        },
+        {
+          "id": "BIO-02-a-06",
+          "topic": "BIO-02",
+          "concept": "monera",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Archaebacteria are considered to be the most ancient living organisms present on the planet.\nReason (R): Bacteria have a cell wall made up of polysaccharides.\n\nகூற்று (Assertion - A): Archaebacteria, பூமியில் உள்ள மிகப் பழமையான உயிரினங்களாகக் கருதப்படுகின்றன.\nகாரணம் (Reason - R): Bacteria-வின் cell wall, polysaccharides-ஆல் ஆனது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both are true facts about Kingdom Monera. But what the cell wall of bacteria is made of has nothing to do with how ancient archaebacteria are, so the reason does not explain the assertion.\n\nஇரண்டும் Kingdom Monera பற்றிய சரியான facts. ஆனால் bacteria-வின் cell wall எதனால் ஆனது என்பதற்கும், Archaebacteria எவ்வளவு பழமையானவை என்பதற்கும் தொடர்பு இல்லை; எனவே காரணம் கூற்றை விளக்கவில்லை.",
+          "source_ref": "BIO-02 learning package, fact 20 (GV Kaksha Biology p.16) and fact 22; BIO-02 narration block_003",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-02-a-07",
+          "topic": "BIO-02",
+          "concept": "gram_stain",
+          "qtype": "application",
+          "question": "A Gram-stained slide shows bacteria that appear pink under the microscope. What does this tell us about them?\n\nGram staining செய்த slide-ல் bacteria, microscope-ல் pink நிறத்தில் தெரிகின்றன. இதிலிருந்து அவற்றைப் பற்றி என்ன அறியலாம்?",
+          "options": [
+            "They have a thick cell wall and are Gram positive / Thick cell wall கொண்ட Gram positive bacteria",
+            "They have a thin cell wall and are Gram negative / Thin cell wall கொண்ட Gram negative bacteria",
+            "They have a thick cell wall and are Gram negative / Thick cell wall கொண்ட Gram negative bacteria",
+            "They have a thin cell wall and are Gram positive / Thin cell wall கொண்ட Gram positive bacteria"
+          ],
+          "correct": 1,
+          "explanation": "Bacteria with a thin cell wall appear pink on Gram staining; they are Gram negative. Bacteria with a very thick cell wall take up the Gram stain and appear violet; they are Gram positive. The wrong options pair the right wall with the wrong name, which is where students slip.\n\nThin cell wall கொண்ட bacteria, Gram staining-ல் pink நிறத்தில் தெரியும்; அவை Gram negative. மிகத் தடிமனான cell wall கொண்டவை Gram stain-ஐ ஏற்று violet நிறத்தில் தெரியும்; அவை Gram positive. தவறான விடைகளில் சரியான cell wall-உடன் தவறான பெயர் இணைக்கப்பட்டுள்ளது; மாணவர்கள் தவறுவது அங்குதான்.",
+          "source_ref": "BIO-02 learning package, fact 25 to 27 (GV Kaksha Biology p.16); BIO-02 narration block_004",
+          "label": "practice",
+          "origin": "rewritten:Q-BIO-02-13"
+        },
+        {
+          "id": "BIO-02-a-08",
+          "topic": "BIO-02",
+          "concept": "gram_stain",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Gram positive bacteria appear violet on Gram staining.\nReason (R): Their very thick cell wall makes them take up the Gram stain.\n\nகூற்று (Assertion - A): Gram positive bacteria, Gram staining-ல் violet நிறத்தில் தெரிகின்றன.\nகாரணம் (Reason - R): அவற்றின் மிகத் தடிமனான cell wall, Gram stain-ஐ ஏற்றுக்கொள்ளச் செய்கிறது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true, and the reason is the cause of the assertion: it is the very thick cell wall that takes up the Gram stain, and that is why these bacteria look violet. Bacteria with a thin cell wall appear pink instead.\n\nஇரண்டும் சரி; காரணமே கூற்றுக்கான விளக்கம்: மிகத் தடிமனான cell wall-தான் Gram stain-ஐ ஏற்கிறது; அதனால்தான் இந்த bacteria violet-ஆகத் தெரிகின்றன. Thin cell wall கொண்ட bacteria pink-ஆகத் தெரியும்.",
+          "source_ref": "BIO-02 learning package, fact 26 (GV Kaksha Biology p.16) and fact 27; BIO-02 narration block_004",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-02-a-09",
+          "topic": "BIO-02",
+          "concept": "protista",
+          "qtype": "standard",
+          "question": "In protozoans such as Amoeba and Paramecium, respiration and excretion take place through:\n\nAmoeba, Paramecium போன்ற protozoans-ல் respiration மற்றும் excretion எதன் மூலம் நடைபெறுகின்றன?",
+          "options": [
+            "Spore formation / Spore உருவாக்கம்",
+            "Specialised organ systems / சிறப்பு organ systems",
+            "Diffusion",
+            "Photosynthesis"
+          ],
+          "correct": 2,
+          "explanation": "In protozoans all metabolic activity happens inside the single cell, and respiration and excretion take place through diffusion. Organ systems are the tempting wrong answer, but they are found in Animalia, not in a unicellular body.\n\nProtozoans-ல் அனைத்து metabolic activities-உம் ஒரே cell-க்குள் நடக்கின்றன; respiration, excretion இரண்டும் diffusion மூலம் நடைபெறுகின்றன. Organ systems ஏமாற்றும் விடை; அவை இருப்பது Animalia-வில், unicellular உடலில் அல்ல.",
+          "source_ref": "BIO-02 learning package, fact 33 (GV Kaksha Biology p.16) and fact 34; BIO-02 narration block_005",
+          "label": "practice",
+          "origin": "rewritten:Q-BIO-02-16"
+        },
+        {
+          "id": "BIO-02-a-10",
+          "topic": "BIO-02",
+          "concept": "protista",
+          "qtype": "tricky",
+          "question": "Kingdom Protista is made up of all the eukaryotic unicellular organisms except one. Which one of the following is that exception?\n\nKingdom Protista என்பது ஒன்றைத் தவிர மற்ற அனைத்து eukaryotic unicellular organisms-ஐயும் கொண்டது. பின்வருவனவற்றில் அந்த விதிவிலக்கு எது?",
+          "options": [
+            "Paramecium",
+            "Plasmodium",
+            "Leishmania",
+            "Yeast"
+          ],
+          "correct": 3,
+          "explanation": "Yeast is the exception: it is unicellular and eukaryotic, but it is a fungus, so it is not placed in Protista. Paramecium, Plasmodium and Leishmania are all protozoans of Kingdom Protista.\n\nவிதிவிலக்கு Yeast: அது unicellular, eukaryotic என்றாலும் ஒரு fungus; எனவே Protista-வில் வைக்கப்படவில்லை. Paramecium, Plasmodium, Leishmania மூன்றும் Kingdom Protista-வின் protozoans.",
+          "source_ref": "BIO-02 learning package, fact 30 to 32 (GV Kaksha Biology p.16) and fact 35; BIO-02 narration block_005",
+          "label": "practice",
+          "origin": "rewritten:Q-BIO-02-14"
+        },
+        {
+          "id": "BIO-02-a-11",
+          "topic": "BIO-02",
+          "concept": "protista",
+          "qtype": "statement",
+          "question": "Consider the following statements about Kingdom Protista:\n1. Protozoans are unicellular prokaryotic organisms.\n2. Protista includes some unicellular algae which are photosynthetic.\n3. In protozoans, digestion, respiration, excretion and reproduction all take place in the unicellular body.\nWhich of the statements given above is/are correct?\n\nKingdom Protista பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Protozoans என்பவை unicellular prokaryotic organisms.\n2. Photosynthesis செய்யும் சில unicellular algae-உம் Protista-வில் அடங்கும்.\n3. Protozoans-ல் digestion, respiration, excretion, reproduction அனைத்தும் unicellular உடலிலேயே நடைபெறுகின்றன.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 2,
+          "explanation": "Statements 2 and 3 are correct. Statement 1 changes one word: protozoans are unicellular eukaryotic organisms, not prokaryotic. Being unicellular is what they share with Monera, and that is why the swap is tempting; all prokaryotes belong to Monera.\n\nகூற்றுகள் 2, 3 சரி. கூற்று 1-ல் ஒரே ஒரு சொல் மாற்றப்பட்டுள்ளது: Protozoans, unicellular eukaryotic organisms; prokaryotic அல்ல. Monera போலவே unicellular என்பதால்தான் இந்த மாற்றம் ஏமாற்றுகிறது; prokaryotes அனைத்தும் Monera-வில்தான்.",
+          "source_ref": "BIO-02 learning package, fact 31 (GV Kaksha Biology p.16), fact 33 and fact 36; BIO-02 narration block_005",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-02-a-12",
+          "topic": "BIO-02",
+          "concept": "fungi",
+          "qtype": "standard",
+          "question": "The cell wall of the majority of fungi is made up of:\n\nபெரும்பாலான Fungi-ன் cell wall எதனால் ஆனது?",
+          "options": [
+            "Cellulose",
+            "Chitin",
+            "Silica",
+            "Calcium carbonate"
+          ],
+          "correct": 1,
+          "explanation": "The majority of fungi have a cell wall made up of chitin. Cellulose is the tempting wrong answer because fungi look like plants, but cellulose is the cell wall material of Kingdom Plantae.\n\nபெரும்பாலான Fungi-ன் cell wall, chitin-ஆல் ஆனது. Fungi பார்ப்பதற்கு plants போல இருப்பதால் Cellulose ஏமாற்றும்; ஆனால் cellulose என்பது Kingdom Plantae-வின் cell wall பொருள்.",
+          "source_ref": "BIO-02 learning package, fact 40 (GV Kaksha Biology p.17) and fact 44; BIO-02 narration block_006",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-02-a-13",
+          "topic": "BIO-02",
+          "concept": "fungi",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The organisms of Kingdom Fungi are mostly saprophytic.\nReason (R): The majority of fungi have a cell wall made up of chitin.\n\nகூற்று (Assertion - A): Kingdom Fungi-ன் organisms பெரும்பாலும் saprophytic.\nகாரணம் (Reason - R): பெரும்பாலான Fungi-ன் cell wall, chitin-ஆல் ஆனது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both are true facts about fungi. But a chitin cell wall is not why fungi are saprophytic; they are saprophytic because they have no chlorophyll and cannot make their own food. One fact is about the cell wall and the other about nutrition, so the reason does not explain the assertion.\n\nஇரண்டும் Fungi பற்றிய சரியான facts. ஆனால் chitin cell wall இருப்பதால் Fungi saprophytic ஆவதில்லை; chlorophyll இல்லாததால், தாமே உணவு தயாரிக்க முடியாததால்தான் அவை saprophytic. ஒன்று cell wall பற்றியது, மற்றொன்று nutrition பற்றியது; எனவே காரணம் கூற்றை விளக்கவில்லை.",
+          "source_ref": "BIO-02 learning package, fact 38 (GV Kaksha Biology p.17), fact 40 and fact 11 (p.15); BIO-02 narration block_006",
+          "label": "practice",
+          "origin": "rewritten:Q-BIO-02-18"
+        },
+        {
+          "id": "BIO-02-a-14",
+          "topic": "BIO-02",
+          "concept": "plantae",
+          "qtype": "conceptual",
+          "question": "What does the term \"Cryptogams\" literally mean?\n\n\"Cryptogams\" என்ற சொல்லின் நேரடிப் பொருள் என்ன?",
+          "options": [
+            "Plants with hidden reproductive parts / மறைந்த reproductive parts கொண்ட plants",
+            "Plants with naked seeds / மூடப்படாத (naked) seeds கொண்ட plants",
+            "Plants with visible flowers / வெளிப்படையான flowers கொண்ட plants",
+            "Plants without chloroplasts / Chloroplast இல்லாத plants"
+          ],
+          "correct": 0,
+          "explanation": "Cryptogams literally means plants with hidden reproductive parts; they reproduce by spores and have no flowers or fruits. Seeds belong to the other major division, the Phanerogams, so any option built on seeds or flowers cannot describe cryptogams.\n\nCryptogams என்பதன் நேரடிப் பொருள், மறைந்த reproductive parts கொண்ட plants; இவை spores மூலம் reproduce ஆகின்றன, flowers-உம் fruits-உம் இல்லை. Seeds என்பவை மற்றொரு major division ஆன Phanerogams-க்கு உரியவை; எனவே seeds அல்லது flowers சார்ந்த எந்த விடையும் Cryptogams-ஐக் குறிக்காது.",
+          "source_ref": "BIO-02 learning package, fact 45 to 48 (GV Kaksha Biology p.17); BIO-02 narration block_007",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-02-a-15",
+          "topic": "BIO-02",
+          "concept": "plantae",
+          "qtype": "statement",
+          "question": "Consider the following statements about Cryptogams:\n1. They produce spores to reproduce instead of seeds.\n2. They bear flowers but do not bear fruits.\n3. They are further classified as thallophytes, bryophytes and pteridophytes.\nWhich of the statements given above is/are correct?\n\nCryptogams பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. இவை seeds-க்குப் பதிலாக spores மூலம் reproduce ஆகின்றன.\n2. இவற்றில் flowers உண்டு; ஆனால் fruits இல்லை.\n3. இவை thallophytes, bryophytes, pteridophytes என மேலும் வகைப்படுத்தப்படுகின்றன.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 2,
+          "explanation": "Statements 1 and 3 are correct. Statement 2 is half right, which is the trap: cryptogams have neither flowers nor fruits, because they reproduce by spores and not by seeds.\n\nகூற்றுகள் 1, 3 சரி. கூற்று 2 பாதி மட்டுமே சரி; அதுவே பொறி: Cryptogams-ல் flowers-உம் இல்லை, fruits-உம் இல்லை; ஏனெனில் அவை seeds மூலம் அல்ல, spores மூலம் reproduce ஆகின்றன.",
+          "source_ref": "BIO-02 learning package, fact 47 to 49 (GV Kaksha Biology p.17); BIO-02 narration block_007",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-02-a-16",
+          "topic": "BIO-02",
+          "concept": "plantae",
+          "qtype": "standard",
+          "question": "Into which two major divisions is the plant kingdom classified?\n\nPlant kingdom எந்த இரண்டு major divisions-ஆக வகைப்படுத்தப்படுகிறது?",
+          "options": [
+            "Thallophytes and Bryophytes",
+            "Monera and Protista",
+            "Bryophytes and Pteridophytes",
+            "Cryptogams and Phanerogams"
+          ],
+          "correct": 3,
+          "explanation": "The plant kingdom has two major divisions: Cryptogams and Phanerogams. Thallophytes, bryophytes and pteridophytes are the tempting wrong answers, but they are the three groups inside Cryptogams, one step lower.\n\nPlant kingdom-ன் இரண்டு major divisions: Cryptogams மற்றும் Phanerogams. Thallophytes, Bryophytes, Pteridophytes ஆகியவை ஏமாற்றும் விடைகள்; அவை Cryptogams-க்குள் உள்ள மூன்று பிரிவுகள், ஒரு படி கீழே உள்ளவை.",
+          "source_ref": "BIO-02 learning package, fact 45 (GV Kaksha Biology p.17) and fact 49; BIO-02 narration block_007",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-02-a-17",
+          "topic": "BIO-02",
+          "concept": "animalia_traps",
+          "qtype": "tricky",
+          "question": "Which one of the following pairs of kingdom (or group) and cell wall is INCORRECTLY matched?\n\nபின்வரும் kingdom (அல்லது குழு) மற்றும் cell wall இணைகளில் தவறாகப் பொருத்தப்பட்டது எது?",
+          "options": [
+            "Bacteria : cell wall of polysaccharides / Bacteria : polysaccharides-ஆல் ஆன cell wall",
+            "Plantae : cell wall of cellulose / Plantae : cellulose-ஆல் ஆன cell wall",
+            "Animalia : cell wall of chitin / Animalia : chitin-ஆல் ஆன cell wall",
+            "Fungi : cell wall of chitin in the majority / Fungi : பெரும்பாலானவற்றில் chitin-ஆல் ஆன cell wall"
+          ],
+          "correct": 2,
+          "explanation": "Animalia has no cell wall at all, so that pair is wrong. Chitin is the cell wall material of most fungi. Bacteria have a cell wall of polysaccharides and plants have one of cellulose.\n\nAnimalia-வில் cell wall-ஏ இல்லை; எனவே அந்த இணை தவறு. Chitin என்பது பெரும்பாலான Fungi-ன் cell wall பொருள். Bacteria-வின் cell wall polysaccharides-ஆலும், plants-ன் cell wall cellulose-ஆலும் ஆனவை.",
+          "source_ref": "BIO-02 learning package, fact 8 (GV Kaksha Biology p.15), fact 20 (p.16), fact 40 and fact 44 (p.17); BIO-02 narration block_008",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-02-a-18",
+          "topic": "BIO-02",
+          "concept": "animalia_traps",
+          "qtype": "application",
+          "question": "A newly found organism is multicellular, its cells have a nuclear membrane but no cell wall, and it is heterotrophic. In which kingdom should it be placed?\n\nபுதிதாகக் கண்டறியப்பட்ட ஓர் உயிரினம் multicellular; அதன் cells-ல் nuclear membrane உண்டு, cell wall இல்லை; அது heterotrophic. இதை எந்த kingdom-ல் வைக்க வேண்டும்?",
+          "options": [
+            "Animalia",
+            "Fungi",
+            "Monera",
+            "Plantae"
+          ],
+          "correct": 0,
+          "explanation": "A nuclear membrane rules out Monera, and heterotrophic nutrition rules out Plantae. Fungi is the tempting wrong answer because fungi are also heterotrophic, but they have a cell wall. Only Animalia is eukaryotic, heterotrophic and without a cell wall.\n\nNuclear membrane இருப்பதால் Monera அல்ல; heterotrophic என்பதால் Plantae அல்ல. Fungi-உம் heterotrophic என்பதால் ஏமாற்றும்; ஆனால் அவற்றுக்கு cell wall உண்டு. Eukaryotic, heterotrophic, cell wall இல்லாதது Animalia மட்டுமே.",
+          "source_ref": "BIO-02 learning package, fact 8 to 11 (GV Kaksha Biology p.15); BIO-02 narration block_008, block_002",
+          "label": "practice",
+          "origin": "new"
+        }
+      ]
+    }
+  ]
+}

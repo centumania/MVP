@@ -1,0 +1,716 @@
+{
+  "code": "POL-16",
+  "title": "Panchayati Raj, Municipalities & Co-operative Societies",
+  "paper": "p2",
+  "language": "ta",
+  "video_file": "POL-16-Panchayati-Raj-Masterclass-V2-1080p.mp4",
+  "video_seconds": 1575,
+  "parts": [
+    {
+      "key": "POL-16-a",
+      "title": "உள்ளாட்சி அமைப்புகள் மற்றும் கூட்டுறவுச் சங்கங்கள்: Panchayati Raj (73வது திருத்தம்), Municipalities (74வது திருத்தம்), Co-operative Societies (97வது திருத்தம்)",
+      "start_s": 0,
+      "end_s": 1575,
+      "concepts": [
+        {
+          "key": "history",
+          "title": "வரலாறு: 1688 Madras Municipal Corporation, 1882 Lord Ripon, Article 40, 1959 Nagaur, 6 குழுக்கள் (B-A-G-L-T-G)",
+          "start_s": 0,
+          "end_s": 204
+        },
+        {
+          "key": "part9_af",
+          "title": "73வது திருத்தம் (24 ஏப்ரல் 1993, Part IX), Articles 243A–243F: Gram Sabha, 3 அடுக்கு, தேர்தல், இட ஒதுக்கீடு, பதவிக்காலம், வயது 21",
+          "start_s": 204,
+          "end_s": 395
+        },
+        {
+          "key": "part9_go",
+          "title": "Articles 243G–243O: State Finance Commission, State Election Commission, Article 243M விலக்குகள், PESA 1996, Compulsory vs Voluntary",
+          "start_s": 395,
+          "end_s": 601
+        },
+        {
+          "key": "municipalities",
+          "title": "74வது திருத்தம் (1 ஜூன் 1993, Part IXA, 12th Schedule): 3 வகை நகராட்சிகள், Wards Committees, DPC 4/5, MPC 2/3",
+          "start_s": 601,
+          "end_s": 806
+        },
+        {
+          "key": "coops",
+          "title": "97வது திருத்தம் 2011: Article 19(1)(c), Article 43B, Part IXB; Rajendra N. Shah (2021)",
+          "start_s": 806,
+          "end_s": 1014
+        }
+      ],
+      "questions": [
+        {
+          "id": "POL-16-a-01",
+          "topic": "POL-16",
+          "concept": "history",
+          "qtype": "standard",
+          "question": "Which was the first Municipal Corporation established in India, in 1688?\n\n1688-ல் நிறுவப்பட்ட, இந்தியாவின் முதல் Municipal Corporation எது?",
+          "options": [
+            "Bombay Municipal Corporation",
+            "Calcutta Municipal Corporation",
+            "Madras Municipal Corporation",
+            "Delhi Municipal Corporation"
+          ],
+          "correct": 2,
+          "explanation": "The Madras Municipal Corporation, set up in 1688, was the first Municipal Corporation in India. Bombay and Calcutta are the usual wrong guesses because they were the other Presidency towns.\n\n1688-ல் அமைக்கப்பட்ட Madras Municipal Corporation தான் இந்தியாவின் முதல் Municipal Corporation. Bombay, Calcutta ஆகியவை மற்ற Presidency நகரங்கள் என்பதால் அவை வழக்கமான தவறான ஊகங்கள்.",
+          "source_ref": "POL-16 lesson pack, Lesson 1 (POL-16-L01), Historical Landmarks (1688)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q12"
+        },
+        {
+          "id": "POL-16-a-02",
+          "topic": "POL-16",
+          "concept": "history",
+          "qtype": "standard",
+          "question": "Whose Resolution of 1882 is called the \"Magna Carta of Local Self-Government\" in India?\n\nஇந்தியாவில் \"Magna Carta of Local Self-Government\" என்று அழைக்கப்படும் 1882 தீர்மானம் யாருடையது?",
+          "options": [
+            "Lord Mayo",
+            "Lord Ripon",
+            "Lord Curzon",
+            "Lord Dalhousie"
+          ],
+          "correct": 1,
+          "explanation": "Lord Ripon's Resolution of 1882 is called the Magna Carta of local self-government, and Ripon is known as the Father of Local Self-Government in India.\n\n1882-ல் Lord Ripon கொண்டு வந்த தீர்மானமே உள்ளாட்சியின் Magna Carta என்று அழைக்கப்படுகிறது; Ripon இந்திய உள்ளாட்சி அமைப்புகளின் தந்தை என்று அறியப்படுகிறார்.",
+          "source_ref": "POL-16 lesson pack, Lesson 1 (POL-16-L01), Historical Landmarks (1882)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-16-a-03",
+          "topic": "POL-16",
+          "concept": "history",
+          "qtype": "standard",
+          "question": "The 73rd Amendment gave practical shape to which Article of the Directive Principles of State Policy?\n\n73வது திருத்தம், Directive Principles of State Policy-யின் எந்த Article-க்குச் செயல் வடிவம் தந்தது?",
+          "options": [
+            "Article 39A",
+            "Article 43B",
+            "Article 44",
+            "Article 40"
+          ],
+          "correct": 3,
+          "explanation": "Article 40 directs the State to organise village panchayats, and the 73rd Amendment gave it practical shape. Article 43B is also from this lesson, but it concerns co-operative societies and was added by the 97th Amendment.\n\nArticle 40, கிராமப் பஞ்சாயத்துகளை அமைக்குமாறு அரசுக்கு வழிகாட்டுகிறது; 73வது திருத்தம் அதற்குச் செயல் வடிவம் தந்தது. Article 43B-யும் இப்பாடத்தில் வருகிறது; ஆனால் அது கூட்டுறவுச் சங்கங்கள் பற்றியது, 97வது திருத்தத்தால் சேர்க்கப்பட்டது.",
+          "source_ref": "POL-16 lesson pack, Unit 2 (Lessons 2–3), Effective Date (Article 40 DPSP)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-16-a-04",
+          "topic": "POL-16",
+          "concept": "history",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Panchayati Raj was first inaugurated on 2 October 1959 in Nagaur district of Rajasthan by Prime Minister Nehru.\n2. Tamil Nadu was the second State to introduce Panchayati Raj, in 1959.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Panchayati Raj முதன்முதலில் 2 அக்டோபர் 1959-ல் Rajasthan-ன் Nagaur மாவட்டத்தில் பிரதமர் Nehru-வால் தொடங்கி வைக்கப்பட்டது.\n2. 1959-ல் Panchayati Raj-ஐ அறிமுகப்படுத்திய இரண்டாவது மாநிலம் தமிழ்நாடு.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct. Statement 2 is wrong: the second State was Andhra Pradesh, in 1959. Tamil Nadu is linked to a different fact, its Panchayat Act of 1958.\n\nகூற்று 1 சரி. கூற்று 2 தவறு: இரண்டாவது மாநிலம் Andhra Pradesh (1959). தமிழ்நாட்டுடன் தொடர்புடையது வேறு தகவல்: அதன் 1958 பஞ்சாயத்துச் சட்டம்.",
+          "source_ref": "POL-16 lesson pack, Lesson 1 (POL-16-L01), Historical Landmarks (2 October 1959)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-16-a-05",
+          "topic": "POL-16",
+          "concept": "history",
+          "qtype": "standard",
+          "question": "Which committee, in 1957, recommended the three-tier Panchayati Raj system?\n\n1957-ல் மூன்றடுக்கு (three-tier) Panchayati Raj முறையைப் பரிந்துரைத்த குழு எது?",
+          "options": [
+            "Balwant Rai Mehta Committee",
+            "Ashok Mehta Committee",
+            "G. V. K. Rao Committee",
+            "L. M. Singhvi Committee"
+          ],
+          "correct": 0,
+          "explanation": "The Balwant Rai Mehta Committee (1957) recommended the three tiers of Gram Panchayat, Panchayat Samiti and Zila Parishad. The Ashok Mehta Committee, the other \"Mehta\", came in 1977 and proposed two tiers.\n\nBalwant Rai Mehta Committee (1957), Gram Panchayat, Panchayat Samiti, Zila Parishad என்ற மூன்று அடுக்குகளைப் பரிந்துரைத்தது. மற்றொரு \"Mehta\" ஆன Ashok Mehta Committee 1977-ல் வந்து இரண்டு அடுக்குகளை முன்மொழிந்தது.",
+          "source_ref": "POL-16 lesson pack, Lesson 1 (POL-16-L01), 6 Landmark PRI Committees (1)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q3"
+        },
+        {
+          "id": "POL-16-a-06",
+          "topic": "POL-16",
+          "concept": "history",
+          "qtype": "tricky",
+          "question": "What structure did the Ashok Mehta Committee (1977) recommend for Panchayati Raj?\n\nAshok Mehta Committee (1977), Panchayati Raj-க்கு எந்த அமைப்பைப் பரிந்துரைத்தது?",
+          "options": [
+            "Three tiers: Gram Panchayat, Panchayat Samiti and Zila Parishad / மூன்று அடுக்கு: Gram Panchayat, Panchayat Samiti, Zila Parishad",
+            "Two tiers: Gram Panchayat and Panchayat Samiti / இரண்டு அடுக்கு: Gram Panchayat, Panchayat Samiti",
+            "A single tier at the district level / மாவட்ட அளவில் ஒரே அடுக்கு",
+            "Two tiers: Zila Parishad and Mandal Panchayat / இரண்டு அடுக்கு: Zila Parishad, Mandal Panchayat"
+          ],
+          "correct": 3,
+          "explanation": "The Ashok Mehta Committee recommended a two-tier system of Zila Parishad and Mandal Panchayat. The three tiers of Gram Panchayat, Panchayat Samiti and Zila Parishad are the Balwant Rai Mehta model.\n\nAshok Mehta Committee, Zila Parishad மற்றும் Mandal Panchayat என்ற இரண்டடுக்கு முறையைப் பரிந்துரைத்தது. Gram Panchayat, Panchayat Samiti, Zila Parishad என்ற மூன்று அடுக்குகள் Balwant Rai Mehta மாதிரி.",
+          "source_ref": "POL-16 lesson pack, Lesson 1 (POL-16-L01), 6 Landmark PRI Committees (2)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-16-a-07",
+          "topic": "POL-16",
+          "concept": "history",
+          "qtype": "standard",
+          "question": "Which committee, in 1986, strongly recommended constitutional recognition for Panchayati Raj institutions?\n\n1986-ல் Panchayati Raj அமைப்புகளுக்கு அரசியலமைப்பு அங்கீகாரம் (constitutional recognition) வேண்டும் என்று வலுவாகப் பரிந்துரைத்த குழு எது?",
+          "options": [
+            "G. V. K. Rao Committee",
+            "L. M. Singhvi Committee",
+            "Balwant Rai Mehta Committee",
+            "P. K. Thungon Committee"
+          ],
+          "correct": 1,
+          "explanation": "The L. M. Singhvi Committee (1986) recommended constitutional recognition and saw the Gram Sabha as direct democracy. The G. V. K. Rao Committee came a year earlier, in 1985, and is remembered for a different point.\n\nL. M. Singhvi Committee (1986) அரசியலமைப்பு அங்கீகாரத்தைப் பரிந்துரைத்தது; Gram Sabha-வை நேரடி ஜனநாயகமாகக் கண்டது. G. V. K. Rao Committee அதற்கு ஓராண்டு முன், 1985-ல் வந்தது; அது வேறொரு கருத்துக்காக நினைவுகூரப்படுகிறது.",
+          "source_ref": "POL-16 lesson pack, Lesson 1 (POL-16-L01), 6 Landmark PRI Committees (4)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q4"
+        },
+        {
+          "id": "POL-16-a-08",
+          "topic": "POL-16",
+          "concept": "history",
+          "qtype": "standard",
+          "question": "Which committee described Panchayati Raj institutions as \"grass without roots\"?\n\nPanchayati Raj அமைப்புகளை \"grass without roots\" (வேரில்லாத புல்) என்று வர்ணித்த குழு எது?",
+          "options": [
+            "Ashok Mehta Committee (1977)",
+            "Gadgil Committee (1988)",
+            "G. V. K. Rao Committee (1985)",
+            "Balwant Rai Mehta Committee (1957)"
+          ],
+          "correct": 2,
+          "explanation": "The G. V. K. Rao Committee (1985) said bureaucratisation had turned the panchayats into \"grass without roots\" and recommended the post of District Development Commissioner.\n\nG. V. K. Rao Committee (1985), அதிகாரிகளின் ஆதிக்கத்தால் பஞ்சாயத்துகள் \"வேரில்லாத புல்\" ஆகிவிட்டன என்று கூறி, District Development Commissioner பதவியைப் பரிந்துரைத்தது.",
+          "source_ref": "POL-16 lesson pack, Lesson 1 (POL-16-L01), 6 Landmark PRI Committees (3)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-16-a-09",
+          "topic": "POL-16",
+          "concept": "history",
+          "qtype": "tricky",
+          "question": "Which of the following gives the correct chronological order of the committees on Panchayati Raj?\n\nPanchayati Raj தொடர்பான குழுக்களின் சரியான கால வரிசை எது?",
+          "options": [
+            "Ashok Mehta → Balwant Rai Mehta → G. V. K. Rao → L. M. Singhvi",
+            "Balwant Rai Mehta → Ashok Mehta → G. V. K. Rao → L. M. Singhvi",
+            "Balwant Rai Mehta → G. V. K. Rao → Ashok Mehta → L. M. Singhvi",
+            "Balwant Rai Mehta → Ashok Mehta → L. M. Singhvi → G. V. K. Rao"
+          ],
+          "correct": 1,
+          "explanation": "The order is Balwant Rai Mehta (1957), Ashok Mehta (1977), G. V. K. Rao (1985), L. M. Singhvi (1986), followed by Thungon and Gadgil in 1988: the code B-A-G-L-T-G. The Rao and Singhvi committees are only a year apart, which is where the order is usually swapped.\n\nவரிசை: Balwant Rai Mehta (1957), Ashok Mehta (1977), G. V. K. Rao (1985), L. M. Singhvi (1986); பின் 1988-ல் Thungon, Gadgil: குறியீடு B-A-G-L-T-G. Rao, Singhvi குழுக்களுக்கு இடையே ஓராண்டு மட்டுமே வித்தியாசம்; வரிசை மாறுவது பெரும்பாலும் அங்குதான்.",
+          "source_ref": "POL-16 lesson pack, Lesson 1 (POL-16-L01), 6 Landmark PRI Committees (Exact Chronological Order B-A-G-L-T-G)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-16-a-10",
+          "topic": "POL-16",
+          "concept": "history",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The Balwant Rai Mehta Committee is regarded as the architect of Panchayati Raj.\nReason (R): It recommended a two-tier system of Zila Parishad and Mandal Panchayat.\n\nகூற்று (Assertion - A): Balwant Rai Mehta Committee, Panchayati Raj-ன் சிற்பி (architect) என்று கருதப்படுகிறது.\nகாரணம் (Reason - R): அது Zila Parishad, Mandal Panchayat என்ற இரண்டடுக்கு முறையைப் பரிந்துரைத்தது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 2,
+          "explanation": "A is true: the Balwant Rai Mehta Committee (1957) is called the architect of Panchayati Raj. R is false: it recommended a three-tier system; the two-tier system with Mandal Panchayats was the Ashok Mehta Committee's proposal.\n\nA சரி: Balwant Rai Mehta Committee (1957), Panchayati Raj-ன் சிற்பி என்று அழைக்கப்படுகிறது. R தவறு: அது பரிந்துரைத்தது மூன்றடுக்கு முறை; Mandal Panchayat உள்ள இரண்டடுக்கு முறை Ashok Mehta Committee-யின் முன்மொழிவு.",
+          "source_ref": "POL-16 lesson pack, Lesson 1 (POL-16-L01), 6 Landmark PRI Committees (1 and 2)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-16-a-11",
+          "topic": "POL-16",
+          "concept": "part9_af",
+          "qtype": "standard",
+          "question": "On which date did the 73rd Amendment Act come into force, a date now observed as National Panchayati Raj Day?\n\n73வது திருத்தச் சட்டம் எந்தத் தேதியில் நடைமுறைக்கு வந்தது? அந்த நாளே இன்று National Panchayati Raj Day ஆகக் கொண்டாடப்படுகிறது.",
+          "options": [
+            "24 April 1993 / 24 ஏப்ரல் 1993",
+            "1 June 1993 / 1 ஜூன் 1993",
+            "2 October 1959 / 2 அக்டோபர் 1959",
+            "24 April 1992 / 24 ஏப்ரல் 1992"
+          ],
+          "correct": 0,
+          "explanation": "The 73rd Amendment was passed in 1992 but came into force on 24 April 1993. The date 1 June 1993 is when the 74th Amendment on municipalities came into force.\n\n73வது திருத்தம் 1992-ல் நிறைவேற்றப்பட்டது; ஆனால் நடைமுறைக்கு வந்தது 24 ஏப்ரல் 1993-ல். 1 ஜூன் 1993 என்பது நகராட்சிகள் பற்றிய 74வது திருத்தம் நடைமுறைக்கு வந்த நாள்.",
+          "source_ref": "POL-16 lesson pack, Unit 2 (Lessons 2–3), Effective Date; POL-16 lesson pack, GV Kaksha PDF Corrections 1",
+          "label": "practice",
+          "origin": "rewritten:LP-Q1"
+        },
+        {
+          "id": "POL-16-a-12",
+          "topic": "POL-16",
+          "concept": "part9_af",
+          "qtype": "standard",
+          "question": "Under Article 243B, States with a population below what figure need not constitute the intermediate tier of Panchayats?\n\nArticle 243B படி, எந்த மக்கள் தொகைக்குக் கீழ் உள்ள மாநிலங்கள் Panchayat-ன் நடு அடுக்கை (intermediate tier) அமைக்கத் தேவையில்லை?",
+          "options": [
+            "3 lakhs / 3 லட்சம்",
+            "10 lakhs / 10 லட்சம்",
+            "20 lakhs / 20 லட்சம்",
+            "50 lakhs / 50 லட்சம்"
+          ],
+          "correct": 2,
+          "explanation": "States with a population below 20 lakhs may skip the intermediate tier. The figures 3 lakhs and 10 lakhs are from the municipal side of this lesson: Wards Committees and the metropolitan area.\n\n20 லட்சத்துக்குக் கீழ் மக்கள் தொகை உள்ள மாநிலங்கள் நடு அடுக்கைத் தவிர்க்கலாம். 3 லட்சம், 10 லட்சம் ஆகியவை இப்பாடத்தின் நகராட்சிப் பகுதிக்குரியவை: Wards Committees மற்றும் metropolitan area.",
+          "source_ref": "POL-16 lesson pack, Unit 2 (Lessons 2–3), Art 243B",
+          "label": "practice",
+          "origin": "rewritten:LP-Q6"
+        },
+        {
+          "id": "POL-16-a-13",
+          "topic": "POL-16",
+          "concept": "part9_af",
+          "qtype": "statement",
+          "question": "Consider the following statements about elections under Article 243C:\n1. All members of Panchayats at the village, intermediate and district levels are directly elected.\n2. The Chairpersons at the intermediate and district levels are also directly elected by the people.\nWhich of the statements given above is/are correct?\n\nArticle 243C-ன் கீழான தேர்தல்கள் பற்றிய கூற்றுகளைக் கவனிக்க:\n1. கிராம, நடு, மாவட்ட அளவுகளில் Panchayat-ன் அனைத்து உறுப்பினர்களும் நேரடியாகத் தேர்ந்தெடுக்கப்படுகின்றனர்.\n2. நடு மற்றும் மாவட்ட அளவுகளின் தலைவர்களும் (Chairpersons) மக்களால் நேரடியாகத் தேர்ந்தெடுக்கப்படுகின்றனர்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct. Statement 2 is wrong: the Chairpersons at the intermediate and district levels are elected indirectly. Only for the village level is the mode left to the State Legislature.\n\nகூற்று 1 சரி. கூற்று 2 தவறு: நடு மற்றும் மாவட்ட அளவுகளின் தலைவர்கள் மறைமுகமாகத் தேர்ந்தெடுக்கப்படுகின்றனர். கிராம அளவுக்கு மட்டுமே தேர்தல் முறை மாநில சட்டமன்றத்தின் முடிவுக்கு விடப்பட்டுள்ளது.",
+          "source_ref": "POL-16 lesson pack, Unit 2 (Lessons 2–3), Art 243C",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-16-a-14",
+          "topic": "POL-16",
+          "concept": "part9_af",
+          "qtype": "tricky",
+          "question": "How is the Chairperson of a Panchayat at the village level elected?\n\nகிராம அளவிலான Panchayat-ன் தலைவர் (Chairperson) எவ்வாறு தேர்ந்தெடுக்கப்படுகிறார்?",
+          "options": [
+            "Always directly by the people, as the Constitution requires / எப்போதும் மக்களால் நேரடியாக; அரசியலமைப்பு அவ்வாறு கட்டாயப்படுத்துகிறது",
+            "In the manner decided by the State Legislature / மாநில சட்டமன்றம் முடிவு செய்யும் முறையில்",
+            "Always indirectly by the elected members / எப்போதும் தேர்ந்தெடுக்கப்பட்ட உறுப்பினர்களால் மறைமுகமாக",
+            "By nomination by the State Election Commission / State Election Commission-ன் நியமனம் மூலம்"
+          ],
+          "correct": 1,
+          "explanation": "The Constitution leaves the mode of electing the village Chairperson to the State Legislature. It fixes indirect election only for the Chairpersons of the intermediate and district tiers.\n\nகிராமத் தலைவரைத் தேர்ந்தெடுக்கும் முறையை அரசியலமைப்பு மாநில சட்டமன்றத்திடம் விட்டுள்ளது. நடு மற்றும் மாவட்ட அடுக்குகளின் தலைவர்களுக்கு மட்டுமே மறைமுகத் தேர்தலை அது நிர்ணயிக்கிறது.",
+          "source_ref": "POL-16 lesson pack, Unit 2 (Lessons 2–3), Art 243C",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-16-a-15",
+          "topic": "POL-16",
+          "concept": "part9_af",
+          "qtype": "standard",
+          "question": "What minimum share of seats in Panchayats does Article 243D reserve for women?\n\nArticle 243D, Panchayat இடங்களில் பெண்களுக்குக் குறைந்தபட்சம் எவ்வளவு பங்கை ஒதுக்குகிறது?",
+          "options": [
+            "One-fourth / 1/4",
+            "One-half / 1/2",
+            "One-fifth / 1/5",
+            "One-third / 1/3"
+          ],
+          "correct": 3,
+          "explanation": "The Constitution reserves not less than one-third of the seats, and of the chairperson offices, for women. One-half is what several States, including Tamil Nadu, have provided by their own Acts; it is not the constitutional minimum.\n\nஅரசியலமைப்பு, இடங்களிலும் தலைவர் பதவிகளிலும் குறைந்தபட்சம் 1/3 பங்கைப் பெண்களுக்கு ஒதுக்குகிறது. 1/2 என்பது தமிழ்நாடு உள்ளிட்ட பல மாநிலங்கள் தம் சொந்தச் சட்டங்கள் மூலம் தந்தது; அது அரசியலமைப்பின் குறைந்தபட்சம் அல்ல.",
+          "source_ref": "POL-16 lesson pack, Unit 2 (Lessons 2–3), Art 243D (Reservation)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q11"
+        },
+        {
+          "id": "POL-16-a-16",
+          "topic": "POL-16",
+          "concept": "part9_af",
+          "qtype": "statement",
+          "question": "Consider the following statements about reservation in Panchayats under Article 243D:\n1. Seats are reserved for the Scheduled Castes and Scheduled Tribes in proportion to their population.\n2. Reservation for the Other Backward Classes is compulsory under the Constitution.\n3. The one-third reservation for women applies to the offices of chairpersons as well.\nWhich of the statements given above is/are correct?\n\nArticle 243D-ன் கீழ் Panchayat இட ஒதுக்கீடு பற்றிய கூற்றுகளைக் கவனிக்க:\n1. Scheduled Castes, Scheduled Tribes-க்கு அவர்களின் மக்கள் தொகை விகிதப்படி இடங்கள் ஒதுக்கப்படுகின்றன.\n2. Other Backward Classes-க்கான இட ஒதுக்கீடு அரசியலமைப்புப்படி கட்டாயம்.\n3. பெண்களுக்கான 1/3 ஒதுக்கீடு தலைவர் பதவிகளுக்கும் பொருந்தும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 2,
+          "explanation": "Statements 1 and 3 are correct. Statement 2 is wrong: reservation for the OBCs is voluntary, left to the discretion of the State.\n\nகூற்றுகள் 1, 3 சரி. கூற்று 2 தவறு: OBC இட ஒதுக்கீடு கட்டாயம் அல்ல; அது மாநிலத்தின் விருப்பத்துக்கு விடப்பட்டது (voluntary).",
+          "source_ref": "POL-16 lesson pack, Unit 2 (Lessons 2–3), Art 243D (Reservation)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-16-a-17",
+          "topic": "POL-16",
+          "concept": "part9_af",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Tamil Nadu reserves 50 per cent of the seats in its local bodies for women.\nReason (R): Article 243D fixes one-third only as the minimum, and a State may raise the share by its own Act.\n\nகூற்று (Assertion - A): தமிழ்நாடு தன் உள்ளாட்சி அமைப்புகளில் 50 சதவீத இடங்களைப் பெண்களுக்கு ஒதுக்குகிறது.\nகாரணம் (Reason - R): Article 243D, 1/3 என்பதைக் குறைந்தபட்சமாக மட்டுமே நிர்ணயிக்கிறது; மாநிலம் தன் சொந்தச் சட்டத்தால் அந்தப் பங்கை உயர்த்தலாம்.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true, and R explains A: since the Constitution sets one-third only as a floor, Tamil Nadu and many other States could raise the women's share to 50 per cent by State law.\n\nஇரண்டும் சரி; R என்பது A-க்கான விளக்கம்: அரசியலமைப்பு 1/3-ஐ அடித்தள வரம்பாக மட்டுமே வைத்திருப்பதால், தமிழ்நாடும் பல மாநிலங்களும் மாநிலச் சட்டம் மூலம் பெண்களின் பங்கை 50 சதவீதமாக உயர்த்த முடிந்தது.",
+          "source_ref": "POL-16 lesson pack, Unit 2 (Lessons 2–3), Art 243D (Reservation)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-16-a-18",
+          "topic": "POL-16",
+          "concept": "part9_af",
+          "qtype": "standard",
+          "question": "What is the minimum age to contest an election to a Panchayat or a Municipality?\n\nPanchayat அல்லது Municipality தேர்தலில் போட்டியிடக் குறைந்தபட்ச வயது என்ன?",
+          "options": [
+            "18 years / 18 வயது",
+            "21 years / 21 வயது",
+            "25 years / 25 வயது",
+            "30 years / 30 வயது"
+          ],
+          "correct": 1,
+          "explanation": "Under Articles 243F and 243V the minimum age is 21. Twenty-five is the age for an MLA or a Lok Sabha MP, and 18 is only the voting age.\n\nArticles 243F, 243V படி குறைந்தபட்ச வயது 21. 25 என்பது MLA அல்லது Lok Sabha MP-க்கான வயது; 18 என்பது வாக்களிக்கும் வயது மட்டுமே.",
+          "source_ref": "POL-16 lesson pack, Unit 2 (Lessons 2–3), Art 243F (Minimum Age Trap); POL-16 lesson pack, Practice Assessment Bank Q5 (Art 243F / 243V)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q5"
+        },
+        {
+          "id": "POL-16-a-19",
+          "topic": "POL-16",
+          "concept": "part9_af",
+          "qtype": "application",
+          "question": "A Panchayat is dissolved 2 years after it was constituted, and a fresh election is held. For how long does the newly elected Panchayat hold office?\n\nஒரு Panchayat அமைக்கப்பட்டு 2 ஆண்டுகளில் கலைக்கப்பட்டு, புதிய தேர்தல் நடத்தப்படுகிறது. புதிதாகத் தேர்ந்தெடுக்கப்பட்ட Panchayat எவ்வளவு காலம் பதவியில் இருக்கும்?",
+          "options": [
+            "A full fresh term of 5 years / புதிதாக முழு 5 ஆண்டுகள்",
+            "Only 6 months / 6 மாதம் மட்டும்",
+            "Only the remaining 3 years of the original term / முதல் பதவிக்காலத்தில் மீதமுள்ள 3 ஆண்டுகள் மட்டும்",
+            "2 years, equal to the period already served / ஏற்கனவே கழிந்த காலத்துக்குச் சமமாக 2 ஆண்டுகள்"
+          ],
+          "correct": 2,
+          "explanation": "Under Article 243E a Panchayat reconstituted after an early dissolution serves only the remainder of the term, here 3 years, and does not get a fresh 5 years. Six months is the time limit for holding the fresh election, not the length of the new term.\n\nArticle 243E படி, முன்கூட்டியே கலைக்கப்பட்ட பின் மீண்டும் அமைக்கப்படும் Panchayat மீதமுள்ள காலத்துக்கு மட்டுமே, இங்கு 3 ஆண்டுகள், பதவியில் இருக்கும்; புதிதாக 5 ஆண்டுகள் கிடைக்காது. 6 மாதம் என்பது புதிய தேர்தலை நடத்துவதற்கான கால வரம்பு; புதிய பதவிக்காலம் அல்ல.",
+          "source_ref": "POL-16 lesson pack, Unit 2 (Lessons 2–3), Art 243E (Term)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q10"
+        },
+        {
+          "id": "POL-16-a-20",
+          "topic": "POL-16",
+          "concept": "part9_go",
+          "qtype": "standard",
+          "question": "Who constitutes the State Finance Commission under Article 243I, and how often?\n\nArticle 243I-ன் கீழ் State Finance Commission-ஐ அமைப்பவர் யார்? எத்தனை ஆண்டுக்கு ஒரு முறை?",
+          "options": [
+            "The President, every 5 years / President, ஒவ்வொரு 5 ஆண்டுக்கும்",
+            "The Chief Minister, every year / Chief Minister, ஒவ்வொரு ஆண்டும்",
+            "The State Legislature, every 6 years / மாநில சட்டமன்றம், ஒவ்வொரு 6 ஆண்டுக்கும்",
+            "The Governor, every 5 years / Governor, ஒவ்வொரு 5 ஆண்டுக்கும்"
+          ],
+          "correct": 3,
+          "explanation": "The Governor constitutes a State Finance Commission every 5 years to review the finances of panchayats and municipalities. The President is the wrong pick here: this is a State-level body.\n\nPanchayat, நகராட்சிகளின் நிதிநிலையை ஆய்வு செய்ய, Governor ஒவ்வொரு 5 ஆண்டுக்கும் State Finance Commission-ஐ அமைக்கிறார். President என்பது இங்கு தவறான தேர்வு: இது மாநில அளவிலான அமைப்பு.",
+          "source_ref": "POL-16 lesson pack, Unit 2 (Lessons 2–3), Art 243I",
+          "label": "practice",
+          "origin": "rewritten:LP-Q7"
+        },
+        {
+          "id": "POL-16-a-21",
+          "topic": "POL-16",
+          "concept": "part9_go",
+          "qtype": "standard",
+          "question": "How can a State Election Commissioner be removed from office?\n\nState Election Commissioner-ஐ எவ்வாறு பதவியிலிருந்து நீக்க முடியும்?",
+          "options": [
+            "Only in the same manner and on the same grounds as a Judge of a High Court / High Court நீதிபதியை நீக்கும் அதே முறையிலும் அதே காரணங்களிலும் மட்டும்",
+            "By the Governor at his pleasure / Governor தன் விருப்பப்படி",
+            "By a resolution of the State Legislative Assembly / மாநில Legislative Assembly-யின் தீர்மானம் மூலம்",
+            "By the Chief Election Commissioner of India / இந்தியத் தலைமைத் தேர்தல் ஆணையரால்"
+          ],
+          "correct": 0,
+          "explanation": "Under Article 243K the State Election Commissioner can be removed only in the like manner and on the like grounds as a High Court Judge. The Governor appoints him, which is why removal \"at the Governor's pleasure\" is the tempting wrong answer.\n\nArticle 243K படி State Election Commissioner-ஐ High Court நீதிபதியை நீக்கும் அதே முறையிலும் காரணங்களிலும் மட்டுமே நீக்க முடியும். அவரை நியமிப்பவர் Governor என்பதால், \"Governor விருப்பப்படி நீக்கலாம்\" என்பது ஈர்க்கும் தவறான விடை.",
+          "source_ref": "POL-16 lesson pack, Unit 2 (Lessons 2–3), Art 243K",
+          "label": "practice",
+          "origin": "rewritten:LP-Q9"
+        },
+        {
+          "id": "POL-16-a-22",
+          "topic": "POL-16",
+          "concept": "part9_go",
+          "qtype": "statement",
+          "question": "Consider the following statements about the State Election Commission:\n1. It conducts the elections to Panchayats and Municipalities.\n2. It also conducts the elections to the State Legislative Assembly.\nWhich of the statements given above is/are correct?\n\nState Election Commission பற்றிய கூற்றுகளைக் கவனிக்க:\n1. அது Panchayat மற்றும் Municipality தேர்தல்களை நடத்துகிறது.\n2. அது மாநில Legislative Assembly தேர்தல்களையும் நடத்துகிறது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct. Statement 2 is wrong: MLA and MP elections are conducted by the Election Commission of India under Article 324; the State Election Commission conducts only local body elections.\n\nகூற்று 1 சரி. கூற்று 2 தவறு: MLA, MP தேர்தல்களை Article 324-ன் கீழ் Election Commission of India நடத்துகிறது; State Election Commission உள்ளாட்சித் தேர்தல்களை மட்டுமே நடத்துகிறது.",
+          "source_ref": "POL-16 lesson pack, Unit 2 (Lessons 2–3), Art 243K (Exam Trap); POL-16 lesson pack, Practice Assessment Bank Q8 (Art 243K / 243ZA)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q8"
+        },
+        {
+          "id": "POL-16-a-23",
+          "topic": "POL-16",
+          "concept": "part9_go",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The Governor cannot remove the State Election Commissioner at his pleasure.\nReason (R): The State Election Commissioner is appointed by the Governor.\n\nகூற்று (Assertion - A): Governor, State Election Commissioner-ஐத் தன் விருப்பப்படி நீக்க முடியாது.\nகாரணம் (Reason - R): State Election Commissioner-ஐ நியமிப்பவர் Governor.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both are true, but R does not explain A. The Commissioner cannot be removed at pleasure because Article 243K protects him with the removal procedure of a High Court Judge, not because of who appoints him.\n\nஇரண்டும் சரி; ஆனால் R என்பது A-க்கான விளக்கம் அல்ல. விருப்பப்படி நீக்க முடியாததற்குக் காரணம், Article 243K அவருக்கு High Court நீதிபதியின் நீக்க நடைமுறைப் பாதுகாப்பைத் தருவதே; யார் நியமிக்கிறார் என்பது அல்ல.",
+          "source_ref": "POL-16 lesson pack, Unit 2 (Lessons 2–3), Art 243K",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-16-a-24",
+          "topic": "POL-16",
+          "concept": "part9_go",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The PESA Act, 1996 extends Part IX of the Constitution to the Sixth Schedule areas.\nReason (R): Part IX does not apply automatically to the Fifth Schedule areas.\n\nகூற்று (Assertion - A): PESA Act, 1996, அரசியலமைப்பின் Part IX-ஐ Sixth Schedule பகுதிகளுக்கு விரிவுபடுத்துகிறது.\nகாரணம் (Reason - R): Part IX, Fifth Schedule பகுதிகளுக்குத் தானாகப் பொருந்தாது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 3,
+          "explanation": "A is false: PESA (Panchayats Extension to Scheduled Areas Act) extends Part IX to the Fifth Schedule areas in 10 States, not to the Sixth Schedule areas. R is true, and it is the very reason Parliament had to enact PESA.\n\nA தவறு: PESA (Panchayats Extension to Scheduled Areas Act), Part IX-ஐ 10 மாநிலங்களில் உள்ள Fifth Schedule பகுதிகளுக்கு விரிவுபடுத்துகிறது; Sixth Schedule பகுதிகளுக்கு அல்ல. R சரி; Parliament PESA-வை இயற்ற வேண்டியிருந்ததற்குக் காரணமே அதுதான்.",
+          "source_ref": "POL-16 lesson pack, Unit 2 (Lessons 2–3), Art 243M & PESA Act, 1996",
+          "label": "practice",
+          "origin": "rewritten:LP-Q14"
+        },
+        {
+          "id": "POL-16-a-25",
+          "topic": "POL-16",
+          "concept": "part9_go",
+          "qtype": "tricky",
+          "question": "To which group of States does Part IX (Panchayats) not apply?\n\nபின்வரும் எந்த மாநிலக் குழுவுக்கு Part IX (Panchayats) பொருந்தாது?",
+          "options": [
+            "Jammu & Kashmir, Nagaland and Mizoram / Jammu & Kashmir, Nagaland, Mizoram",
+            "Nagaland, Meghalaya and Mizoram / Nagaland, Meghalaya, Mizoram",
+            "Sikkim, Goa and Mizoram / Sikkim, Goa, Mizoram",
+            "Assam, Tripura and Meghalaya / Assam, Tripura, Meghalaya"
+          ],
+          "correct": 1,
+          "explanation": "Part IX does not apply to Nagaland, Meghalaya and Mizoram, along with certain other areas such as the hill areas of Manipur. Jammu & Kashmir appears in old notes as a blanket exclusion, which the lesson corrects.\n\nPart IX, Nagaland, Meghalaya, Mizoram ஆகியவற்றுக்கும், Manipur-ன் மலைப் பகுதிகள் போன்ற சில பகுதிகளுக்கும் பொருந்தாது. Jammu & Kashmir முழு விலக்காகப் பழைய குறிப்புகளில் வருகிறது; பாடம் அதைத் திருத்துகிறது.",
+          "source_ref": "POL-16 lesson pack, GV Kaksha PDF Corrections 2 (PRI exclusions list)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-16-a-26",
+          "topic": "POL-16",
+          "concept": "part9_go",
+          "qtype": "conceptual",
+          "question": "Which of the following provisions of Part IX is voluntary, that is, left to the discretion of the State?\n\nPart IX-ன் பின்வரும் விதிகளில், மாநிலத்தின் விருப்பத்துக்கு விடப்பட்ட (voluntary) விதி எது?",
+          "options": [
+            "Reservation of seats for the Other Backward Classes / Other Backward Classes-க்கு இட ஒதுக்கீடு",
+            "Reservation of one-third of the seats for women / பெண்களுக்கு 1/3 இட ஒதுக்கீடு",
+            "A fixed term of 5 years for Panchayats / Panchayat-களுக்கு 5 ஆண்டு நிலையான பதவிக்காலம்",
+            "Setting up a State Election Commission / State Election Commission அமைத்தல்"
+          ],
+          "correct": 0,
+          "explanation": "OBC reservation is voluntary. The one-third reservation for women, the 5-year term and the State Election Commission are all compulsory provisions that every State must follow.\n\nOBC இட ஒதுக்கீடு மாநில விருப்பம். பெண்களுக்கு 1/3 ஒதுக்கீடு, 5 ஆண்டு பதவிக்காலம், State Election Commission ஆகியவை எல்லா மாநிலங்களும் பின்பற்ற வேண்டிய கட்டாய விதிகள்.",
+          "source_ref": "POL-16 lesson pack, Unit 2 (Lessons 2–3), Compulsory vs Voluntary Provisions; Art 243D, 243E, 243K",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-16-a-27",
+          "topic": "POL-16",
+          "concept": "municipalities",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. The 73rd Amendment added both Part IX and Part IXA to the Constitution.\n2. The Twelfth Schedule lists 18 subjects for the Municipalities.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. 73வது திருத்தம், Part IX மற்றும் Part IXA இரண்டையும் அரசியலமைப்பில் சேர்த்தது.\n2. Twelfth Schedule, நகராட்சிகளுக்கான 18 துறைகளைப் பட்டியலிடுகிறது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 1,
+          "explanation": "Statement 1 is wrong: the 73rd Amendment added Part IX and the Eleventh Schedule (29 subjects); Part IXA and the Twelfth Schedule came from the 74th Amendment. Statement 2 is correct.\n\nகூற்று 1 தவறு: 73வது திருத்தம் சேர்த்தது Part IX மற்றும் Eleventh Schedule (29 துறைகள்); Part IXA, Twelfth Schedule ஆகியவை 74வது திருத்தத்தால் வந்தவை. கூற்று 2 சரி.",
+          "source_ref": "POL-16 lesson pack, GV Kaksha PDF Corrections 1; POL-16 lesson pack, Practice Assessment Bank Q2",
+          "label": "practice",
+          "origin": "rewritten:LP-Q2"
+        },
+        {
+          "id": "POL-16-a-28",
+          "topic": "POL-16",
+          "concept": "municipalities",
+          "qtype": "standard",
+          "question": "On which date did the 74th Amendment Act (Municipalities) come into force?\n\n74வது திருத்தச் சட்டம் (Municipalities) எந்தத் தேதியில் நடைமுறைக்கு வந்தது?",
+          "options": [
+            "24 April 1993 / 24 ஏப்ரல் 1993",
+            "1 June 1992 / 1 ஜூன் 1992",
+            "15 February 2012 / 15 பிப்ரவரி 2012",
+            "1 June 1993 / 1 ஜூன் 1993"
+          ],
+          "correct": 3,
+          "explanation": "The 74th Amendment came into force on 1 June 1993. The 73rd Amendment on Panchayats came into force a little earlier, on 24 April 1993; the two dates are often interchanged.\n\n74வது திருத்தம் 1 ஜூன் 1993-ல் நடைமுறைக்கு வந்தது. Panchayat பற்றிய 73வது திருத்தம் சற்று முன்னதாக, 24 ஏப்ரல் 1993-ல் நடைமுறைக்கு வந்தது; இவ்விரு தேதிகளும் அடிக்கடி இடம் மாற்றப்படுகின்றன.",
+          "source_ref": "POL-16 lesson pack, Unit 3 & 4 (Lessons 4–6), 74th Amendment Act, 1992",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-16-a-29",
+          "topic": "POL-16",
+          "concept": "municipalities",
+          "qtype": "standard",
+          "question": "Under Article 243S, Wards Committees are mandatory in Municipalities with a population of:\n\nArticle 243S படி, எவ்வளவு மக்கள் தொகை உள்ள நகராட்சிகளில் Wards Committees கட்டாயம்?",
+          "options": [
+            "1 lakh or more / 1 லட்சம் அல்லது அதற்கு மேல்",
+            "3 lakhs or more / 3 லட்சம் அல்லது அதற்கு மேல்",
+            "10 lakhs or more / 10 லட்சம் அல்லது அதற்கு மேல்",
+            "20 lakhs or more / 20 லட்சம் அல்லது அதற்கு மேல்"
+          ],
+          "correct": 1,
+          "explanation": "Wards Committees are mandatory where the population is 3 lakhs or more. Ten lakhs is the mark for a metropolitan area, and 20 lakhs is the State population below which the intermediate Panchayat tier may be skipped.\n\n3 லட்சம் அல்லது அதற்கு மேல் மக்கள் தொகை இருந்தால் Wards Committees கட்டாயம். 10 லட்சம் என்பது metropolitan area-வுக்கான அளவு; 20 லட்சம் என்பது Panchayat நடு அடுக்கைத் தவிர்க்கக்கூடிய மாநில மக்கள் தொகை வரம்பு.",
+          "source_ref": "POL-16 lesson pack, Unit 3 & 4 (Lessons 4–6), Wards Committees (243S)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-16-a-30",
+          "topic": "POL-16",
+          "concept": "municipalities",
+          "qtype": "standard",
+          "question": "Under Article 243Q, a Nagar Panchayat is constituted for:\n\nArticle 243Q படி Nagar Panchayat எதற்காக அமைக்கப்படுகிறது?",
+          "options": [
+            "A larger urban area / பெரிய நகர்ப்புறப் பகுதி",
+            "A smaller urban area / சிறிய நகர்ப்புறப் பகுதி",
+            "An area in transition from rural to urban / கிராமத்திலிருந்து நகரமாக மாறி வரும் பகுதி",
+            "A cantonment area / ராணுவக் குடியிருப்புப் பகுதி"
+          ],
+          "correct": 2,
+          "explanation": "A Nagar Panchayat is for a transitional area, one changing from rural to urban. A Municipal Council is for a smaller urban area and a Municipal Corporation for a larger urban area.\n\nNagar Panchayat என்பது கிராமத்திலிருந்து நகரமாக மாறி வரும் (transitional) பகுதிக்கானது. Municipal Council சிறிய நகர்ப்புறப் பகுதிக்கு; Municipal Corporation பெரிய நகர்ப்புறப் பகுதிக்கு.",
+          "source_ref": "POL-16 lesson pack, Unit 3 & 4 (Lessons 4–6), 3 Types of Municipalities (243Q)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-16-a-31",
+          "topic": "POL-16",
+          "concept": "municipalities",
+          "qtype": "tricky",
+          "question": "What fraction of the members of the District Planning Committee and of the Metropolitan Planning Committee, respectively, is elected?\n\nDistrict Planning Committee, Metropolitan Planning Committee ஆகியவற்றின் உறுப்பினர்களில் முறையே எவ்வளவு பங்கு தேர்ந்தெடுக்கப்படுகிறது?",
+          "options": [
+            "4/5 and 2/3 / 4/5 மற்றும் 2/3",
+            "2/3 and 4/5 / 2/3 மற்றும் 4/5",
+            "1/3 and 2/3 / 1/3 மற்றும் 2/3",
+            "4/5 and 1/3 / 4/5 மற்றும் 1/3"
+          ],
+          "correct": 0,
+          "explanation": "In the District Planning Committee (Article 243ZD) four-fifths are elected; in the Metropolitan Planning Committee (Article 243ZE) two-thirds are elected. The reversed pair is the standard trap.\n\nDistrict Planning Committee-யில் (Article 243ZD) 4/5 பங்கு தேர்ந்தெடுக்கப்படுகிறது; Metropolitan Planning Committee-யில் (Article 243ZE) 2/3 பங்கு. இவற்றை இடம் மாற்றித் தருவதே வழக்கமான பொறி.",
+          "source_ref": "POL-16 lesson pack, Unit 3 & 4 (Lessons 4–6), Planning Committees (243ZD, 243ZE)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q13"
+        },
+        {
+          "id": "POL-16-a-32",
+          "topic": "POL-16",
+          "concept": "municipalities",
+          "qtype": "application",
+          "question": "A metropolitan area has a population of 12 lakhs. Which planning body does the Constitution provide for it, and what fraction of that body is elected?\n\nஒரு metropolitan area-வின் மக்கள் தொகை 12 லட்சம். அரசியலமைப்பு அதற்கு வழங்கும் திட்டக் குழு எது? அதில் எவ்வளவு பங்கு தேர்ந்தெடுக்கப்படுகிறது?",
+          "options": [
+            "District Planning Committee; 4/5 elected / District Planning Committee; 4/5 தேர்ந்தெடுக்கப்படும்",
+            "Wards Committee; 1/3 elected / Wards Committee; 1/3 தேர்ந்தெடுக்கப்படும்",
+            "Metropolitan Planning Committee; 4/5 elected / Metropolitan Planning Committee; 4/5 தேர்ந்தெடுக்கப்படும்",
+            "Metropolitan Planning Committee; 2/3 elected / Metropolitan Planning Committee; 2/3 தேர்ந்தெடுக்கப்படும்"
+          ],
+          "correct": 3,
+          "explanation": "A metropolitan area is one with a population of 10 lakhs or more, so it gets a Metropolitan Planning Committee under Article 243ZE, two-thirds of whose members are elected. Four-fifths is the District Planning Committee figure.\n\n10 லட்சம் அல்லது அதற்கு மேல் மக்கள் தொகை உள்ளதே metropolitan area; எனவே அதற்கு Article 243ZE-ன் கீழ் Metropolitan Planning Committee அமையும்; அதன் உறுப்பினர்களில் 2/3 தேர்ந்தெடுக்கப்படுவர். 4/5 என்பது District Planning Committee-க்கான எண்.",
+          "source_ref": "POL-16 lesson pack, Unit 3 & 4 (Lessons 4–6), Planning Committees (MPC, 243ZE)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-16-a-33",
+          "topic": "POL-16",
+          "concept": "coops",
+          "qtype": "tricky",
+          "question": "Which one of the following was NOT done by the 97th Amendment Act, 2011?\n\nபின்வருவனவற்றில் 97வது திருத்தச் சட்டம், 2011 செய்யாதது எது?",
+          "options": [
+            "It added Part IXB to the Constitution / அரசியலமைப்பில் Part IXB-ஐச் சேர்த்தது",
+            "It added the Twelfth Schedule / Twelfth Schedule-ஐச் சேர்த்தது",
+            "It added Article 43B to the Directive Principles / Directive Principles-ல் Article 43B-ஐச் சேர்த்தது",
+            "It placed the right to form co-operative societies in Article 19 / கூட்டுறவுச் சங்கங்கள் அமைக்கும் உரிமையை Article 19-ல் சேர்த்தது"
+          ],
+          "correct": 1,
+          "explanation": "The 97th Amendment did three things for co-operative societies: the right to form them in Article 19, the new Article 43B, and the new Part IXB. The Twelfth Schedule belongs to the 74th Amendment on municipalities.\n\n97வது திருத்தம் கூட்டுறவுச் சங்கங்களுக்காக மூன்று மாற்றங்கள் செய்தது: Article 19-ல் அவற்றை அமைக்கும் உரிமை, புதிய Article 43B, புதிய Part IXB. Twelfth Schedule என்பது நகராட்சிகள் பற்றிய 74வது திருத்தத்துக்குரியது.",
+          "source_ref": "POL-16 lesson pack, Unit 3 & 4 (Lessons 4–6), 97th Amendment Act, 2011",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-16-a-34",
+          "topic": "POL-16",
+          "concept": "coops",
+          "qtype": "standard",
+          "question": "Under Part IXB, what is the maximum number of directors on the board of a co-operative society?\n\nPart IXB படி ஒரு கூட்டுறவுச் சங்க வாரியத்தில் (board) அதிகபட்சம் எத்தனை இயக்குநர்கள் (directors) இருக்கலாம்?",
+          "options": [
+            "11",
+            "15",
+            "21",
+            "29"
+          ],
+          "correct": 2,
+          "explanation": "The board can have a maximum of 21 directors. The number 29 belongs to the Eleventh Schedule, which lists 29 subjects for Panchayats.\n\nவாரியத்தில் அதிகபட்சம் 21 இயக்குநர்கள் இருக்கலாம். 29 என்ற எண் Eleventh Schedule-க்குரியது; அது Panchayat-களுக்கான 29 துறைகளைப் பட்டியலிடுகிறது.",
+          "source_ref": "POL-16 lesson pack, Unit 3 & 4 (Lessons 4–6), 97th Amendment Act, 2011 (Max 21 directors)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-16-a-35",
+          "topic": "POL-16",
+          "concept": "coops",
+          "qtype": "statement",
+          "question": "Consider the following statements about the board of a co-operative society under Part IXB:\n1. The term of the board is 5 years.\n2. Two seats are reserved for the Scheduled Castes or Scheduled Tribes and one seat for women.\nWhich of the statements given above is/are correct?\n\nPart IXB-ன் கீழ் கூட்டுறவுச் சங்க வாரியம் (board) பற்றிய கூற்றுகளைக் கவனிக்க:\n1. வாரியத்தின் பதவிக்காலம் 5 ஆண்டுகள்.\n2. Scheduled Castes அல்லது Scheduled Tribes-க்கு 2 இடங்களும் பெண்களுக்கு 1 இடமும் ஒதுக்கப்பட்டுள்ளன.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct. Statement 2 reverses the numbers: one seat is reserved for the SC or ST and two seats for women.\n\nகூற்று 1 சரி. கூற்று 2 எண்களை இடம் மாற்றியுள்ளது: SC அல்லது ST-க்கு 1 இடம், பெண்களுக்கு 2 இடங்கள் ஒதுக்கப்பட்டுள்ளன.",
+          "source_ref": "POL-16 lesson pack, Unit 3 & 4 (Lessons 4–6), 97th Amendment Act, 2011 (5-year board term, 1 SC/ST + 2 Women)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-16-a-36",
+          "topic": "POL-16",
+          "concept": "coops",
+          "qtype": "standard",
+          "question": "In Union of India v. Rajendra N. Shah (2021), the Supreme Court struck down Part IXB in so far as it applies to:\n\nUnion of India v. Rajendra N. Shah (2021) வழக்கில் Supreme Court, Part IXB-ஐ எதற்குப் பொருந்தும் அளவில் ரத்து செய்தது?",
+          "options": [
+            "Multi-State co-operative societies / Multi-State கூட்டுறவுச் சங்கங்கள்",
+            "Panchayats in Scheduled Areas / Scheduled Areas-ல் உள்ள Panchayat-கள்",
+            "Municipal Corporations / Municipal Corporations",
+            "State co-operative societies / மாநிலக் கூட்டுறவுச் சங்கங்கள்"
+          ],
+          "correct": 3,
+          "explanation": "The Court struck down Part IXB for State co-operative societies and saved it for Multi-State co-operative societies. Picking Multi-State societies gets the ruling exactly backwards.\n\nநீதிமன்றம் மாநிலக் கூட்டுறவுச் சங்கங்களுக்கான Part IXB-ஐ ரத்து செய்தது; Multi-State கூட்டுறவுச் சங்கங்களுக்கு அதைத் தக்கவைத்தது. Multi-State சங்கங்கள் என்று தேர்வது தீர்ப்பை நேர் எதிராகப் புரிந்துகொள்வதாகும்.",
+          "source_ref": "POL-16 lesson pack, Unit 3 & 4 (Lessons 4–6), Union of India v. Rajendra N. Shah (2021); POL-16 lesson pack, GV Kaksha PDF Corrections 3",
+          "label": "practice",
+          "origin": "rewritten:LP-Q15"
+        },
+        {
+          "id": "POL-16-a-37",
+          "topic": "POL-16",
+          "concept": "coops",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): In Rajendra N. Shah (2021), the Supreme Court struck down Part IXB as far as it applies to State co-operative societies.\nReason (R): The 97th Amendment had not been ratified by the States as Article 368(2) requires.\n\nகூற்று (Assertion - A): Rajendra N. Shah (2021) வழக்கில் Supreme Court, மாநிலக் கூட்டுறவுச் சங்கங்களுக்குப் பொருந்தும் அளவில் Part IXB-ஐ ரத்து செய்தது.\nகாரணம் (Reason - R): Article 368(2) கோரும் மாநிலங்களின் ஒப்புதலை (ratification) 97வது திருத்தம் பெறவில்லை.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true, and R is the reason for A: the provisions on State co-operative societies were struck down for want of ratification by the States under Article 368(2), while the part on Multi-State co-operative societies was saved.\n\nஇரண்டும் சரி; A-க்கான காரணமே R: Article 368(2)-ன் கீழ் மாநிலங்களின் ஒப்புதல் இல்லாததால் மாநிலக் கூட்டுறவுச் சங்கங்கள் பற்றிய பிரிவுகள் ரத்து செய்யப்பட்டன; Multi-State கூட்டுறவுச் சங்கங்கள் பற்றிய பகுதி தக்கவைக்கப்பட்டது.",
+          "source_ref": "POL-16 lesson pack, Unit 3 & 4 (Lessons 4–6), Union of India v. Rajendra N. Shah (2021); POL-16 lesson pack, GV Kaksha PDF Corrections 3",
+          "label": "practice",
+          "origin": "new"
+        }
+      ]
+    }
+  ]
+}

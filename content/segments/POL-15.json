@@ -1,0 +1,776 @@
+{
+  "code": "POL-15",
+  "title": "State Legislature",
+  "paper": "p2",
+  "language": "ta",
+  "video_file": "POL-15-State-Legislature-Masterclass-V2-1080p.mp4",
+  "video_seconds": 1592,
+  "parts": [
+    {
+      "key": "POL-15-a",
+      "title": "மாநில சட்டமன்றம் (State Legislature): Articles 168–212, Legislative Assembly, Legislative Council, மசோதாக்கள், State Budget",
+      "start_s": 0,
+      "end_s": 1592,
+      "concepts": [
+        {
+          "key": "bicameral",
+          "title": "Article 168: 6 bicameral மாநிலங்கள் (KUMBAT), 3 UT Assemblies; Article 169: Council உருவாக்கம் / நீக்கம், தமிழ்நாடு 1986",
+          "start_s": 0,
+          "end_s": 202
+        },
+        {
+          "key": "strength",
+          "title": "Article 170 Assembly பலம் (60–500, விதிவிலக்குகள்); Article 171 Council பலம் மற்றும் 5 பின்னங்கள்",
+          "start_s": 202,
+          "end_s": 412
+        },
+        {
+          "key": "members",
+          "title": "Article 173 வயது, Article 192 தகுதி நீக்கம் (ECI), Article 189 Quorum, Article 177 Advocate General",
+          "start_s": 412,
+          "end_s": 633
+        },
+        {
+          "key": "sessions",
+          "title": "Article 174 கூட்டத்தொடர்கள்: 6 மாத இடைவெளி, Governor கூட்டுதல் / முடித்தல் / கலைத்தல்",
+          "start_s": 633,
+          "end_s": 811
+        },
+        {
+          "key": "bills",
+          "title": "Article 197 சாதாரண மசோதா: Joint Sitting இல்லை, 3 + 1 = 4 மாதம்; Articles 198–199 Money Bill 14 நாட்கள்",
+          "start_s": 811,
+          "end_s": 1006
+        },
+        {
+          "key": "budget",
+          "title": "Article 202 State Budget, Demands for Grants, Article 212 நீதிமன்றத் தடை",
+          "start_s": 1006,
+          "end_s": 1233
+        }
+      ],
+      "questions": [
+        {
+          "id": "POL-15-a-01",
+          "topic": "POL-15",
+          "concept": "bicameral",
+          "qtype": "standard",
+          "question": "How many States of India have a Legislative Council (a bicameral legislature) at present?\n\nதற்போது இந்தியாவில் எத்தனை மாநிலங்களில் Legislative Council (இரு அவை சட்டமன்றம்) உள்ளது?",
+          "options": [
+            "5",
+            "7",
+            "6",
+            "8"
+          ],
+          "correct": 2,
+          "explanation": "Only 6 States are bicameral, remembered as KUMBAT: Karnataka, Uttar Pradesh, Maharashtra, Bihar, Andhra Pradesh and Telangana. The count of 7 belongs to old notes that still include Jammu & Kashmir, whose Council was abolished in 2019.\n\n6 மாநிலங்கள் மட்டுமே bicameral; நினைவுக் குறியீடு KUMBAT: Karnataka, Uttar Pradesh, Maharashtra, Bihar, Andhra Pradesh, Telangana. 7 என்பது Jammu & Kashmir-ஐயும் சேர்க்கும் பழைய குறிப்புகளின் எண்ணிக்கை; அதன் Council 2019-ல் நீக்கப்பட்டது.",
+          "source_ref": "POL-15 lesson pack, Unit 1 (Lessons 1–2), Art 168; POL-15 lesson pack, GV Kaksha PDF Corrections 2",
+          "label": "practice",
+          "origin": "rewritten:LP-Q1"
+        },
+        {
+          "id": "POL-15-a-02",
+          "topic": "POL-15",
+          "concept": "bicameral",
+          "qtype": "tricky",
+          "question": "Which one of the following States does NOT have a Legislative Council at present?\n\nபின்வரும் மாநிலங்களில் தற்போது Legislative Council இல்லாத மாநிலம் எது?",
+          "options": [
+            "Tamil Nadu / தமிழ்நாடு",
+            "Karnataka / கர்நாடகா",
+            "Bihar / பீகார்",
+            "Telangana / தெலங்கானா"
+          ],
+          "correct": 0,
+          "explanation": "Tamil Nadu abolished its Legislative Council on 1 November 1986 and is a unicameral State with a 234-seat Assembly. Karnataka, Bihar and Telangana are all in the KUMBAT list of six bicameral States.\n\nதமிழ்நாடு தன் Legislative Council-ஐ 1 நவம்பர் 1986-ல் நீக்கியது; அது 234 இடங்கள் கொண்ட Assembly உடைய unicameral மாநிலம். Karnataka, Bihar, Telangana மூன்றும் KUMBAT என்ற ஆறு bicameral மாநிலங்களின் பட்டியலில் உள்ளன.",
+          "source_ref": "POL-15 lesson pack, GV Kaksha PDF Corrections 2; POL-15 lesson pack, Unit 1 (Lessons 1–2), Art 168",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-15-a-03",
+          "topic": "POL-15",
+          "concept": "bicameral",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Three Union Territories, Delhi, Puducherry and Jammu & Kashmir, have Legislative Assemblies.\n2. The Legislative Council of Jammu & Kashmir continues to function today.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Delhi, Puducherry, Jammu & Kashmir ஆகிய மூன்று Union Territories-க்கு Legislative Assembly உள்ளது.\n2. Jammu & Kashmir-ன் Legislative Council இன்றும் செயல்படுகிறது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct: after the 2019 Reorganisation Act, Jammu & Kashmir joined Delhi and Puducherry as a Union Territory with an Assembly. Statement 2 is wrong: the Jammu & Kashmir Legislative Council was abolished in 2019.\n\nகூற்று 1 சரி: 2019 Reorganisation Act-க்குப் பின் Delhi, Puducherry-யுடன் Jammu & Kashmir-உம் Assembly உள்ள Union Territory ஆனது. கூற்று 2 தவறு: Jammu & Kashmir Legislative Council 2019-ல் நீக்கப்பட்டது.",
+          "source_ref": "POL-15 lesson pack, GV Kaksha PDF Corrections 1 and 2",
+          "label": "practice",
+          "origin": "rewritten:LP-Q2"
+        },
+        {
+          "id": "POL-15-a-04",
+          "topic": "POL-15",
+          "concept": "bicameral",
+          "qtype": "standard",
+          "question": "What is the composition of the Puducherry Union Territory Legislative Assembly?\n\nPuducherry Union Territory-ன் Legislative Assembly-யின் அமைப்பு என்ன?",
+          "options": [
+            "40 elected + 3 nominated / 40 தேர்ந்தெடுக்கப்பட்ட + 3 நியமன",
+            "30 elected + 1 nominated / 30 தேர்ந்தெடுக்கப்பட்ட + 1 நியமன",
+            "32 elected + 3 nominated / 32 தேர்ந்தெடுக்கப்பட்ட + 3 நியமன",
+            "30 elected + 3 nominated / 30 தேர்ந்தெடுக்கப்பட்ட + 3 நியமன"
+          ],
+          "correct": 3,
+          "explanation": "The Puducherry Assembly has 30 elected and 3 nominated members. The figures 40 and 32 belong to Goa or Mizoram and to Sikkim, the States that are exceptions to the minimum of 60.\n\nPuducherry Assembly-யில் 30 தேர்ந்தெடுக்கப்பட்ட உறுப்பினர்களும் 3 நியமன உறுப்பினர்களும் உள்ளனர். 40, 32 என்ற எண்கள் Goa அல்லது Mizoram மற்றும் Sikkim ஆகிய, குறைந்தபட்சம் 60 என்ற விதிக்கு விலக்கான மாநிலங்களுக்குரியவை.",
+          "source_ref": "POL-15 lesson pack, Unit 1 (Lessons 1–2), Legislative Assembly (Art 170) exceptions",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-15-a-05",
+          "topic": "POL-15",
+          "concept": "bicameral",
+          "qtype": "standard",
+          "question": "How many elected seats does the Tamil Nadu Legislative Assembly have?\n\nதமிழ்நாடு Legislative Assembly-யில் தேர்ந்தெடுக்கப்படும் இடங்கள் எத்தனை?",
+          "options": [
+            "224",
+            "234",
+            "243",
+            "294"
+          ],
+          "correct": 1,
+          "explanation": "Tamil Nadu is a unicameral State whose Assembly has 234 seats. It has no Legislative Council, because the Council was abolished in 1986.\n\nதமிழ்நாடு unicameral மாநிலம்; அதன் Assembly-யில் 234 இடங்கள். Council 1986-ல் நீக்கப்பட்டதால் அங்கு Legislative Council இல்லை.",
+          "source_ref": "POL-15 lesson pack, Unit 1 (Lessons 1–2), Art 168",
+          "label": "practice",
+          "origin": "rewritten:LP-Q12"
+        },
+        {
+          "id": "POL-15-a-06",
+          "topic": "POL-15",
+          "concept": "bicameral",
+          "qtype": "standard",
+          "question": "To create or abolish a Legislative Council under Article 169, by what majority must the State Legislative Assembly pass its resolution?\n\nArticle 169-ன் கீழ் Legislative Council-ஐ உருவாக்க அல்லது நீக்க, மாநில Legislative Assembly எந்தப் பெரும்பான்மையில் தீர்மானம் நிறைவேற்ற வேண்டும்?",
+          "options": [
+            "Simple majority of members present and voting / வந்திருந்து வாக்களிப்போரின் Simple Majority",
+            "Special majority: a majority of the total membership and two-thirds of those present and voting / Special Majority: மொத்த உறுப்பினர்களில் பெரும்பான்மை மற்றும் வந்திருந்து வாக்களிப்போரில் 2/3",
+            "A unanimous resolution / ஒருமனதான தீர்மானம்",
+            "Three-fourths of the total membership / மொத்த உறுப்பினர்களில் 3/4"
+          ],
+          "correct": 1,
+          "explanation": "Step 1 under Article 169 is a resolution of the State Assembly passed by special majority: a majority of the total membership and two-thirds of the members present and voting. Simple majority is the rule for the second step, the law made by Parliament.\n\nArticle 169-ன் முதல் கட்டம், மாநில Assembly Special Majority-யில் நிறைவேற்றும் தீர்மானம்: மொத்த உறுப்பினர்களில் பெரும்பான்மை மற்றும் வந்திருந்து வாக்களிப்போரில் 2/3. Simple Majority என்பது இரண்டாம் கட்டமான Parliament இயற்றும் சட்டத்துக்கான விதி.",
+          "source_ref": "POL-15 lesson pack, Unit 1 (Lessons 1–2), Art 169 (Step 1)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q3"
+        },
+        {
+          "id": "POL-15-a-07",
+          "topic": "POL-15",
+          "concept": "bicameral",
+          "qtype": "application",
+          "question": "The Legislative Assembly of a State has passed, by special majority, a resolution asking for a Legislative Council. What must happen next for the Council to be created?\n\nஒரு மாநிலத்தின் Legislative Assembly, Legislative Council வேண்டும் என்ற தீர்மானத்தை Special Majority-யில் நிறைவேற்றியுள்ளது. Council உருவாக அடுத்து என்ன நடக்க வேண்டும்?",
+          "options": [
+            "The Governor creates the Council by notification / Governor அறிவிப்பு மூலம் Council-ஐ உருவாக்குவார்",
+            "Parliament passes a Constitution Amendment under Article 368 by special majority / Parliament, Article 368-ன் கீழ் Special Majority-யில் அரசியலமைப்புத் திருத்தம் நிறைவேற்றும்",
+            "Half of the State Legislatures ratify the resolution / பாதி மாநில சட்டமன்றங்கள் தீர்மானத்தை ஏற்க வேண்டும்",
+            "Parliament passes an ordinary Act by simple majority / Parliament, Simple Majority-யில் சாதாரணச் சட்டம் இயற்றும்"
+          ],
+          "correct": 3,
+          "explanation": "After the Assembly resolution, Parliament makes an ordinary Act by simple majority. It is tempting to think of Article 368, but Article 169 clause 3 says expressly that this law is not a constitutional amendment.\n\nAssembly தீர்மானத்துக்குப் பின், Parliament Simple Majority-யில் சாதாரணச் சட்டம் இயற்றும். Article 368 என்று நினைக்கத் தோன்றும்; ஆனால் Article 169 clause 3, இந்தச் சட்டம் அரசியலமைப்புத் திருத்தம் அல்ல என்று வெளிப்படையாகச் சொல்கிறது.",
+          "source_ref": "POL-15 lesson pack, Unit 1 (Lessons 1–2), Art 169 (Step 2)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-15-a-08",
+          "topic": "POL-15",
+          "concept": "bicameral",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The law by which Parliament creates or abolishes a Legislative Council is passed by simple majority.\nReason (R): Article 169 clause 3 declares that such a law is not a constitutional amendment under Article 368.\n\nகூற்று (Assertion - A): Legislative Council-ஐ உருவாக்கும் அல்லது நீக்கும் Parliament சட்டம் Simple Majority-யில் நிறைவேற்றப்படுகிறது.\nகாரணம் (Reason - R): அத்தகைய சட்டம் Article 368-ன் கீழ் அரசியலமைப்புத் திருத்தம் அல்ல என்று Article 169 clause 3 அறிவிக்கிறது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true, and R explains A: because Article 169 clause 3 keeps this law outside Article 368, the special majority needed for an amendment does not apply and an ordinary Act passed by simple majority is enough.\n\nஇரண்டும் சரி; R என்பது A-க்கான விளக்கம்: Article 169 clause 3 இந்தச் சட்டத்தை Article 368-க்கு வெளியே வைப்பதால், திருத்தத்துக்குத் தேவையான Special Majority பொருந்தாது; Simple Majority-யில் நிறைவேறும் சாதாரணச் சட்டமே போதும்.",
+          "source_ref": "POL-15 lesson pack, Unit 1 (Lessons 1–2), Art 169",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-15-a-09",
+          "topic": "POL-15",
+          "concept": "bicameral",
+          "qtype": "standard",
+          "question": "On which date was the Tamil Nadu Legislative Council abolished?\n\nதமிழ்நாடு Legislative Council எந்தத் தேதியில் நீக்கப்பட்டது?",
+          "options": [
+            "1 November 1956 / 1 நவம்பர் 1956",
+            "25 January 2020 / 25 ஜனவரி 2020",
+            "1 November 1986 / 1 நவம்பர் 1986",
+            "1 November 1996 / 1 நவம்பர் 1996"
+          ],
+          "correct": 2,
+          "explanation": "The Tamil Nadu Legislative Council was abolished on 1 November 1986. The date 25 January 2020 belongs to a different fact of this lesson: the end of the nominated Anglo-Indian MLA.\n\nதமிழ்நாடு Legislative Council 1 நவம்பர் 1986-ல் நீக்கப்பட்டது. 25 ஜனவரி 2020 என்பது இதே பாடத்தின் வேறொரு தகவலுக்குரிய தேதி: நியமன Anglo-Indian MLA முறை முடிவுக்கு வந்த நாள்.",
+          "source_ref": "POL-15 lesson pack, GV Kaksha PDF Corrections 2",
+          "label": "practice",
+          "origin": "rewritten:LP-Q9"
+        },
+        {
+          "id": "POL-15-a-10",
+          "topic": "POL-15",
+          "concept": "bicameral",
+          "qtype": "statement",
+          "question": "Consider the following statements about Article 168:\n1. The Governor is not a part of the State Legislature.\n2. 22 States have a unicameral legislature, that is, the Governor and the Legislative Assembly.\nWhich of the statements given above is/are correct?\n\nArticle 168 பற்றிய கூற்றுகளைக் கவனிக்க:\n1. Governor, மாநில சட்டமன்றத்தின் (State Legislature) அங்கம் அல்ல.\n2. 22 மாநிலங்களில் unicameral சட்டமன்றம், அதாவது Governor மற்றும் Legislative Assembly, உள்ளது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 1,
+          "explanation": "Statement 1 is wrong: under Article 168 the State Legislature consists of the Governor and the House or Houses, so the Governor is a part of it. Statement 2 is correct: 22 States are unicameral and 6 are bicameral.\n\nகூற்று 1 தவறு: Article 168 படி State Legislature என்பது Governor மற்றும் அவை அல்லது அவைகள்; எனவே Governor அதன் அங்கம். கூற்று 2 சரி: 22 மாநிலங்கள் unicameral, 6 மாநிலங்கள் bicameral.",
+          "source_ref": "POL-15 lesson pack, Unit 1 (Lessons 1–2), Art 168",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-15-a-11",
+          "topic": "POL-15",
+          "concept": "strength",
+          "qtype": "standard",
+          "question": "Under Article 170, what are the normal minimum and maximum strengths of a State Legislative Assembly?\n\nArticle 170 படி ஒரு மாநில Legislative Assembly-யின் இயல்பான குறைந்தபட்ச, அதிகபட்ச பலம் என்ன?",
+          "options": [
+            "Minimum 40, maximum 450 / குறைந்தபட்சம் 40, அதிகபட்சம் 450",
+            "Minimum 60, maximum 500 / குறைந்தபட்சம் 60, அதிகபட்சம் 500",
+            "Minimum 40, maximum 500 / குறைந்தபட்சம் 40, அதிகபட்சம் 500",
+            "Minimum 60, maximum 550 / குறைந்தபட்சம் 60, அதிகபட்சம் 550"
+          ],
+          "correct": 1,
+          "explanation": "The strength of an Assembly lies between 60 and 500, with a few exceptions such as Sikkim, Goa and Mizoram. The figure 40 is the minimum of a Legislative Council, not of an Assembly.\n\nAssembly-யின் பலம் 60 முதல் 500 வரை; Sikkim, Goa, Mizoram போன்ற சில விதிவிலக்குகள் உண்டு. 40 என்பது Legislative Council-ன் குறைந்தபட்சம்; Assembly-க்கு அல்ல.",
+          "source_ref": "POL-15 lesson pack, Unit 1 (Lessons 1–2), Legislative Assembly (Art 170)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q11"
+        },
+        {
+          "id": "POL-15-a-12",
+          "topic": "POL-15",
+          "concept": "strength",
+          "qtype": "tricky",
+          "question": "Which pair of States has a Legislative Assembly of exactly 40 seats each, an exception to the minimum of 60?\n\nகுறைந்தபட்சம் 60 என்ற விதிக்கு விலக்காக, தலா 40 இடங்கள் கொண்ட Legislative Assembly உள்ள மாநில இணை எது?",
+          "options": [
+            "Sikkim and Goa / Sikkim, Goa",
+            "Sikkim and Mizoram / Sikkim, Mizoram",
+            "Goa and Mizoram / Goa, Mizoram",
+            "Goa and Nagaland / Goa, Nagaland"
+          ],
+          "correct": 2,
+          "explanation": "Goa and Mizoram have 40 seats each. Sikkim is also an exception, but its Assembly has 32 seats, so any pair with Sikkim is wrong.\n\nGoa, Mizoram இரண்டிலும் தலா 40 இடங்கள். Sikkim-உம் விதிவிலக்குதான்; ஆனால் அதன் Assembly-யில் 32 இடங்கள். எனவே Sikkim உள்ள இணைகள் தவறு.",
+          "source_ref": "POL-15 lesson pack, Unit 1 (Lessons 1–2), Legislative Assembly (Art 170) exceptions",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-15-a-13",
+          "topic": "POL-15",
+          "concept": "strength",
+          "qtype": "standard",
+          "question": "Under Article 171, what are the maximum and minimum strengths of a State Legislative Council?\n\nArticle 171 படி ஒரு மாநில Legislative Council-ன் அதிகபட்ச, குறைந்தபட்ச பலம் என்ன?",
+          "options": [
+            "Maximum one-third of the Assembly strength; minimum 40 / அதிகபட்சம் Assembly பலத்தில் 1/3; குறைந்தபட்சம் 40",
+            "Maximum one-half of the Assembly strength; minimum 60 / அதிகபட்சம் Assembly பலத்தில் 1/2; குறைந்தபட்சம் 60",
+            "Maximum one-third of the Assembly strength; minimum 60 / அதிகபட்சம் Assembly பலத்தில் 1/3; குறைந்தபட்சம் 60",
+            "Maximum one-sixth of the Assembly strength; minimum 40 / அதிகபட்சம் Assembly பலத்தில் 1/6; குறைந்தபட்சம் 40"
+          ],
+          "correct": 0,
+          "explanation": "A Council can have at most one-third of the strength of that State's Assembly and at least 40 members; the actual size is fixed by Parliament. The figure 60 is the minimum of an Assembly.\n\nCouncil-ல் அதிகபட்சம் அந்த மாநில Assembly பலத்தில் 1/3; குறைந்தபட்சம் 40 உறுப்பினர்கள்; உண்மையான எண்ணிக்கையை Parliament நிர்ணயிக்கும். 60 என்பது Assembly-யின் குறைந்தபட்சம்.",
+          "source_ref": "POL-15 lesson pack, Unit 1 (Lessons 1–2), Legislative Council (Art 171), Strength",
+          "label": "practice",
+          "origin": "rewritten:LP-Q4"
+        },
+        {
+          "id": "POL-15-a-14",
+          "topic": "POL-15",
+          "concept": "strength",
+          "qtype": "application",
+          "question": "A bicameral State has a Legislative Assembly of 150 members. What is the maximum strength its Legislative Council can have?\n\nஒரு bicameral மாநிலத்தின் Legislative Assembly-யில் 150 உறுப்பினர்கள் உள்ளனர். அதன் Legislative Council-ன் அதிகபட்ச பலம் எவ்வளவு இருக்கலாம்?",
+          "options": [
+            "40",
+            "75",
+            "100",
+            "50"
+          ],
+          "correct": 3,
+          "explanation": "The maximum is one-third of the Assembly strength: one-third of 150 is 50. The figure 40 is the minimum for any Council, not the maximum for this State.\n\nஅதிகபட்சம் Assembly பலத்தில் 1/3: 150-ல் 1/3 என்பது 50. 40 என்பது எந்த Council-க்கும் உரிய குறைந்தபட்சம்; இந்த மாநிலத்தின் அதிகபட்சம் அல்ல.",
+          "source_ref": "POL-15 lesson pack, Unit 1 (Lessons 1–2), Legislative Council (Art 171), Strength",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-15-a-15",
+          "topic": "POL-15",
+          "concept": "strength",
+          "qtype": "standard",
+          "question": "What fraction of the members of a Legislative Council is nominated by the Governor?\n\nLegislative Council உறுப்பினர்களில் எவ்வளவு பங்கை Governor நியமிக்கிறார்?",
+          "options": [
+            "1/12",
+            "1/3",
+            "1/6",
+            "1/4"
+          ],
+          "correct": 2,
+          "explanation": "The Governor nominates one-sixth of the Council; the other five-sixths are indirectly elected. One-twelfth is the share elected by graduates and, separately, by teachers.\n\nCouncil-ல் 1/6 பங்கை Governor நியமிக்கிறார்; மீதி 5/6 மறைமுகமாகத் தேர்ந்தெடுக்கப்படுகிறது. 1/12 என்பது பட்டதாரிகளும், தனியாக ஆசிரியர்களும் தேர்ந்தெடுக்கும் பங்கு.",
+          "source_ref": "POL-15 lesson pack, Unit 1 (Lessons 1–2), Legislative Council (Art 171), Composition Fraction Formula",
+          "label": "practice",
+          "origin": "rewritten:LP-Q5"
+        },
+        {
+          "id": "POL-15-a-16",
+          "topic": "POL-15",
+          "concept": "strength",
+          "qtype": "statement",
+          "question": "Consider the following statements about the composition of a Legislative Council:\n1. One-third of its members are elected by the MLAs.\n2. One-third of its members are elected by local bodies.\n3. One-sixth of its members are elected by graduates.\nWhich of the statements given above is/are correct?\n\nLegislative Council-ன் அமைப்பு பற்றிய கூற்றுகளைக் கவனிக்க:\n1. அதன் உறுப்பினர்களில் 1/3 பங்கை MLA-க்கள் தேர்ந்தெடுக்கின்றனர்.\n2. அதன் உறுப்பினர்களில் 1/3 பங்கை உள்ளாட்சி அமைப்புகள் (local bodies) தேர்ந்தெடுக்கின்றன.\n3. அதன் உறுப்பினர்களில் 1/6 பங்கை பட்டதாரிகள் (graduates) தேர்ந்தெடுக்கின்றனர்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 1,
+          "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: graduates elect one-twelfth, not one-sixth. One-sixth is the share nominated by the Governor.\n\nகூற்றுகள் 1, 2 சரி. கூற்று 3 தவறு: பட்டதாரிகள் தேர்ந்தெடுப்பது 1/12; 1/6 அல்ல. 1/6 என்பது Governor நியமிக்கும் பங்கு.",
+          "source_ref": "POL-15 lesson pack, Unit 1 (Lessons 1–2), Legislative Council (Art 171), Composition Fraction Formula",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-15-a-17",
+          "topic": "POL-15",
+          "concept": "strength",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The Legislative Council is a permanent House, and one-third of its members retire every two years.\nReason (R): The minimum strength of a Legislative Council is 40 members.\n\nகூற்று (Assertion - A): Legislative Council ஒரு நிரந்தர அவை (Permanent House); அதன் உறுப்பினர்களில் 1/3 பங்கினர் ஒவ்வொரு 2 ஆண்டுக்கும் ஓய்வு பெறுகின்றனர்.\nகாரணம் (Reason - R): Legislative Council-ன் குறைந்தபட்ச பலம் 40 உறுப்பினர்கள்.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both statements are true facts about the Council under Article 171. But the minimum strength of 40 has nothing to do with why the House is permanent; the Council is permanent because its members retire in rotation and it is never dissolved as a whole.\n\nஇரண்டும் Article 171-ன் கீழ் Council பற்றிய உண்மைகள். ஆனால் குறைந்தபட்ச பலம் 40 என்பதற்கும் அவை நிரந்தரமாக இருப்பதற்கும் தொடர்பில்லை; உறுப்பினர்கள் சுழற்சி முறையில் ஓய்வு பெறுவதாலும் அவை முழுவதுமாகக் கலைக்கப்படாததாலும் Council நிரந்தரமானது.",
+          "source_ref": "POL-15 lesson pack, Unit 1 (Lessons 1–2), Legislative Council (Art 171)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-15-a-18",
+          "topic": "POL-15",
+          "concept": "strength",
+          "qtype": "statement",
+          "question": "Consider the following statements about the Legislative Assembly:\n1. Its members are directly elected and its normal term is 5 years.\n2. Because of the 104th Amendment (2019), the nomination of one Anglo-Indian MLA came to an end on 25 January 2020.\nWhich of the statements given above is/are correct?\n\nLegislative Assembly பற்றிய கூற்றுகளைக் கவனிக்க:\n1. அதன் உறுப்பினர்கள் நேரடியாகத் தேர்ந்தெடுக்கப்படுகின்றனர்; இயல்பான பதவிக்காலம் 5 ஆண்டுகள்.\n2. 104வது திருத்தம் (2019) காரணமாக, ஒரு Anglo-Indian MLA-வை நியமிக்கும் முறை 25 ஜனவரி 2020-ல் முடிவுக்கு வந்தது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 2,
+          "explanation": "Both statements are correct. MLAs are chosen by direct election for a 5-year term, and the nominated Anglo-Indian seat lapsed on 25 January 2020 under the 104th Amendment.\n\nஇரு கூற்றுகளும் சரி. MLA-க்கள் நேரடித் தேர்தலில் 5 ஆண்டு காலத்துக்குத் தேர்ந்தெடுக்கப்படுகின்றனர்; 104வது திருத்தத்தின் கீழ் Anglo-Indian நியமன இடம் 25 ஜனவரி 2020-ல் காலாவதியானது.",
+          "source_ref": "POL-15 lesson pack, Unit 1 (Lessons 1–2), Legislative Assembly (Art 170); POL-15 lesson pack, GV Kaksha PDF Corrections 3",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-15-a-19",
+          "topic": "POL-15",
+          "concept": "strength",
+          "qtype": "tricky",
+          "question": "Which one of the following is NOT among the fields from which the Governor nominates members to the Legislative Council?\n\nLegislative Council-க்கு Governor உறுப்பினர்களை நியமிக்கும் துறைகளில் இடம்பெறாதது எது?",
+          "options": [
+            "Co-operative Movement / கூட்டுறவு இயக்கம்",
+            "Sports / விளையாட்டு",
+            "Social Service / சமூக சேவை",
+            "Literature / இலக்கியம்"
+          ],
+          "correct": 1,
+          "explanation": "The five fields are Literature, Science, Art, Co-operative Movement and Social Service. Sports is not one of them; Co-operative Movement looks like the odd one out, but it is in the list.\n\nஐந்து துறைகள்: இலக்கியம், அறிவியல், கலை, கூட்டுறவு இயக்கம், சமூக சேவை. விளையாட்டு அவற்றில் இல்லை; கூட்டுறவு இயக்கம் பொருந்தாதது போலத் தோன்றினாலும் அது பட்டியலில் உள்ளது.",
+          "source_ref": "POL-15 lesson pack, Unit 1 (Lessons 1–2), Legislative Council (Art 171), Composition Fraction Formula (1/6 nominated by Governor)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-15-a-20",
+          "topic": "POL-15",
+          "concept": "members",
+          "qtype": "standard",
+          "question": "What is the minimum age to become a member of a State Legislative Council?\n\nமாநில Legislative Council உறுப்பினராவதற்கான குறைந்தபட்ச வயது என்ன?",
+          "options": [
+            "21 years / 21 வயது",
+            "25 years / 25 வயது",
+            "35 years / 35 வயது",
+            "30 years / 30 வயது"
+          ],
+          "correct": 3,
+          "explanation": "Under Article 173 the minimum age is 30 for the Council and 25 for the Assembly. Choosing 25 mixes up the two Houses.\n\nArticle 173 படி குறைந்தபட்ச வயது Council-க்கு 30; Assembly-க்கு 25. 25 என்று தேர்வது இரு அவைகளையும் குழப்புவதாகும்.",
+          "source_ref": "POL-15 lesson pack, Unit 1 (Lessons 1–2), Art 173; Legislative Council (Art 171)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q14"
+        },
+        {
+          "id": "POL-15-a-21",
+          "topic": "POL-15",
+          "concept": "members",
+          "qtype": "standard",
+          "question": "Who decides whether an MLA has become disqualified on a ground such as holding an office of profit?\n\nOffice of profit போன்ற காரணத்தால் ஒரு MLA தகுதி இழந்தாரா என்பதை முடிவு செய்பவர் யார்?",
+          "options": [
+            "The Governor, on the binding opinion of the Election Commission of India / Election Commission of India-வின் கட்டாயக் கருத்தின்படி Governor",
+            "The Governor, on the opinion of the State Election Commission / State Election Commission-ன் கருத்தின்படி Governor",
+            "The Speaker of the Assembly / Assembly-யின் Speaker",
+            "The High Court of the State / மாநில High Court"
+          ],
+          "correct": 0,
+          "explanation": "Under Article 192 the Governor decides, and the opinion of the Election Commission of India is binding on him. The State Election Commission has no role here, and the Speaker decides only anti-defection cases under the Tenth Schedule.\n\nArticle 192 படி Governor முடிவு செய்கிறார்; Election Commission of India-வின் கருத்து அவரைக் கட்டுப்படுத்தும். State Election Commission-க்கு இதில் பங்கு இல்லை; Speaker முடிவு செய்வது Tenth Schedule-ன் கீழான கட்சித் தாவல் வழக்குகளை மட்டுமே.",
+          "source_ref": "POL-15 lesson pack, Unit 2 & 3 (Lessons 3–5), Disqualification (Arts 191–192)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q7"
+        },
+        {
+          "id": "POL-15-a-22",
+          "topic": "POL-15",
+          "concept": "members",
+          "qtype": "statement",
+          "question": "Consider the following statements about the disqualification of members of a State Legislature:\n1. A disqualification under Article 191 is decided by the Governor according to the opinion of the Election Commission of India.\n2. A disqualification for defection under the Tenth Schedule is also decided by the Governor.\nWhich of the statements given above is/are correct?\n\nமாநில சட்டமன்ற உறுப்பினர்களின் தகுதி நீக்கம் பற்றிய கூற்றுகளைக் கவனிக்க:\n1. Article 191-ன் கீழான தகுதி நீக்கத்தை, Election Commission of India-வின் கருத்தின்படி Governor முடிவு செய்கிறார்.\n2. Tenth Schedule-ன் கீழான கட்சித் தாவல் தகுதி நீக்கத்தையும் Governor-ஏ முடிவு செய்கிறார்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct. Statement 2 is wrong: defection cases under the Tenth Schedule are decided by the presiding officer, the Speaker of the Assembly or the Chairman of the Council, not by the Governor.\n\nகூற்று 1 சரி. கூற்று 2 தவறு: Tenth Schedule-ன் கீழான கட்சித் தாவல் வழக்குகளை முடிவு செய்பவர் அவைத் தலைவர், அதாவது Assembly-யின் Speaker அல்லது Council-ன் Chairman; Governor அல்ல.",
+          "source_ref": "POL-15 lesson pack, Unit 2 & 3 (Lessons 3–5), Disqualification (Arts 191–192)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-15-a-23",
+          "topic": "POL-15",
+          "concept": "members",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): In deciding the disqualification of an MLA under Article 192, the Governor acts on the opinion of the State Election Commission.\nReason (R): The opinion of the Election Commission obtained under Article 192 is binding on the Governor.\n\nகூற்று (Assertion - A): Article 192-ன் கீழ் ஒரு MLA-வின் தகுதி நீக்கத்தை முடிவு செய்யும்போது, Governor, State Election Commission-ன் கருத்தின்படி செயல்படுகிறார்.\nகாரணம் (Reason - R): Article 192-ன் கீழ் பெறப்படும் Election Commission-ன் கருத்து Governor-ஐக் கட்டுப்படுத்தும்.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 3,
+          "explanation": "A is false: the opinion comes from the Election Commission of India, not from the State Election Commission. R is true: that opinion is binding, so the Governor has no discretion in the matter.\n\nA தவறு: கருத்தைத் தருவது Election Commission of India; State Election Commission அல்ல. R சரி: அந்தக் கருத்து கட்டுப்படுத்தக்கூடியது; எனவே இதில் Governor-க்கு விருப்புரிமை இல்லை.",
+          "source_ref": "POL-15 lesson pack, Unit 2 & 3 (Lessons 3–5), Disqualification (Arts 191–192)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-15-a-24",
+          "topic": "POL-15",
+          "concept": "members",
+          "qtype": "standard",
+          "question": "What is the quorum for a sitting of a House of a State Legislature under Article 189 clause 3?\n\nArticle 189 clause 3 படி மாநில சட்டமன்றத்தின் ஓர் அவைக் கூட்டத்துக்கான Quorum என்ன?",
+          "options": [
+            "One-tenth of the total strength, with no other condition / மொத்த பலத்தில் 1/10 மட்டும்; வேறு நிபந்தனை இல்லை",
+            "10 members or one-tenth of the total strength, whichever is less / 10 உறுப்பினர்கள் அல்லது மொத்த பலத்தில் 1/10, இதில் எது குறைவோ அது",
+            "10 members or one-tenth of the total strength, whichever is greater / 10 உறுப்பினர்கள் அல்லது மொத்த பலத்தில் 1/10, இதில் எது அதிகமோ அது",
+            "One-third of the total strength / மொத்த பலத்தில் 1/3"
+          ],
+          "correct": 2,
+          "explanation": "The quorum is 10 members or one-tenth of the total strength, whichever is greater. A bare one-tenth is the rule for Parliament; the State rule adds a floor of 10 members.\n\nQuorum என்பது 10 உறுப்பினர்கள் அல்லது மொத்த பலத்தில் 1/10, இதில் எது அதிகமோ அது. வெறும் 1/10 என்பது Parliament-க்கான விதி; மாநில விதியில் 10 உறுப்பினர்கள் என்ற குறைந்தபட்ச வரம்பு கூடுதலாக உள்ளது.",
+          "source_ref": "POL-15 lesson pack, Unit 2 & 3 (Lessons 3–5), Quorum (Art 189(3))",
+          "label": "practice",
+          "origin": "rewritten:LP-Q8"
+        },
+        {
+          "id": "POL-15-a-25",
+          "topic": "POL-15",
+          "concept": "members",
+          "qtype": "application",
+          "question": "A State Legislative Assembly has 60 members. How many members must be present to form the quorum?\n\nஒரு மாநில Legislative Assembly-யில் 60 உறுப்பினர்கள் உள்ளனர். Quorum அமைய எத்தனை உறுப்பினர்கள் இருக்க வேண்டும்?",
+          "options": [
+            "6",
+            "10",
+            "20",
+            "30"
+          ],
+          "correct": 1,
+          "explanation": "One-tenth of 60 is 6, which is less than 10. The rule takes whichever is greater, so the quorum is 10. Answering 6 applies the Parliament rule of a plain one-tenth.\n\n60-ல் 1/10 என்பது 6; இது 10-ஐ விடக் குறைவு. எது அதிகமோ அதையே விதி எடுக்கும்; எனவே Quorum 10. 6 என்று விடையளிப்பது Parliament-ன் வெறும் 1/10 விதியைப் பயன்படுத்துவதாகும்.",
+          "source_ref": "POL-15 lesson pack, Unit 2 & 3 (Lessons 3–5), Quorum (Art 189(3))",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-15-a-26",
+          "topic": "POL-15",
+          "concept": "members",
+          "qtype": "standard",
+          "question": "Which Article gives the Advocate General of a State the right to speak in the State Legislature?\n\nமாநில Advocate General-க்கு மாநில சட்டமன்றத்தில் பேசும் உரிமையைத் தரும் Article எது?",
+          "options": [
+            "Article 88",
+            "Article 169",
+            "Article 189",
+            "Article 177"
+          ],
+          "correct": 3,
+          "explanation": "Article 177 gives the Advocate General the right to speak and take part in the proceedings of the State Legislature. Article 88 is its mirror at the Union level, for the Attorney General in Parliament.\n\nArticle 177, Advocate General-க்கு மாநில சட்டமன்ற நடவடிக்கைகளில் பேசவும் பங்கேற்கவும் உரிமை தருகிறது. Article 88 என்பது மத்திய அளவில் அதன் இணை; Parliament-ல் Attorney General-க்கானது.",
+          "source_ref": "POL-15 lesson pack, Unit 2 & 3 (Lessons 3–5), Advocate General of State (Art 177)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q13"
+        },
+        {
+          "id": "POL-15-a-27",
+          "topic": "POL-15",
+          "concept": "members",
+          "qtype": "tricky",
+          "question": "Which statement correctly describes the position of the Advocate General in the State Legislature?\n\nமாநில சட்டமன்றத்தில் Advocate General-ன் நிலையைச் சரியாக விவரிக்கும் கூற்று எது?",
+          "options": [
+            "He may speak and vote in both Houses / இரு அவைகளிலும் பேசலாம், வாக்களிக்கலாம்",
+            "He may speak and take part in the proceedings, but has no right to vote / நடவடிக்கைகளில் பேசலாம், பங்கேற்கலாம்; ஆனால் வாக்குரிமை இல்லை",
+            "He may attend only when summoned by the Governor / Governor அழைக்கும்போது மட்டும் வரலாம்",
+            "He may vote, but may not speak / வாக்களிக்கலாம்; ஆனால் பேச முடியாது"
+          ],
+          "correct": 1,
+          "explanation": "The Advocate General can speak and take part in the proceedings of the Legislature and its committees, but without the right to vote. He is not a member of either House, so \"speak and vote\" goes too far.\n\nAdvocate General சட்டமன்றத்திலும் அதன் குழுக்களிலும் பேசலாம், பங்கேற்கலாம்; ஆனால் வாக்குரிமை இல்லை. அவர் எந்த அவையின் உறுப்பினரும் அல்ல; எனவே \"பேசலாம், வாக்களிக்கலாம்\" என்பது மிகை.",
+          "source_ref": "POL-15 lesson pack, Unit 2 & 3 (Lessons 3–5), Advocate General of State (Art 177)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-15-a-28",
+          "topic": "POL-15",
+          "concept": "sessions",
+          "qtype": "standard",
+          "question": "Under Article 174, what is the maximum gap allowed between two sessions of a State Legislature?\n\nArticle 174 படி மாநில சட்டமன்றத்தின் இரு கூட்டத்தொடர்களுக்கு இடையே அனுமதிக்கப்படும் அதிகபட்ச இடைவெளி எவ்வளவு?",
+          "options": [
+            "3 months / 3 மாதம்",
+            "4 months / 4 மாதம்",
+            "6 months / 6 மாதம்",
+            "1 year / 1 ஆண்டு"
+          ],
+          "correct": 2,
+          "explanation": "The gap between two sessions cannot exceed 6 months. The figure 4 months belongs elsewhere in this lesson: it is the total delay a Council can cause to an ordinary Bill.\n\nஇரு கூட்டத்தொடர்களுக்கு இடையிலான இடைவெளி 6 மாதத்தைத் தாண்டக் கூடாது. 4 மாதம் என்பது இதே பாடத்தின் வேறு இடத்துக்குரியது: சாதாரண மசோதாவை Council தாமதிக்கக்கூடிய மொத்த காலம்.",
+          "source_ref": "POL-15 lesson pack, Unit 2 & 3 (Lessons 3–5), Sessions (Art 174)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-15-a-29",
+          "topic": "POL-15",
+          "concept": "sessions",
+          "qtype": "statement",
+          "question": "Consider the following statements about Article 174:\n1. The Governor summons and prorogues the State Legislature.\n2. The Speaker dissolves the Legislative Assembly.\nWhich of the statements given above is/are correct?\n\nArticle 174 பற்றிய கூற்றுகளைக் கவனிக்க:\n1. மாநில சட்டமன்றத்தைக் கூட்டுவதும் (summon) முடித்து வைப்பதும் (prorogue) Governor.\n2. Legislative Assembly-யைக் கலைப்பவர் (dissolve) Speaker.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct. Statement 2 is wrong: the power to dissolve the Assembly also belongs to the Governor under Article 174, not to the Speaker.\n\nகூற்று 1 சரி. கூற்று 2 தவறு: Article 174 படி Assembly-யைக் கலைக்கும் அதிகாரமும் Governor-க்கே உரியது; Speaker-க்கு அல்ல.",
+          "source_ref": "POL-15 lesson pack, Unit 2 & 3 (Lessons 3–5), Sessions (Art 174)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-15-a-30",
+          "topic": "POL-15",
+          "concept": "bills",
+          "qtype": "tricky",
+          "question": "The Legislative Assembly and the Legislative Council of a State disagree on an ordinary Bill. How is the deadlock resolved?\n\nஒரு சாதாரண மசோதா மீது மாநிலத்தின் Legislative Assembly-க்கும் Legislative Council-க்கும் கருத்து வேறுபாடு. இந்த முடக்கம் எவ்வாறு தீர்க்கப்படுகிறது?",
+          "options": [
+            "The Governor summons a joint sitting of the two Houses / Governor இரு அவைகளின் Joint Sitting-ஐக் கூட்டுவார்",
+            "The Bill is referred to the President / மசோதா President-க்கு அனுப்பப்படும்",
+            "There is no joint sitting; the Assembly prevails after the Council's delay of at most 4 months / Joint Sitting இல்லை; Council-ன் அதிகபட்ச 4 மாதத் தாமதத்துக்குப் பின் Assembly-யின் முடிவே நிற்கும்",
+            "The Bill lapses at once / மசோதா உடனே காலாவதியாகும்"
+          ],
+          "correct": 2,
+          "explanation": "The Constitution provides no joint sitting for a State Legislature. Under Article 197 the Council can only delay the Bill, 3 months the first time and 1 month the second, after which it is deemed passed. A joint sitting exists only for Parliament, under Article 108.\n\nமாநில சட்டமன்றத்துக்கு Joint Sitting என்ற ஏற்பாடே அரசியலமைப்பில் இல்லை. Article 197 படி Council மசோதாவைத் தாமதிக்க மட்டுமே முடியும்: முதல் முறை 3 மாதம், இரண்டாம் முறை 1 மாதம்; அதன் பின் அது நிறைவேறியதாகக் கருதப்படும். Joint Sitting இருப்பது Parliament-க்கு மட்டும், Article 108-ன் கீழ்.",
+          "source_ref": "POL-15 lesson pack, Unit 2 & 3 (Lessons 6–7), NO JOINT SITTING IN STATE LEGISLATURE; Art 197",
+          "label": "practice",
+          "origin": "rewritten:LP-Q6"
+        },
+        {
+          "id": "POL-15-a-31",
+          "topic": "POL-15",
+          "concept": "bills",
+          "qtype": "standard",
+          "question": "When an ordinary Bill passed by the Assembly reaches the Legislative Council for the first time, for how long at most can the Council hold it?\n\nAssembly நிறைவேற்றிய சாதாரண மசோதா முதல் முறையாக Legislative Council-க்கு வரும்போது, Council அதை அதிகபட்சம் எவ்வளவு காலம் வைத்திருக்கலாம்?",
+          "options": [
+            "14 days / 14 நாட்கள்",
+            "1 month / 1 மாதம்",
+            "6 months / 6 மாதம்",
+            "3 months / 3 மாதம்"
+          ],
+          "correct": 3,
+          "explanation": "The first time, the Council can hold an ordinary Bill for a maximum of 3 months. One month is the limit the second time, and 14 days is the limit for a Money Bill.\n\nமுதல் முறை, Council சாதாரண மசோதாவை அதிகபட்சம் 3 மாதம் வைத்திருக்கலாம். 1 மாதம் என்பது இரண்டாம் முறைக்கான வரம்பு; 14 நாட்கள் என்பது Money Bill-க்கான வரம்பு.",
+          "source_ref": "POL-15 lesson pack, Unit 2 & 3 (Lessons 6–7), Maximum Delay Power of Legislative Council (Art 197)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-15-a-32",
+          "topic": "POL-15",
+          "concept": "bills",
+          "qtype": "application",
+          "question": "The Council held an ordinary Bill for 3 months. The Assembly has now passed it again and sent it to the Council a second time. For how long more can the Council delay it?\n\nஒரு சாதாரண மசோதாவை Council 3 மாதம் வைத்திருந்தது. Assembly அதை மீண்டும் நிறைவேற்றி இரண்டாம் முறையாக Council-க்கு அனுப்பியுள்ளது. Council இன்னும் எவ்வளவு காலம் தாமதிக்கலாம்?",
+          "options": [
+            "At most 1 month / அதிகபட்சம் 1 மாதம்",
+            "At most 3 months again / மீண்டும் அதிகபட்சம் 3 மாதம்",
+            "At most 14 days / அதிகபட்சம் 14 நாட்கள்",
+            "Without any time limit / கால வரம்பே இல்லாமல்"
+          ],
+          "correct": 0,
+          "explanation": "The second time the Council can delay the Bill by only 1 month; after that it is deemed to have been passed by both Houses. So the total delay is 3 + 1 = 4 months, not 3 + 3.\n\nஇரண்டாம் முறை Council மசோதாவை 1 மாதம் மட்டுமே தாமதிக்கலாம்; அதன் பின் இரு அவைகளும் நிறைவேற்றியதாகக் கருதப்படும். ஆக மொத்தத் தாமதம் 3 + 1 = 4 மாதம்; 3 + 3 அல்ல.",
+          "source_ref": "POL-15 lesson pack, Unit 2 & 3 (Lessons 6–7), Maximum Delay Power of Legislative Council (Art 197)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-15-a-33",
+          "topic": "POL-15",
+          "concept": "bills",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): A deadlock between the two Houses of a State Legislature over an ordinary Bill is not resolved by a joint sitting.\nReason (R): Article 108 provides for a joint sitting of the Legislative Assembly and the Legislative Council.\n\nகூற்று (Assertion - A): மாநில சட்டமன்றத்தின் இரு அவைகளுக்கு இடையே சாதாரண மசோதா மீதான முடக்கம் Joint Sitting மூலம் தீர்க்கப்படுவதில்லை.\nகாரணம் (Reason - R): Article 108, Legislative Assembly மற்றும் Legislative Council-ன் Joint Sitting-க்கு வழி செய்கிறது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 2,
+          "explanation": "A is true: there is no joint sitting in a State Legislature. R is false: Article 108 provides for a joint sitting of the two Houses of Parliament, not of a State Legislature.\n\nA சரி: மாநில சட்டமன்றத்தில் Joint Sitting இல்லை. R தவறு: Article 108 வழி செய்வது Parliament-ன் இரு அவைகளின் Joint Sitting-க்கு; மாநில சட்டமன்றத்துக்கு அல்ல.",
+          "source_ref": "POL-15 lesson pack, Unit 2 & 3 (Lessons 6–7), NO JOINT SITTING IN STATE LEGISLATURE",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-15-a-34",
+          "topic": "POL-15",
+          "concept": "bills",
+          "qtype": "standard",
+          "question": "For how long at most can the Legislative Council keep a State Money Bill?\n\nமாநில Money Bill-ஐ Legislative Council அதிகபட்சம் எவ்வளவு காலம் வைத்திருக்கலாம்?",
+          "options": [
+            "7 days / 7 நாட்கள்",
+            "14 days / 14 நாட்கள்",
+            "1 month / 1 மாதம்",
+            "3 months / 3 மாதம்"
+          ],
+          "correct": 1,
+          "explanation": "The Council can delay a Money Bill for a maximum of 14 days and can neither amend nor reject it. The periods of 1 month and 3 months apply to ordinary Bills.\n\nCouncil ஒரு Money Bill-ஐ அதிகபட்சம் 14 நாட்கள் தாமதிக்கலாம்; அதைத் திருத்தவோ நிராகரிக்கவோ முடியாது. 1 மாதம், 3 மாதம் ஆகியவை சாதாரண மசோதாக்களுக்கான காலங்கள்.",
+          "source_ref": "POL-15 lesson pack, Unit 2 & 3 (Lessons 6–7), State Money Bill (Arts 198–199)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q10"
+        },
+        {
+          "id": "POL-15-a-35",
+          "topic": "POL-15",
+          "concept": "bills",
+          "qtype": "statement",
+          "question": "Consider the following statements about a State Money Bill:\n1. It can be introduced only in the Legislative Assembly, with the recommendation of the Governor.\n2. The certification of the Speaker that a Bill is a Money Bill is final.\n3. The Legislative Council can reject it.\nWhich of the statements given above is/are correct?\n\nமாநில Money Bill பற்றிய கூற்றுகளைக் கவனிக்க:\n1. அதை Governor-ன் பரிந்துரையுடன் Legislative Assembly-யில் மட்டுமே அறிமுகப்படுத்த முடியும்.\n2. ஒரு மசோதா Money Bill என்பதற்கு Speaker அளிக்கும் சான்றே இறுதியானது.\n3. Legislative Council அதை நிராகரிக்கலாம்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 3 only / 1, 3 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்",
+            "1 and 2 only / 1, 2 மட்டும்"
+          ],
+          "correct": 3,
+          "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: the Council cannot amend or reject a Money Bill; it can only keep it for up to 14 days.\n\nகூற்றுகள் 1, 2 சரி. கூற்று 3 தவறு: Council ஒரு Money Bill-ஐத் திருத்தவோ நிராகரிக்கவோ முடியாது; அதிகபட்சம் 14 நாட்கள் வைத்திருக்க மட்டுமே முடியும்.",
+          "source_ref": "POL-15 lesson pack, Unit 2 & 3 (Lessons 6–7), State Money Bill (Arts 198–199)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-15-a-36",
+          "topic": "POL-15",
+          "concept": "bills",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The Legislative Council can delay a State Money Bill for a maximum of 14 days only.\nReason (R): An ordinary Bill can be delayed by the Legislative Council for a total of 4 months at most.\n\nகூற்று (Assertion - A): Legislative Council ஒரு மாநில Money Bill-ஐ அதிகபட்சம் 14 நாட்கள் மட்டுமே தாமதிக்க முடியும்.\nகாரணம் (Reason - R): சாதாரண மசோதாவை Legislative Council மொத்தம் அதிகபட்சம் 4 மாதம் தாமதிக்கலாம்.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both are true: 14 days is the limit for a Money Bill and 3 + 1 = 4 months is the limit for an ordinary Bill. But they are two separate rules for two kinds of Bills; the 4-month rule does not explain the 14-day rule.\n\nஇரண்டும் சரி: Money Bill-க்கான வரம்பு 14 நாட்கள்; சாதாரண மசோதாவுக்கான வரம்பு 3 + 1 = 4 மாதம். ஆனால் இவை இரு வகை மசோதாக்களுக்கான தனித்தனி விதிகள்; 4 மாத விதி 14 நாள் விதியை விளக்குவதில்லை.",
+          "source_ref": "POL-15 lesson pack, Unit 2 & 3 (Lessons 6–7), Art 197; State Money Bill (Arts 198–199)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-15-a-37",
+          "topic": "POL-15",
+          "concept": "bills",
+          "qtype": "conceptual",
+          "question": "Why is the Legislative Council described as only a delaying and revisory chamber, much weaker than the Rajya Sabha?\n\nLegislative Council, Rajya Sabha-வை விட மிகவும் பலவீனமான, வெறும் தாமதிக்கும் மற்றும் மறுபரிசீலனை அவை (delaying and revisory chamber) என்று ஏன் விவரிக்கப்படுகிறது?",
+          "options": [
+            "Because all its members are nominated by the Governor / அதன் அனைத்து உறுப்பினர்களையும் Governor நியமிப்பதால்",
+            "Because it cannot discuss ordinary Bills at all / சாதாரண மசோதாக்களை அது விவாதிக்கவே முடியாது என்பதால்",
+            "Because it is dissolved along with the Assembly every 5 years / ஒவ்வொரு 5 ஆண்டும் Assembly-யுடன் அதுவும் கலைக்கப்படுவதால்",
+            "Because it can only delay an ordinary Bill for 4 months in all, and there is no joint sitting to give it an equal say / சாதாரண மசோதாவை மொத்தம் 4 மாதம் தாமதிக்க மட்டுமே முடியும்; சம பங்கு தரும் Joint Sitting-உம் இல்லை என்பதால்"
+          ],
+          "correct": 3,
+          "explanation": "On an ordinary Bill the Council can only cause a delay of 3 + 1 = 4 months; then the Bill is deemed passed, and there is no joint sitting. It is not a wholly nominated House (five-sixths are elected), and it is a permanent House that is not dissolved.\n\nசாதாரண மசோதாவில் Council 3 + 1 = 4 மாதத் தாமதம் மட்டுமே ஏற்படுத்த முடியும்; பின் மசோதா நிறைவேறியதாகக் கருதப்படும்; Joint Sitting-உம் இல்லை. அது முழுவதும் நியமன அவை அல்ல (5/6 தேர்ந்தெடுக்கப்படுகின்றனர்); கலைக்கப்படாத நிரந்தர அவையும் கூட.",
+          "source_ref": "POL-15 lesson pack, Unit 2 & 3 (Lessons 6–7), Maximum Delay Power of Legislative Council (Art 197)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-15-a-38",
+          "topic": "POL-15",
+          "concept": "budget",
+          "qtype": "standard",
+          "question": "Under which Article is the Annual Financial Statement (Budget) of a State laid before the State Legislature?\n\nமாநிலத்தின் Annual Financial Statement (Budget) எந்த Article-ன் கீழ் மாநில சட்டமன்றத்தில் வைக்கப்படுகிறது?",
+          "options": [
+            "Article 202",
+            "Article 112",
+            "Article 199",
+            "Article 212"
+          ],
+          "correct": 0,
+          "explanation": "The State Budget is laid under Article 202. Article 112 is the corresponding Article for the Union Budget, and Article 199 defines a State Money Bill.\n\nமாநில Budget, Article 202-ன் கீழ் வைக்கப்படுகிறது. Article 112 என்பது மத்திய Budget-க்கான இணையான Article; Article 199 மாநில Money Bill-ஐ வரையறுக்கிறது.",
+          "source_ref": "POL-15 lesson pack, Unit 2 & 3 (Lessons 6–7), State Budget (Art 202)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q15"
+        },
+        {
+          "id": "POL-15-a-39",
+          "topic": "POL-15",
+          "concept": "budget",
+          "qtype": "statement",
+          "question": "Consider the following statements about the State Budget:\n1. The Demands for Grants are voted in both the Legislative Assembly and the Legislative Council.\n2. The Annual Financial Statement is caused to be laid before the Legislature by the Governor.\nWhich of the statements given above is/are correct?\n\nமாநில Budget பற்றிய கூற்றுகளைக் கவனிக்க:\n1. Demands for Grants மீது Legislative Assembly, Legislative Council இரண்டிலும் வாக்கெடுப்பு நடக்கும்.\n2. Annual Financial Statement-ஐ சட்டமன்றத்தில் வைக்கச் செய்பவர் Governor.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 1,
+          "explanation": "Statement 1 is wrong: the Demands for Grants are voted only by the Legislative Assembly; the Council has no vote on them. Statement 2 is correct under Article 202.\n\nகூற்று 1 தவறு: Demands for Grants மீது வாக்களிப்பது Legislative Assembly மட்டுமே; Council-க்கு அதில் வாக்கு இல்லை. கூற்று 2, Article 202 படி சரி.",
+          "source_ref": "POL-15 lesson pack, Unit 2 & 3 (Lessons 6–7), State Budget (Art 202)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-15-a-40",
+          "topic": "POL-15",
+          "concept": "budget",
+          "qtype": "standard",
+          "question": "Which Article bars the courts from inquiring into the proceedings of a State Legislature?\n\nமாநில சட்டமன்ற நடவடிக்கைகளை நீதிமன்றங்கள் விசாரிப்பதைத் தடுக்கும் Article எது?",
+          "options": [
+            "Article 169",
+            "Article 192",
+            "Article 212",
+            "Article 202"
+          ],
+          "correct": 2,
+          "explanation": "Article 212 bars the courts from inquiring into the proceedings of the State Legislature. Article 202, the nearest number in this lesson, deals with the State Budget.\n\nArticle 212, மாநில சட்டமன்ற நடவடிக்கைகளை நீதிமன்றங்கள் விசாரிப்பதைத் தடுக்கிறது. இப்பாடத்தில் அதற்கு அருகிலுள்ள எண்ணான Article 202 மாநில Budget பற்றியது.",
+          "source_ref": "POL-15 lesson pack, Unit 2 & 3 (Lessons 6–7), State Budget (Arts 202–212), Art 212",
+          "label": "practice",
+          "origin": "new"
+        }
+      ]
+    }
+  ]
+}

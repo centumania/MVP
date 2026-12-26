@@ -1,0 +1,740 @@
+{
+  "code": "POL-14",
+  "title": "Chief Minister",
+  "paper": "p2",
+  "language": "ta",
+  "video_file": "POL-14-Chief-Minister-Masterclass-V2-1080p.mp4",
+  "video_seconds": 1662,
+  "parts": [
+    {
+      "key": "POL-14-a",
+      "title": "முதலமைச்சர் (Chief Minister) மற்றும் மாநில அமைச்சரவை (State Council of Ministers): Articles 163, 164, 166, 167; 91வது, 94வது திருத்தங்கள்",
+      "start_s": 0,
+      "end_s": 1662,
+      "concepts": [
+        {
+          "key": "appointment",
+          "title": "+89 shortcut, Article 164(1) நியமனம், MLC-யும் Chief Minister ஆகலாம், 6 மாத விதி (S. R. Chaudhuri 2001)",
+          "start_s": 0,
+          "end_s": 231
+        },
+        {
+          "key": "oath_resignation",
+          "title": "வயது (25 / 30), Oath, ராஜினாமா யாரிடம், Chief Minister விலகினால் அமைச்சரவை கலைதல்",
+          "start_s": 231,
+          "end_s": 408
+        },
+        {
+          "key": "amendments",
+          "title": "91வது திருத்தம் (15% உச்சவரம்பு, குறைந்தபட்சம் 12, Delhi 10%) மற்றும் 94வது திருத்தம் (Tribal Welfare Minister)",
+          "start_s": 408,
+          "end_s": 638
+        },
+        {
+          "key": "responsibility",
+          "title": "Article 163 (aid and advice, discretion) மற்றும் Article 164(2) Collective Responsibility",
+          "start_s": 638,
+          "end_s": 844
+        },
+        {
+          "key": "duties_federal",
+          "title": "Article 166, Article 167 (Chief Minister-ன் 3 கடமைகள்), Inter-State Council, NITI Aayog, Zonal Councils",
+          "start_s": 844,
+          "end_s": 1082
+        },
+        {
+          "key": "traps",
+          "title": "Statement கேள்விப் பொறிகள்: Delhi, Bihar, Zonal Council, 6 மாத விதி",
+          "start_s": 1302,
+          "end_s": 1467
+        }
+      ],
+      "questions": [
+        {
+          "id": "POL-14-a-01",
+          "topic": "POL-14",
+          "concept": "appointment",
+          "qtype": "statement",
+          "question": "Consider the following statements about Article 164(1):\n1. The Chief Minister is appointed by the Governor.\n2. The other Ministers are appointed by the Chief Minister.\nWhich of the statements given above is/are correct?\n\nArticle 164(1) பற்றிய கூற்றுகளைக் கவனிக்க:\n1. Chief Minister-ஐ ஆளுநர் (Governor) நியமிக்கிறார்.\n2. மற்ற அமைச்சர்களை Chief Minister நியமிக்கிறார்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct. Statement 2 is wrong: the other Ministers are also appointed by the Governor, on the advice of the Chief Minister. The Chief Minister advises; the Governor appoints.\n\nகூற்று 1 சரி. கூற்று 2 தவறு: மற்ற அமைச்சர்களையும் நியமிப்பவர் ஆளுநரே; Chief Minister-ன் ஆலோசனையின் பேரில். Chief Minister ஆலோசனை தருகிறார்; ஆளுநர் நியமிக்கிறார்.",
+          "source_ref": "POL-14 lesson pack, Lesson 1 (POL-14-L01), Art 164, Appointment (164(1))",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-14-a-02",
+          "topic": "POL-14",
+          "concept": "appointment",
+          "qtype": "standard",
+          "question": "By the \"+89\" shortcut, Article 75 of the Union (appointment of the Prime Minister and Ministers) corresponds to which Article for the States?\n\n\"+89\" shortcut படி, மத்திய அரசின் Article 75 (Prime Minister, அமைச்சர்கள் நியமனம்) மாநிலங்களுக்கான எந்த Article-க்கு இணையானது?",
+          "options": [
+            "Article 163 / Article 163",
+            "Article 164 / Article 164",
+            "Article 166 / Article 166",
+            "Article 167 / Article 167"
+          ],
+          "correct": 1,
+          "explanation": "75 + 89 = 164: Article 164 deals with the appointment of the Chief Minister and Ministers. Article 163 pairs with Article 74 (aid and advice), 166 with 77 and 167 with 78.\n\n75 + 89 = 164: Article 164, Chief Minister மற்றும் அமைச்சர்கள் நியமனம் பற்றியது. Article 163, Article 74-க்கு இணை (aid and advice); 166, 77-க்கு இணை; 167, 78-க்கு இணை.",
+          "source_ref": "POL-14 lesson pack, Union vs State Parallel Article Map",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-14-a-03",
+          "topic": "POL-14",
+          "concept": "appointment",
+          "qtype": "application",
+          "question": "A party leader who is not a member of either House of the State Legislature is appointed Chief Minister. For how long can she hold office without becoming a member?\n\nமாநிலச் சட்டமன்றத்தின் எந்த அவையிலும் உறுப்பினர் அல்லாத ஒரு கட்சித் தலைவர் Chief Minister ஆக நியமிக்கப்படுகிறார். உறுப்பினராகாமல் அவர் எவ்வளவு காலம் பதவியில் இருக்க முடியும்?",
+          "options": [
+            "She cannot be appointed at all / அவரை நியமிக்கவே முடியாது",
+            "Three consecutive months / தொடர்ச்சியாக 3 மாதங்கள்",
+            "Six consecutive months / தொடர்ச்சியாக 6 மாதங்கள்",
+            "One year / 1 ஆண்டு"
+          ],
+          "correct": 2,
+          "explanation": "Under Article 164(4) a person who is not a member of the State Legislature can be Chief Minister or a Minister for a maximum of six consecutive months. So the appointment is valid, but only for that period.\n\nArticle 164(4) படி, மாநிலச் சட்டமன்ற உறுப்பினர் அல்லாத ஒருவர் அதிகபட்சம் தொடர்ச்சியாக 6 மாதங்கள் Chief Minister ஆகவோ அமைச்சராகவோ இருக்கலாம். எனவே நியமனம் செல்லும்; ஆனால் அக்காலத்துக்கு மட்டுமே.",
+          "source_ref": "POL-14 lesson pack, Lesson 1 (POL-14-L01), Art 164, 6-Month Non-Member Rule (164(4))",
+          "label": "practice",
+          "origin": "rewritten:LP-Q8"
+        },
+        {
+          "id": "POL-14-a-04",
+          "topic": "POL-14",
+          "concept": "appointment",
+          "qtype": "conceptual",
+          "question": "What did the Supreme Court hold in S. R. Chaudhuri v. State of Punjab (2001)?\n\nS. R. Chaudhuri v. State of Punjab (2001) வழக்கில் Supreme Court என்ன தீர்ப்பளித்தது?",
+          "options": [
+            "A non-legislator can never be appointed a Minister / சட்டமன்ற உறுப்பினர் அல்லாதவரை ஒருபோதும் அமைச்சராக நியமிக்க முடியாது",
+            "A non-legislator Minister cannot be reappointed for another six months without getting elected / சட்டமன்ற உறுப்பினர் அல்லாத அமைச்சரை, தேர்தலில் வெல்லாமல் மேலும் 6 மாதங்களுக்கு மீண்டும் நியமிக்க முடியாது",
+            "The six-month period can be extended by the Governor / 6 மாத காலத்தை ஆளுநர் நீட்டிக்கலாம்",
+            "The six-month rule applies only to the Chief Minister / 6 மாத விதி Chief Minister-க்கு மட்டுமே பொருந்தும்"
+          ],
+          "correct": 1,
+          "explanation": "The Court closed the back door of resigning at the end of six months and being appointed again without winning an election. It did not abolish the six-month rule itself, which remains in Article 164(4).\n\n6 மாதம் முடிந்ததும் ராஜினாமா செய்து, தேர்தலில் வெல்லாமலேயே மீண்டும் நியமனம் பெறும் குறுக்கு வழியை நீதிமன்றம் அடைத்தது. 6 மாத விதியையே அது நீக்கவில்லை; அது Article 164(4)-ல் தொடர்கிறது.",
+          "source_ref": "POL-14 lesson pack, Lesson 1 (POL-14-L01), Art 164, 6-Month Non-Member Rule (S. R. Chaudhuri 2001)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q9"
+        },
+        {
+          "id": "POL-14-a-05",
+          "topic": "POL-14",
+          "concept": "appointment",
+          "qtype": "tricky",
+          "question": "In a State with a Legislative Council, the Chief Minister can be a member of:\n\nLegislative Council உள்ள மாநிலத்தில், Chief Minister எந்த அவையின் உறுப்பினராக இருக்கலாம்?",
+          "options": [
+            "The Legislative Assembly only / Legislative Assembly மட்டும்",
+            "The Legislative Council only / Legislative Council மட்டும்",
+            "Both Houses at the same time / ஒரே நேரத்தில் இரு அவைகளும்",
+            "Either the Legislative Assembly or the Legislative Council / Legislative Assembly அல்லது Legislative Council, எதுவாயினும்"
+          ],
+          "correct": 3,
+          "explanation": "The Chief Minister may belong to either House. \"Assembly only\" feels right because the Ministry is responsible to the Assembly, but responsibility to the Assembly and membership of it are two different things.\n\nChief Minister எந்த அவையின் உறுப்பினராகவும் இருக்கலாம். அமைச்சரவை Assembly-க்குப் பொறுப்பு என்பதால் \"Assembly மட்டும்\" சரி போலத் தோன்றும்; ஆனால் Assembly-க்குப் பொறுப்பாக இருப்பதும் அதில் உறுப்பினராக இருப்பதும் வெவ்வேறு.",
+          "source_ref": "POL-14 lesson pack, Lesson 1 (POL-14-L01), Art 164, House Membership",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-14-a-06",
+          "topic": "POL-14",
+          "concept": "appointment",
+          "qtype": "standard",
+          "question": "Which two Chief Ministers of Madras are given in the lesson as examples of Chief Ministers who were members of the Legislative Council?\n\nLegislative Council உறுப்பினராக இருந்து Chief Minister ஆனவர்களுக்கு எடுத்துக்காட்டாகப் பாடம் கூறும் இரு Madras Chief Ministers யார்?",
+          "options": [
+            "C. Rajagopalachari and C. N. Annadurai / C. ராஜகோபாலாச்சாரி, C. N. அண்ணாதுரை",
+            "K. Kamaraj and C. N. Annadurai / K. காமராஜர், C. N. அண்ணாதுரை",
+            "C. Rajagopalachari and K. Kamaraj / C. ராஜகோபாலாச்சாரி, K. காமராஜர்",
+            "K. Kamaraj and M. G. Ramachandran / K. காமராஜர், M. G. ராமச்சந்திரன்"
+          ],
+          "correct": 0,
+          "explanation": "C. Rajagopalachari and C. N. Annadurai were members of the Madras Legislative Council when they were Chief Minister. They are the Tamil Nadu examples of the rule that a Chief Minister may come from either House.\n\nC. ராஜகோபாலாச்சாரி, C. N. அண்ணாதுரை இருவரும் Chief Minister ஆக இருந்தபோது Madras Legislative Council உறுப்பினர்கள். Chief Minister எந்த அவையிலிருந்தும் வரலாம் என்ற விதிக்குத் தமிழ்நாட்டு எடுத்துக்காட்டுகள் இவர்களே.",
+          "source_ref": "POL-14 lesson pack, Lesson 1 (POL-14-L01), Art 164, House Membership",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-14-a-07",
+          "topic": "POL-14",
+          "concept": "appointment",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): A person who is not a member of the State Legislature can be appointed Chief Minister.\nReason (R): Article 164(4) allows a non-member to be a Minister for up to six consecutive months.\n\nகூற்று (Assertion - A): மாநிலச் சட்டமன்ற உறுப்பினர் அல்லாத ஒருவரை Chief Minister ஆக நியமிக்கலாம்.\nகாரணம் (Reason - R): உறுப்பினர் அல்லாதவர் தொடர்ச்சியாக 6 மாதங்கள் வரை அமைச்சராக இருக்க Article 164(4) அனுமதிக்கிறது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true, and the second is exactly why the first is possible: the six-month window in Article 164(4) is what permits a non-member to be appointed.\n\nஇரண்டும் சரி; இரண்டாவதே முதலாவது சாத்தியமாவதற்கான காரணம்: Article 164(4)-ன் 6 மாத அவகாசமே உறுப்பினர் அல்லாதவரை நியமிக்க அனுமதிக்கிறது.",
+          "source_ref": "POL-14 lesson pack, Lesson 1 (POL-14-L01), Art 164, 6-Month Non-Member Rule (164(4))",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-14-a-08",
+          "topic": "POL-14",
+          "concept": "oath_resignation",
+          "qtype": "standard",
+          "question": "To whom does a Chief Minister submit his resignation?\n\nChief Minister தன் ராஜினாமாவை யாரிடம் அளிக்கிறார்?",
+          "options": [
+            "The President / President",
+            "The Speaker of the Legislative Assembly / Legislative Assembly Speaker",
+            "The Governor / ஆளுநர் (Governor)",
+            "The Chief Justice of the High Court / High Court Chief Justice"
+          ],
+          "correct": 2,
+          "explanation": "The Chief Minister resigns to the Governor. \"President\" is an error printed in some old notes; the President receives the resignation of a Governor, not of a Chief Minister.\n\nChief Minister, ஆளுநரிடம் ராஜினாமா அளிக்கிறார். \"President\" என்பது சில பழைய குறிப்புகளில் அச்சான தவறு; President பெறுவது ஆளுநரின் ராஜினாமாவை; Chief Minister-உடையதை அல்ல.",
+          "source_ref": "POL-14 lesson pack, GV Kaksha PDF Critical Error Correction (PDF p. 74)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q1"
+        },
+        {
+          "id": "POL-14-a-09",
+          "topic": "POL-14",
+          "concept": "oath_resignation",
+          "qtype": "standard",
+          "question": "Who administers the oaths of office and secrecy to the Chief Minister?\n\nChief Minister-க்குப் பதவிப்பிரமாணமும் (oath of office) ரகசியக் காப்புப் பிரமாணமும் (oath of secrecy) செய்து வைப்பவர் யார்?",
+          "options": [
+            "The Chief Justice of the High Court / High Court Chief Justice",
+            "The Governor / ஆளுநர் (Governor)",
+            "The President / President",
+            "The Speaker of the Legislative Assembly / Legislative Assembly Speaker"
+          ],
+          "correct": 1,
+          "explanation": "The Governor swears in the Chief Minister. The Chief Justice of the High Court is the tempting choice because he administers the oath to the Governor himself.\n\nChief Minister-க்கு ஆளுநர் பதவிப்பிரமாணம் செய்து வைக்கிறார். High Court Chief Justice ஆளுநருக்குப் பதவிப்பிரமாணம் செய்து வைப்பவர் என்பதால் அவர் ஏமாற்றும் விடையாகத் தோன்றுவார்.",
+          "source_ref": "POL-14 lesson pack, GV Kaksha PDF Critical Error Correction (appointed by, sworn in by, resigns to the Governor); POL-14 lesson pack, Practice Assessment Bank Q6",
+          "label": "practice",
+          "origin": "rewritten:LP-Q6"
+        },
+        {
+          "id": "POL-14-a-10",
+          "topic": "POL-14",
+          "concept": "oath_resignation",
+          "qtype": "tricky",
+          "question": "What is the minimum age for a Chief Minister who is a member of the Legislative Council?\n\nLegislative Council உறுப்பினராக உள்ள Chief Minister-க்குக் குறைந்தபட்ச வயது என்ன?",
+          "options": [
+            "21",
+            "25",
+            "30",
+            "35"
+          ],
+          "correct": 2,
+          "explanation": "A member of the Legislative Council must be at least 30, so a Chief Minister from the Council must be 30. Twenty-five is the figure for a Chief Minister who sits in the Legislative Assembly.\n\nLegislative Council உறுப்பினருக்குக் குறைந்தபட்சம் 30 வயது; எனவே Council-லிருந்து வரும் Chief Minister-க்கு 30. 25 என்பது Legislative Assembly உறுப்பினராக உள்ள Chief Minister-க்கான வயது.",
+          "source_ref": "POL-14 lesson pack, Practice Assessment Bank Q14 (25 years; 30 if MLC)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q14"
+        },
+        {
+          "id": "POL-14-a-11",
+          "topic": "POL-14",
+          "concept": "oath_resignation",
+          "qtype": "application",
+          "question": "A Chief Minister dies in office. What happens to the State Council of Ministers?\n\nஒரு Chief Minister பதவியில் இருக்கும்போது மரணமடைகிறார். மாநில Council of Ministers-க்கு என்ன ஆகும்?",
+          "options": [
+            "The entire Council of Ministers stands dissolved / முழு Council of Ministers-ம் கலைந்துவிடும்",
+            "The Deputy Chief Minister automatically becomes Chief Minister / Deputy Chief Minister தானாகவே Chief Minister ஆவார்",
+            "Only the Chief Minister's post falls vacant / Chief Minister பதவி மட்டுமே காலியாகும்",
+            "The Legislative Assembly is dissolved / Legislative Assembly கலைக்கப்படும்"
+          ],
+          "correct": 0,
+          "explanation": "The death or resignation of the Chief Minister automatically dissolves the whole Council of Ministers, because he heads it. The Assembly itself is not dissolved, and no one succeeds automatically.\n\nChief Minister-ன் மரணம் அல்லது ராஜினாமா, முழு Council of Ministers-ஐயும் தானாகவே கலைத்துவிடும்; ஏனெனில் அவரே அதன் தலைவர். Assembly கலைக்கப்படுவதில்லை; யாரும் தானாகப் பதவிக்கு வருவதில்லை.",
+          "source_ref": "POL-14 lesson pack, Practice Assessment Bank Q12",
+          "label": "practice",
+          "origin": "rewritten:LP-Q12"
+        },
+        {
+          "id": "POL-14-a-12",
+          "topic": "POL-14",
+          "concept": "oath_resignation",
+          "qtype": "statement",
+          "question": "Consider the following statements about the Chief Minister:\n1. He is appointed by the Governor.\n2. He is sworn in by the Chief Justice of the High Court.\n3. He submits his resignation to the Governor.\nWhich of the statements given above is/are correct?\n\nChief Minister பற்றிய கூற்றுகளைக் கவனிக்க:\n1. அவரை ஆளுநர் நியமிக்கிறார்.\n2. அவருக்கு High Court Chief Justice பதவிப்பிரமாணம் செய்து வைக்கிறார்.\n3. அவர் தன் ராஜினாமாவை ஆளுநரிடம் அளிக்கிறார்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 2,
+          "explanation": "The Chief Minister is appointed by, sworn in by and resigns to the same authority: the Governor. Statement 2 is wrong; the Chief Justice of the High Court administers the oath to the Governor, not to the Chief Minister.\n\nChief Minister-ஐ நியமிப்பவர், பதவிப்பிரமாணம் செய்து வைப்பவர், ராஜினாமா பெறுபவர் மூவரும் ஒருவரே: ஆளுநர். கூற்று 2 தவறு; High Court Chief Justice பதவிப்பிரமாணம் செய்து வைப்பது ஆளுநருக்கு; Chief Minister-க்கு அல்ல.",
+          "source_ref": "POL-14 lesson pack, GV Kaksha PDF Critical Error Correction (PDF p. 74)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-14-a-13",
+          "topic": "POL-14",
+          "concept": "oath_resignation",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): When the Chief Minister resigns, the entire State Council of Ministers stands dissolved.\nReason (R): The Chief Minister submits his resignation to the Governor.\n\nகூற்று (Assertion - A): Chief Minister ராஜினாமா செய்தால், முழு மாநில Council of Ministers-ம் கலைந்துவிடும்.\nகாரணம் (Reason - R): Chief Minister தன் ராஜினாமாவை ஆளுநரிடம் அளிக்கிறார்.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both are true, but the second only says where the resignation goes. The Council falls with the Chief Minister because he is its head, not because of who receives the letter.\n\nஇரண்டும் சரி; ஆனால் இரண்டாவது, ராஜினாமா யாரிடம் செல்கிறது என்பதை மட்டுமே கூறுகிறது. Chief Minister அமைச்சரவையின் தலைவர் என்பதால்தான் அவருடன் அமைச்சரவையும் கலைகிறது; கடிதத்தைப் பெறுபவர் யார் என்பதால் அல்ல.",
+          "source_ref": "POL-14 lesson pack, Practice Assessment Bank Q12; POL-14 lesson pack, GV Kaksha PDF Critical Error Correction (PDF p. 74)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-14-a-14",
+          "topic": "POL-14",
+          "concept": "amendments",
+          "qtype": "standard",
+          "question": "Under Article 164(1A), the total number of Ministers in a State, including the Chief Minister, shall not exceed:\n\nArticle 164(1A) படி, Chief Minister உட்பட ஒரு மாநிலத்தின் மொத்த அமைச்சர்கள் எண்ணிக்கை எதை மீறக் கூடாது?",
+          "options": [
+            "10% of the strength of the Legislative Assembly / Legislative Assembly பலத்தில் 10%",
+            "15% of the strength of the Legislative Assembly / Legislative Assembly பலத்தில் 15%",
+            "15% of the combined strength of both Houses / இரு அவைகளின் கூட்டுப் பலத்தில் 15%",
+            "20% of the strength of the Legislative Assembly / Legislative Assembly பலத்தில் 20%"
+          ],
+          "correct": 1,
+          "explanation": "The 91st Amendment (2003) fixed the ceiling at 15% of the total strength of the Legislative Assembly. The Legislative Council is not counted, and 10% is the figure for Delhi, not for a State.\n\n91வது திருத்தம் (2003) உச்சவரம்பை Legislative Assembly மொத்த பலத்தில் 15% என நிர்ணயித்தது. Legislative Council கணக்கில் சேராது; 10% என்பது Delhi-க்கான அளவு; மாநிலத்துக்கு அல்ல.",
+          "source_ref": "POL-14 lesson pack, Lesson 1 (POL-14-L01), Art 164, 91st Amendment Act, 2003 (164(1A))",
+          "label": "practice",
+          "origin": "rewritten:LP-Q2"
+        },
+        {
+          "id": "POL-14-a-15",
+          "topic": "POL-14",
+          "concept": "amendments",
+          "qtype": "tricky",
+          "question": "What is the minimum number of Ministers, including the Chief Minister, that a State must have under Article 164(1A)?\n\nArticle 164(1A) படி, Chief Minister உட்பட ஒரு மாநிலத்தில் குறைந்தபட்சம் எத்தனை அமைச்சர்கள் இருக்க வேண்டும்?",
+          "options": [
+            "7",
+            "10",
+            "1 and 2 only / 1, 2 மட்டும்",
+            "15"
+          ],
+          "correct": 2,
+          "explanation": "A State must have at least 12 Ministers, including the Chief Minister. Seven is the maximum for Delhi, and 15 is the percentage ceiling, not a count of Ministers.\n\nஒரு மாநிலத்தில் Chief Minister உட்பட குறைந்தபட்சம் 12 அமைச்சர்கள் இருக்க வேண்டும். 7 என்பது Delhi-க்கான அதிகபட்சம்; 15 என்பது சதவீத உச்சவரம்பு, அமைச்சர்களின் எண்ணிக்கை அல்ல.",
+          "source_ref": "POL-14 lesson pack, Lesson 1 (POL-14-L01), Art 164, 91st Amendment Act, 2003 (164(1A))",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-14-a-16",
+          "topic": "POL-14",
+          "concept": "amendments",
+          "qtype": "standard",
+          "question": "What is the ceiling on the size of the Council of Ministers in the National Capital Territory of Delhi under Article 239AA?\n\nArticle 239AA படி, National Capital Territory of Delhi-ன் Council of Ministers-க்கான உச்சவரம்பு என்ன?",
+          "options": [
+            "10% of the Assembly (maximum 7 Ministers) / Assembly பலத்தில் 10% (அதிகபட்சம் 7 அமைச்சர்கள்)",
+            "15% of the Assembly, with a minimum of 12 / Assembly பலத்தில் 15%; குறைந்தபட்சம் 12",
+            "15% of the Assembly (maximum 10 Ministers) / Assembly பலத்தில் 15% (அதிகபட்சம் 10 அமைச்சர்கள்)",
+            "A fixed number of 12 Ministers / நிலையான 12 அமைச்சர்கள்"
+          ],
+          "correct": 0,
+          "explanation": "For Delhi the cap is 10% of the Assembly, which works out to a maximum of 7 Ministers. The 15% ceiling and the minimum of 12 apply to States, not to Delhi.\n\nDelhi-க்கு உச்சவரம்பு Assembly பலத்தில் 10%; அதாவது அதிகபட்சம் 7 அமைச்சர்கள். 15% உச்சவரம்பும் குறைந்தபட்சம் 12 என்பதும் மாநிலங்களுக்கே; Delhi-க்கு அல்ல.",
+          "source_ref": "POL-14 lesson pack, Lesson 1 (POL-14-L01), Art 164, 91st Amendment Act, 2003 (Exam Trap: Delhi UT under Art 239AA)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q7"
+        },
+        {
+          "id": "POL-14-a-17",
+          "topic": "POL-14",
+          "concept": "amendments",
+          "qtype": "application",
+          "question": "A State's Legislative Assembly has 200 members and its Legislative Council has 60. What is the maximum number of Ministers, including the Chief Minister?\n\nஒரு மாநிலத்தின் Legislative Assembly-ல் 200 உறுப்பினர்கள்; Legislative Council-ல் 60 உறுப்பினர்கள். Chief Minister உட்பட அதிகபட்சம் எத்தனை அமைச்சர்கள் இருக்கலாம்?",
+          "options": [
+            "20",
+            "26",
+            "30",
+            "39"
+          ],
+          "correct": 2,
+          "explanation": "The ceiling is 15% of the Assembly alone: 15% of 200 is 30. Thirty-nine comes from wrongly adding the Council (15% of 260), and 20 from wrongly using Delhi's 10%.\n\nஉச்சவரம்பு Assembly பலத்தில் மட்டும் 15%: 200-ல் 15% = 30. Council-ஐயும் தவறாகச் சேர்த்தால் (260-ல் 15%) 39 வரும்; Delhi-ன் 10%-ஐத் தவறாகப் பயன்படுத்தினால் 20 வரும்.",
+          "source_ref": "POL-14 lesson pack, Lesson 1 (POL-14-L01), Art 164, 91st Amendment Act, 2003 (164(1A))",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-14-a-18",
+          "topic": "POL-14",
+          "concept": "amendments",
+          "qtype": "application",
+          "question": "A small State has a Legislative Assembly of 40 members. How many Ministers, including the Chief Minister, can it have at the most?\n\nஒரு சிறிய மாநிலத்தின் Legislative Assembly-ல் 40 உறுப்பினர்கள். Chief Minister உட்பட அதிகபட்சம் எத்தனை அமைச்சர்கள் இருக்கலாம்?",
+          "options": [
+            "4",
+            "6",
+            "1 and 2 only / 1, 2 மட்டும்",
+            "15"
+          ],
+          "correct": 2,
+          "explanation": "Fifteen per cent of 40 is only 6, but Article 164(1A) also says the number of Ministers in a State shall not be less than 12. So the State can have 12 Ministers; stopping at 6 forgets the minimum rule.\n\n40-ல் 15% என்பது 6 மட்டுமே; ஆனால் ஒரு மாநிலத்தின் அமைச்சர்கள் எண்ணிக்கை 12-க்குக் குறையக் கூடாது என்றும் Article 164(1A) கூறுகிறது. எனவே அம்மாநிலத்தில் 12 அமைச்சர்கள் இருக்கலாம்; 6-ல் நிறுத்துவது குறைந்தபட்ச விதியை மறப்பதாகும்.",
+          "source_ref": "POL-14 lesson pack, Lesson 1 (POL-14-L01), Art 164, 91st Amendment Act, 2003 (164(1A))",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-14-a-19",
+          "topic": "POL-14",
+          "concept": "amendments",
+          "qtype": "standard",
+          "question": "Which Amendment freed Bihar from the requirement of a Minister in charge of Tribal Welfare and brought in Chhattisgarh and Jharkhand?\n\nTribal Welfare அமைச்சர் கட்டாயம் என்ற விதியிலிருந்து Bihar-ஐ விடுவித்து, Chhattisgarh, Jharkhand ஆகியவற்றைச் சேர்த்த திருத்தம் எது?",
+          "options": [
+            "73rd Amendment, 1992 / 73வது திருத்தம், 1992",
+            "86th Amendment, 2002 / 86வது திருத்தம், 2002",
+            "91st Amendment, 2003 / 91வது திருத்தம், 2003",
+            "94th Amendment, 2006 / 94வது திருத்தம், 2006"
+          ],
+          "correct": 3,
+          "explanation": "The 94th Amendment (2006) made this change to the proviso to Article 164(1). The 91st Amendment is the other one in this lesson, but it deals with the size of the Ministry and defectors.\n\n94வது திருத்தம் (2006) Article 164(1) proviso-வில் இம்மாற்றத்தைச் செய்தது. 91வது திருத்தமும் இப்பாடத்தில் உண்டு; ஆனால் அது அமைச்சரவையின் அளவு, கட்சித் தாவியவர்கள் பற்றியது.",
+          "source_ref": "POL-14 lesson pack, Lesson 1 (POL-14-L01), Art 164, Tribal Welfare Minister Mandate (94th Amendment Act, 2006)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q4"
+        },
+        {
+          "id": "POL-14-a-20",
+          "topic": "POL-14",
+          "concept": "amendments",
+          "qtype": "statement",
+          "question": "In which of the following States does the Constitution at present require a Minister in charge of Tribal Welfare?\n1. Bihar\n2. Jharkhand\n3. Odisha\nWhich of the statements given above is/are correct?\n\nபின்வரும் மாநிலங்களில் எவற்றில் தற்போது Tribal Welfare அமைச்சர் இருக்க வேண்டும் என்று அரசியலமைப்பு கட்டாயப்படுத்துகிறது?\n1. Bihar\n2. Jharkhand\n3. Odisha\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 2,
+          "explanation": "The four States are Chhattisgarh, Jharkhand, Madhya Pradesh and Odisha. Bihar was on the original list but was freed by the 94th Amendment (2006).\n\nநான்கு மாநிலங்கள்: Chhattisgarh, Jharkhand, Madhya Pradesh, Odisha. Bihar மூலப் பட்டியலில் இருந்தது; 94வது திருத்தம் (2006) அதை விடுவித்தது.",
+          "source_ref": "POL-14 lesson pack, Lesson 1 (POL-14-L01), Art 164, Tribal Welfare Minister Mandate (94th Amendment Act, 2006)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-14-a-21",
+          "topic": "POL-14",
+          "concept": "amendments",
+          "qtype": "statement",
+          "question": "Consider the following statements about the ceiling in Article 164(1A):\n1. The Chief Minister is counted within the 15% ceiling.\n2. In a State with two Houses, the 15% is calculated on the combined strength of both Houses.\nWhich of the statements given above is/are correct?\n\nArticle 164(1A)-ன் உச்சவரம்பு பற்றிய கூற்றுகளைக் கவனிக்க:\n1. 15% உச்சவரம்புக்குள் Chief Minister-ம் கணக்கிடப்படுகிறார்.\n2. இரு அவைகள் உள்ள மாநிலத்தில், 15% என்பது இரு அவைகளின் கூட்டுப் பலத்தின் மீது கணக்கிடப்படுகிறது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct: the ceiling is on the total number of Ministers including the Chief Minister. Statement 2 is wrong: the 15% is of the Legislative Assembly alone, even where a Legislative Council exists.\n\nகூற்று 1 சரி: உச்சவரம்பு Chief Minister உட்பட மொத்த அமைச்சர்களுக்கானது. கூற்று 2 தவறு: Legislative Council இருந்தாலும், 15% என்பது Legislative Assembly பலத்தில் மட்டுமே.",
+          "source_ref": "POL-14 lesson pack, Lesson 1 (POL-14-L01), Art 164, 91st Amendment Act, 2003 (164(1A))",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-14-a-22",
+          "topic": "POL-14",
+          "concept": "amendments",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): A State cannot have fewer than 12 Ministers, including the Chief Minister.\nReason (R): A member disqualified for defection under the Tenth Schedule cannot be appointed a Minister.\n\nகூற்று (Assertion - A): ஒரு மாநிலத்தில் Chief Minister உட்பட 12-க்குக் குறைவான அமைச்சர்கள் இருக்க முடியாது.\nகாரணம் (Reason - R): Tenth Schedule-ன் கீழ் கட்சித் தாவலுக்காகத் தகுதி நீக்கம் செய்யப்பட்ட உறுப்பினரை அமைச்சராக நியமிக்க முடியாது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both are true and both come from the 91st Amendment (2003), but they are separate rules: the first is Article 164(1A) on the size of the Ministry, the second is Article 164(1B) on defectors. One does not explain the other.\n\nஇரண்டும் சரி; இரண்டும் 91வது திருத்தத்திலிருந்து (2003) வந்தவை; ஆனால் அவை தனித்தனி விதிகள்: முதலாவது அமைச்சரவையின் அளவு பற்றிய Article 164(1A); இரண்டாவது கட்சித் தாவியவர்கள் பற்றிய Article 164(1B). ஒன்று மற்றொன்றை விளக்கவில்லை.",
+          "source_ref": "POL-14 lesson pack, Lesson 1 (POL-14-L01), Art 164, 91st Amendment Act, 2003 (164(1A) & (1B))",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-14-a-23",
+          "topic": "POL-14",
+          "concept": "responsibility",
+          "qtype": "standard",
+          "question": "Under Article 164(2), the State Council of Ministers is collectively responsible to:\n\nArticle 164(2) படி, மாநில Council of Ministers யாருக்குக் கூட்டுப் பொறுப்பு (collectively responsible) உடையது?",
+          "options": [
+            "The Governor / ஆளுநர் (Governor)",
+            "The Legislative Council / Legislative Council",
+            "Both Houses of the State Legislature / மாநிலச் சட்டமன்றத்தின் இரு அவைகளும்",
+            "The Legislative Assembly / Legislative Assembly"
+          ],
+          "correct": 3,
+          "explanation": "Collective responsibility is owed to the Legislative Assembly alone. Even in a State with two Houses the Legislative Council is not included, so \"both Houses\" is the trap.\n\nகூட்டுப் பொறுப்பு Legislative Assembly-க்கு மட்டுமே. இரு அவைகள் உள்ள மாநிலத்திலும் Legislative Council சேராது; எனவே \"இரு அவைகளும்\" என்பதே பொறி.",
+          "source_ref": "POL-14 lesson pack, Lesson 1 (POL-14-L01), Art 164, Collective Responsibility (164(2))",
+          "label": "practice",
+          "origin": "rewritten:LP-Q3"
+        },
+        {
+          "id": "POL-14-a-24",
+          "topic": "POL-14",
+          "concept": "responsibility",
+          "qtype": "standard",
+          "question": "Which provision makes the Governor's decision final on whether a matter falls within his discretion?\n\nஒரு விஷயம் ஆளுநரின் விருப்புரிமைக்குள் வருமா என்பதில் ஆளுநரின் முடிவே இறுதி என்று கூறும் விதி எது?",
+          "options": [
+            "Article 163(2) / Article 163(2)",
+            "Article 164(1) / Article 164(1)",
+            "Article 164(2) / Article 164(2)",
+            "Article 167 / Article 167"
+          ],
+          "correct": 0,
+          "explanation": "Article 163(2) says the Governor's decision on whether a matter is one for his discretion is final. Article 164(2) is collective responsibility and Article 167 is the Chief Minister's duties.\n\nஒரு விஷயம் விருப்புரிமைக்குரியதா என்பதில் ஆளுநரின் முடிவே இறுதி என்று Article 163(2) கூறுகிறது. Article 164(2) கூட்டுப் பொறுப்பு; Article 167 Chief Minister-ன் கடமைகள்.",
+          "source_ref": "POL-14 lesson pack, Lesson 1 (POL-14-L01), Article 163 (163(2))",
+          "label": "practice",
+          "origin": "rewritten:LP-Q13"
+        },
+        {
+          "id": "POL-14-a-25",
+          "topic": "POL-14",
+          "concept": "responsibility",
+          "qtype": "conceptual",
+          "question": "What does Article 163(3) say about the advice given by Ministers to the Governor?\n\nஅமைச்சர்கள் ஆளுநருக்கு அளிக்கும் ஆலோசனை பற்றி Article 163(3) என்ன கூறுகிறது?",
+          "options": [
+            "The advice must be published in the Gazette / ஆலோசனையை Gazette-ல் வெளியிட வேண்டும்",
+            "The advice must be placed before the Legislative Assembly / ஆலோசனையை Legislative Assembly முன் வைக்க வேண்டும்",
+            "The courts cannot inquire into the advice tendered / அளிக்கப்பட்ட ஆலோசனையை நீதிமன்றங்கள் விசாரிக்க முடியாது",
+            "The Governor may reject the advice in every matter / எல்லா விஷயங்களிலும் ஆளுநர் ஆலோசனையை நிராகரிக்கலாம்"
+          ],
+          "correct": 2,
+          "explanation": "Article 163(3) bars the courts from inquiring into what advice was tendered by Ministers to the Governor. It does not give the Governor a general power to reject advice; outside his discretion he acts on it.\n\nஅமைச்சர்கள் ஆளுநருக்கு என்ன ஆலோசனை அளித்தனர் என்பதை நீதிமன்றங்கள் விசாரிப்பதை Article 163(3) தடை செய்கிறது. ஆலோசனையை நிராகரிக்கும் பொது அதிகாரத்தை அது ஆளுநருக்குத் தரவில்லை; விருப்புரிமைக்கு வெளியே அவர் ஆலோசனைப்படியே செயல்படுகிறார்.",
+          "source_ref": "POL-14 lesson pack, Lesson 1 (POL-14-L01), Article 163 (163(3))",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-14-a-26",
+          "topic": "POL-14",
+          "concept": "responsibility",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. The Council of Ministers headed by the Chief Minister aids and advises the Governor, except where the Constitution requires him to act in his discretion.\n2. In a State with a Legislative Council, the Council of Ministers is collectively responsible to both Houses.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. அரசியலமைப்பு ஆளுநரைத் தன் விருப்புரிமைப்படி செயல்படச் சொல்லும் விஷயங்கள் தவிர, மற்றவற்றில் Chief Minister தலைமையிலான Council of Ministers ஆளுநருக்கு உதவி, ஆலோசனை வழங்குகிறது.\n2. Legislative Council உள்ள மாநிலத்தில், Council of Ministers இரு அவைகளுக்கும் கூட்டுப் பொறுப்பு உடையது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is Article 163 and is correct. Statement 2 is wrong: collective responsibility under Article 164(2) is to the Legislative Assembly only, never to the Legislative Council.\n\nகூற்று 1 என்பது Article 163; சரி. கூற்று 2 தவறு: Article 164(2) கூட்டுப் பொறுப்பு Legislative Assembly-க்கு மட்டுமே; Legislative Council-க்கு ஒருபோதும் இல்லை.",
+          "source_ref": "POL-14 lesson pack, Lesson 1 (POL-14-L01), Article 163; Art 164, Collective Responsibility (164(2))",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-14-a-27",
+          "topic": "POL-14",
+          "concept": "responsibility",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The State Council of Ministers is collectively responsible to the Legislative Council.\nReason (R): Collective responsibility of the State Council of Ministers is laid down in Article 164(2).\n\nகூற்று (Assertion - A): மாநில Council of Ministers, Legislative Council-க்குக் கூட்டுப் பொறுப்பு உடையது.\nகாரணம் (Reason - R): மாநில Council of Ministers-ன் கூட்டுப் பொறுப்பு Article 164(2)-ல் கூறப்பட்டுள்ளது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 3,
+          "explanation": "The assertion is false: the responsibility is to the Legislative Assembly, not the Legislative Council. The reason is true: Article 164(2) is where collective responsibility is laid down.\n\nகூற்று தவறு: பொறுப்பு Legislative Assembly-க்கு; Legislative Council-க்கு அல்ல. காரணம் சரி: கூட்டுப் பொறுப்பு Article 164(2)-ல்தான் கூறப்பட்டுள்ளது.",
+          "source_ref": "POL-14 lesson pack, Lesson 1 (POL-14-L01), Art 164, Collective Responsibility (164(2))",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-14-a-28",
+          "topic": "POL-14",
+          "concept": "responsibility",
+          "qtype": "tricky",
+          "question": "Article 163 is the State counterpart of Article 74. What is the key difference between the two?\n\nArticle 163 என்பது Article 74-ன் மாநில இணை. இரண்டுக்கும் உள்ள முக்கிய வேறுபாடு என்ன?",
+          "options": [
+            "Article 163 has no Council of Ministers / Article 163-ல் Council of Ministers இல்லை",
+            "Under Article 163 the Governor has constitutional discretion; the President has none under Article 74 / Article 163-ல் ஆளுநருக்கு Constitutional Discretion உண்டு; Article 74-ல் President-க்கு இல்லை",
+            "Under Article 163 the advice is given by the Chief Secretary / Article 163-ல் ஆலோசனை தருபவர் Chief Secretary",
+            "Under Article 74 the courts can inquire into the advice / Article 74-ல் ஆலோசனையை நீதிமன்றங்கள் விசாரிக்கலாம்"
+          ],
+          "correct": 1,
+          "explanation": "Both Articles provide a Council of Ministers to aid and advise, but only Article 163 carves out matters where the head of the State acts in his discretion. The President has no such constitutional discretion.\n\nஇரு Articles-ம் உதவி, ஆலோசனை வழங்க Council of Ministers-ஐத் தருகின்றன; ஆனால் Article 163 மட்டுமே மாநிலத் தலைவர் தன் விருப்புரிமைப்படி செயல்படும் விஷயங்களைத் தனியாகப் பிரிக்கிறது. President-க்கு அத்தகைய Constitutional Discretion இல்லை.",
+          "source_ref": "POL-14 lesson pack, Union vs State Parallel Article Map (Aid & Advice: Art 74 vs Art 163)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-14-a-29",
+          "topic": "POL-14",
+          "concept": "duties_federal",
+          "qtype": "standard",
+          "question": "Under Article 166, all executive actions of a State Government are expressed to be taken in the name of:\n\nArticle 166 படி, மாநில அரசின் எல்லா நிர்வாக நடவடிக்கைகளும் யாருடைய பெயரில் எடுக்கப்படுகின்றன?",
+          "options": [
+            "The Chief Minister / Chief Minister",
+            "The Chief Secretary / Chief Secretary",
+            "The Governor / ஆளுநர் (Governor)",
+            "The President / President"
+          ],
+          "correct": 2,
+          "explanation": "Executive action of a State is taken in the name of the Governor, just as Union action is taken in the name of the President under Article 77. The Chief Minister runs the government, but not in his own name.\n\nமாநில நிர்வாக நடவடிக்கை ஆளுநரின் பெயரில் எடுக்கப்படுகிறது; Article 77-ன் கீழ் மத்திய நடவடிக்கை President பெயரில் எடுக்கப்படுவது போல. ஆட்சியை நடத்துபவர் Chief Minister; ஆனால் தன் பெயரில் அல்ல.",
+          "source_ref": "POL-14 lesson pack, Lesson 2 (POL-14-L02), Article 166",
+          "label": "practice",
+          "origin": "rewritten:LP-Q10"
+        },
+        {
+          "id": "POL-14-a-30",
+          "topic": "POL-14",
+          "concept": "duties_federal",
+          "qtype": "standard",
+          "question": "Which Article lays down the duties of the Chief Minister towards the Governor, such as furnishing information?\n\nதகவல் வழங்குதல் போன்ற, ஆளுநருக்கு Chief Minister ஆற்ற வேண்டிய கடமைகளைக் கூறும் Article எது?",
+          "options": [
+            "Article 163 / Article 163",
+            "Article 164 / Article 164",
+            "Article 166 / Article 166",
+            "Article 167 / Article 167"
+          ],
+          "correct": 3,
+          "explanation": "Article 167 sets out the Chief Minister's three duties to the Governor; it is the State mirror of the Prime Minister's Article 78. Article 166 is about the conduct of business in the Governor's name.\n\nArticle 167, ஆளுநருக்கு Chief Minister ஆற்ற வேண்டிய மூன்று கடமைகளைக் கூறுகிறது; இது Prime Minister-ன் Article 78-க்கு மாநில இணை. Article 166 என்பது ஆளுநர் பெயரில் நிர்வாகம் நடத்துவது பற்றியது.",
+          "source_ref": "POL-14 lesson pack, Lesson 2 (POL-14-L02), Article 167",
+          "label": "practice",
+          "origin": "rewritten:LP-Q5"
+        },
+        {
+          "id": "POL-14-a-31",
+          "topic": "POL-14",
+          "concept": "duties_federal",
+          "qtype": "statement",
+          "question": "Which of the following are duties of the Chief Minister under Article 167?\n1. To communicate to the Governor all decisions of the Council of Ministers on administration and legislation.\n2. To furnish the information the Governor calls for.\n3. To submit a decision taken by a single Minister for the consideration of the Council of Ministers, if the Governor so requires.\nWhich of the statements given above is/are correct?\n\nபின்வருவனவற்றுள் Article 167-ன் கீழ் Chief Minister-ன் கடமைகள் எவை?\n1. நிர்வாகம், சட்ட முன்மொழிவுகள் குறித்த Council of Ministers முடிவுகள் அனைத்தையும் ஆளுநருக்குத் தெரிவித்தல்.\n2. ஆளுநர் கேட்கும் தகவல்களை வழங்குதல்.\n3. ஒரு தனி அமைச்சர் எடுத்த முடிவை, ஆளுநர் கோரினால், Council of Ministers பரிசீலனைக்கு வைத்தல்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 3,
+          "explanation": "All three are the Chief Minister's duties under Article 167: communicate, furnish and submit. The third is the one most often left out, but it is part of the Article.\n\nமூன்றுமே Article 167-ன் கீழ் Chief Minister-ன் கடமைகள்: தெரிவித்தல், வழங்குதல், பரிசீலனைக்கு வைத்தல். மூன்றாவது அடிக்கடி விடுபடும்; ஆனால் அதுவும் இந்த Article-ன் பகுதியே.",
+          "source_ref": "POL-14 lesson pack, Lesson 2 (POL-14-L02), Article 167",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-14-a-32",
+          "topic": "POL-14",
+          "concept": "duties_federal",
+          "qtype": "application",
+          "question": "A Minister has taken a decision on his own, and the Governor wants the whole Council of Ministers to consider it. On whom does the Constitution place the duty to submit it to the Council?\n\nஓர் அமைச்சர் தனியாக ஒரு முடிவை எடுத்துள்ளார்; அதை முழு Council of Ministers-ம் பரிசீலிக்க வேண்டும் என்று ஆளுநர் விரும்புகிறார். அதை Council முன் வைக்கும் கடமையை அரசியலமைப்பு யார் மீது சுமத்துகிறது?",
+          "options": [
+            "The Minister concerned, under Article 164 / Article 164-ன் கீழ் சம்பந்தப்பட்ட அமைச்சர்",
+            "The Chief Minister, under Article 167 / Article 167-ன் கீழ் Chief Minister",
+            "The Chief Secretary, under Article 166 / Article 166-ன் கீழ் Chief Secretary",
+            "The Speaker, under Article 163 / Article 163-ன் கீழ் Speaker"
+          ],
+          "correct": 1,
+          "explanation": "This is the third duty of the Chief Minister under Article 167: if the Governor requires, he must place a single Minister's decision before the whole Council of Ministers.\n\nஇது Article 167-ன் கீழ் Chief Minister-ன் மூன்றாவது கடமை: ஆளுநர் கோரினால், ஒரு தனி அமைச்சரின் முடிவை முழு Council of Ministers முன் அவர் வைக்க வேண்டும்.",
+          "source_ref": "POL-14 lesson pack, Lesson 2 (POL-14-L02), Article 167",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-14-a-33",
+          "topic": "POL-14",
+          "concept": "duties_federal",
+          "qtype": "standard",
+          "question": "Who chairs a Zonal Council, and what position does a Chief Minister hold in it?\n\nZonal Council-ன் தலைவர் யார்? அதில் Chief Minister வகிக்கும் பதவி என்ன?",
+          "options": [
+            "The Union Home Minister chairs it; Chief Ministers are Vice-Chairman by rotation / Union Home Minister தலைவர்; Chief Ministers சுழற்சி முறையில் Vice-Chairman",
+            "The Prime Minister chairs it; Chief Ministers are members only / Prime Minister தலைவர்; Chief Ministers உறுப்பினர்கள் மட்டும்",
+            "Chief Ministers chair it by rotation; the Union Home Minister is Vice-Chairman / Chief Ministers சுழற்சி முறையில் தலைவர்; Union Home Minister Vice-Chairman",
+            "The Governor of the largest State chairs it; Chief Ministers are members / பெரிய மாநிலத்தின் ஆளுநர் தலைவர்; Chief Ministers உறுப்பினர்கள்"
+          ],
+          "correct": 0,
+          "explanation": "The Union Home Minister chairs the Zonal Councils, and the Chief Ministers of the zone act as Vice-Chairman by rotation, one year at a time. Reversing the two posts is the usual trap.\n\nZonal Councils-ன் தலைவர் Union Home Minister; அம்மண்டல Chief Ministers சுழற்சி முறையில், ஒரு முறைக்கு ஓராண்டு வீதம், Vice-Chairman ஆகச் செயல்படுகின்றனர். இரு பதவிகளையும் இடம் மாற்றுவதே வழக்கமான பொறி.",
+          "source_ref": "POL-14 lesson pack, Lesson 2 (POL-14-L02), Role in Federal Bodies",
+          "label": "practice",
+          "origin": "rewritten:LP-Q11"
+        },
+        {
+          "id": "POL-14-a-34",
+          "topic": "POL-14",
+          "concept": "duties_federal",
+          "qtype": "tricky",
+          "question": "The Chief Minister is a member of the Inter-State Council. Under which Article is that Council provided for?\n\nChief Minister, Inter-State Council-ன் உறுப்பினர். அந்த Council எந்த Article-ன் கீழ் அமைகிறது?",
+          "options": [
+            "Article 163 / Article 163",
+            "Article 167 / Article 167",
+            "Article 239AA / Article 239AA",
+            "Article 263 / Article 263"
+          ],
+          "correct": 3,
+          "explanation": "The Inter-State Council is under Article 263. The other three Articles all appear in this lesson, but for the Governor's discretion, the Chief Minister's duties and Delhi.\n\nInter-State Council என்பது Article 263. மற்ற மூன்று Articles-ம் இப்பாடத்தில் வருகின்றன; ஆனால் அவை ஆளுநரின் விருப்புரிமை, Chief Minister-ன் கடமைகள், Delhi ஆகியவற்றுக்கானவை.",
+          "source_ref": "POL-14 lesson pack, Lesson 2 (POL-14-L02), Role in Federal Bodies",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-14-a-35",
+          "topic": "POL-14",
+          "concept": "duties_federal",
+          "qtype": "conceptual",
+          "question": "Article 166 (conduct of business of a State Government) mirrors which Article of the Union?\n\nArticle 166 (மாநில அரசின் நிர்வாக நடைமுறை) மத்திய அரசின் எந்த Article-ன் இணை?",
+          "options": [
+            "Article 74 / Article 74",
+            "Article 75 / Article 75",
+            "Article 77 / Article 77",
+            "Article 78 / Article 78"
+          ],
+          "correct": 2,
+          "explanation": "77 + 89 = 166: Union business is conducted in the President's name under Article 77, and State business in the Governor's name under Article 166. Article 78 pairs with 167, the duties of the head of government.\n\n77 + 89 = 166: மத்திய நிர்வாகம் Article 77-ன் கீழ் President பெயரில்; மாநில நிர்வாகம் Article 166-ன் கீழ் ஆளுநர் பெயரில். Article 78, 167-க்கு இணை: அரசுத் தலைவரின் கடமைகள்.",
+          "source_ref": "POL-14 lesson pack, Union vs State Parallel Article Map (Conduct of Business: Art 77 vs Art 166)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-14-a-36",
+          "topic": "POL-14",
+          "concept": "traps",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. The Council of Ministers of the National Capital Territory of Delhi must have a minimum of 12 Ministers.\n2. The Chief Ministers of a zone act as Chairman of the Zonal Council by rotation.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. National Capital Territory of Delhi-ன் Council of Ministers-ல் குறைந்தபட்சம் 12 அமைச்சர்கள் இருக்க வேண்டும்.\n2. ஒரு மண்டலத்தின் Chief Ministers சுழற்சி முறையில் Zonal Council-ன் Chairman ஆகச் செயல்படுகின்றனர்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 3,
+          "explanation": "Both are wrong. The minimum of 12 applies to States; Delhi has a 10% cap, a maximum of 7 Ministers. The Zonal Councils are chaired by the Union Home Minister; Chief Ministers are only Vice-Chairman by rotation.\n\nஇரண்டும் தவறு. குறைந்தபட்சம் 12 என்பது மாநிலங்களுக்கே; Delhi-க்கு 10% உச்சவரம்பு, அதிகபட்சம் 7 அமைச்சர்கள். Zonal Councils-ன் தலைவர் Union Home Minister; Chief Ministers சுழற்சி முறையில் Vice-Chairman மட்டுமே.",
+          "source_ref": "POL-14 lesson pack, Lesson 1 (POL-14-L01), Art 164, 91st Amendment Act, 2003 (Delhi); POL-14 lesson pack, Lesson 2 (POL-14-L02), Role in Federal Bodies",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-14-a-37",
+          "topic": "POL-14",
+          "concept": "traps",
+          "qtype": "tricky",
+          "question": "Is a Minister in charge of Tribal Welfare constitutionally mandatory in Bihar today?\n\nBihar-ல் இன்று Tribal Welfare அமைச்சர் இருப்பது அரசியலமைப்புப்படி கட்டாயமா?",
+          "options": [
+            "Yes, under the proviso to Article 164(1) / ஆம்; Article 164(1) proviso படி",
+            "Yes, since the 91st Amendment (2003) / ஆம்; 91வது திருத்தம் (2003) முதல்",
+            "No, Bihar was freed by the 94th Amendment (2006) / இல்லை; 94வது திருத்தம் (2006) Bihar-ஐ விடுவித்தது",
+            "No, the requirement never applied to Bihar / இல்லை; இவ்விதி Bihar-க்கு ஒருபோதும் பொருந்தியதில்லை"
+          ],
+          "correct": 2,
+          "explanation": "Bihar was once covered by the requirement, but the 94th Amendment (2006) freed it and added Chhattisgarh and Jharkhand. Saying it \"never applied\" is wrong for the opposite reason.\n\nBihar முன்பு இவ்விதிக்கு உட்பட்டிருந்தது; 94வது திருத்தம் (2006) அதை விடுவித்து Chhattisgarh, Jharkhand ஆகியவற்றைச் சேர்த்தது. \"ஒருபோதும் பொருந்தியதில்லை\" என்பது எதிர்த் திசையில் தவறு.",
+          "source_ref": "POL-14 lesson pack, Lesson 1 (POL-14-L01), Art 164, Tribal Welfare Minister Mandate (94th Amendment Act, 2006)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-14-a-38",
+          "topic": "POL-14",
+          "concept": "traps",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. A Minister who is not a member of the State Legislature cannot be reappointed for another six months without getting elected.\n2. A Chief Minister submits his resignation to the President.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. மாநிலச் சட்டமன்ற உறுப்பினர் அல்லாத அமைச்சரை, தேர்தலில் வெல்லாமல் மேலும் 6 மாதங்களுக்கு மீண்டும் நியமிக்க முடியாது.\n2. Chief Minister தன் ராஜினாமாவை President-இடம் அளிக்கிறார்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct; it is the ruling in S. R. Chaudhuri (2001). Statement 2 is wrong: the Chief Minister resigns to the Governor, not the President.\n\nகூற்று 1 சரி; அது S. R. Chaudhuri (2001) தீர்ப்பு. கூற்று 2 தவறு: Chief Minister ராஜினாமா அளிப்பது ஆளுநரிடம்; President-இடம் அல்ல.",
+          "source_ref": "POL-14 lesson pack, Lesson 1 (POL-14-L01), Art 164, 6-Month Non-Member Rule (S. R. Chaudhuri 2001); POL-14 lesson pack, GV Kaksha PDF Critical Error Correction (PDF p. 74)",
+          "label": "practice",
+          "origin": "new"
+        }
+      ]
+    }
+  ]
+}

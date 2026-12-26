@@ -1,0 +1,656 @@
+{
+  "code": "POL-19",
+  "title": "Non-Constitutional Bodies",
+  "paper": "p2",
+  "language": "ta",
+  "video_file": "POL-19-Non-Constitutional-Bodies-Masterclass-V2-1080p.mp4",
+  "video_seconds": 1416,
+  "parts": [
+    {
+      "key": "POL-19-a",
+      "title": "அரசியலமைப்பு சாரா அமைப்புகள் (Non-Constitutional Bodies): NITI Aayog, NDC, NHRC / SHRC, CIC / SIC, CVC, Lokpal மற்றும் Lokayukta, CBI, NIA",
+      "start_s": 0,
+      "end_s": 1416,
+      "concepts": [
+        {
+          "key": "niti",
+          "title": "Executive அமைப்புகள்: Planning Commission (1950), NITI Aayog (1 January 2015), NDC (1952)",
+          "start_s": 59,
+          "end_s": 176
+        },
+        {
+          "key": "nhrc",
+          "title": "NHRC மற்றும் SHRC: Protection of Human Rights Act 1993, 2019 திருத்தம் (3 ஆண்டு / 70 வயது), 6 பேர் குழு, SHRC நீக்கம்",
+          "start_s": 176,
+          "end_s": 356
+        },
+        {
+          "key": "cic",
+          "title": "CIC மற்றும் SIC: RTI Act 2005, 2019 திருத்தம் (மத்திய அரசு நிர்ணயம், 3 ஆண்டு / 65 வயது), அபராதம், SIC நீக்கம்",
+          "start_s": 356,
+          "end_s": 465
+        },
+        {
+          "key": "cvc",
+          "title": "CVC: Santhanam Committee, 1964 Executive → CVC Act 2003, 4 ஆண்டு / 65 வயது, CBI மேற்பார்வை",
+          "start_s": 465,
+          "end_s": 528
+        },
+        {
+          "key": "lokpal",
+          "title": "Lokpal and Lokayuktas Act 2013: அமைப்பு, 5 பேர் குழு, 5 ஆண்டு / 70 வயது, Prime Minister வரம்பு, Maharashtra 1971",
+          "start_s": 528,
+          "end_s": 700
+        },
+        {
+          "key": "cbi_nia",
+          "title": "CBI (DSPE Act 1946, Ministry of Personnel, 2 ஆண்டு பாதுகாப்பு, State Consent) vs NIA (NIA Act 2008, Ministry of Home Affairs, State Consent தேவையில்லை)",
+          "start_s": 700,
+          "end_s": 860
+        },
+        {
+          "key": "panels",
+          "title": "ஒப்பீட்டு Matrix: பதவிக்காலங்கள், Selection Committee-களில் CJI எங்கே உண்டு, மாநில அளவு நீக்க ஒப்பீடு",
+          "start_s": 904,
+          "end_s": 1076
+        }
+      ],
+      "questions": [
+        {
+          "id": "POL-19-a-01",
+          "topic": "POL-19",
+          "concept": "niti",
+          "qtype": "standard",
+          "question": "NITI Aayog, set up on 1 January 2015, is which kind of body?\n\n1 ஜனவரி 2015 அன்று அமைக்கப்பட்ட NITI Aayog எவ்வகை அமைப்பு?",
+          "options": [
+            "A constitutional body / அரசியலமைப்பு அமைப்பு (constitutional body)",
+            "A statutory body created by an Act of Parliament / Parliament சட்டத்தால் உருவான statutory body",
+            "A body created by an Ordinance of the President / President-ன் Ordinance-ஆல் உருவான அமைப்பு",
+            "An executive body created by a Cabinet resolution / Cabinet தீர்மானத்தால் உருவான executive அமைப்பு"
+          ],
+          "correct": 3,
+          "explanation": "NITI Aayog was created by a resolution of the Union Cabinet, so it is neither constitutional nor statutory; it is an extra-constitutional executive body. \"Statutory\" is the tempting answer, but no Act of Parliament stands behind it.\n\nNITI Aayog, Union Cabinet-ன் தீர்மானத்தால் உருவானது; எனவே அது அரசியலமைப்பு அமைப்பும் அல்ல, statutory body-யும் அல்ல; extra-constitutional executive அமைப்பு. \"Statutory\" என்பதே கவர்ச்சியான விடை; ஆனால் அதற்குப் பின்னால் Parliament சட்டம் எதுவும் இல்லை.",
+          "source_ref": "POL-19 lesson pack, Lesson 1 (POL-19-L01), NITI Aayog; Practice Assessment Bank Q1",
+          "label": "practice",
+          "origin": "rewritten:LP-Q1"
+        },
+        {
+          "id": "POL-19-a-02",
+          "topic": "POL-19",
+          "concept": "niti",
+          "qtype": "conceptual",
+          "question": "Can NITI Aayog allocate funds to the States, as the Planning Commission used to do?\n\nPlanning Commission செய்தது போல, NITI Aayog மாநிலங்களுக்கு நிதி ஒதுக்க முடியுமா?",
+          "options": [
+            "Yes; it took over all the powers of the Planning Commission / முடியும்; Planning Commission-ன் எல்லா அதிகாரங்களையும் அது பெற்றது",
+            "No; it is an advisory policy think-tank and does not allocate funds / முடியாது; அது ஆலோசனை வழங்கும் policy think-tank, நிதி ஒதுக்குவதில்லை",
+            "Yes, but only with the approval of its Governing Council / முடியும்; ஆனால் Governing Council ஒப்புதல் இருந்தால் மட்டும்",
+            "No; that power now lies with the National Development Council / முடியாது; அந்த அதிகாரம் இப்போது National Development Council-இடம் உள்ளது"
+          ],
+          "correct": 1,
+          "explanation": "NITI Aayog replaced the Planning Commission but not its power over money: it is a policy think-tank and does not allocate funds to the States. The NDC does not allocate funds either; it has been dormant since the Governing Council took over its role.\n\nNITI Aayog, Planning Commission-ன் இடத்தைப் பிடித்தது; ஆனால் அதன் நிதி அதிகாரத்தைப் பெறவில்லை. அது policy think-tank; மாநிலங்களுக்கு நிதி ஒதுக்குவதில்லை. NDC-யும் நிதி ஒதுக்குவதில்லை; Governing Council அதன் பணியை ஏற்றதிலிருந்து அது செயலற்று உள்ளது.",
+          "source_ref": "POL-19 lesson pack, Lesson 1 (POL-19-L01), NITI Aayog (does NOT allocate funds to States); Practice Assessment Bank Q15",
+          "label": "practice",
+          "origin": "rewritten:LP-Q15"
+        },
+        {
+          "id": "POL-19-a-03",
+          "topic": "POL-19",
+          "concept": "niti",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. The Planning Commission was set up on 15 March 1950 by a Cabinet resolution.\n2. The National Development Council was set up on 6 August 1952 and is chaired by the Prime Minister.\n3. NITI Aayog was created on 1 January 2015 by an Act of Parliament.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Planning Commission, 15 மார்ச் 1950 அன்று Cabinet தீர்மானத்தால் அமைக்கப்பட்டது.\n2. National Development Council, 6 ஆகஸ்ட் 1952 அன்று அமைக்கப்பட்டது; அதன் தலைவர் Prime Minister.\n3. NITI Aayog, 1 ஜனவரி 2015 அன்று Parliament சட்டத்தால் உருவாக்கப்பட்டது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 1,
+          "explanation": "Statements 1 and 2 are correct. In statement 3 the date is right but the instrument is wrong: NITI Aayog was created by a Cabinet resolution, not by an Act of Parliament.\n\nகூற்று 1, 2 சரி. கூற்று 3-ல் தேதி சரி; ஆனால் உருவாக்கிய கருவி தவறு: NITI Aayog உருவானது Cabinet தீர்மானத்தால்; Parliament சட்டத்தால் அல்ல.",
+          "source_ref": "POL-19 lesson pack, Lesson 1 (POL-19-L01) (Planning Commission, NITI Aayog, NDC)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-19-a-04",
+          "topic": "POL-19",
+          "concept": "niti",
+          "qtype": "standard",
+          "question": "Who appoints the Vice-Chairperson and the CEO of NITI Aayog?\n\nNITI Aayog-ன் Vice-Chairperson மற்றும் CEO-வை நியமிப்பவர் யார்?",
+          "options": [
+            "The President / President",
+            "The Governing Council, by election / Governing Council, தேர்தல் மூலம்",
+            "The Prime Minister / Prime Minister",
+            "The Union Finance Minister / Union Finance Minister"
+          ],
+          "correct": 2,
+          "explanation": "Both are appointed by the Prime Minister, who is also the Chairperson: the Vice-Chairperson in the rank of a Cabinet Minister and the CEO in the rank of a Secretary. The Governing Council of Chief Ministers and Lt. Governors is a forum of members; it does not choose these two.\n\nஇருவரையும் நியமிப்பவர் Prime Minister; அவரே Chairperson. Vice-Chairperson-க்கு Cabinet Minister அந்தஸ்து; CEO-வுக்கு Secretary அந்தஸ்து. முதலமைச்சர்கள், Lt. Governors கொண்ட Governing Council உறுப்பினர்களின் மன்றம்; இவ்விருவரையும் அது தேர்ந்தெடுப்பதில்லை.",
+          "source_ref": "POL-19 lesson pack, Lesson 1 (POL-19-L01), NITI Aayog, Composition",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-19-a-05",
+          "topic": "POL-19",
+          "concept": "niti",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): NITI Aayog is neither a constitutional body nor a statutory body.\nReason (R): NITI Aayog was created by a resolution of the Union Cabinet.\n\nகூற்று (Assertion - A): NITI Aayog அரசியலமைப்பு அமைப்பும் அல்ல, statutory body-யும் அல்ல.\nகாரணம் (Reason - R): NITI Aayog, Union Cabinet-ன் தீர்மானத்தால் உருவாக்கப்பட்டது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true, and the Reason explains the Assertion: a body that owes its existence to a Cabinet resolution has neither an Article of the Constitution nor an Act of Parliament behind it, so it is an executive body.\n\nஇரண்டும் சரி; காரணமே கூற்றை விளக்குகிறது: Cabinet தீர்மானத்தால் மட்டுமே உருவான அமைப்புக்குப் பின்னால் அரசியலமைப்பின் Article-உம் இல்லை, Parliament சட்டமும் இல்லை. எனவே அது executive அமைப்பு.",
+          "source_ref": "POL-19 lesson pack, Lesson 1 (POL-19-L01), NITI Aayog (Executive Cabinet Resolution; neither constitutional nor statutory)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-19-a-06",
+          "topic": "POL-19",
+          "concept": "nhrc",
+          "qtype": "standard",
+          "question": "After the Protection of Human Rights (Amendment) Act, 2019, what is the term of office of the Chairperson and members of the NHRC?\n\nProtection of Human Rights (Amendment) Act, 2019-க்குப் பின், NHRC தலைவர் மற்றும் உறுப்பினர்களின் பதவிக்காலம் என்ன?",
+          "options": [
+            "5 years or until the age of 70 / 5 ஆண்டுகள் அல்லது 70 வயது",
+            "3 years or until the age of 65 / 3 ஆண்டுகள் அல்லது 65 வயது",
+            "3 years or until the age of 70 / 3 ஆண்டுகள் அல்லது 70 வயது",
+            "4 years or until the age of 65 / 4 ஆண்டுகள் அல்லது 65 வயது"
+          ],
+          "correct": 2,
+          "explanation": "The 2019 Act cut the term to 3 years or the age of 70, whichever is earlier. \"5 years\" is the old law, \"3 years or 65\" is the Central Information Commission, and \"4 years or 65\" is the CVC.\n\n2019 சட்டம் பதவிக்காலத்தை 3 ஆண்டுகள் அல்லது 70 வயது (எது முன்னதோ) எனக் குறைத்தது. \"5 ஆண்டுகள்\" பழைய சட்டம்; \"3 ஆண்டுகள் அல்லது 65\" என்பது Central Information Commission; \"4 ஆண்டுகள் அல்லது 65\" என்பது CVC.",
+          "source_ref": "POL-19 lesson pack, GV Kaksha PDF Critical Error Corrections, item 1; Master Statutory Bodies Comparison Matrix (NHRC row); Practice Assessment Bank Q2",
+          "label": "practice",
+          "origin": "rewritten:LP-Q2"
+        },
+        {
+          "id": "POL-19-a-07",
+          "topic": "POL-19",
+          "concept": "nhrc",
+          "qtype": "statement",
+          "question": "Consider the following statements about the NHRC after the 2019 amendment:\n1. Only a retired Chief Justice of India can be appointed its Chairperson.\n2. The Chairperson and members are eligible for reappointment.\nWhich of the statements given above is/are correct?\n\n2019 திருத்தத்துக்குப் பிந்தைய NHRC பற்றிய கூற்றுகளைக் கவனிக்க:\n1. ஓய்வுபெற்ற Chief Justice of India மட்டுமே அதன் தலைவராக நியமிக்கப்பட முடியும்.\n2. தலைவரும் உறுப்பினர்களும் மறுநியமனத்துக்குத் தகுதியுடையவர்கள்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 1,
+          "explanation": "Statement 1 was true before 2019 and is wrong now: a retired Chief Justice of India or a retired Judge of the Supreme Court can be the Chairperson. Statement 2 is correct: reappointment is allowed.\n\nகூற்று 1, 2019-க்கு முன் சரி; இப்போது தவறு: ஓய்வுபெற்ற Chief Justice of India அல்லது ஓய்வுபெற்ற Supreme Court Judge தலைவராகலாம். கூற்று 2 சரி: மறுநியமனம் உண்டு.",
+          "source_ref": "POL-19 lesson pack, GV Kaksha PDF Critical Error Corrections, item 1; Master Statutory Bodies Comparison Matrix (NHRC row); Practice Assessment Bank Q3",
+          "label": "practice",
+          "origin": "rewritten:LP-Q3"
+        },
+        {
+          "id": "POL-19-a-08",
+          "topic": "POL-19",
+          "concept": "nhrc",
+          "qtype": "standard",
+          "question": "Who appoints the Chairperson of a State Human Rights Commission (SHRC), and who can remove him?\n\nState Human Rights Commission (SHRC) தலைவரை நியமிப்பவர் யார், நீக்கக் கூடியவர் யார்?",
+          "options": [
+            "The Governor appoints; only the President can remove / Governor நியமிப்பார்; President மட்டுமே நீக்க முடியும்",
+            "The Governor appoints and the Governor removes / Governor நியமிப்பார்; Governor-ஏ நீக்குவார்",
+            "The President appoints and the President removes / President நியமிப்பார்; President-ஏ நீக்குவார்",
+            "The Governor appoints; the High Court removes / Governor நியமிப்பார்; High Court நீக்கும்"
+          ],
+          "correct": 0,
+          "explanation": "The Governor appoints the SHRC Chairperson, but only the President can remove him, after an inquiry by the Supreme Court. It is the same split as in a State Public Service Commission, and it is easy to assume that the Governor who appoints can also remove.\n\nSHRC தலைவரை Governor நியமிப்பார்; ஆனால் Supreme Court விசாரணைக்குப் பின் President மட்டுமே நீக்க முடியும். State Public Service Commission-ல் உள்ள அதே பிரிவுதான் இது; நியமிக்கும் Governor-ஏ நீக்குவார் என்று எளிதில் நினைத்துவிடுவோம்.",
+          "source_ref": "POL-19 lesson pack, Master Statutory Bodies Comparison Matrix (NHRC row: SHRC); Practice Assessment Bank Q4",
+          "label": "practice",
+          "origin": "rewritten:LP-Q4"
+        },
+        {
+          "id": "POL-19-a-09",
+          "topic": "POL-19",
+          "concept": "nhrc",
+          "qtype": "application",
+          "question": "A person complains to the NHRC in December 2026 about a human rights violation that took place in January 2024. What is the position?\n\nஜனவரி 2024-ல் நடந்த மனித உரிமை மீறல் பற்றி ஒருவர் டிசம்பர் 2026-ல் NHRC-யிடம் புகார் செய்கிறார். நிலை என்ன?",
+          "options": [
+            "The NHRC can inquire, since there is no time limit / கால வரம்பு இல்லை என்பதால் NHRC விசாரிக்கலாம்",
+            "The NHRC can inquire, since the limit is three years / வரம்பு மூன்று ஆண்டுகள் என்பதால் NHRC விசாரிக்கலாம்",
+            "The NHRC cannot inquire, since more than one year has passed since the violation / மீறல் நடந்து ஓராண்டுக்கு மேல் ஆகிவிட்டதால் NHRC விசாரிக்க முடியாது",
+            "The NHRC cannot inquire, since it has no power to inquire into complaints from individuals / தனிநபர் புகார்களை விசாரிக்கும் அதிகாரமே இல்லாததால் NHRC விசாரிக்க முடியாது"
+          ],
+          "correct": 2,
+          "explanation": "The NHRC can take up a matter only within one year of the date of the violation; here almost three years have passed. The bar comes from this limitation period, not from any lack of power to hear individuals.\n\nமீறல் நடந்த தேதியிலிருந்து ஓராண்டுக்குள் மட்டுமே NHRC ஒரு விஷயத்தை எடுத்துக்கொள்ள முடியும்; இங்கே கிட்டத்தட்ட மூன்று ஆண்டுகள் ஆகிவிட்டன. தடை இந்தக் கால வரம்பால் வருகிறது; தனிநபர் புகாரைக் கேட்கும் அதிகாரம் இல்லை என்பதால் அல்ல.",
+          "source_ref": "POL-19 lesson pack, Master Statutory Bodies Comparison Matrix (NHRC row: 1-year limitation from date of violation); Practice Assessment Bank Q14",
+          "label": "practice",
+          "origin": "rewritten:LP-Q14"
+        },
+        {
+          "id": "POL-19-a-10",
+          "topic": "POL-19",
+          "concept": "nhrc",
+          "qtype": "tricky",
+          "question": "Who among the following is NOT a member of the six-member committee that selects the Chairperson and members of the NHRC?\n\nNHRC தலைவர், உறுப்பினர்களைத் தேர்ந்தெடுக்கும் ஆறு பேர் குழுவில் உறுப்பினராக இல்லாதவர் யார்?",
+          "options": [
+            "Union Home Minister",
+            "Chief Justice of India",
+            "Deputy Chairman of the Rajya Sabha / Rajya Sabha Deputy Chairman",
+            "Leader of Opposition in the Rajya Sabha / Rajya Sabha எதிர்க்கட்சித் தலைவர்"
+          ],
+          "correct": 1,
+          "explanation": "The committee is the Prime Minister (head), the Lok Sabha Speaker, the Deputy Chairman of the Rajya Sabha, the Leaders of Opposition of both Houses and the Union Home Minister. The Chief Justice of India is not on it, even though the Chairperson chosen is a former judge.\n\nகுழு: Prime Minister (தலைவர்), Lok Sabha Speaker, Rajya Sabha Deputy Chairman, இரு அவைகளின் எதிர்க்கட்சித் தலைவர்கள், Union Home Minister. தேர்ந்தெடுக்கப்படும் தலைவர் முன்னாள் நீதிபதியாக இருந்தாலும், Chief Justice of India இந்தக் குழுவில் இல்லை.",
+          "source_ref": "POL-19 lesson pack, Master Statutory Bodies Comparison Matrix (NHRC row: 6-member Panel)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-19-a-11",
+          "topic": "POL-19",
+          "concept": "nhrc",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The NHRC cannot itself punish a person who has violated human rights.\nReason (R): The NHRC can inquire into a violation only within one year of its occurrence.\n\nகூற்று (Assertion - A): மனித உரிமையை மீறியவரை NHRC தானே தண்டிக்க முடியாது.\nகாரணம் (Reason - R): மீறல் நடந்த ஓராண்டுக்குள் மட்டுமே NHRC அதை விசாரிக்க முடியும்.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both are true, but one does not explain the other. The NHRC cannot punish because its role is recommendatory only; the one-year rule is a separate limit on which complaints it may take up.\n\nஇரண்டும் சரி; ஆனால் ஒன்று மற்றொன்றை விளக்கவில்லை. NHRC-ன் பணி பரிந்துரை செய்வது மட்டுமே என்பதால் அது தண்டிக்க முடியாது; ஓராண்டு விதி, எந்தப் புகார்களை எடுக்கலாம் என்பதற்கான தனி வரம்பு.",
+          "source_ref": "POL-19 lesson pack, Master Statutory Bodies Comparison Matrix (NHRC row: recommendatory only; 1-year limitation)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-19-a-12",
+          "topic": "POL-19",
+          "concept": "cic",
+          "qtype": "standard",
+          "question": "After the RTI (Amendment) Act, 2019, who decides the term of office and salary of the Chief Information Commissioner?\n\nRTI (Amendment) Act, 2019-க்குப் பின், Chief Information Commissioner-ன் பதவிக்காலத்தையும் சம்பளத்தையும் தீர்மானிப்பவர் யார்?",
+          "options": [
+            "The RTI Act itself, which fixes a term of 5 years / RTI Act-ஏ; அது 5 ஆண்டு பதவிக்காலத்தை நிர்ணயிக்கிறது",
+            "The three-member Selection Committee / மூன்று பேர் கொண்ட Selection Committee",
+            "The Central Government / மத்திய அரசு (Central Government)",
+            "The Supreme Court / Supreme Court"
+          ],
+          "correct": 2,
+          "explanation": "The 2019 amendment left the term and salary to be notified by the Central Government, which has notified 3 years or the age of 65. A term of 5 years written into the Act is the position before 2019.\n\n2019 திருத்தம் பதவிக்காலம், சம்பளம் இரண்டையும் மத்திய அரசு அறிவிக்கும் என மாற்றியது; அதன்படி அறிவிக்கப்பட்டது 3 ஆண்டுகள் அல்லது 65 வயது. சட்டத்திலேயே 5 ஆண்டு என்பது 2019-க்கு முந்தைய நிலை.",
+          "source_ref": "POL-19 lesson pack, GV Kaksha PDF Critical Error Corrections, item 2; Master Statutory Bodies Comparison Matrix (CIC row); Practice Assessment Bank Q5",
+          "label": "practice",
+          "origin": "rewritten:LP-Q5"
+        },
+        {
+          "id": "POL-19-a-13",
+          "topic": "POL-19",
+          "concept": "cic",
+          "qtype": "statement",
+          "question": "Consider the following statements about the Central Information Commission:\n1. It consists of a Chief Information Commissioner and not more than 10 Information Commissioners.\n2. Its Selection Committee consists of the Prime Minister, the Leader of Opposition in the Lok Sabha and the Chief Justice of India.\nWhich of the statements given above is/are correct?\n\nCentral Information Commission பற்றிய கூற்றுகளைக் கவனிக்க:\n1. இது ஒரு Chief Information Commissioner மற்றும் அதிகபட்சம் 10 Information Commissioners கொண்டது.\n2. இதன் Selection Committee: Prime Minister, Lok Sabha எதிர்க்கட்சித் தலைவர், Chief Justice of India.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct. Statement 2 swaps one member: the third member is a Union Cabinet Minister nominated by the Prime Minister, not the Chief Justice of India.\n\nகூற்று 1 சரி. கூற்று 2-ல் ஒரு உறுப்பினர் மாற்றப்பட்டுள்ளார்: மூன்றாவது உறுப்பினர் Prime Minister பரிந்துரைக்கும் ஒரு Union Cabinet Minister; Chief Justice of India அல்ல.",
+          "source_ref": "POL-19 lesson pack, Master Statutory Bodies Comparison Matrix (CIC row: composition and 3-member Panel)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-19-a-14",
+          "topic": "POL-19",
+          "concept": "cic",
+          "qtype": "tricky",
+          "question": "Who can remove a State Information Commissioner?\n\nState Information Commissioner-ஐ நீக்கக் கூடியவர் யார்?",
+          "options": [
+            "The President, after an inquiry by the Supreme Court / Supreme Court விசாரணைக்குப் பின் President",
+            "The Governor, after an inquiry by the High Court / High Court விசாரணைக்குப் பின் Governor",
+            "The Chief Information Commissioner at the Centre / மத்திய Chief Information Commissioner",
+            "The Governor, after an inquiry by the Supreme Court / Supreme Court விசாரணைக்குப் பின் Governor"
+          ],
+          "correct": 3,
+          "explanation": "A State Information Commissioner is appointed by the Governor and also removed by the Governor, after an inquiry by the Supreme Court. Removal by the President is the rule for the SHRC and the State PSC, and it is wrongly carried over to the State Information Commission.\n\nState Information Commissioner-ஐ Governor நியமிப்பார்; Supreme Court விசாரணைக்குப் பின் Governor-ஏ நீக்குவார். President நீக்குவது SHRC, State PSC-க்கான விதி; அதை State Information Commission-க்கும் தவறாகப் பொருத்திவிடுவார்கள்.",
+          "source_ref": "POL-19 lesson pack, Master Statutory Bodies Comparison Matrix (CIC row: SIC appointed by Governor, removed by Governor after SC inquiry)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-19-a-15",
+          "topic": "POL-19",
+          "concept": "cic",
+          "qtype": "standard",
+          "question": "What penalty can the Central Information Commission impose on an officer who refuses information?\n\nதகவல் தர மறுக்கும் அதிகாரிக்கு Central Information Commission விதிக்கக் கூடிய அபராதம் என்ன?",
+          "options": [
+            "₹250 a day, up to ₹25,000 / நாளொன்றுக்கு ₹250, அதிகபட்சம் ₹25,000",
+            "₹500 a day, up to ₹50,000 / நாளொன்றுக்கு ₹500, அதிகபட்சம் ₹50,000",
+            "₹100 a day, up to ₹10,000 / நாளொன்றுக்கு ₹100, அதிகபட்சம் ₹10,000",
+            "₹250 a day, with no upper limit / நாளொன்றுக்கு ₹250, உச்ச வரம்பு இல்லை"
+          ],
+          "correct": 0,
+          "explanation": "The penalty is ₹250 for each day, subject to a ceiling of ₹25,000. The daily rate is easy to remember; the ceiling is the part that gets forgotten, and there is one.\n\nஅபராதம் நாளொன்றுக்கு ₹250; உச்ச வரம்பு ₹25,000. நாள் வீதம் நினைவில் நிற்கும்; உச்ச வரம்புதான் மறந்துபோகும் பகுதி, ஆனால் வரம்பு உண்டு.",
+          "source_ref": "POL-19 lesson pack, Master Statutory Bodies Comparison Matrix (CIC row: penalties ₹250/day up to ₹25,000)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-19-a-16",
+          "topic": "POL-19",
+          "concept": "cvc",
+          "qtype": "standard",
+          "question": "What is the term of office of the Central Vigilance Commissioner under the CVC Act, 2003?\n\nCVC Act, 2003 படி Central Vigilance Commissioner-ன் பதவிக்காலம் என்ன?",
+          "options": [
+            "3 years or until the age of 65 / 3 ஆண்டுகள் அல்லது 65 வயது",
+            "4 years or until the age of 65 / 4 ஆண்டுகள் அல்லது 65 வயது",
+            "5 years or until the age of 70 / 5 ஆண்டுகள் அல்லது 70 வயது",
+            "6 years or until the age of 65 / 6 ஆண்டுகள் அல்லது 65 வயது"
+          ],
+          "correct": 1,
+          "explanation": "The CVC holds office for 4 years or until 65. The age is the same as for the Chief Information Commissioner, but the years differ: 3 there, 4 here. \"5 years or 70\" is the Lokpal.\n\nCVC-ன் பதவிக்காலம் 4 ஆண்டுகள் அல்லது 65 வயது. வயது Chief Information Commissioner-க்கும் அதுவே; ஆனால் ஆண்டுகள் வேறு: அங்கே 3, இங்கே 4. \"5 ஆண்டுகள் அல்லது 70\" என்பது Lokpal.",
+          "source_ref": "POL-19 lesson pack, Master Statutory Bodies Comparison Matrix (CVC row); Practice Assessment Bank Q7",
+          "label": "practice",
+          "origin": "rewritten:LP-Q7"
+        },
+        {
+          "id": "POL-19-a-17",
+          "topic": "POL-19",
+          "concept": "cvc",
+          "qtype": "standard",
+          "question": "The CVC (1964) and the CBI (1963) were both set up on the recommendation of which committee?\n\nCVC (1964), CBI (1963) இரண்டும் எந்தக் குழுவின் பரிந்துரையில் அமைக்கப்பட்டன?",
+          "options": [
+            "Sarkaria Commission",
+            "Swaran Singh Committee",
+            "Balwant Rai Mehta Committee",
+            "Santhanam Committee"
+          ],
+          "correct": 3,
+          "explanation": "Both came out of the Santhanam Committee on Prevention of Corruption (1962–64). The other three names belong to other subjects: Centre-State relations, Fundamental Duties and Panchayati Raj.\n\nஇரண்டும் Santhanam Committee on Prevention of Corruption (1962–64) பரிந்துரையில் உருவானவை. மற்ற மூன்று பெயர்களும் வேறு தலைப்புகளுக்குரியவை: மத்திய-மாநில உறவு, Fundamental Duties, Panchayati Raj.",
+          "source_ref": "POL-19 lesson pack, Master Statutory Bodies Comparison Matrix (CVC row; CBI row); Practice Assessment Bank Q6",
+          "label": "practice",
+          "origin": "rewritten:LP-Q6"
+        },
+        {
+          "id": "POL-19-a-18",
+          "topic": "POL-19",
+          "concept": "cvc",
+          "qtype": "statement",
+          "question": "Consider the following statements about the Central Vigilance Commission:\n1. It was set up by executive action in 1964 and was given statutory status by the CVC Act, 2003.\n2. The Chief Justice of India is a member of the committee that selects the Central Vigilance Commissioner.\n3. It exercises superintendence over the CBI in cases under the Prevention of Corruption Act.\nWhich of the statements given above is/are correct?\n\nCentral Vigilance Commission பற்றிய கூற்றுகளைக் கவனிக்க:\n1. இது 1964-ல் நிர்வாக நடவடிக்கையால் அமைக்கப்பட்டு, CVC Act, 2003 மூலம் statutory அந்தஸ்து பெற்றது.\n2. Central Vigilance Commissioner-ஐத் தேர்ந்தெடுக்கும் குழுவில் Chief Justice of India உறுப்பினர்.\n3. Prevention of Corruption Act வழக்குகளில் இது CBI-ஐ மேற்பார்வையிடுகிறது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 2,
+          "explanation": "Statements 1 and 3 are correct. Statement 2 is wrong: the committee is the Prime Minister, the Union Home Minister and the Leader of Opposition in the Lok Sabha; the Chief Justice of India is not on it.\n\nகூற்று 1, 3 சரி. கூற்று 2 தவறு: குழுவில் இருப்பவர்கள் Prime Minister, Union Home Minister, Lok Sabha எதிர்க்கட்சித் தலைவர்; Chief Justice of India இல்லை.",
+          "source_ref": "POL-19 lesson pack, Master Statutory Bodies Comparison Matrix (CVC row)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-19-a-19",
+          "topic": "POL-19",
+          "concept": "cvc",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The CVC exercises superintendence over the CBI in cases under the Prevention of Corruption Act.\nReason (R): Both the CVC and the CBI were set up on the recommendation of the Santhanam Committee.\n\nகூற்று (Assertion - A): Prevention of Corruption Act வழக்குகளில் CVC, CBI-ஐ மேற்பார்வையிடுகிறது.\nகாரணம் (Reason - R): CVC, CBI இரண்டும் Santhanam Committee பரிந்துரையில் அமைக்கப்பட்டவை.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both are true, but a common origin does not give one body authority over the other. The CVC superintends the CBI in corruption cases because it is the apex vigilance body under the CVC Act, 2003.\n\nஇரண்டும் சரி; ஆனால் ஒரே குழுவின் பரிந்துரையில் பிறந்தது என்பது ஒன்றுக்கு மற்றொன்றின் மீது அதிகாரம் தராது. CVC Act, 2003-ன் கீழ் உச்ச vigilance அமைப்பு என்பதால்தான் ஊழல் வழக்குகளில் CVC, CBI-ஐ மேற்பார்வையிடுகிறது.",
+          "source_ref": "POL-19 lesson pack, Master Statutory Bodies Comparison Matrix (CVC row: Santhanam Committee; superintendence over CBI in Prevention of Corruption Act cases)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-19-a-20",
+          "topic": "POL-19",
+          "concept": "lokpal",
+          "qtype": "standard",
+          "question": "Who heads the five-member Selection Committee for the Lokpal under the Lokpal and Lokayuktas Act, 2013?\n\nLokpal and Lokayuktas Act, 2013 படி Lokpal-க்கான ஐந்து பேர் Selection Committee-ன் தலைவர் யார்?",
+          "options": [
+            "The President / President",
+            "The Chief Justice of India / Chief Justice of India",
+            "The Lok Sabha Speaker / Lok Sabha Speaker",
+            "The Prime Minister / Prime Minister"
+          ],
+          "correct": 3,
+          "explanation": "The Prime Minister heads the committee; the other members are the Lok Sabha Speaker, the Leader of Opposition in the Lok Sabha, the Chief Justice of India or a Supreme Court Judge, and an eminent jurist. The Chief Justice is a member here, not the head.\n\nகுழுவின் தலைவர் Prime Minister; மற்ற உறுப்பினர்கள்: Lok Sabha Speaker, Lok Sabha எதிர்க்கட்சித் தலைவர், Chief Justice of India அல்லது ஒரு Supreme Court Judge, ஒரு eminent jurist. Chief Justice இங்கே உறுப்பினர்; தலைவர் அல்ல.",
+          "source_ref": "POL-19 lesson pack, Master Statutory Bodies Comparison Matrix (Lokpal & Lokayuktas row: 5-member Panel); Practice Assessment Bank Q12",
+          "label": "practice",
+          "origin": "rewritten:LP-Q12"
+        },
+        {
+          "id": "POL-19-a-21",
+          "topic": "POL-19",
+          "concept": "lokpal",
+          "qtype": "tricky",
+          "question": "Which State was the first to establish the institution of Lokayukta?\n\nLokayukta அமைப்பை முதன்முதலில் நிறுவிய மாநிலம் எது?",
+          "options": [
+            "Odisha",
+            "Maharashtra",
+            "Tamil Nadu",
+            "Karnataka"
+          ],
+          "correct": 1,
+          "explanation": "Maharashtra established the first Lokayukta, in 1971. Odisha is the trap: it passed its Act first, in 1970, but that is the first Act, not the first working institution. Tamil Nadu passed its Lokayukta Act only in 2018.\n\nமுதல் Lokayukta-வை 1971-ல் நிறுவியது Maharashtra. Odisha-தான் பொறி: அது 1970-ல் முதலில் சட்டம் இயற்றியது; ஆனால் அது முதல் சட்டம், முதலில் செயல்பட்ட அமைப்பு அல்ல. Tamil Nadu தன் Lokayukta சட்டத்தை இயற்றியது 2018-ல்தான்.",
+          "source_ref": "POL-19 lesson pack, Master Statutory Bodies Comparison Matrix (Lokpal & Lokayuktas row: Maharashtra 1971; Odisha Act 1970; Tamil Nadu Lokayukta Act 2018); Practice Assessment Bank Q13",
+          "label": "practice",
+          "origin": "rewritten:LP-Q13"
+        },
+        {
+          "id": "POL-19-a-22",
+          "topic": "POL-19",
+          "concept": "lokpal",
+          "qtype": "statement",
+          "question": "Consider the following statements about the Lokpal:\n1. The Prime Minister is completely outside the jurisdiction of the Lokpal.\n2. The Chairperson and members hold office for 5 years or until the age of 70.\n3. Half of the members of the Lokpal must be judicial members.\nWhich of the statements given above is/are correct?\n\nLokpal பற்றிய கூற்றுகளைக் கவனிக்க:\n1. Prime Minister, Lokpal-ன் அதிகார வரம்புக்கு முற்றிலும் வெளியே உள்ளார்.\n2. தலைவரும் உறுப்பினர்களும் 5 ஆண்டுகள் அல்லது 70 வயது வரை பதவி வகிப்பர்.\n3. Lokpal உறுப்பினர்களில் பாதிப் பேர் judicial members ஆக இருக்க வேண்டும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "2 only / 2 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 2,
+          "explanation": "Statements 2 and 3 are correct. Statement 1 turns \"some\" into \"all\": the Prime Minister is covered by the Lokpal, with safeguards. Only allegations touching subjects such as atomic energy, space, foreign relations and security are kept out.\n\nகூற்று 2, 3 சரி. கூற்று 1, \"சில\" என்பதை \"முழுவதும்\" என மாற்றுகிறது: Prime Minister பாதுகாப்பு விதிகளோடு Lokpal வரம்பில் வருகிறார். அணுசக்தி, விண்வெளி, வெளியுறவு, பாதுகாப்பு போன்ற துறைகள் தொடர்பான குற்றச்சாட்டுகள் மட்டுமே விலக்கு.",
+          "source_ref": "POL-19 lesson pack, Master Statutory Bodies Comparison Matrix (Lokpal & Lokayuktas row)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-19-a-23",
+          "topic": "POL-19",
+          "concept": "lokpal",
+          "qtype": "application",
+          "question": "A complaint to the Lokpal alleges corruption by the Prime Minister in a matter relating to atomic energy. What can the Lokpal do?\n\nஅணுசக்தி தொடர்பான விஷயத்தில் Prime Minister ஊழல் செய்ததாக Lokpal-இடம் புகார் வருகிறது. Lokpal என்ன செய்ய முடியும்?",
+          "options": [
+            "It can inquire, if a simple majority of its members agree / உறுப்பினர்களின் சாதாரணப் பெரும்பான்மை ஒப்புக்கொண்டால் விசாரிக்கலாம்",
+            "It can inquire, if the President gives prior sanction / President முன் அனுமதி அளித்தால் விசாரிக்கலாம்",
+            "It cannot inquire, because atomic energy is one of the subjects kept out in the case of the Prime Minister / விசாரிக்க முடியாது; Prime Minister விஷயத்தில் அணுசக்தி விலக்கப்பட்ட துறைகளில் ஒன்று",
+            "It cannot inquire, because the Prime Minister is not covered by the Act at all / விசாரிக்க முடியாது; Prime Minister இந்தச் சட்டத்தின் கீழ் வரவே இல்லை"
+          ],
+          "correct": 2,
+          "explanation": "The Prime Minister is within the Lokpal's reach, but allegations relating to atomic energy, space, foreign relations and internal security are excluded. So the bar here comes from the subject, not from the office; on other subjects an inquiry is possible with the approval of two-thirds of the full bench.\n\nPrime Minister, Lokpal வரம்பில் வருகிறார்; ஆனால் அணுசக்தி, விண்வெளி, வெளியுறவு, உள்நாட்டுப் பாதுகாப்பு தொடர்பான குற்றச்சாட்டுகள் விலக்கு. எனவே இங்கே தடை துறையால் வருகிறது; பதவியால் அல்ல. மற்ற துறைகளில் முழு அமர்வின் மூன்றில் இரண்டு பங்கு ஒப்புதலோடு விசாரணை சாத்தியம்.",
+          "source_ref": "POL-19 lesson pack, Master Statutory Bodies Comparison Matrix (Lokpal & Lokayuktas row: covers PM with safeguards; 2/3 full-bench vote)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-19-a-24",
+          "topic": "POL-19",
+          "concept": "lokpal",
+          "qtype": "standard",
+          "question": "Who was appointed the first Lokpal of India, in 2019?\n\n2019-ல் இந்தியாவின் முதல் Lokpal ஆக நியமிக்கப்பட்டவர் யார்?",
+          "options": [
+            "Justice Ranganath Misra",
+            "Justice Pinaki Chandra Ghose",
+            "Justice H. L. Dattu",
+            "Justice A. M. Khanwilkar"
+          ],
+          "correct": 1,
+          "explanation": "Justice Pinaki Chandra Ghose became the first Lokpal in 2019, six years after the Act of 2013. The year of the Act and the year of the first appointment are different, and the gap between them is itself a favourite point.\n\nJustice Pinaki Chandra Ghose 2019-ல் முதல் Lokpal ஆனார்; அதாவது 2013 சட்டத்துக்கு ஆறு ஆண்டுகள் கழித்து. சட்டத்தின் ஆண்டும் முதல் நியமனத்தின் ஆண்டும் வேறு; இந்த இடைவெளியே அடிக்கடி கேட்கப்படும் விஷயம்.",
+          "source_ref": "POL-19 lesson pack, Master Statutory Bodies Comparison Matrix (Lokpal & Lokayuktas row: first Lokpal Justice Pinaki Chandra Ghose, 2019)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-19-a-25",
+          "topic": "POL-19",
+          "concept": "cbi_nia",
+          "qtype": "standard",
+          "question": "Under which Union Ministry does the Central Bureau of Investigation (CBI) function?\n\nCentral Bureau of Investigation (CBI) எந்த மத்திய அமைச்சகத்தின் கீழ் இயங்குகிறது?",
+          "options": [
+            "Ministry of Home Affairs",
+            "Ministry of Law and Justice",
+            "Ministry of Personnel, Public Grievances and Pensions",
+            "Ministry of Defence"
+          ],
+          "correct": 2,
+          "explanation": "The CBI is under the Ministry of Personnel, Public Grievances and Pensions. The Ministry of Home Affairs is the natural guess for a police agency, and it is the right answer for the NIA, not for the CBI.\n\nCBI இயங்குவது Ministry of Personnel, Public Grievances and Pensions-ன் கீழ். காவல் அமைப்பு என்பதால் Ministry of Home Affairs என்று நினைப்பது இயல்பு; அது NIA-க்குச் சரியான விடை, CBI-க்கு அல்ல.",
+          "source_ref": "POL-19 lesson pack, Master Statutory Bodies Comparison Matrix (CBI row; NIA row); Practice Assessment Bank Q8",
+          "label": "practice",
+          "origin": "rewritten:LP-Q8"
+        },
+        {
+          "id": "POL-19-a-26",
+          "topic": "POL-19",
+          "concept": "cbi_nia",
+          "qtype": "standard",
+          "question": "From which law does the CBI derive its powers of investigation?\n\nCBI தன் புலனாய்வு அதிகாரங்களை எந்தச் சட்டத்திலிருந்து பெறுகிறது?",
+          "options": [
+            "Delhi Special Police Establishment Act, 1946",
+            "Indian Police Act, 1861",
+            "Central Vigilance Commission Act, 2003",
+            "National Investigation Agency Act, 2008"
+          ],
+          "correct": 0,
+          "explanation": "The CBI has no Act of its own; it draws its powers from the Delhi Special Police Establishment Act, 1946. The CVC Act, 2003 matters to the CBI in another way: it gives the Director a secure tenure of two years.\n\nCBI-க்குத் தனிச் சட்டம் இல்லை; அது Delhi Special Police Establishment Act, 1946-லிருந்து அதிகாரம் பெறுகிறது. CVC Act, 2003 CBI-க்கு வேறு வகையில் முக்கியம்: அது Director-க்கு இரண்டு ஆண்டு பதவிப் பாதுகாப்புத் தருகிறது.",
+          "source_ref": "POL-19 lesson pack, Master Statutory Bodies Comparison Matrix (CBI row: powers from DSPE Act, 1946); Practice Assessment Bank Q9",
+          "label": "practice",
+          "origin": "rewritten:LP-Q9"
+        },
+        {
+          "id": "POL-19-a-27",
+          "topic": "POL-19",
+          "concept": "cbi_nia",
+          "qtype": "tricky",
+          "question": "What security of tenure does the CBI Director have?\n\nCBI Director-க்கு உள்ள பதவிக்காலப் பாதுகாப்பு என்ன?",
+          "options": [
+            "A fixed term of 5 years / 5 ஆண்டு நிலையான பதவிக்காலம்",
+            "12 years / 12 ஆண்டுகள்",
+            "3 years or until the age of 65 / 3 ஆண்டுகள் அல்லது 65 வயது",
+            "2 years, extendable one year at a time up to a maximum of 5 years / 2 ஆண்டுகள்; ஓராண்டு வீதம் அதிகபட்சம் 5 ஆண்டு வரை நீட்டிக்கலாம்"
+          ],
+          "correct": 3,
+          "explanation": "The CVC Act, 2003 secures the Director a tenure of two years, and the 2021 amendment allows extensions of one year at a time up to five years in all. Five years is therefore the outer limit after extensions, not a fixed term.\n\nCVC Act, 2003 Director-க்கு இரண்டு ஆண்டு பதவிப் பாதுகாப்புத் தருகிறது; 2021 திருத்தம் ஓராண்டு வீதம் மொத்தம் ஐந்து ஆண்டு வரை நீட்டிக்க அனுமதிக்கிறது. ஆக ஐந்து ஆண்டு என்பது நீட்டிப்புக்குப் பிந்தைய உச்ச வரம்பு; நிலையான பதவிக்காலம் அல்ல.",
+          "source_ref": "POL-19 lesson pack, GV Kaksha PDF Critical Error Corrections, item 3; Master Statutory Bodies Comparison Matrix (CBI row); Practice Assessment Bank Q10",
+          "label": "practice",
+          "origin": "rewritten:LP-Q10"
+        },
+        {
+          "id": "POL-19-a-28",
+          "topic": "POL-19",
+          "concept": "cbi_nia",
+          "qtype": "conceptual",
+          "question": "Does the NIA need the consent of a State Government to investigate a scheduled terror offence in that State?\n\nஒரு மாநிலத்தில் scheduled terror offence-ஐ விசாரிக்க NIA-க்கு அந்த மாநில அரசின் சம்மதம் தேவையா?",
+          "options": [
+            "Yes; like the CBI, it needs consent under Section 6 of the DSPE Act / தேவை; CBI போலவே DSPE Act Section 6-ன் கீழ் சம்மதம் வேண்டும்",
+            "No; it can investigate such offences anywhere in India without State consent / தேவையில்லை; மாநில சம்மதம் இன்றியே இந்தியா முழுவதும் விசாரிக்கலாம்",
+            "Yes, unless the Governor of the State waives it / தேவை; மாநில Governor விலக்கு அளித்தால் மட்டும் தேவையில்லை",
+            "Yes, but only in States that have withdrawn general consent / தேவை; ஆனால் general consent-ஐத் திரும்பப் பெற்ற மாநிலங்களில் மட்டும்"
+          ],
+          "correct": 1,
+          "explanation": "The NIA Act, 2008 lets the NIA investigate scheduled terror offences across the country without the consent of the State. Section 6 of the DSPE Act and \"general consent\" are rules for the CBI, and they do not apply to the NIA.\n\nNIA Act, 2008 படி NIA, scheduled terror offences-ஐ மாநில சம்மதம் இன்றியே நாடு முழுவதும் விசாரிக்கலாம். DSPE Act Section 6, \"general consent\" ஆகியவை CBI-க்கான விதிகள்; NIA-க்குப் பொருந்தாது.",
+          "source_ref": "POL-19 lesson pack, Master Statutory Bodies Comparison Matrix (NIA row; CBI row); Practice Assessment Bank Q11",
+          "label": "practice",
+          "origin": "rewritten:LP-Q11"
+        },
+        {
+          "id": "POL-19-a-29",
+          "topic": "POL-19",
+          "concept": "cbi_nia",
+          "qtype": "application",
+          "question": "A State has withdrawn its general consent to the CBI. The High Court of that State then orders a CBI investigation into a case there. Can the CBI investigate?\n\nஒரு மாநிலம் CBI-க்கான general consent-ஐத் திரும்பப் பெற்றுவிட்டது. பின்னர் அந்த மாநில High Court, அங்குள்ள ஒரு வழக்கில் CBI விசாரணைக்கு உத்தரவிடுகிறது. CBI விசாரிக்க முடியுமா?",
+          "options": [
+            "Yes; State consent is not needed when the Supreme Court or a High Court orders the investigation / முடியும்; Supreme Court அல்லது High Court உத்தரவிட்டால் மாநில சம்மதம் தேவையில்லை",
+            "No; without State consent the CBI cannot enter the State in any case / முடியாது; மாநில சம்மதம் இன்றி CBI எந்த வழக்கிலும் மாநிலத்துக்குள் வர முடியாது",
+            "Only if the Union Home Ministry also approves / Union Home Ministry-யும் ஒப்புதல் அளித்தால் மட்டும்",
+            "Only if the case is first transferred to the NIA / வழக்கு முதலில் NIA-க்கு மாற்றப்பட்டால் மட்டும்"
+          ],
+          "correct": 0,
+          "explanation": "Section 6 of the DSPE Act requires State consent, but an investigation ordered by the Supreme Court or a High Court is the exception. So the withdrawal of general consent does not stop a court-ordered CBI investigation.\n\nDSPE Act Section 6 படி மாநில சம்மதம் தேவை; ஆனால் Supreme Court அல்லது High Court உத்தரவிடும் விசாரணை விதிவிலக்கு. எனவே general consent-ஐத் திரும்பப் பெற்றாலும் நீதிமன்றம் உத்தரவிட்ட CBI விசாரணை நிற்காது.",
+          "source_ref": "POL-19 lesson pack, Master Statutory Bodies Comparison Matrix (CBI row: State Government Consent, Sec 6 DSPE Act, unless ordered by SC/HC)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-19-a-30",
+          "topic": "POL-19",
+          "concept": "cbi_nia",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. The CBI is a statutory body created by an Act of Parliament passed in 1963.\n2. The NIA was created by the NIA Act, 2008 and functions under the Ministry of Home Affairs.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. CBI, 1963-ல் நிறைவேற்றப்பட்ட Parliament சட்டத்தால் உருவான statutory body.\n2. NIA, NIA Act, 2008 மூலம் உருவாக்கப்பட்டது; Ministry of Home Affairs-ன் கீழ் இயங்குகிறது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 1,
+          "explanation": "Statement 1 is wrong: the CBI was set up in 1963 by executive action and is not a statutory body in its own right; its powers come from the DSPE Act, 1946. Statement 2 is correct.\n\nகூற்று 1 தவறு: CBI 1963-ல் நிர்வாக நடவடிக்கையால் அமைக்கப்பட்டது; தனியாக அது statutory body அல்ல. அதன் அதிகாரம் DSPE Act, 1946-லிருந்து வருகிறது. கூற்று 2 சரி.",
+          "source_ref": "POL-19 lesson pack, Master Statutory Bodies Comparison Matrix (CBI row: Executive 1963, not a standalone statutory body; NIA row)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-19-a-31",
+          "topic": "POL-19",
+          "concept": "cbi_nia",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The CBI needs the consent of the State Government to investigate a case inside a State.\nReason (R): The CBI functions under the Ministry of Personnel, Public Grievances and Pensions.\n\nகூற்று (Assertion - A): ஒரு மாநிலத்துக்குள் வழக்கை விசாரிக்க CBI-க்கு அந்த மாநில அரசின் சம்மதம் தேவை.\nகாரணம் (Reason - R): CBI, Ministry of Personnel, Public Grievances and Pensions-ன் கீழ் இயங்குகிறது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both are true, but the Ministry under which the CBI works has nothing to do with the consent rule. Consent is needed because Section 6 of the DSPE Act, from which the CBI gets its powers, requires it.\n\nஇரண்டும் சரி; ஆனால் CBI எந்த அமைச்சகத்தின் கீழ் உள்ளது என்பதற்கும் சம்மத விதிக்கும் தொடர்பு இல்லை. CBI அதிகாரம் பெறும் DSPE Act-ன் Section 6 அதைக் கோருவதால்தான் சம்மதம் தேவை.",
+          "source_ref": "POL-19 lesson pack, Master Statutory Bodies Comparison Matrix (CBI row: Ministry of Personnel; Sec 6 DSPE Act \"General Consent\")",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-19-a-32",
+          "topic": "POL-19",
+          "concept": "panels",
+          "qtype": "conceptual",
+          "question": "In which two of these selection committees does the Chief Justice of India (or a Supreme Court Judge in his place) sit?\n\nபின்வரும் Selection Committee-களில் எந்த இரண்டில் Chief Justice of India (அல்லது அவருக்குப் பதிலாக ஒரு Supreme Court Judge) உறுப்பினர்?",
+          "options": [
+            "NHRC and Lokpal / NHRC மற்றும் Lokpal",
+            "Central Information Commission and CVC / Central Information Commission மற்றும் CVC",
+            "CBI Director and CVC / CBI Director மற்றும் CVC",
+            "Lokpal and CBI Director / Lokpal மற்றும் CBI Director"
+          ],
+          "correct": 3,
+          "explanation": "The Chief Justice of India sits only on the committees for the Lokpal and for the CBI Director. The committees for the NHRC and the CVC have the Union Home Minister instead, and the one for the Central Information Commission has a Cabinet Minister nominated by the Prime Minister.\n\nChief Justice of India இருப்பது Lokpal குழுவிலும் CBI Director குழுவிலும் மட்டுமே. NHRC, CVC குழுக்களில் அதற்குப் பதிலாக Union Home Minister உள்ளார்; Central Information Commission குழுவில் Prime Minister பரிந்துரைக்கும் Cabinet Minister உள்ளார்.",
+          "source_ref": "POL-19 lesson pack, Master Statutory Bodies Comparison Matrix (Composition & Selection Panel column: NHRC, CIC, CVC, Lokpal, CBI rows)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-19-a-33",
+          "topic": "POL-19",
+          "concept": "panels",
+          "qtype": "statement",
+          "question": "Consider the following statements about terms of office:\n1. NHRC: 3 years or until the age of 70.\n2. Central Information Commission: 3 years or until the age of 65.\n3. Lokpal: 4 years or until the age of 70.\nWhich of the statements given above is/are correct?\n\nபதவிக்காலங்கள் பற்றிய கூற்றுகளைக் கவனிக்க:\n1. NHRC: 3 ஆண்டுகள் அல்லது 70 வயது.\n2. Central Information Commission: 3 ஆண்டுகள் அல்லது 65 வயது.\n3. Lokpal: 4 ஆண்டுகள் அல்லது 70 வயது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 1,
+          "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: the Lokpal's term is 5 years or until 70. The number 4 belongs to the CVC, whose term is 4 years or until 65.\n\nகூற்று 1, 2 சரி. கூற்று 3 தவறு: Lokpal-ன் பதவிக்காலம் 5 ஆண்டுகள் அல்லது 70 வயது. 4 என்ற எண் CVC-க்குரியது; அதன் பதவிக்காலம் 4 ஆண்டுகள் அல்லது 65 வயது.",
+          "source_ref": "POL-19 lesson pack, Master Statutory Bodies Comparison Matrix (Term / Age Limit column: NHRC, CIC, CVC, Lokpal rows)",
+          "label": "practice",
+          "origin": "new"
+        }
+      ]
+    }
+  ]
+}

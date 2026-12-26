@@ -1,0 +1,458 @@
+{
+  "code": "BIO-01",
+  "title": "Diversity of Living Organisms and Taxonomy",
+  "paper": "p2",
+  "language": "ta",
+  "video_file": "BIO-01-Diversity-of-Living-Organisms-Taxonomy-Masterclass-V2-1080p.mp4",
+  "video_seconds": 955,
+  "parts": [
+    {
+      "key": "BIO-01-a",
+      "title": "Diversity of Living Organisms and Taxonomy",
+      "start_s": 0,
+      "end_s": 955,
+      "concepts": [
+        {
+          "key": "tissues_recap",
+          "title": "Connective Tissues recap: Areolar, Adipose, Skeletal (Bone, Cartilage), Fluid (Blood, Lymph); Tendon vs Ligament",
+          "start_s": 0,
+          "end_s": 92
+        },
+        {
+          "key": "evolution_darwin",
+          "title": "Diversity, Evolution, Charles Darwin: HMS Beagle, Galapagos, On the Origin of Species (1859), Natural Selection",
+          "start_s": 92,
+          "end_s": 183
+        },
+        {
+          "key": "hierarchy",
+          "title": "Taxonomy மற்றும் Taxonomical Hierarchy: Kingdom முதல் Species வரை ஏழு levels",
+          "start_s": 183,
+          "end_s": 284
+        },
+        {
+          "key": "binomial",
+          "title": "Carolus Linnaeus (Father of Taxonomy) மற்றும் Binomial Nomenclature விதிகள்",
+          "start_s": 284,
+          "end_s": 373
+        },
+        {
+          "key": "five_kingdom",
+          "title": "R. H. Whittaker-ன் Five Kingdom Classification: Monera, Protista, Fungi, Plantae, Animalia ஒப்பீடு",
+          "start_s": 373,
+          "end_s": 495
+        },
+        {
+          "key": "plant_names",
+          "title": "Scientific Names: Fruits, Vegetables, Spices, Plants மற்றும் Crops",
+          "start_s": 495,
+          "end_s": 716
+        },
+        {
+          "key": "animal_names",
+          "title": "Scientific Names: Animals",
+          "start_s": 716,
+          "end_s": 843
+        }
+      ],
+      "questions": [
+        {
+          "id": "BIO-01-a-01",
+          "topic": "BIO-01",
+          "concept": "tissues_recap",
+          "qtype": "standard",
+          "question": "Which connective tissue fills the spaces inside organs and joins the skin to the muscles?\n\nOrgans-க்குள் உள்ள இடைவெளிகளை நிரப்பி, skin-ஐ muscles-உடன் இணைக்கும் connective tissue எது?",
+          "options": [
+            "Adipose tissue",
+            "Areolar tissue",
+            "Cartilage",
+            "Lymph"
+          ],
+          "correct": 1,
+          "explanation": "Areolar tissue fills the spaces inside organs, joins the skin to the muscles, supports the internal organs and helps in the repair of tissues. Adipose tissue is the tempting wrong answer because it also lies below the skin, but its work is to store fat and conserve heat.\n\nAreolar tissue-தான் organs-க்குள் உள்ள இடைவெளிகளை நிரப்பி, skin-ஐ muscles-உடன் இணைத்து, tissue repair-க்கு உதவுகிறது. Adipose tissue-உம் skin-க்குக் கீழே இருப்பதால் ஏமாற்றும்; ஆனால் அதன் வேலை fat சேமிப்பதும் உடல் வெப்பத்தைக் காப்பதும்தான்.",
+          "source_ref": "BIO-01 learning package, fact 1 (GV Kaksha Biology p.13) and fact 2; BIO-01 narration block_001",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-01-a-02",
+          "topic": "BIO-01",
+          "concept": "tissues_recap",
+          "qtype": "statement",
+          "question": "Consider the following statements about fluid tissue:\n1. Blood transports oxygen, nutrients and hormones to the tissues and organs.\n2. Leucocytes help in the clotting of blood, while platelets fight diseases.\nWhich of the statements given above is/are correct?\n\nFluid tissue பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Blood ஆனது oxygen, nutrients, hormones ஆகியவற்றை tissues மற்றும் organs-க்குக் கொண்டு செல்கிறது.\n2. Leucocytes இரத்தம் உறைய (clotting) உதவுகின்றன; platelets நோய்களை எதிர்த்துப் போராடுகின்றன.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct. Statement 2 has the two jobs swapped: leucocytes (white blood cells) fight diseases, and platelets help the blood to clot. Both cells are named correctly, which is what makes the swap easy to miss.\n\nகூற்று 1 சரி. கூற்று 2-ல் இரண்டு வேலைகளும் இடம் மாறியுள்ளன: Leucocytes (WBC) நோய்களை எதிர்க்கின்றன; platelets இரத்தம் உறைய உதவுகின்றன. இரண்டு cells-இன் பெயரும் சரியாக இருப்பதால்தான் இந்த மாற்றம் கண்ணில் படாது.",
+          "source_ref": "BIO-01 learning package, fact 5 (GV Kaksha Biology p.13); BIO-01 narration block_001",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-01-a-03",
+          "topic": "BIO-01",
+          "concept": "tissues_recap",
+          "qtype": "application",
+          "question": "A runner tears the band of tissue that fastens the calf muscle to the heel bone. Which structure is injured?\n\nஓட்டப்பந்தய வீரர் ஒருவருக்கு, கெண்டைக்கால் தசையை (calf muscle) குதிகால் எலும்புடன் இணைக்கும் பட்டை கிழிந்துவிட்டது. காயமடைந்த அமைப்பு எது?",
+          "options": [
+            "Ligament",
+            "Cartilage",
+            "Tendon",
+            "Adipose tissue"
+          ],
+          "correct": 2,
+          "explanation": "A tendon connects a muscle to a bone, so the band between the calf muscle and the heel bone is a tendon. A ligament is the tempting wrong answer: it connects one bone to another bone, not a muscle to a bone.\n\nMuscle-ஐ bone-உடன் இணைப்பது Tendon; எனவே calf muscle-க்கும் குதிகால் எலும்புக்கும் இடையிலான பட்டை Tendon ஆகும். Ligament என்பது ஏமாற்றும் தவறான விடை: அது ஒரு bone-ஐ மற்றொரு bone-உடன் இணைக்கிறது, muscle-ஐ அல்ல.",
+          "source_ref": "BIO-01 learning package, fact 1 (GV Kaksha Biology p.13); BIO-01 narration block_001, block_009",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-01-a-04",
+          "topic": "BIO-01",
+          "concept": "evolution_darwin",
+          "qtype": "standard",
+          "question": "On which ship did Charles Darwin travel to the Galapagos Islands?\n\nCharles Darwin எந்தக் கப்பலில் Galapagos Islands-க்குப் பயணம் செய்தார்?",
+          "options": [
+            "HMS Victory",
+            "HMS Endeavour",
+            "HMS Challenger",
+            "HMS Beagle"
+          ],
+          "correct": 3,
+          "explanation": "Darwin, an English biologist and naturalist, sailed on HMS Beagle to the Galapagos Islands near South America, and his observations there led to his theory. The other three are also well-known British ships, but none of them carried Darwin.\n\nEnglish biologist மற்றும் naturalist ஆன Darwin, HMS Beagle கப்பலில் South America அருகிலுள்ள Galapagos Islands-க்குச் சென்றார்; அங்கு செய்த observations-தான் அவரது கோட்பாட்டுக்கு அடிப்படை. மற்ற மூன்றும் புகழ்பெற்ற British கப்பல்களே; ஆனால் Darwin பயணித்தவை அல்ல.",
+          "source_ref": "BIO-01 learning package, fact 11 (GV Kaksha Biology p.13) and fact 12; BIO-01 narration block_002",
+          "label": "practice",
+          "origin": "rewritten:Q-BIO-01-07"
+        },
+        {
+          "id": "BIO-01-a-05",
+          "topic": "BIO-01",
+          "concept": "evolution_darwin",
+          "qtype": "statement",
+          "question": "Consider the following statements about Charles Darwin:\n1. He proposed the theory of evolution in his book \"On the Origin of Species\", published in 1869.\n2. He explained that natural selection is the basic mechanism of evolution.\nWhich of the statements given above is/are correct?\n\nCharles Darwin பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. 1869-ல் வெளியான \"On the Origin of Species\" என்ற புத்தகத்தில் அவர் theory of evolution-ஐ முன்வைத்தார்.\n2. Evolution-ன் அடிப்படை mechanism, Natural Selection என்று அவர் விளக்கினார்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 1,
+          "explanation": "Statement 1 is wrong only in the year: \"On the Origin of Species\" came out in 1859, not 1869. The book and its subject are right, so the changed year is easy to pass over. Statement 2 is correct: natural selection is the basic mechanism of evolution in Darwin's theory.\n\nகூற்று 1-ல் ஆண்டு மட்டுமே தவறு: \"On the Origin of Species\" வெளியானது 1859-ல், 1869-ல் அல்ல. புத்தகமும் அதன் பொருளும் சரியாக இருப்பதால் மாற்றப்பட்ட ஆண்டு எளிதில் தவறிவிடும். கூற்று 2 சரி: Darwin-ன் கோட்பாட்டில் evolution-ன் அடிப்படை mechanism, Natural Selection.",
+          "source_ref": "BIO-01 learning package, fact 13 (GV Kaksha Biology p.13) and fact 14; BIO-01 narration block_002",
+          "label": "practice",
+          "origin": "rewritten:Q-BIO-01-08"
+        },
+        {
+          "id": "BIO-01-a-06",
+          "topic": "BIO-01",
+          "concept": "evolution_darwin",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Evolution leads to the formation of new organisms and to more diversity in the ecosystem.\nReason (R): Evolution is a sudden process in which organisms change completely within a single generation.\n\nகூற்று (Assertion - A): Evolution புதிய organisms உருவாகவும், ecosystem-ல் diversity அதிகரிக்கவும் வழிவகுக்கிறது.\nகாரணம் (Reason - R): Evolution என்பது ஒரே தலைமுறைக்குள் organisms முழுமையாக மாறிவிடும் திடீர் process ஆகும்.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 2,
+          "explanation": "The assertion is true: evolution gives rise to new organisms and so to more diversity. The reason is false: evolution is a slow process in which organisms change, over time, according to what they need to survive in their environment. It is not sudden and does not finish in one generation.\n\nகூற்று சரி: Evolution புதிய organisms-ஐ உருவாக்கி diversity-ஐ அதிகரிக்கிறது. காரணம் தவறு: Evolution என்பது organisms தம் சூழலில் survive ஆவதற்கு ஏற்ப மெதுவாக மாறும் process. அது திடீரென நிகழ்வதும் அல்ல, ஒரே தலைமுறையில் முடிவதும் அல்ல.",
+          "source_ref": "BIO-01 learning package, fact 9 (GV Kaksha Biology p.13) and fact 10; BIO-01 narration block_002",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-01-a-07",
+          "topic": "BIO-01",
+          "concept": "hierarchy",
+          "qtype": "tricky",
+          "question": "Which of the following gives the taxonomical hierarchy in the correct order, from the highest level to the lowest?\n\nTaxonomical hierarchy-ஐ மிக உயர்ந்த level-லிருந்து மிகத் தாழ்ந்த level வரை சரியான வரிசையில் தருவது எது?",
+          "options": [
+            "Kingdom, Phylum, Class, Order, Family, Genus, Species",
+            "Kingdom, Phylum, Order, Class, Family, Genus, Species",
+            "Kingdom, Class, Phylum, Order, Family, Genus, Species",
+            "Kingdom, Phylum, Class, Family, Order, Genus, Species"
+          ],
+          "correct": 0,
+          "explanation": "The order is Kingdom, Phylum (Division in plants), Class, Order, Family, Genus, Species. A class is made of orders, and an order is made of families. The tempting wrong answers move just one neighbour: Order placed above Class, or Family placed above Order.\n\nசரியான வரிசை: Kingdom, Phylum (plants-ல் Division), Class, Order, Family, Genus, Species. பல orders சேர்ந்தது ஒரு class; பல families சேர்ந்தது ஒரு order. ஏமாற்றும் விடைகளில் அருகருகே உள்ள ஒரு level மட்டுமே இடம் மாறியுள்ளது: Class-க்கு மேல் Order, அல்லது Order-க்கு மேல் Family.",
+          "source_ref": "BIO-01 learning package, fact 21 to 27 (GV Kaksha Biology p.14); BIO-01 narration block_003",
+          "label": "practice",
+          "origin": "rewritten:Q-BIO-01-12"
+        },
+        {
+          "id": "BIO-01-a-08",
+          "topic": "BIO-01",
+          "concept": "hierarchy",
+          "qtype": "statement",
+          "question": "Consider the following statements about the taxonomical hierarchy:\n1. Organisms are arranged into levels according to their similarities.\n2. As we go up the hierarchy, from species towards kingdom, the organisms have more similarities.\n3. In the case of plants, the level below kingdom is called Division.\nWhich of the statements given above is/are correct?\n\nTaxonomical hierarchy பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Organisms அவற்றின் similarities அடிப்படையில் levels-ஆக அடுக்கப்படுகின்றன.\n2. Hierarchy-ல் மேலே, அதாவது species-லிருந்து kingdom நோக்கிச் செல்லும்போது organisms-இடையே similarities அதிகரிக்கும்.\n3. Plants-ஐப் பொறுத்தவரை kingdom-க்கு அடுத்த கீழ் level, Division எனப்படும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 2,
+          "explanation": "Statements 1 and 3 are correct. Statement 2 is reversed: as we go up the hierarchy the organisms have lesser similarities, because each higher level gathers a wider range of organisms. Members of one species share the most; members of one kingdom share the least.\n\nகூற்றுகள் 1, 3 சரி. கூற்று 2 தலைகீழாக உள்ளது: hierarchy-ல் மேலே செல்லச் செல்ல similarities குறையும்; ஏனெனில் ஒவ்வொரு உயர் level-உம் பலவகையான organisms-ஐ உள்ளடக்குகிறது. ஒரே species-ல் உள்ளவற்றுக்கு ஒற்றுமை மிக அதிகம்; ஒரே kingdom-ல் உள்ளவற்றுக்கு மிகக் குறைவு.",
+          "source_ref": "BIO-01 learning package, fact 19 to 21 (GV Kaksha Biology p.14); BIO-01 narration block_003",
+          "label": "practice",
+          "origin": "rewritten:Q-BIO-01-10"
+        },
+        {
+          "id": "BIO-01-a-09",
+          "topic": "BIO-01",
+          "concept": "hierarchy",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Members of a species can interbreed to give rise to fertile offspring.\nReason (R): Kingdom is ranked at the highest level of the taxonomical hierarchy.\n\nகூற்று (Assertion - A): ஒரு species-ஐச் சேர்ந்த organisms தங்களுக்குள் interbreed ஆகி fertile offspring-ஐ உருவாக்க முடியும்.\nகாரணம் (Reason - R): Taxonomical hierarchy-ல் Kingdom மிக உயர்ந்த level-ல் உள்ளது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both are true facts of the lesson. A species is a group of organisms with similar characteristics that can interbreed and produce fertile offspring, and kingdom is the highest level. But the rank of the kingdom says nothing about why members of a species can interbreed, so the reason does not explain the assertion.\n\nஇரண்டும் பாடத்தில் சொல்லப்பட்ட சரியான facts. Similar characteristics கொண்டு, interbreed ஆகி fertile offspring தரும் organisms-ன் தொகுப்பே species; Kingdom மிக உயர்ந்த level. ஆனால் Kingdom-ன் இடம், ஒரு species-ன் உறுப்பினர்கள் ஏன் interbreed ஆக முடியும் என்பதை விளக்கவில்லை; எனவே காரணம் கூற்றுக்கான விளக்கம் அல்ல.",
+          "source_ref": "BIO-01 learning package, fact 16 (GV Kaksha Biology p.14) and fact 27; BIO-01 narration block_003",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-01-a-10",
+          "topic": "BIO-01",
+          "concept": "binomial",
+          "qtype": "standard",
+          "question": "Who is called the \"Father of Taxonomy\"?\n\n\"Father of Taxonomy\" என்று அழைக்கப்படுபவர் யார்?",
+          "options": [
+            "Charles Darwin",
+            "R. H. Whittaker",
+            "Carolus Linnaeus",
+            "Storer and Usinger"
+          ],
+          "correct": 2,
+          "explanation": "Carolus Linnaeus, a Swedish botanist and physician, is called the Father of Taxonomy; he introduced binomial nomenclature. Charles Darwin is the tempting wrong answer, but his work is the theory of evolution by natural selection, not the naming of organisms.\n\nSwedish botanist மற்றும் physician ஆன Carolus Linnaeus-தான் Father of Taxonomy; Binomial Nomenclature-ஐ அறிமுகப்படுத்தியவர் அவரே. Charles Darwin என்பது ஏமாற்றும் தவறான விடை; அவரது பங்களிப்பு Natural Selection வழியான theory of evolution, உயிரினங்களுக்குப் பெயரிடும் முறை அல்ல.",
+          "source_ref": "BIO-01 learning package, fact 29 (GV Kaksha Biology p.14) and fact 30; BIO-01 narration block_004",
+          "label": "practice",
+          "origin": "rewritten:Q-BIO-01-15"
+        },
+        {
+          "id": "BIO-01-a-11",
+          "topic": "BIO-01",
+          "concept": "binomial",
+          "qtype": "conceptual",
+          "question": "In binomial nomenclature, what do the first and the second parts of a scientific name stand for?\n\nBinomial Nomenclature-ல் ஒரு scientific name-ன் முதல் பகுதியும் இரண்டாம் பகுதியும் எவற்றைக் குறிக்கின்றன?",
+          "options": [
+            "First part: genus; second part: species / முதல் பகுதி: genus; இரண்டாம் பகுதி: species",
+            "First part: species; second part: genus / முதல் பகுதி: species; இரண்டாம் பகுதி: genus",
+            "First part: family; second part: genus / முதல் பகுதி: family; இரண்டாம் பகுதி: genus",
+            "First part: genus; second part: family / முதல் பகுதி: genus; இரண்டாம் பகுதி: family"
+          ],
+          "correct": 0,
+          "explanation": "A binomial name has two parts: the genus name comes first and the species name comes second. Reversing the two is the usual mistake. Family is a higher level of the hierarchy and is not a part of the two-word name.\n\nBinomial name-ல் இரண்டு பகுதிகள்: முதலில் genus name, இரண்டாவது species name. இவை இரண்டையும் இடம் மாற்றுவதுதான் வழக்கமான தவறு. Family என்பது hierarchy-ல் மேலுள்ள ஒரு level; இரு சொல் பெயரில் அது இடம்பெறாது.",
+          "source_ref": "BIO-01 learning package, fact 33 to 35 (GV Kaksha Biology p.15); BIO-01 narration block_004",
+          "label": "practice",
+          "origin": "rewritten:Q-BIO-01-16"
+        },
+        {
+          "id": "BIO-01-a-12",
+          "topic": "BIO-01",
+          "concept": "binomial",
+          "qtype": "application",
+          "question": "A student writes the scientific name of the mango in four ways. Which one follows the capital-letter rule of binomial nomenclature?\n\nஒரு மாணவர் மாம்பழத்தின் (Mango) scientific name-ஐ நான்கு விதமாக எழுதுகிறார். Binomial Nomenclature-ன் capital letter விதிப்படி சரியானது எது?",
+          "options": [
+            "mangifera indica (no capital letter at all) / mangifera indica (capital letter எதுவும் இல்லை)",
+            "Mangifera Indica (both words begin with a capital) / Mangifera Indica (இரண்டு சொற்களும் capital-ல் தொடக்கம்)",
+            "mangifera Indica (only the second word begins with a capital) / mangifera Indica (இரண்டாம் சொல் மட்டும் capital-ல் தொடக்கம்)",
+            "Mangifera indica (only the first word begins with a capital) / Mangifera indica (முதல் சொல் மட்டும் capital-ல் தொடக்கம்)"
+          ],
+          "correct": 3,
+          "explanation": "The genus name begins with a capital letter and the species name is not capitalised, so \"Mangifera indica\" is right. Capitalising both words is the tempting mistake, because many printed tables show names that way; the rule still gives a capital only to the genus.\n\nGenus name capital letter-ல் தொடங்கும்; species name capital-ல் எழுதப்படாது. எனவே \"Mangifera indica\" என்பதே சரி. இரண்டு சொற்களையும் capital-ல் எழுதுவதுதான் ஏமாற்றும் தவறு; பல அட்டவணைகளில் அப்படி அச்சிடப்பட்டிருக்கும். ஆனால் விதிப்படி capital, genus-க்கு மட்டுமே.",
+          "source_ref": "BIO-01 learning package, fact 34 (GV Kaksha Biology p.15), fact 35 and fact 48 (p.104); BIO-01 narration block_004",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-01-a-13",
+          "topic": "BIO-01",
+          "concept": "five_kingdom",
+          "qtype": "standard",
+          "question": "Who gave the Five Kingdom Classification, the most accepted system of classification?\n\nமிகவும் ஏற்றுக்கொள்ளப்பட்ட Five Kingdom Classification-ஐ வழங்கியவர் யார்?",
+          "options": [
+            "Carolus Linnaeus",
+            "R. H. Whittaker",
+            "Charles Darwin",
+            "Storer and Usinger"
+          ],
+          "correct": 1,
+          "explanation": "R. H. Whittaker gave the Five Kingdom Classification: Monera, Protista, Fungi, Plantae and Animalia. It settled most of the problems about where to place bacteria and fungi. Linnaeus is the tempting wrong answer; his contribution is binomial nomenclature.\n\nMonera, Protista, Fungi, Plantae, Animalia என்ற Five Kingdom Classification-ஐக் கொடுத்தவர் R. H. Whittaker. Bacteria, fungi ஆகியவற்றை எங்கு வைப்பது என்ற சிக்கல்களில் பெரும்பாலானவற்றை இது தீர்த்தது. Linnaeus என்பது ஏமாற்றும் தவறான விடை; அவரது பங்களிப்பு Binomial Nomenclature.",
+          "source_ref": "BIO-01 learning package, fact 44 to 46 (GV Kaksha Biology p.15); BIO-01 narration block_005",
+          "label": "practice",
+          "origin": "rewritten:Q-BIO-01-21"
+        },
+        {
+          "id": "BIO-01-a-14",
+          "topic": "BIO-01",
+          "concept": "five_kingdom",
+          "qtype": "conceptual",
+          "question": "Which is the only kingdom in the Five Kingdom Classification whose cells are prokaryotic?\n\nFive Kingdom Classification-ல் Prokaryotic cells கொண்ட ஒரே kingdom எது?",
+          "options": [
+            "Monera",
+            "Protista",
+            "Fungi",
+            "Plantae"
+          ],
+          "correct": 0,
+          "explanation": "Only Monera is prokaryotic; Protista, Fungi, Plantae and Animalia are all eukaryotic. Protista is the tempting wrong answer because its body organisation is also cellular, as in Monera, but its cells are eukaryotic and have a nuclear membrane.\n\nMonera மட்டுமே Prokaryotic; Protista, Fungi, Plantae, Animalia நான்கும் Eukaryotic. Protista ஏமாற்றும் விடை: Monera போலவே அதன் body organisation-உம் cellular; ஆனால் அதன் cells Eukaryotic, nuclear membrane உண்டு.",
+          "source_ref": "BIO-01 learning package, fact 37 to 39 (GV Kaksha Biology p.15); BIO-01 narration block_005",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-01-a-15",
+          "topic": "BIO-01",
+          "concept": "five_kingdom",
+          "qtype": "statement",
+          "question": "Consider the following statements about the five kingdoms:\n1. A nuclear membrane is absent in Monera.\n2. A cell wall is absent in Animalia.\n3. The mode of nutrition of Fungi is autotrophic.\nWhich of the statements given above is/are correct?\n\nFive kingdoms பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Monera-வில் nuclear membrane இல்லை.\n2. Animalia-வில் cell wall இல்லை.\n3. Fungi-ன் mode of nutrition, autotrophic ஆகும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 1,
+          "explanation": "Statements 1 and 2 are correct: Monera has no nuclear membrane, and Animalia is the kingdom without a cell wall. Statement 3 is wrong: Fungi are heterotrophic. Fungi have a cell wall like plants, which tempts students to give them the plant mode of nutrition as well; it is Plantae that is autotrophic.\n\nகூற்றுகள் 1, 2 சரி: Monera-வில் nuclear membrane இல்லை; cell wall இல்லாத kingdom Animalia. கூற்று 3 தவறு: Fungi heterotrophic. Plants போலவே Fungi-க்கும் cell wall இருப்பதால், nutrition-உம் plants போன்றது என்று மாணவர்கள் நினைத்துவிடுவார்கள்; autotrophic என்பது Plantae-தான்.",
+          "source_ref": "BIO-01 learning package, fact 38 to 41 (GV Kaksha Biology p.15); BIO-01 narration block_005",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-01-a-16",
+          "topic": "BIO-01",
+          "concept": "five_kingdom",
+          "qtype": "tricky",
+          "question": "Amoeba, Euglena and Dinoflagellates are given in the lesson as examples of which kingdom?\n\nAmoeba, Euglena, Dinoflagellates ஆகியவை பாடத்தில் எந்த kingdom-ன் எடுத்துக்காட்டுகளாகத் தரப்பட்டுள்ளன?",
+          "options": [
+            "Monera",
+            "Fungi",
+            "Protista",
+            "Animalia"
+          ],
+          "correct": 2,
+          "explanation": "They are examples of Protista. Monera is the tempting wrong answer because both kingdoms have a cellular body organisation, but the examples of Monera are bacteria, archaebacteria and cyanobacteria. Amoeba is also not placed in Animalia in this system.\n\nஇவை Protista-வின் எடுத்துக்காட்டுகள். இரு kingdoms-உம் cellular body organisation கொண்டவை என்பதால் Monera ஏமாற்றும்; ஆனால் Monera-வின் எடுத்துக்காட்டுகள் bacteria, archaebacteria, cyanobacteria. இந்த system-ல் Amoeba, Animalia-விலும் வைக்கப்படவில்லை.",
+          "source_ref": "BIO-01 learning package, fact 41 and 42 (GV Kaksha Biology p.15); BIO-01 narration block_005",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-01-a-17",
+          "topic": "BIO-01",
+          "concept": "plant_names",
+          "qtype": "standard",
+          "question": "What is the scientific name of turmeric?\n\nமஞ்சளின் (Turmeric) scientific name என்ன?",
+          "options": [
+            "Zingiber officinale",
+            "Curcuma longa",
+            "Crocus sativus",
+            "Coriandrum sativum"
+          ],
+          "correct": 1,
+          "explanation": "Turmeric is Curcuma longa. Zingiber officinale is the tempting wrong answer: it is ginger, which also comes from an underground stem and sits next to turmeric in the list. Crocus sativus is saffron and Coriandrum sativum is coriander.\n\nமஞ்சள் Curcuma longa. Zingiber officinale ஏமாற்றும் விடை: அது இஞ்சி (Ginger); பட்டியலில் மஞ்சளுக்கு அடுத்தே வருகிறது. Crocus sativus குங்குமப்பூ (Saffron); Coriandrum sativum கொத்தமல்லி (Coriander).",
+          "source_ref": "BIO-01 learning package, fact 56 and 57 (GV Kaksha Biology p.104), fact 62 and fact 70 (p.105); BIO-01 narration block_006",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-01-a-18",
+          "topic": "BIO-01",
+          "concept": "plant_names",
+          "qtype": "statement",
+          "question": "Consider the following pairs:\n1. Potato : Solanum tuberosum\n2. Tea : Camellia sinensis\n3. Neem : Nicotiana tabacum\nWhich of the pairs given above is/are correctly matched?\n\nபின்வரும் இணைகளைக் கவனிக்க:\n1. உருளைக்கிழங்கு (Potato) : Solanum tuberosum\n2. தேயிலை (Tea) : Camellia sinensis\n3. வேம்பு (Neem) : Nicotiana tabacum\nமேற்கண்ட இணைகளில் சரியாகப் பொருத்தப்பட்டவை எவை?",
+          "options": [
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 0,
+          "explanation": "Pairs 1 and 2 are correct. Pair 3 is wrong: Nicotiana tabacum is tobacco, and neem is Azadirachta indica. The two stand next to each other in the list of plant names, which is why they get mixed up.\n\nஇணைகள் 1, 2 சரி. இணை 3 தவறு: Nicotiana tabacum என்பது புகையிலை (Tobacco); வேம்பு Azadirachta indica. Plant names பட்டியலில் இவை அடுத்தடுத்து வருவதால்தான் குழப்பம் ஏற்படுகிறது.",
+          "source_ref": "BIO-01 learning package, fact 54 (GV Kaksha Biology p.104) and facts 65 to 67 (p.105); BIO-01 narration block_006, block_007",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-01-a-19",
+          "topic": "BIO-01",
+          "concept": "plant_names",
+          "qtype": "tricky",
+          "question": "Two plants in the lesson share the genus Citrus. Citrus aurantium is the scientific name of which one?\n\nபாடத்தில் இரண்டு தாவரங்கள் Citrus என்ற ஒரே genus-ஐக் கொண்டுள்ளன. அவற்றில் Citrus aurantium எதன் scientific name?",
+          "options": [
+            "Lemon / எலுமிச்சை",
+            "Guava / கொய்யா",
+            "Water Melon / தர்பூசணி",
+            "Orange / ஆரஞ்சு"
+          ],
+          "correct": 3,
+          "explanation": "Citrus aurantium is the orange. Lemon is the tempting wrong answer because it has the same genus, but its name is Citrus limon. Guava is Psidium guajava and water melon is Citrullus lanatus, whose genus only sounds like Citrus.\n\nCitrus aurantium என்பது Orange. அதே genus கொண்ட Lemon ஏமாற்றும்; ஆனால் அதன் பெயர் Citrus limon. Guava: Psidium guajava; Water Melon: Citrullus lanatus (இதன் genus பெயர் Citrus போல ஒலிக்கும், அவ்வளவே).",
+          "source_ref": "BIO-01 learning package, fact 49, 51 and 52 (GV Kaksha Biology p.104) and fact 59; BIO-01 narration block_006",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-01-a-20",
+          "topic": "BIO-01",
+          "concept": "animal_names",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The zebra and the horse belong to the same genus.\nReason (R): The zebra is Equus quagga and the horse is Equus caballus, and the first part of a binomial name is the genus name.\n\nகூற்று (Assertion - A): Zebra-வும் Horse-உம் ஒரே genus-ஐச் சேர்ந்தவை.\nகாரணம் (Reason - R): Zebra-வின் பெயர் Equus quagga, Horse-ன் பெயர் Equus caballus; binomial name-ன் முதல் பகுதி genus name ஆகும்.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true, and the reason is exactly why the assertion holds: the first part of a scientific name is the genus, and both names begin with Equus. Only the second part, the species name, differs (quagga and caballus).\n\nஇரண்டும் சரி; காரணமே கூற்றை விளக்குகிறது: scientific name-ன் முதல் பகுதி genus; இரண்டு பெயர்களும் Equus என்றே தொடங்குகின்றன. இரண்டாம் பகுதியான species name மட்டுமே வேறுபடுகிறது (quagga, caballus).",
+          "source_ref": "BIO-01 learning package, fact 84 (GV Kaksha Biology p.107), fact 87 and fact 34 (p.15); BIO-01 narration block_008, block_004",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-01-a-21",
+          "topic": "BIO-01",
+          "concept": "animal_names",
+          "qtype": "tricky",
+          "question": "Which one of the following pairs is INCORRECTLY matched?\n\nபின்வரும் இணைகளில் தவறாகப் பொருத்தப்பட்டது எது?",
+          "options": [
+            "King Cobra : Ophiophagus hannah",
+            "House Fly : Musca domestica",
+            "Nilgai : Camelus dromedarius",
+            "Peacock : Pavo cristatus"
+          ],
+          "correct": 2,
+          "explanation": "Camelus dromedarius is the camel. The nilgai is Boselaphus tragocamelus; the \"camelus\" inside its species name is what makes the wrong pair look right. The other three pairs are as taught.\n\nCamelus dromedarius என்பது ஒட்டகம் (Camel). Nilgai-ன் பெயர் Boselaphus tragocamelus; அதன் species name-க்குள் \"camelus\" இருப்பதால்தான் தவறான இணை சரி போலத் தோன்றுகிறது. மற்ற மூன்று இணைகளும் பாடத்தில் சொன்னபடியே உள்ளன.",
+          "source_ref": "BIO-01 learning package, fact 74, 76, 79 and 82 (GV Kaksha Biology p.106) and fact 83 (p.107); BIO-01 narration block_008",
+          "label": "practice",
+          "origin": "rewritten:Q-BIO-01-27"
+        },
+        {
+          "id": "BIO-01-a-22",
+          "topic": "BIO-01",
+          "concept": "animal_names",
+          "qtype": "standard",
+          "question": "In the lesson's list of animal names, \"Culicidae\" is the name given for which animal?\n\nபாடத்தின் animal names பட்டியலில் \"Culicidae\" என்ற பெயர் எந்த உயிரினத்துக்குத் தரப்பட்டுள்ளது?",
+          "options": [
+            "Butterfly / பட்டாம்பூச்சி",
+            "Cockroach / கரப்பான் பூச்சி",
+            "Sparrow / சிட்டுக்குருவி",
+            "Mosquito / கொசு"
+          ],
+          "correct": 3,
+          "explanation": "Culicidae is the mosquito family. The other three also carry group names in the list, which is why they are easy to confuse: Rhopalocera for the butterfly, Blattodea for the cockroach and Passeridae for the sparrow.\n\nCulicidae என்பது கொசுவின் (Mosquito) family. மற்ற மூன்றுக்கும் பட்டியலில் குழுப் பெயர்களே தரப்பட்டுள்ளதால் எளிதில் குழப்பும்: Butterfly-க்கு Rhopalocera, Cockroach-க்கு Blattodea, Sparrow-க்கு Passeridae.",
+          "source_ref": "BIO-01 learning package, fact 75, 77 and 80 (GV Kaksha Biology p.106) and fact 86 (p.107); BIO-01 narration block_008",
+          "label": "practice",
+          "origin": "new"
+        }
+      ]
+    }
+  ]
+}

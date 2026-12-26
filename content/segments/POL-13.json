@@ -1,0 +1,788 @@
+{
+  "code": "POL-13",
+  "title": "Governor",
+  "paper": "p2",
+  "language": "ta",
+  "video_file": "POL-13-Governor-Masterclass-V2-1080p.mp4",
+  "video_seconds": 1850,
+  "parts": [
+    {
+      "key": "POL-13-a",
+      "title": "மாநில ஆளுநர் (Governor): Articles 153–161, 163, 200, 201, 213: நியமனம், பதவிக்காலம், விருப்புரிமை, மன்னிப்பு, மசோதா ஒப்புதல், Ordinance",
+      "start_s": 0,
+      "end_s": 1850,
+      "concepts": [
+        {
+          "key": "office_appointment",
+          "title": "இரட்டைப் பங்கு, Canada முறை, Article 153 (7வது திருத்தம் 1956), Article 155 நியமனம்",
+          "start_s": 0,
+          "end_s": 212
+        },
+        {
+          "key": "tenure_oath",
+          "title": "Article 156 பதவிக்காலம் (Pleasure of the President, B. P. Singhal 2010), Article 157 தகுதிகள், Article 159 Oath",
+          "start_s": 212,
+          "end_s": 439
+        },
+        {
+          "key": "nominations",
+          "title": "Legislative Council-க்கு 1/6 நியமனம் (Co-operative Movement), Anglo-Indian நியமனம் முடிவு (104வது திருத்தம்)",
+          "start_s": 439,
+          "end_s": 653
+        },
+        {
+          "key": "pardon_ordinance",
+          "title": "Article 161 மன்னிப்பு அதிகாரம் (vs Article 72) மற்றும் Article 213 Ordinance (vs Article 123)",
+          "start_s": 653,
+          "end_s": 859
+        },
+        {
+          "key": "bills",
+          "title": "மாநில மசோதா ஒப்புதல்: Article 200 (4 வாய்ப்புகள்), Article 201, 2025 தமிழ்நாடு ஆளுநர் தீர்ப்பு",
+          "start_s": 859,
+          "end_s": 1086
+        },
+        {
+          "key": "discretion",
+          "title": "Article 163: Constitutional Discretion vs Situational Discretion",
+          "start_s": 1086,
+          "end_s": 1283
+        },
+        {
+          "key": "comparison",
+          "title": "President vs Governor ஒப்பீடு: Articles 72/161, 123/213, 111/200",
+          "start_s": 1283,
+          "end_s": 1490
+        },
+        {
+          "key": "traps",
+          "title": "Statement கேள்விப் பொறிகள்: தகுதி, Oath, Article 200 vs Article 201",
+          "start_s": 1490,
+          "end_s": 1665
+        }
+      ],
+      "questions": [
+        {
+          "id": "POL-13-a-01",
+          "topic": "POL-13",
+          "concept": "office_appointment",
+          "qtype": "standard",
+          "question": "The system of the Centre appointing the Governors of the States was borrowed from the Constitution of:\n\nமாநில ஆளுநர்களை மத்திய அரசே நியமிக்கும் முறை எந்த நாட்டின் அரசியலமைப்பிலிருந்து எடுக்கப்பட்டது?",
+          "options": [
+            "USA / அமெரிக்கா",
+            "Britain / பிரிட்டன்",
+            "Canada / கனடா",
+            "Ireland / அயர்லாந்து"
+          ],
+          "correct": 2,
+          "explanation": "Appointment of the Governor by the Centre follows the Canadian model. The USA is the tempting choice only because American State governors are well known, but they are elected, which is exactly what India did not adopt.\n\nஆளுநரை மத்திய அரசு நியமிப்பது Canada முறை. அமெரிக்க மாநில ஆளுநர்கள் பிரபலம் என்பதால் அமெரிக்கா சரி போலத் தோன்றும்; ஆனால் அவர்கள் தேர்ந்தெடுக்கப்படுகிறார்கள்; அதையே இந்தியா ஏற்கவில்லை.",
+          "source_ref": "POL-13 lesson pack, Unit 1 (Lessons 1–2), Dual Role (Appointment by Centre borrowed from Canada)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q1"
+        },
+        {
+          "id": "POL-13-a-02",
+          "topic": "POL-13",
+          "concept": "office_appointment",
+          "qtype": "tricky",
+          "question": "From which source was the office of the Governor itself taken?\n\nஆளுநர் (Governor) என்ற பதவி அமைப்பே எதிலிருந்து எடுக்கப்பட்டது?",
+          "options": [
+            "The Constitution of Canada / Canada அரசியலமைப்பு",
+            "The Government of India Act, 1935 / Government of India Act, 1935",
+            "The Constitution of Ireland / அயர்லாந்து அரசியலமைப்பு",
+            "The Government of India Act, 1919 / Government of India Act, 1919"
+          ],
+          "correct": 1,
+          "explanation": "The office of Governor comes from the Government of India Act, 1935. Canada is the source of something narrower: the method of appointment by the Centre. The question separates the office from the method of appointment.\n\nஆளுநர் பதவி Government of India Act, 1935-லிருந்து எடுக்கப்பட்டது. Canada-விலிருந்து எடுக்கப்பட்டது அதைவிடக் குறுகிய ஒன்று: மத்திய அரசு நியமிக்கும் முறை. பதவியையும் நியமன முறையையும் பிரித்துப் பார்ப்பதே இக்கேள்வி.",
+          "source_ref": "POL-13 lesson pack, Unit 1 (Lessons 1–2), Dual Role (Office of Governor from GoI Act 1935)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-13-a-03",
+          "topic": "POL-13",
+          "concept": "office_appointment",
+          "qtype": "standard",
+          "question": "Which Constitutional Amendment allowed the same person to be appointed Governor of two or more States?\n\nஒரே நபரை இரண்டு அல்லது அதற்கு மேற்பட்ட மாநிலங்களுக்கு ஆளுநராக நியமிக்க வழி செய்த அரசியலமைப்புத் திருத்தம் எது?",
+          "options": [
+            "1st Amendment, 1951 / 1வது திருத்தம், 1951",
+            "7th Amendment, 1956 / 7வது திருத்தம், 1956",
+            "42nd Amendment, 1976 / 42வது திருத்தம், 1976",
+            "104th Amendment, 2019 / 104வது திருத்தம், 2019"
+          ],
+          "correct": 1,
+          "explanation": "The 7th Amendment (1956) added the proviso to Article 153. The 104th Amendment also appears in this lesson, but for a different matter: it ended the nomination of an Anglo-Indian member to the Assembly.\n\n7வது திருத்தம் (1956) Article 153-ல் இந்த விதியைச் சேர்த்தது. 104வது திருத்தமும் இப்பாடத்தில் வருகிறது; ஆனால் அது வேறு விஷயம்: சட்டப்பேரவைக்கு Anglo-Indian உறுப்பினர் நியமனத்தை முடிவுக்குக் கொண்டு வந்தது.",
+          "source_ref": "POL-13 lesson pack, Unit 1 (Lessons 1–2), Art 153",
+          "label": "practice",
+          "origin": "rewritten:LP-Q2"
+        },
+        {
+          "id": "POL-13-a-04",
+          "topic": "POL-13",
+          "concept": "office_appointment",
+          "qtype": "application",
+          "question": "One person is appointed Governor of two States at the same time. How are the Governor's emoluments shared between the two States?\n\nஒருவர் ஒரே நேரத்தில் இரு மாநிலங்களுக்கு ஆளுநராக நியமிக்கப்படுகிறார். அவரது ஊதியம் (emoluments) இரு மாநிலங்களுக்கிடையே எவ்வாறு பகிரப்படும்?",
+          "options": [
+            "Equally, as fixed by the Constitution / அரசியலமைப்பு நிர்ணயித்தபடி சம பங்காக",
+            "In the proportion decided by Parliament / Parliament முடிவு செய்யும் விகிதத்தில்",
+            "The larger State pays the whole amount / பெரிய மாநிலமே முழுத் தொகையையும் தரும்",
+            "In the proportion determined by the President / President நிர்ணயிக்கும் விகிதத்தில்"
+          ],
+          "correct": 3,
+          "explanation": "When one person is Governor of two or more States, the emoluments are shared among those States in the proportion the President determines. Neither an equal split nor a decision by Parliament is laid down.\n\nஒருவரே இரண்டு அல்லது அதற்கு மேற்பட்ட மாநிலங்களுக்கு ஆளுநராக இருந்தால், ஊதியம் President நிர்ணயிக்கும் விகிதத்தில் அம்மாநிலங்களிடையே பகிரப்படும். சம பங்கு என்றோ Parliament முடிவு என்றோ விதி இல்லை.",
+          "source_ref": "POL-13 lesson pack, Unit 1 (Lessons 1–2), Art 153 (emoluments shared in proportion determined by President)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-13-a-05",
+          "topic": "POL-13",
+          "concept": "office_appointment",
+          "qtype": "conceptual",
+          "question": "Why did the Constituent Assembly reject the idea of an elected Governor?\n\nதேர்ந்தெடுக்கப்படும் ஆளுநர் என்ற யோசனையை Constituent Assembly ஏன் நிராகரித்தது?",
+          "options": [
+            "To avoid a clash of power between the Governor and the Chief Minister / ஆளுநருக்கும் Chief Minister-க்கும் இடையே அதிகார மோதலைத் தவிர்க்க",
+            "Because the Government of India Act, 1935 prohibited it / Government of India Act, 1935 அதைத் தடை செய்ததால்",
+            "Because the Governor must be a judge of the High Court / ஆளுநர் High Court நீதிபதியாக இருக்க வேண்டும் என்பதால்",
+            "To let Parliament choose the Governor / Parliament ஆளுநரைத் தேர்வு செய்ய வழி செய்ய"
+          ],
+          "correct": 0,
+          "explanation": "An elected Governor and an elected Chief Minister in the same State would compete for power, so the Assembly chose appointment by the President under Article 155. Parliament has no role in choosing a Governor.\n\nஒரே மாநிலத்தில் தேர்ந்தெடுக்கப்பட்ட ஆளுநரும் தேர்ந்தெடுக்கப்பட்ட Chief Minister-ம் இருந்தால் அதிகாரப் போட்டி ஏற்படும்; அதனால் Article 155-ன் கீழ் President நியமனம் என்ற முறை தேர்வு செய்யப்பட்டது. ஆளுநர் தேர்வில் Parliament-க்குப் பங்கில்லை.",
+          "source_ref": "POL-13 lesson pack, Unit 1 (Lessons 1–2), Art 155",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-13-a-06",
+          "topic": "POL-13",
+          "concept": "office_appointment",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Under Article 155, the Governor is appointed by the President by warrant under his hand and seal.\n2. Since the 7th Amendment (1956), the same person can be Governor of two or more States.\n3. Article 155 requires the President to consult the Chief Minister of the State before appointing its Governor.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Article 155 படி, ஆளுநரை President தன் கையெழுத்தும் முத்திரையும் இட்ட ஆணை (warrant under his hand and seal) மூலம் நியமிக்கிறார்.\n2. 7வது திருத்தம் (1956) முதல், ஒரே நபர் இரண்டு அல்லது அதற்கு மேற்பட்ட மாநிலங்களுக்கு ஆளுநராக இருக்கலாம்.\n3. ஆளுநரை நியமிக்கும் முன் அம்மாநில Chief Minister-ஐ President கலந்தாலோசிக்க வேண்டும் என்று Article 155 கட்டாயப்படுத்துகிறது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 1,
+          "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: consulting the Chief Minister is only a convention, recommended by the Sarkaria Commission and often not followed; it is not written into Article 155.\n\nகூற்றுகள் 1, 2 சரி. கூற்று 3 தவறு: Chief Minister-ஐக் கலந்தாலோசிப்பது ஒரு மரபு (convention) மட்டுமே; Sarkaria Commission பரிந்துரைத்தது; பல முறை பின்பற்றப்படவில்லை; அது Article 155-ல் எழுதப்படவில்லை.",
+          "source_ref": "POL-13 lesson pack, Unit 1 (Lessons 1–2), Art 153, Art 155",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-13-a-07",
+          "topic": "POL-13",
+          "concept": "office_appointment",
+          "qtype": "standard",
+          "question": "Which Commission recommended that the Chief Minister be consulted before the Governor of a State is appointed?\n\nஒரு மாநில ஆளுநரை நியமிக்கும் முன் Chief Minister-ஐக் கலந்தாலோசிக்க வேண்டும் என்று பரிந்துரைத்த Commission எது?",
+          "options": [
+            "Mandal Commission / Mandal Commission",
+            "Swaran Singh Committee / Swaran Singh Committee",
+            "Sarkaria Commission / Sarkaria Commission",
+            "Kothari Commission / Kothari Commission"
+          ],
+          "correct": 2,
+          "explanation": "The Sarkaria Commission on Centre–State relations made this recommendation. The other bodies dealt with unrelated subjects, so the name to hold on to here is Sarkaria.\n\nமத்திய–மாநில உறவுகள் குறித்த Sarkaria Commission இப்பரிந்துரையைச் செய்தது. மற்ற அமைப்புகள் தொடர்பில்லாத விஷயங்களைப் பற்றியவை; இங்கு நினைவில் வைக்க வேண்டிய பெயர் Sarkaria.",
+          "source_ref": "POL-13 lesson pack, Unit 1 (Lessons 1–2), Art 155 (Sarkaria Commission recommendation)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q15"
+        },
+        {
+          "id": "POL-13-a-08",
+          "topic": "POL-13",
+          "concept": "tenure_oath",
+          "qtype": "standard",
+          "question": "To whom does a Governor address his resignation?\n\nஆளுநர் தன் ராஜினாமாவை யாரிடம் அளிக்கிறார்?",
+          "options": [
+            "The Chief Justice of the High Court / High Court Chief Justice",
+            "The Chief Minister / Chief Minister",
+            "The Speaker of the Legislative Assembly / Legislative Assembly Speaker",
+            "The President / President"
+          ],
+          "correct": 3,
+          "explanation": "The Governor resigns to the President, who appoints him. The Chief Justice of the High Court administers the Governor's oath, but does not receive the resignation.\n\nஆளுநர், தன்னை நியமிக்கும் President-இடம் ராஜினாமா அளிக்கிறார். High Court Chief Justice ஆளுநருக்குப் பதவிப்பிரமாணம் செய்து வைப்பவர்; ராஜினாமாவைப் பெறுபவர் அல்ல.",
+          "source_ref": "POL-13 lesson pack, Unit 1 (Lessons 1–2), Art 156",
+          "label": "practice",
+          "origin": "rewritten:LP-Q14"
+        },
+        {
+          "id": "POL-13-a-09",
+          "topic": "POL-13",
+          "concept": "tenure_oath",
+          "qtype": "standard",
+          "question": "What is the minimum age for appointment as Governor under Article 157?\n\nArticle 157 படி ஆளுநராக நியமிக்கப்படக் குறைந்தபட்ச வயது என்ன?",
+          "options": [
+            "25",
+            "30",
+            "35",
+            "40"
+          ],
+          "correct": 2,
+          "explanation": "A Governor must have completed 35 years of age. Twenty-five and thirty are the ages for the Lok Sabha and the Rajya Sabha, which is why they are tempting.\n\nஆளுநராக 35 வயது நிறைவடைந்திருக்க வேண்டும். 25, 30 ஆகியவை Lok Sabha, Rajya Sabha உறுப்பினர்களுக்கான வயதுகள்; அதனால் அவை ஏமாற்றும்.",
+          "source_ref": "POL-13 lesson pack, Unit 1 (Lessons 1–2), Art 157",
+          "label": "practice",
+          "origin": "rewritten:LP-Q4"
+        },
+        {
+          "id": "POL-13-a-10",
+          "topic": "POL-13",
+          "concept": "tenure_oath",
+          "qtype": "standard",
+          "question": "Who administers the oath of office to the Governor under Article 159?\n\nArticle 159 படி ஆளுநருக்குப் பதவிப்பிரமாணம் செய்து வைப்பவர் யார்?",
+          "options": [
+            "The Chief Justice of the High Court of the State / அம்மாநில High Court Chief Justice",
+            "The President / President",
+            "The Chief Justice of India / Chief Justice of India",
+            "The Chief Minister / Chief Minister"
+          ],
+          "correct": 0,
+          "explanation": "The Chief Justice of the State's High Court administers the oath. The President appoints the Governor but does not swear him in; \"who appoints\" and \"who administers the oath\" are two different people here.\n\nஅம்மாநில High Court Chief Justice பதவிப்பிரமாணம் செய்து வைக்கிறார். President ஆளுநரை நியமிக்கிறார்; ஆனால் பதவிப்பிரமாணம் செய்து வைப்பதில்லை. \"நியமிப்பவர்\", \"பதவிப்பிரமாணம் செய்து வைப்பவர்\" இருவரும் இங்கு வெவ்வேறு.",
+          "source_ref": "POL-13 lesson pack, Unit 1 (Lessons 1–2), Art 159",
+          "label": "practice",
+          "origin": "rewritten:LP-Q3"
+        },
+        {
+          "id": "POL-13-a-11",
+          "topic": "POL-13",
+          "concept": "tenure_oath",
+          "qtype": "application",
+          "question": "A new Governor is to be sworn in, but the Chief Justice of the State's High Court is not available. Who administers the oath?\n\nபுதிய ஆளுநர் பதவியேற்க உள்ளார்; ஆனால் அம்மாநில High Court Chief Justice இல்லை. யார் பதவிப்பிரமாணம் செய்து வைப்பார்?",
+          "options": [
+            "The President / President",
+            "The senior-most Judge of that High Court / அந்த High Court-ன் மூத்த நீதிபதி (senior-most Judge)",
+            "The Chief Justice of India / Chief Justice of India",
+            "The outgoing Governor / பதவி விலகும் ஆளுநர்"
+          ],
+          "correct": 1,
+          "explanation": "In the absence of the Chief Justice of the High Court, the senior-most Judge of that High Court administers the oath. The duty stays within the State's High Court and does not move to the President or the Chief Justice of India.\n\nHigh Court Chief Justice இல்லாதபோது, அதே High Court-ன் மூத்த நீதிபதி பதவிப்பிரமாணம் செய்து வைப்பார். இப்பொறுப்பு மாநில High Court-க்குள்ளேயே இருக்கும்; President-க்கோ Chief Justice of India-வுக்கோ மாறாது.",
+          "source_ref": "POL-13 lesson pack, Unit 1 (Lessons 1–2), Art 159",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-13-a-12",
+          "topic": "POL-13",
+          "concept": "tenure_oath",
+          "qtype": "conceptual",
+          "question": "What did the Supreme Court hold in B. P. Singhal v. Union of India (2010) about the removal of a Governor?\n\nB. P. Singhal v. Union of India (2010) வழக்கில் ஆளுநர் நீக்கம் பற்றி Supreme Court என்ன தீர்ப்பளித்தது?",
+          "options": [
+            "A Governor can be removed only by impeachment / ஆளுநரை Impeachment மூலம் மட்டுமே நீக்க முடியும்",
+            "A Governor cannot be removed before five years / 5 ஆண்டுகளுக்கு முன் ஆளுநரை நீக்க முடியாது",
+            "The President's pleasure cannot be exercised arbitrarily or capriciously / President-ன் pleasure அதிகாரத்தைத் தன்னிச்சையாக (arbitrarily, capriciously) பயன்படுத்தக் கூடாது",
+            "The President must always give written reasons to the Governor / President எப்போதும் ஆளுநருக்கு எழுத்துப்பூர்வக் காரணம் தர வேண்டும்"
+          ],
+          "correct": 2,
+          "explanation": "The Court held that the pleasure of the President cannot be used arbitrarily or capriciously, though reasons need not be given to the Governor. It did not give the Governor a fixed five-year term or an impeachment procedure.\n\nPresident-ன் pleasure அதிகாரத்தைத் தன்னிச்சையாகப் பயன்படுத்தக் கூடாது என்று நீதிமன்றம் கூறியது; ஆனால் ஆளுநருக்குக் காரணம் சொல்ல வேண்டிய அவசியம் இல்லை. ஆளுநருக்கு நிலையான 5 ஆண்டுப் பதவிக்காலத்தையோ Impeachment முறையையோ அத்தீர்ப்பு தரவில்லை.",
+          "source_ref": "POL-13 lesson pack, Unit 1 (Lessons 1–2), Art 156 (B. P. Singhal v. UoI, 2010)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q13"
+        },
+        {
+          "id": "POL-13-a-13",
+          "topic": "POL-13",
+          "concept": "tenure_oath",
+          "qtype": "statement",
+          "question": "Consider the following as qualifications for appointment as Governor written in Article 157:\n1. Must be a citizen of India.\n2. Must have completed 35 years of age.\n3. Must be qualified to be elected as a member of the State Legislative Assembly.\nWhich of the statements given above is/are correct?\n\nArticle 157-ல் எழுதப்பட்டுள்ள ஆளுநர் நியமனத் தகுதிகளாகப் பின்வருவனவற்றைக் கவனிக்க:\n1. இந்தியக் குடிமகனாக இருக்க வேண்டும்.\n2. 35 வயது நிறைவடைந்திருக்க வேண்டும்.\n3. மாநில Legislative Assembly உறுப்பினராகத் தேர்ந்தெடுக்கப்படத் தகுதி பெற்றிருக்க வேண்டும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 1,
+          "explanation": "The Constitution lays down only two qualifications: citizenship of India and 35 years of age. Being qualified as an MLA is not required; students add it by analogy with the President, who must be qualified for the Lok Sabha.\n\nஅரசியலமைப்பு இரண்டே தகுதிகளைக் கூறுகிறது: இந்தியக் குடியுரிமை, 35 வயது. MLA ஆகும் தகுதி தேவையில்லை; President-க்கு Lok Sabha உறுப்பினர் தகுதி தேவை என்பதை ஒப்பிட்டு மாணவர்கள் இதைத் தவறாகச் சேர்க்கிறார்கள்.",
+          "source_ref": "POL-13 lesson pack, Unit 1 (Lessons 1–2), Art 157",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-13-a-14",
+          "topic": "POL-13",
+          "concept": "tenure_oath",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): A Governor has no security of tenure.\nReason (R): A Governor holds office during the pleasure of the President.\n\nகூற்று (Assertion - A): ஆளுநருக்குப் பதவிப் பாதுகாப்பு (security of tenure) இல்லை.\nகாரணம் (Reason - R): ஆளுநர், President-ன் விருப்பம் உள்ளவரை (during the pleasure of the President) பதவியில் இருக்கிறார்.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true and the second is the reason for the first. Although the normal term is five years, Article 156 makes it subject to the President's pleasure, and the Constitution mentions no grounds for removal; that is why the tenure is not secure.\n\nஇரண்டும் சரி; இரண்டாவதே முதலாவதற்கான காரணம். இயல்பான பதவிக்காலம் 5 ஆண்டுகள் என்றாலும், Article 156 அதை President-ன் pleasure-க்கு உட்படுத்துகிறது; நீக்கத்துக்கான காரணங்கள் எதையும் அரசியலமைப்பு கூறவில்லை. அதனால்தான் பதவிப் பாதுகாப்பு இல்லை.",
+          "source_ref": "POL-13 lesson pack, Unit 1 (Lessons 1–2), Art 156",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-13-a-15",
+          "topic": "POL-13",
+          "concept": "tenure_oath",
+          "qtype": "statement",
+          "question": "Consider the following statements about Article 156:\n1. The normal term of office of a Governor is five years.\n2. The Constitution lists the grounds on which a Governor can be removed.\nWhich of the statements given above is/are correct?\n\nArticle 156 பற்றிய கூற்றுகளைக் கவனிக்க:\n1. ஆளுநரின் இயல்பான பதவிக்காலம் 5 ஆண்டுகள்.\n2. ஆளுநரை நீக்குவதற்கான காரணங்களை அரசியலமைப்பு பட்டியலிடுகிறது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct. Statement 2 is wrong: the Constitution mentions no grounds for removing a Governor; he simply holds office during the pleasure of the President and can also be transferred from one State to another.\n\nகூற்று 1 சரி. கூற்று 2 தவறு: ஆளுநரை நீக்குவதற்கான எந்தக் காரணத்தையும் அரசியலமைப்பு கூறவில்லை; அவர் President-ன் விருப்பம் உள்ளவரை பதவியில் இருப்பார்; ஒரு மாநிலத்திலிருந்து மற்றொன்றுக்கு மாற்றப்படவும் கூடும்.",
+          "source_ref": "POL-13 lesson pack, Unit 1 (Lessons 1–2), Art 156",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-13-a-16",
+          "topic": "POL-13",
+          "concept": "nominations",
+          "qtype": "standard",
+          "question": "Which field appears in the Governor's nominations to the Legislative Council but not in the President's nominations to the Rajya Sabha?\n\nLegislative Council-க்கான ஆளுநர் நியமனத்தில் இருந்து, Rajya Sabha-வுக்கான President நியமனத்தில் இல்லாத துறை எது?",
+          "options": [
+            "Literature / இலக்கியம் (Literature)",
+            "Science / அறிவியல் (Science)",
+            "Social Service / சமூக சேவை (Social Service)",
+            "Co-operative Movement / கூட்டுறவு இயக்கம் (Co-operative Movement)"
+          ],
+          "correct": 3,
+          "explanation": "The Governor nominates from five fields: Literature, Science, Art, Co-operative Movement and Social Service. The President's list for the Rajya Sabha has four; the Co-operative Movement is the extra one.\n\nஆளுநர் ஐந்து துறைகளிலிருந்து நியமிக்கிறார்: Literature, Science, Art, Co-operative Movement, Social Service. Rajya Sabha-வுக்கான President பட்டியலில் நான்கு மட்டுமே; Co-operative Movement கூடுதலானது.",
+          "source_ref": "POL-13 lesson pack, Unit 2 (Lessons 3–5), Nominations",
+          "label": "practice",
+          "origin": "rewritten:LP-Q11"
+        },
+        {
+          "id": "POL-13-a-17",
+          "topic": "POL-13",
+          "concept": "nominations",
+          "qtype": "standard",
+          "question": "Which Amendment brought to an end the nomination of one Anglo-Indian member to the State Legislative Assembly by the Governor?\n\nமாநில Legislative Assembly-க்கு ஆளுநர் ஒரு Anglo-Indian உறுப்பினரை நியமிக்கும் முறையை முடிவுக்குக் கொண்டு வந்த திருத்தம் எது?",
+          "options": [
+            "7th Amendment, 1956 / 7வது திருத்தம், 1956",
+            "101st Amendment, 2016 / 101வது திருத்தம், 2016",
+            "104th Amendment, 2019 / 104வது திருத்தம், 2019",
+            "106th Amendment, 2023 / 106வது திருத்தம், 2023"
+          ],
+          "correct": 2,
+          "explanation": "Because of the 104th Amendment (2019), the nomination lapsed on 25 January 2020. The 7th Amendment belongs to this lesson too, but it is about one Governor for two or more States.\n\n104வது திருத்தம் (2019) காரணமாக அந்த நியமனம் 25 ஜனவரி 2020-ல் முடிவுக்கு வந்தது. 7வது திருத்தமும் இப்பாடத்தில் உண்டு; ஆனால் அது இரண்டு அல்லது அதற்கு மேற்பட்ட மாநிலங்களுக்கு ஒரே ஆளுநர் என்பது பற்றியது.",
+          "source_ref": "POL-13 lesson pack, GV Kaksha PDF Corrections (PDF p. 36 Outdated Claim Fixed); POL-13 lesson pack, Unit 2 (Lessons 3–5), Nominations",
+          "label": "practice",
+          "origin": "rewritten:LP-Q12"
+        },
+        {
+          "id": "POL-13-a-18",
+          "topic": "POL-13",
+          "concept": "nominations",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. In a State with a Legislative Council, the Governor nominates one-sixth of its members.\n2. The Governor continues to nominate one Anglo-Indian member to the Legislative Assembly.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Legislative Council உள்ள மாநிலத்தில், அதன் உறுப்பினர்களில் ஆறில் ஒரு பங்கை (1/6) ஆளுநர் நியமிக்கிறார்.\n2. Legislative Assembly-க்கு ஒரு Anglo-Indian உறுப்பினரை ஆளுநர் இப்போதும் நியமிக்கிறார்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct. Statement 2 is wrong: that nomination lapsed on 25 January 2020 because of the 104th Amendment (2019). Old notes still print it as a living power.\n\nகூற்று 1 சரி. கூற்று 2 தவறு: 104வது திருத்தம் (2019) காரணமாக அந்த நியமனம் 25 ஜனவரி 2020-ல் முடிவுக்கு வந்தது. பழைய குறிப்புகள் இதை இன்னும் நடைமுறையிலுள்ள அதிகாரமாகவே அச்சிடுகின்றன.",
+          "source_ref": "POL-13 lesson pack, Unit 2 (Lessons 3–5), Nominations",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-13-a-19",
+          "topic": "POL-13",
+          "concept": "nominations",
+          "qtype": "tricky",
+          "question": "What share of the members of a State Legislative Council is nominated by the Governor?\n\nமாநில Legislative Council உறுப்பினர்களில் எத்தனை பங்கை ஆளுநர் நியமிக்கிறார்?",
+          "options": [
+            "One-third / மூன்றில் ஒரு பங்கு (1/3)",
+            "One-sixth / ஆறில் ஒரு பங்கு (1/6)",
+            "One-tenth / பத்தில் ஒரு பங்கு (1/10)",
+            "One-twelfth / பன்னிரண்டில் ஒரு பங்கு (1/12)"
+          ],
+          "correct": 1,
+          "explanation": "The Governor nominates one-sixth of the Council. The figure 12 belongs to the President, who nominates 12 members to the Rajya Sabha; it is a number, not a fraction of the House.\n\nஆளுநர் Council-ன் ஆறில் ஒரு பங்கை நியமிக்கிறார். 12 என்ற எண் President-க்குரியது: அவர் Rajya Sabha-வுக்கு 12 உறுப்பினர்களை நியமிக்கிறார்; அது ஓர் எண்ணிக்கை, அவையின் பங்கு அல்ல.",
+          "source_ref": "POL-13 lesson pack, Unit 2 (Lessons 3–5), Nominations",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-13-a-20",
+          "topic": "POL-13",
+          "concept": "pardon_ordinance",
+          "qtype": "standard",
+          "question": "Under which Article does the Governor promulgate an Ordinance?\n\nஆளுநர் எந்த Article-ன் கீழ் Ordinance (அவசரச் சட்டம்) பிறப்பிக்கிறார்?",
+          "options": [
+            "Article 123 / Article 123",
+            "Article 161 / Article 161",
+            "Article 200 / Article 200",
+            "Article 213 / Article 213"
+          ],
+          "correct": 3,
+          "explanation": "The Governor's Ordinance power is in Article 213. Article 123 is the President's Ordinance power; the same three digits in a different order are what make the two easy to swap.\n\nஆளுநரின் Ordinance அதிகாரம் Article 213. Article 123 என்பது President-ன் Ordinance அதிகாரம்; அதே மூன்று இலக்கங்கள் வரிசை மாறி வருவதால் இரண்டையும் மாற்றிப் போடுவது எளிது.",
+          "source_ref": "POL-13 lesson pack, Unit 2 (Lessons 3–5), Governor's Ordinance Power (Art 213)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q7"
+        },
+        {
+          "id": "POL-13-a-21",
+          "topic": "POL-13",
+          "concept": "pardon_ordinance",
+          "qtype": "tricky",
+          "question": "Which of the following can a Governor NOT do under Article 161?\n\nArticle 161-ன் கீழ் ஆளுநர் செய்ய முடியாதது எது?",
+          "options": [
+            "Remit a sentence for an offence against a State law / மாநிலச் சட்டத்துக்கு எதிரான குற்றத்துக்கான தண்டனையைக் குறைத்தல் (remit)",
+            "Commute a sentence of death / மரண தண்டனையை மாற்றிக் குறைத்தல் (commute)",
+            "Pardon a sentence passed by a Court Martial / Court Martial விதித்த தண்டனையை மன்னித்தல்",
+            "Grant a respite of a sentence under a State law / மாநிலச் சட்டத்தின் கீழான தண்டனைக்கு respite வழங்குதல்"
+          ],
+          "correct": 2,
+          "explanation": "Sentences passed by a Court Martial can be pardoned only by the President under Article 72; the Governor has no power over them. A death sentence can be suspended, remitted or commuted by the Governor, so commutation is within his power.\n\nCourt Martial விதித்த தண்டனையை Article 72-ன் கீழ் President மட்டுமே மன்னிக்க முடியும்; ஆளுநருக்கு அதில் அதிகாரம் இல்லை. மரண தண்டனையை ஆளுநர் suspend, remit, commute செய்யலாம்; எனவே commute செய்வது அவர் அதிகாரத்துக்குள் உள்ளது.",
+          "source_ref": "POL-13 lesson pack, Unit 2 (Lessons 3–5), Pardoning Power (Art 161)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q6"
+        },
+        {
+          "id": "POL-13-a-22",
+          "topic": "POL-13",
+          "concept": "pardon_ordinance",
+          "qtype": "statement",
+          "question": "Consider the following statements about Article 161:\n1. The Governor's power under it covers offences against State laws.\n2. The Governor can commute a sentence of death.\n3. The Governor can pardon a sentence passed by a Court Martial.\nWhich of the statements given above is/are correct?\n\nArticle 161 பற்றிய கூற்றுகளைக் கவனிக்க:\n1. இதன் கீழான ஆளுநரின் அதிகாரம் மாநிலச் சட்டங்களுக்கு எதிரான குற்றங்களுக்குப் பொருந்தும்.\n2. ஆளுநர் மரண தண்டனையை commute செய்யலாம்.\n3. Court Martial விதித்த தண்டனையை ஆளுநர் மன்னிக்கலாம்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 1,
+          "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: Court Martial sentences are exclusively for the President under Article 72.\n\nகூற்றுகள் 1, 2 சரி. கூற்று 3 தவறு: Court Martial தண்டனைகள் Article 72-ன் கீழ் President-க்கு மட்டுமே உரியவை.",
+          "source_ref": "POL-13 lesson pack, Unit 2 (Lessons 3–5), Pardoning Power (Art 161)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-13-a-23",
+          "topic": "POL-13",
+          "concept": "pardon_ordinance",
+          "qtype": "conceptual",
+          "question": "A Governor's Ordinance ceases to operate how long after the State Legislature reassembles, if it is not approved?\n\nமாநிலச் சட்டமன்றம் மீண்டும் கூடிய பின், ஒப்புதல் பெறாவிட்டால், ஆளுநரின் Ordinance எவ்வளவு காலத்தில் செயலிழக்கும்?",
+          "options": [
+            "6 weeks / 6 வாரங்கள்",
+            "6 months / 6 மாதங்கள்",
+            "14 days / 14 நாட்கள்",
+            "1 year / 1 ஆண்டு"
+          ],
+          "correct": 0,
+          "explanation": "The Ordinance lapses six weeks after the Legislature reassembles, exactly as with the President's Ordinance under Article 123. Six months is the longest gap between two sessions, which is why the maximum life works out to six months plus six weeks.\n\nசட்டமன்றம் மீண்டும் கூடி 6 வாரங்களில் Ordinance செயலிழக்கும்; Article 123 President Ordinance-க்கும் இதே விதி. 6 மாதங்கள் என்பது இரு கூட்டத்தொடர்களுக்கு இடையிலான அதிகபட்ச இடைவெளி; அதனால் அதிகபட்ச ஆயுள் 6 மாதம் + 6 வாரம்.",
+          "source_ref": "POL-13 lesson pack, Unit 2 (Lessons 3–5), Governor's Ordinance Power (Art 213)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-13-a-24",
+          "topic": "POL-13",
+          "concept": "pardon_ordinance",
+          "qtype": "application",
+          "question": "A Governor wishes to promulgate an Ordinance on a subject where a Bill with the same provisions would have had to be reserved for the President. What must the Governor have first?\n\nஒரு விஷயத்தில் ஆளுநர் Ordinance பிறப்பிக்க விரும்புகிறார்; அதே விதிகளைக் கொண்ட மசோதாவாக இருந்திருந்தால் அதை President-க்கு ஒதுக்கி (reserve) வைக்க வேண்டியிருந்திருக்கும். ஆளுநருக்கு முதலில் என்ன தேவை?",
+          "options": [
+            "The approval of the High Court / High Court ஒப்புதல்",
+            "A resolution of the Legislative Council / Legislative Council தீர்மானம்",
+            "Nothing more than the advice of the State Ministry / மாநில அமைச்சரவை ஆலோசனை தவிர வேறெதுவும் தேவையில்லை",
+            "Instructions from the President / President-ன் முன் அறிவுறுத்தல் (instructions)"
+          ],
+          "correct": 3,
+          "explanation": "In three cases the Governor cannot issue an Ordinance without the President's instructions, and a Bill that would have been reserved for the President is one of them. This limit is the main difference from the President's own Ordinance power.\n\nமூன்று சூழ்நிலைகளில் President-ன் அறிவுறுத்தல் இல்லாமல் ஆளுநர் Ordinance பிறப்பிக்க முடியாது; President-க்கு ஒதுக்கி வைக்க வேண்டியிருக்கும் மசோதா அவற்றில் ஒன்று. President-ன் Ordinance அதிகாரத்திலிருந்து இதுவே முக்கிய வேறுபாடு.",
+          "source_ref": "POL-13 lesson pack, Unit 2 (Lessons 3–5), Governor's Ordinance Power (Art 213)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-13-a-25",
+          "topic": "POL-13",
+          "concept": "pardon_ordinance",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): In certain cases a Governor cannot promulgate an Ordinance without instructions from the President.\nReason (R): The Governor's power to promulgate Ordinances is given by Article 123.\n\nகூற்று (Assertion - A): சில சூழ்நிலைகளில் President-ன் அறிவுறுத்தல் இல்லாமல் ஆளுநர் Ordinance பிறப்பிக்க முடியாது.\nகாரணம் (Reason - R): ஆளுநரின் Ordinance அதிகாரம் Article 123-ல் வழங்கப்பட்டுள்ளது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 2,
+          "explanation": "The assertion is true: there are three such cases. The reason is false: Article 123 is the President's Ordinance power; the Governor's is Article 213.\n\nகூற்று சரி: அத்தகைய மூன்று சூழ்நிலைகள் உள்ளன. காரணம் தவறு: Article 123 என்பது President-ன் Ordinance அதிகாரம்; ஆளுநருடையது Article 213.",
+          "source_ref": "POL-13 lesson pack, Unit 2 (Lessons 3–5), Governor's Ordinance Power (Art 213)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-13-a-26",
+          "topic": "POL-13",
+          "concept": "bills",
+          "qtype": "standard",
+          "question": "Under Article 200, in which case is the Governor obliged to reserve a State Bill for the consideration of the President?\n\nArticle 200 படி, எந்தச் சூழ்நிலையில் ஆளுநர் ஒரு மாநில மசோதாவை President பரிசீலனைக்குக் கட்டாயம் ஒதுக்கி வைக்க வேண்டும்?",
+          "options": [
+            "When it is a Money Bill / அது Money Bill ஆக இருக்கும்போது",
+            "When it endangers the constitutional position of the High Court / அது High Court-ன் அரசியலமைப்பு நிலையைப் பாதிக்கும்போது",
+            "When the Opposition asks for it / எதிர்க்கட்சி கோரும்போது",
+            "When it is passed by a narrow majority / குறைந்த பெரும்பான்மையில் நிறைவேறும்போது"
+          ],
+          "correct": 1,
+          "explanation": "Reservation is obligatory only when the Bill would endanger the position of the High Court under the Constitution. In other cases reserving a Bill is a matter for the Governor's discretion, not a duty.\n\nமசோதா, அரசியலமைப்பின் கீழ் High Court-க்குள்ள நிலையைப் பாதிக்கும் என்றால் மட்டுமே ஒதுக்கி வைப்பது கட்டாயம். மற்ற சூழ்நிலைகளில் ஒதுக்கி வைப்பது ஆளுநரின் விருப்புரிமை; கடமை அல்ல.",
+          "source_ref": "POL-13 lesson pack, Unit 2 (Lessons 3–5), Assent & Reservation of State Bills (Art 200)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q8"
+        },
+        {
+          "id": "POL-13-a-27",
+          "topic": "POL-13",
+          "concept": "bills",
+          "qtype": "application",
+          "question": "A Governor returns an Ordinary Bill to the State Legislature for reconsideration. The Legislature passes it again and sends it back. What must the Governor do under Article 200?\n\nஆளுநர் ஓர் Ordinary Bill-ஐ மறுபரிசீலனைக்காக மாநிலச் சட்டமன்றத்துக்குத் திருப்பி அனுப்புகிறார். சட்டமன்றம் அதை மீண்டும் நிறைவேற்றி அனுப்புகிறது. Article 200 படி ஆளுநர் என்ன செய்ய வேண்டும்?",
+          "options": [
+            "Give assent to the Bill / மசோதாவுக்கு ஒப்புதல் அளிக்க வேண்டும்",
+            "Return it a second time / இரண்டாம் முறை திருப்பி அனுப்பலாம்",
+            "Withhold assent / ஒப்புதலை நிறுத்தி வைக்கலாம்",
+            "Dissolve the Assembly / Assembly-ஐக் கலைக்க வேண்டும்"
+          ],
+          "correct": 0,
+          "explanation": "A Bill can be returned only once. If the Legislature passes it again, the Governor must give assent; he cannot return it again or withhold assent.\n\nமசோதாவை ஒரே ஒரு முறைதான் திருப்பி அனுப்ப முடியும். சட்டமன்றம் மீண்டும் நிறைவேற்றினால் ஆளுநர் ஒப்புதல் அளித்தே ஆக வேண்டும்; மீண்டும் திருப்பி அனுப்பவோ ஒப்புதலை நிறுத்தி வைக்கவோ முடியாது.",
+          "source_ref": "POL-13 lesson pack, Unit 2 (Lessons 3–5), Assent & Reservation of State Bills (Art 200)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q9"
+        },
+        {
+          "id": "POL-13-a-28",
+          "topic": "POL-13",
+          "concept": "bills",
+          "qtype": "standard",
+          "question": "The President returns a reserved State Bill, and the State Legislature passes it again within six months. Under Article 201, the President:\n\nPresident-க்கு ஒதுக்கப்பட்ட மாநில மசோதாவை அவர் திருப்பி அனுப்புகிறார்; மாநிலச் சட்டமன்றம் 6 மாதங்களுக்குள் அதை மீண்டும் நிறைவேற்றுகிறது. Article 201 படி President:",
+          "options": [
+            "must give assent / ஒப்புதல் அளித்தே ஆக வேண்டும்",
+            "must refer the Bill to the Supreme Court / மசோதாவை Supreme Court-க்கு அனுப்ப வேண்டும்",
+            "must send the Bill back to the Governor for assent / ஒப்புதலுக்காக மசோதாவை ஆளுநரிடம் திருப்பி அனுப்ப வேண்டும்",
+            "is not bound to give assent / ஒப்புதல் அளிக்கக் கட்டுப்பட்டவர் அல்ல"
+          ],
+          "correct": 3,
+          "explanation": "Under Article 201 the President is not bound to assent even when the State Legislature passes the Bill again. \"Must give assent\" is the rule for the Governor under Article 200, and carrying it over to the President is the trap.\n\nArticle 201 படி, மாநிலச் சட்டமன்றம் மசோதாவை மீண்டும் நிறைவேற்றினாலும் President ஒப்புதல் அளிக்கக் கட்டுப்பட்டவர் அல்ல. \"ஒப்புதல் அளித்தே ஆக வேண்டும்\" என்பது Article 200-ல் ஆளுநருக்கான விதி; அதை President-க்குப் பொருத்துவதே பொறி.",
+          "source_ref": "POL-13 lesson pack, Unit 2 (Lessons 3–5), Assent & Reservation of State Bills (Art 201)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q10"
+        },
+        {
+          "id": "POL-13-a-29",
+          "topic": "POL-13",
+          "concept": "bills",
+          "qtype": "statement",
+          "question": "Consider the following statements about the Governor's options on an Ordinary Bill under Article 200:\n1. The Governor may return the Bill for reconsideration any number of times.\n2. The Governor may reserve the Bill for the consideration of the President.\n3. The Governor may withhold assent.\nWhich of the statements given above is/are correct?\n\nArticle 200-ன் கீழ் ஓர் Ordinary Bill மீது ஆளுநருக்குள்ள வாய்ப்புகள் பற்றிய கூற்றுகளைக் கவனிக்க:\n1. ஆளுநர் மசோதாவை எத்தனை முறை வேண்டுமானாலும் மறுபரிசீலனைக்குத் திருப்பி அனுப்பலாம்.\n2. ஆளுநர் மசோதாவை President பரிசீலனைக்கு ஒதுக்கி வைக்கலாம்.\n3. ஆளுநர் ஒப்புதலை நிறுத்தி வைக்கலாம் (withhold).\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 2,
+          "explanation": "The four options are: give assent, withhold assent, return the Bill once, or reserve it for the President. Statement 1 is wrong because the Bill can be returned only once.\n\nநான்கு வாய்ப்புகள்: ஒப்புதல் அளித்தல், ஒப்புதலை நிறுத்தி வைத்தல், ஒரு முறை திருப்பி அனுப்புதல், President-க்கு ஒதுக்கி வைத்தல். மசோதாவை ஒரே ஒரு முறைதான் திருப்பி அனுப்ப முடியும் என்பதால் கூற்று 1 தவறு.",
+          "source_ref": "POL-13 lesson pack, Unit 2 (Lessons 3–5), Assent & Reservation of State Bills (Art 200)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-13-a-30",
+          "topic": "POL-13",
+          "concept": "bills",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The President is not bound to give assent to a reserved State Bill even if the State Legislature passes it again.\nReason (R): A Governor must give assent to a Bill that he returned and the State Legislature passed again.\n\nகூற்று (Assertion - A): President-க்கு ஒதுக்கப்பட்ட மாநில மசோதாவை மாநிலச் சட்டமன்றம் மீண்டும் நிறைவேற்றினாலும், President ஒப்புதல் அளிக்கக் கட்டுப்பட்டவர் அல்ல.\nகாரணம் (Reason - R): ஆளுநர் திருப்பி அனுப்பிய மசோதாவை மாநிலச் சட்டமன்றம் மீண்டும் நிறைவேற்றினால், ஆளுநர் ஒப்புதல் அளித்தே ஆக வேண்டும்.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both are true, but they are two separate rules: the first is Article 201 and the second is Article 200. The Governor's duty to assent does not explain the President's freedom; the two only stand in contrast.\n\nஇரண்டும் சரி; ஆனால் அவை இரு தனி விதிகள்: முதலாவது Article 201, இரண்டாவது Article 200. ஆளுநரின் கடமை, President-ன் சுதந்திரத்தை விளக்கவில்லை; இரண்டும் ஒன்றுக்கொன்று முரண்படும் ஒப்பீடு மட்டுமே.",
+          "source_ref": "POL-13 lesson pack, Unit 2 (Lessons 3–5), Assent & Reservation of State Bills (Arts 200–201)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-13-a-31",
+          "topic": "POL-13",
+          "concept": "bills",
+          "qtype": "conceptual",
+          "question": "What did the Supreme Court reaffirm in State of Tamil Nadu v. Governor of Tamil Nadu (April 2025)?\n\nState of Tamil Nadu v. Governor of Tamil Nadu (ஏப்ரல் 2025) வழக்கில் Supreme Court எதை உறுதிப்படுத்தியது?",
+          "options": [
+            "The Governor may keep a State Bill pending for any length of time / ஆளுநர் மாநில மசோதாவை எவ்வளவு காலம் வேண்டுமானாலும் நிலுவையில் வைக்கலாம்",
+            "The Governor has no role in State Bills / மாநில மசோதாக்களில் ஆளுநருக்கு எந்தப் பங்கும் இல்லை",
+            "The Governor has no indefinite \"pocket veto\" over State Bills / மாநில மசோதாக்கள் மீது ஆளுநருக்குக் காலவரம்பற்ற \"pocket veto\" இல்லை",
+            "Every State Bill must be reserved for the President / எல்லா மாநில மசோதாக்களையும் President-க்கு ஒதுக்கி வைக்க வேண்டும்"
+          ],
+          "correct": 2,
+          "explanation": "The Court reaffirmed that a Governor has no indefinite pocket veto and must act within a reasonable time. It did not remove the Governor from the process; Article 200 still gives him his options on a Bill.\n\nஆளுநருக்குக் காலவரம்பற்ற pocket veto இல்லை; நியாயமான காலத்துக்குள் செயல்பட வேண்டும் என்று நீதிமன்றம் உறுதிப்படுத்தியது. ஆளுநரை இந்த நடைமுறையிலிருந்து அது நீக்கவில்லை; Article 200 அவருக்கு மசோதா மீதான வாய்ப்புகளை இன்னும் தருகிறது.",
+          "source_ref": "POL-13 lesson pack, Unit 2 (Lessons 3–5), 2025 Supreme Court Landmark (State of Tamil Nadu v. Governor of Tamil Nadu)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-13-a-32",
+          "topic": "POL-13",
+          "concept": "discretion",
+          "qtype": "standard",
+          "question": "Which Article gives the Governor discretion that is written into the Constitution itself?\n\nஅரசியலமைப்பிலேயே எழுதப்பட்ட விருப்புரிமையை (Constitutional Discretion) ஆளுநருக்குத் தரும் Article எது?",
+          "options": [
+            "Article 153 / Article 153",
+            "Article 161 / Article 161",
+            "Article 163 / Article 163",
+            "Article 213 / Article 213"
+          ],
+          "correct": 2,
+          "explanation": "Article 163 provides for the Governor's discretion. Article 161 is the pardoning power and Article 213 the Ordinance power; neither is the source of discretion.\n\nArticle 163 ஆளுநரின் விருப்புரிமையைக் கூறுகிறது. Article 161 மன்னிப்பு அதிகாரம்; Article 213 Ordinance அதிகாரம்; இவை விருப்புரிமையின் மூலம் அல்ல.",
+          "source_ref": "POL-13 lesson pack, Unit 2 (Lessons 3–5), Constitutional Discretion (Art 163)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q5"
+        },
+        {
+          "id": "POL-13-a-33",
+          "topic": "POL-13",
+          "concept": "discretion",
+          "qtype": "conceptual",
+          "question": "Which of the following is a situational discretion of the Governor, and not a constitutional discretion?\n\nபின்வருவனவற்றுள் ஆளுநரின் Situational Discretion எது (Constitutional Discretion அல்லாதது)?",
+          "options": [
+            "Reserving a Bill for the President under Article 200 / Article 200-ன் கீழ் மசோதாவை President-க்கு ஒதுக்கி வைத்தல்",
+            "Recommending President's Rule under Article 356 / Article 356-ன் கீழ் President's Rule-க்குப் பரிந்துரைத்தல்",
+            "Seeking information from the Chief Minister under Article 167 / Article 167-ன் கீழ் Chief Minister-இடம் தகவல் கேட்டல்",
+            "Appointing a Chief Minister when the Assembly is hung / தொங்கு சட்டமன்றத்தில் (hung Assembly) Chief Minister-ஐ நியமித்தல்"
+          ],
+          "correct": 3,
+          "explanation": "Choosing a Chief Minister in a hung Assembly, dismissing a Ministry that has lost its majority and dissolving the Assembly are situational discretions. The other three are on the lesson's list of constitutional discretions.\n\nதொங்கு சட்டமன்றத்தில் Chief Minister தேர்வு, பெரும்பான்மை இழந்த அமைச்சரவையை நீக்குதல், Assembly கலைப்பு ஆகியவை Situational Discretion. மற்ற மூன்றும் பாடத்தின் Constitutional Discretion பட்டியலில் உள்ளவை.",
+          "source_ref": "POL-13 lesson pack, Unit 2 (Lessons 3–5), Constitutional Discretion (Art 163), Situational Discretion",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-13-a-34",
+          "topic": "POL-13",
+          "concept": "discretion",
+          "qtype": "statement",
+          "question": "Which of the following are examples of the Governor's constitutional discretion?\n1. Reserving a Bill for the consideration of the President.\n2. Recommending President's Rule in the State.\n3. Determining the royalty payable to Tribal Autonomous District Councils under the Sixth Schedule.\nWhich of the statements given above is/are correct?\n\nபின்வருவனவற்றுள் ஆளுநரின் Constitutional Discretion-க்கு எடுத்துக்காட்டுகள் எவை?\n1. மசோதாவை President பரிசீலனைக்கு ஒதுக்கி வைத்தல்.\n2. மாநிலத்தில் President's Rule-க்குப் பரிந்துரைத்தல்.\n3. Sixth Schedule-ன் கீழ் Tribal Autonomous District Councils-க்குச் செலுத்த வேண்டிய royalty-ஐ நிர்ணயித்தல்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 3,
+          "explanation": "All three are on the list of constitutional discretions, together with acting as Administrator of an adjoining Union Territory and seeking information from the Chief Minister. The royalty item looks out of place, but it is on the list.\n\nமூன்றும் Constitutional Discretion பட்டியலில் உள்ளன; இவற்றுடன் அருகிலுள்ள Union Territory-ன் Administrator ஆகச் செயல்படுதல், Chief Minister-இடம் தகவல் கேட்டல் ஆகியவையும் உண்டு. Royalty பற்றியது பொருந்தாதது போலத் தோன்றும்; ஆனால் அது பட்டியலில் உள்ளது.",
+          "source_ref": "POL-13 lesson pack, Unit 2 (Lessons 3–5), Constitutional Discretion (Art 163), examples 1–5",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-13-a-35",
+          "topic": "POL-13",
+          "concept": "discretion",
+          "qtype": "tricky",
+          "question": "The Governor's discretion to determine the royalty payable to Tribal Autonomous District Councils applies in four Sixth Schedule States. Which of these is NOT one of them?\n\nTribal Autonomous District Councils-க்கான royalty-ஐ நிர்ணயிக்கும் ஆளுநரின் விருப்புரிமை, Sixth Schedule-ன் நான்கு மாநிலங்களுக்குப் பொருந்தும். பின்வருவனவற்றுள் அவற்றில் ஒன்று அல்லாதது எது?",
+          "options": [
+            "Assam / அசாம்",
+            "Nagaland / நாகாலாந்து",
+            "Meghalaya / மேகாலயா",
+            "Mizoram / மிசோரம்"
+          ],
+          "correct": 1,
+          "explanation": "The four States are Assam, Meghalaya, Tripura and Mizoram. Nagaland is a north-eastern State and so looks right, but it is not on this list.\n\nநான்கு மாநிலங்கள்: அசாம், மேகாலயா, திரிபுரா, மிசோரம். நாகாலாந்து வடகிழக்கு மாநிலம் என்பதால் சரி போலத் தோன்றும்; ஆனால் அது இப்பட்டியலில் இல்லை.",
+          "source_ref": "POL-13 lesson pack, Unit 2 (Lessons 3–5), Constitutional Discretion (Art 163), example 4",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-13-a-36",
+          "topic": "POL-13",
+          "concept": "discretion",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Unlike the President, the Governor has discretion that is provided by the Constitution itself.\nReason (R): Article 163 provides for the Governor to act in his discretion in certain matters.\n\nகூற்று (Assertion - A): President-ஐப் போலன்றி, ஆளுநருக்கு அரசியலமைப்பே வழங்கிய விருப்புரிமை (discretion) உண்டு.\nகாரணம் (Reason - R): சில விஷயங்களில் ஆளுநர் தன் விருப்புரிமைப்படி செயல்பட Article 163 வழி செய்கிறது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true and the second explains the first: the Governor's constitutional discretion exists because Article 163 says so, while the President has no such provision.\n\nஇரண்டும் சரி; இரண்டாவது முதலாவதை விளக்குகிறது: Article 163 கூறுவதால்தான் ஆளுநருக்கு Constitutional Discretion உண்டு; President-க்கு அத்தகைய விதி இல்லை.",
+          "source_ref": "POL-13 lesson pack, Unit 2 (Lessons 3–5), Constitutional Discretion (Art 163) — President Does NOT",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-13-a-37",
+          "topic": "POL-13",
+          "concept": "comparison",
+          "qtype": "standard",
+          "question": "The President's pardoning power is in Article 72. Which Article gives the corresponding power to the Governor?\n\nPresident-ன் மன்னிப்பு அதிகாரம் Article 72. அதற்கு இணையான ஆளுநரின் அதிகாரத்தைத் தரும் Article எது?",
+          "options": [
+            "Article 161 / Article 161",
+            "Article 163 / Article 163",
+            "Article 200 / Article 200",
+            "Article 213 / Article 213"
+          ],
+          "correct": 0,
+          "explanation": "Article 161 is the Governor's pardoning power. Article 213 pairs with the President's Article 123 (Ordinances) and Article 200 with Article 111 (assent to Bills).\n\nArticle 161 ஆளுநரின் மன்னிப்பு அதிகாரம். Article 213, President-ன் Article 123-க்கு இணை (Ordinance); Article 200, Article 111-க்கு இணை (மசோதா ஒப்புதல்).",
+          "source_ref": "POL-13 lesson pack, Lesson-Wise TTS Blueprint Hooks (Pres 123 / 72 / 111 vs Gov 213 / 161 / 200); POL-13 lesson pack, Unit 2 (Lessons 3–5), Pardoning Power (Art 161)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-13-a-38",
+          "topic": "POL-13",
+          "concept": "comparison",
+          "qtype": "tricky",
+          "question": "Which of the following pairs is NOT correctly matched?\n\nபின்வரும் இணைகளில் தவறாகப் பொருத்தப்பட்டது எது?",
+          "options": [
+            "Ordinance power of the Governor: Article 213 / ஆளுநரின் Ordinance அதிகாரம்: Article 213",
+            "Pardoning power of the Governor: Article 161 / ஆளுநரின் மன்னிப்பு அதிகாரம்: Article 161",
+            "Oath of the Governor: Article 163 / ஆளுநரின் பதவிப்பிரமாணம் (Oath): Article 163",
+            "Governor's assent to State Bills: Article 200 / மாநில மசோதாக்களுக்கு ஆளுநர் ஒப்புதல்: Article 200"
+          ],
+          "correct": 2,
+          "explanation": "The Governor's oath is in Article 159. Article 163 is about the Governor's discretion. The other three pairs are correct.\n\nஆளுநரின் Oath, Article 159-ல் உள்ளது. Article 163 என்பது ஆளுநரின் விருப்புரிமை பற்றியது. மற்ற மூன்று இணைகளும் சரி.",
+          "source_ref": "POL-13 lesson pack, Unit 1 (Lessons 1–2), Art 159; POL-13 lesson pack, Unit 2 (Lessons 3–5), 5-Part Memory Code",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-13-a-39",
+          "topic": "POL-13",
+          "concept": "traps",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. To be appointed Governor, a person must be qualified to be a member of the State Legislative Assembly.\n2. The oath of office is administered to the Governor by the President.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. ஆளுநராக நியமிக்கப்பட, ஒருவர் மாநில Legislative Assembly உறுப்பினராகும் தகுதி பெற்றிருக்க வேண்டும்.\n2. ஆளுநருக்குப் பதவிப்பிரமாணம் செய்து வைப்பவர் President.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 3,
+          "explanation": "Both are wrong. Article 157 asks only for Indian citizenship and 35 years of age. Under Article 159 the oath is administered by the Chief Justice of the State's High Court, not by the President.\n\nஇரண்டும் தவறு. Article 157 கேட்பது இந்தியக் குடியுரிமையும் 35 வயதும் மட்டுமே. Article 159 படி பதவிப்பிரமாணம் செய்து வைப்பவர் அம்மாநில High Court Chief Justice; President அல்ல.",
+          "source_ref": "POL-13 lesson pack, Unit 1 (Lessons 1–2), Art 157, Art 159",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-13-a-40",
+          "topic": "POL-13",
+          "concept": "traps",
+          "qtype": "tricky",
+          "question": "When a State Bill is sent back and the State Legislature passes it again, who is bound to give assent?\n\nஒரு மாநில மசோதா திருப்பி அனுப்பப்பட்டு, மாநிலச் சட்டமன்றம் அதை மீண்டும் நிறைவேற்றும்போது, ஒப்புதல் அளிக்கக் கட்டுப்பட்டவர் யார்?",
+          "options": [
+            "Both the Governor (Article 200) and the President (Article 201) / ஆளுநர் (Article 200), President (Article 201) இருவரும்",
+            "Only the President, under Article 201 / Article 201-ன் கீழ் President மட்டும்",
+            "Neither the Governor nor the President / ஆளுநரும் அல்ல, President-ம் அல்ல",
+            "Only the Governor, under Article 200 / Article 200-ன் கீழ் ஆளுநர் மட்டும்"
+          ],
+          "correct": 3,
+          "explanation": "The Governor must assent to a Bill he returned once it is passed again (Article 200). The President is not bound to assent to a reserved Bill even after it is passed again (Article 201).\n\nதான் திருப்பி அனுப்பிய மசோதா மீண்டும் நிறைவேற்றப்பட்டால் ஆளுநர் ஒப்புதல் அளித்தே ஆக வேண்டும் (Article 200). ஒதுக்கப்பட்ட மசோதா மீண்டும் நிறைவேற்றப்பட்டாலும் President ஒப்புதல் அளிக்கக் கட்டுப்பட்டவர் அல்ல (Article 201).",
+          "source_ref": "POL-13 lesson pack, Unit 2 (Lessons 3–5), Assent & Reservation of State Bills (Arts 200–201)",
+          "label": "practice",
+          "origin": "new"
+        }
+      ]
+    }
+  ]
+}

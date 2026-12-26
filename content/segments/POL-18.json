@@ -1,0 +1,692 @@
+{
+  "code": "POL-18",
+  "title": "Constitutional Bodies",
+  "paper": "p2",
+  "language": "ta",
+  "video_file": "POL-18-Constitutional-Bodies-Masterclass-V2-1080p.mp4",
+  "video_seconds": 1532,
+  "parts": [
+    {
+      "key": "POL-18-a",
+      "title": "அரசியலமைப்பு அமைப்புகள் (Constitutional Bodies): ECI, UPSC / SPSC, CAG, Finance Commission, GST Council, NCSC / NCST / NCBC, Article 350B, Attorney General, Advocate General",
+      "start_s": 0,
+      "end_s": 1532,
+      "concepts": [
+        {
+          "key": "eci",
+          "title": "Election Commission of India (Part XV, Articles 324–329): பதவிக்காலம், நீக்கம், 2023 சட்டத்தின் Selection Committee, 61வது திருத்தம்",
+          "start_s": 82,
+          "end_s": 204
+        },
+        {
+          "key": "psc",
+          "title": "UPSC, SPSC / TNPSC, Joint SPSC (Part XIV, Articles 315–323): Governor நியமனம், President மட்டுமே நீக்கம் (Article 317), 41வது திருத்தம்",
+          "start_s": 204,
+          "end_s": 380
+        },
+        {
+          "key": "cag",
+          "title": "CAG of India (Part V, Articles 148–151): நீக்கம், ஒரே CAG மத்திய, மாநிலக் கணக்குகளுக்கு, Article 151 அறிக்கைகள்",
+          "start_s": 380,
+          "end_s": 490
+        },
+        {
+          "key": "fc",
+          "title": "Finance Commission (Part XII, Articles 280–281): 1 + 4 அமைப்பு, Advisory பரிந்துரைகள், 16வது Finance Commission",
+          "start_s": 490,
+          "end_s": 563
+        },
+        {
+          "key": "gst",
+          "title": "GST Council (Article 279A, 101வது திருத்தம்): தலைவர், Quorum, வாக்கு எடை, 3/4 பெரும்பான்மை",
+          "start_s": 563,
+          "end_s": 634
+        },
+        {
+          "key": "commissions",
+          "title": "NCSC (338), NCST (338A), NCBC (338B): 65, 89, 102, 105வது திருத்தங்கள்; Special Officer for Linguistic Minorities (Article 350B, Part XVII)",
+          "start_s": 634,
+          "end_s": 771
+        },
+        {
+          "key": "law_officers",
+          "title": "Attorney General (Article 76), Advocate General (Article 165), Non-Constitutional Solicitor General, Accountant-General",
+          "start_s": 771,
+          "end_s": 907
+        }
+      ],
+      "questions": [
+        {
+          "id": "POL-18-a-01",
+          "topic": "POL-18",
+          "concept": "eci",
+          "qtype": "standard",
+          "question": "Under the Chief Election Commissioner and Other Election Commissioners Act, 2023, who are the three members of the Selection Committee?\n\nChief Election Commissioner and Other Election Commissioners Act, 2023 படி, Selection Committee-ன் மூன்று உறுப்பினர்கள் யார்?",
+          "options": [
+            "Prime Minister, Leader of Opposition in Lok Sabha, Chief Justice of India / Prime Minister, Lok Sabha எதிர்க்கட்சித் தலைவர், Chief Justice of India",
+            "Prime Minister, Lok Sabha Speaker, Chief Justice of India",
+            "Prime Minister, Leader of Opposition in Lok Sabha, a Union Cabinet Minister nominated by the Prime Minister / Prime Minister, Lok Sabha எதிர்க்கட்சித் தலைவர், Prime Minister பரிந்துரைக்கும் ஒரு Union Cabinet Minister",
+            "President, Prime Minister, Leader of Opposition in Lok Sabha / President, Prime Minister, Lok Sabha எதிர்க்கட்சித் தலைவர்"
+          ],
+          "correct": 2,
+          "explanation": "The 2023 Act fixes the committee as the Prime Minister, the Leader of Opposition in the Lok Sabha and one Union Cabinet Minister nominated by the Prime Minister. The tempting choice is the one with the Chief Justice of India, but the CJI has no seat on this committee under the Act.\n\n2023 சட்டப்படி குழு: Prime Minister, Lok Sabha எதிர்க்கட்சித் தலைவர், Prime Minister பரிந்துரைக்கும் ஒரு Union Cabinet Minister. Chief Justice of India இருக்கும் விடை கவர்ச்சியாகத் தோன்றும்; ஆனால் இந்தச் சட்டத்தின் குழுவில் CJI-க்கு இடம் இல்லை.",
+          "source_ref": "POL-18 lesson pack, GV Kaksha PDF Critical Error Corrections, item 2 (CEC & Other Election Commissioners Act, 2023); Practice Assessment Bank Q4",
+          "label": "practice",
+          "origin": "rewritten:LP-Q4"
+        },
+        {
+          "id": "POL-18-a-02",
+          "topic": "POL-18",
+          "concept": "eci",
+          "qtype": "statement",
+          "question": "Consider the following statements about removal in the Election Commission of India:\n1. The Chief Election Commissioner can be removed only in the manner in which a Supreme Court Judge is removed.\n2. The other Election Commissioners are removed by the President on the recommendation of the Prime Minister.\nWhich of the statements given above is/are correct?\n\nElection Commission of India-வில் பதவி நீக்கம் பற்றிய கூற்றுகளைக் கவனிக்க:\n1. Chief Election Commissioner-ஐ Supreme Court Judge-ஐ நீக்கும் அதே முறையில் மட்டுமே நீக்க முடியும்.\n2. மற்ற Election Commissioners-ஐ Prime Minister-ன் பரிந்துரையின் பேரில் President நீக்குவார்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct. Statement 2 is wrong in one detail: the other Election Commissioners are removed by the President on the recommendation of the Chief Election Commissioner, not of the Prime Minister.\n\nகூற்று 1 சரி. கூற்று 2-ல் ஒரே ஒரு விவரம் தவறு: மற்ற Election Commissioners-ஐ President நீக்குவது Chief Election Commissioner-ன் பரிந்துரையின் பேரில்; Prime Minister-ன் பரிந்துரையில் அல்ல.",
+          "source_ref": "POL-18 lesson pack, Master Reference Table of All Constitutional Bodies (ECI row, Articles 324–329)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-18-a-03",
+          "topic": "POL-18",
+          "concept": "eci",
+          "qtype": "tricky",
+          "question": "Which of the following elections is NOT conducted by the Election Commission of India?\n\nபின்வரும் தேர்தல்களில் Election Commission of India நடத்தாதது எது?",
+          "options": [
+            "Election of the President / President தேர்தல்",
+            "Election to a Municipality / Municipality (நகராட்சி) தேர்தல்",
+            "Election of the Vice-President / Vice-President தேர்தல்",
+            "Election to a State Legislative Assembly / State Legislative Assembly (மாநிலச் சட்டமன்றம்) தேர்தல்"
+          ],
+          "correct": 1,
+          "explanation": "The ECI conducts elections to the offices of President and Vice-President, to Parliament and to the State Legislatures. Panchayat and Municipality elections are conducted by the State Election Commission. State Assembly elections look like a \"State\" matter, but they are with the ECI.\n\nECI நடத்துவது President, Vice-President, Parliament, State Legislature தேர்தல்கள். Panchayat, Municipality தேர்தல்களை நடத்துவது State Election Commission. சட்டமன்றத் தேர்தல் \"மாநில\" விஷயம் போலத் தோன்றினாலும் அதை நடத்துவது ECI-தான்.",
+          "source_ref": "POL-18 lesson pack, Master Reference Table of All Constitutional Bodies (ECI row); Practice Assessment Bank Q5",
+          "label": "practice",
+          "origin": "rewritten:LP-Q5"
+        },
+        {
+          "id": "POL-18-a-04",
+          "topic": "POL-18",
+          "concept": "eci",
+          "qtype": "standard",
+          "question": "Which Constitutional Amendment reduced the voting age under Article 326 from 21 to 18 years?\n\nArticle 326-ன் கீழ் வாக்காளர் வயதை 21-லிருந்து 18 ஆகக் குறைத்த அரசியலமைப்புத் திருத்தம் எது?",
+          "options": [
+            "42nd Amendment (1976) / 42வது திருத்தம் (1976)",
+            "44th Amendment (1978) / 44வது திருத்தம் (1978)",
+            "73rd Amendment (1992) / 73வது திருத்தம் (1992)",
+            "61st Amendment (1988) / 61வது திருத்தம் (1988)"
+          ],
+          "correct": 3,
+          "explanation": "The 61st Amendment Act, 1988 reduced the voting age from 21 to 18. The 42nd Amendment is the usual trap because it changed so many things, but the voting age was not one of them.\n\n61வது திருத்தச் சட்டம், 1988 வாக்காளர் வயதை 21-லிருந்து 18 ஆகக் குறைத்தது. 42வது திருத்தம் பல மாற்றங்களைச் செய்ததால் அது வழக்கமான பொறி; ஆனால் வாக்காளர் வயது அதில் இல்லை.",
+          "source_ref": "POL-18 lesson pack, GV Kaksha PDF Critical Error Corrections, item 1 (61st Amendment Act, 1988; Art 326); Practice Assessment Bank Q6",
+          "label": "practice",
+          "origin": "rewritten:LP-Q6"
+        },
+        {
+          "id": "POL-18-a-05",
+          "topic": "POL-18",
+          "concept": "eci",
+          "qtype": "statement",
+          "question": "Consider the following statements about the lowering of the voting age:\n1. It was done by the 61st Amendment Act, 1988.\n2. The change came into effect on 28 March 1989.\n3. The Article that fixes the voting age is Article 324.\nWhich of the statements given above is/are correct?\n\nவாக்காளர் வயதைக் குறைத்தது பற்றிய கூற்றுகளைக் கவனிக்க:\n1. இதைச் செய்தது 61வது திருத்தச் சட்டம், 1988.\n2. இந்த மாற்றம் 28 மார்ச் 1989 அன்று நடைமுறைக்கு வந்தது.\n3. வாக்காளர் வயதை நிர்ணயிக்கும் Article, Article 324 ஆகும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 1,
+          "explanation": "Statements 1 and 2 are correct: the Act is of 1988 and it took effect on 28 March 1989. Statement 3 is wrong: the voting age is in Article 326; Article 324 is the Article on the Election Commission itself.\n\nகூற்று 1, 2 சரி: சட்டம் 1988; நடைமுறை 28 மார்ச் 1989. கூற்று 3 தவறு: வாக்காளர் வயது Article 326-ல் உள்ளது; Article 324 என்பது Election Commission பற்றிய Article.",
+          "source_ref": "POL-18 lesson pack, GV Kaksha PDF Critical Error Corrections, item 1 (61st Amendment Act, 1988, effective 28 March 1989; Art 326)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-18-a-06",
+          "topic": "POL-18",
+          "concept": "eci",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The Election Commission of India does not conduct elections to Panchayats and Municipalities.\nReason (R): Since 1993 the Election Commission of India has been a multi-member body of one Chief Election Commissioner and two Election Commissioners.\n\nகூற்று (Assertion - A): Election Commission of India, Panchayat மற்றும் Municipality தேர்தல்களை நடத்துவதில்லை.\nகாரணம் (Reason - R): 1993 முதல் Election Commission of India, ஒரு Chief Election Commissioner மற்றும் இரண்டு Election Commissioners கொண்ட பல உறுப்பினர் அமைப்பாக உள்ளது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both are true, but the number of Commissioners has nothing to do with local body elections. Those elections are outside the ECI because they are conducted by the State Election Commission.\n\nஇரண்டும் சரி. ஆனால் ஆணையர்களின் எண்ணிக்கைக்கும் உள்ளாட்சித் தேர்தலுக்கும் தொடர்பு இல்லை. உள்ளாட்சித் தேர்தல்களை State Election Commission நடத்துவதால்தான் அவை ECI-யிடம் இல்லை.",
+          "source_ref": "POL-18 lesson pack, Master Reference Table of All Constitutional Bodies (ECI row: multi-member since 1993; not Panchayats/Municipalities)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-18-a-07",
+          "topic": "POL-18",
+          "concept": "eci",
+          "qtype": "tricky",
+          "question": "Who among the following is NOT a member of the committee that selects the Chief Election Commissioner under the 2023 Act?\n\n2023 சட்டப்படி Chief Election Commissioner-ஐத் தேர்ந்தெடுக்கும் குழுவில் உறுப்பினராக இல்லாதவர் யார்?",
+          "options": [
+            "Chief Justice of India",
+            "Prime Minister",
+            "Leader of Opposition in the Lok Sabha / Lok Sabha எதிர்க்கட்சித் தலைவர்",
+            "A Union Cabinet Minister nominated by the Prime Minister / Prime Minister பரிந்துரைக்கும் ஒரு Union Cabinet Minister"
+          ],
+          "correct": 0,
+          "explanation": "The committee under the 2023 Act is the Prime Minister, the Leader of Opposition in the Lok Sabha and a Union Cabinet Minister nominated by the Prime Minister. The Chief Justice of India is not on it; a nominated Cabinet Minister feels like the odd one out, but that Minister is a member.\n\n2023 சட்டத்தின் குழு: Prime Minister, Lok Sabha எதிர்க்கட்சித் தலைவர், Prime Minister பரிந்துரைக்கும் Union Cabinet Minister. Chief Justice of India இதில் இல்லை; பரிந்துரைக்கப்படும் Cabinet Minister-தான் பொருந்தாதவர் போலத் தோன்றும், ஆனால் அவர் உறுப்பினர்.",
+          "source_ref": "POL-18 lesson pack, GV Kaksha PDF Critical Error Corrections, item 2; Master Reference Table of All Constitutional Bodies (ECI row, 2023 Act Selection Panel)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-18-a-08",
+          "topic": "POL-18",
+          "concept": "psc",
+          "qtype": "standard",
+          "question": "Who appoints the Chairman of a State Public Service Commission such as the TNPSC, and who can remove him?\n\nTNPSC போன்ற State Public Service Commission-ன் தலைவரை நியமிப்பவர் யார், நீக்கக் கூடியவர் யார்?",
+          "options": [
+            "The Governor appoints and the Governor removes / Governor நியமிப்பார்; Governor-ஏ நீக்குவார்",
+            "The Governor appoints; only the President can remove / Governor நியமிப்பார்; President மட்டுமே நீக்க முடியும்",
+            "The President appoints and the President removes / President நியமிப்பார்; President-ஏ நீக்குவார்",
+            "The Governor appoints; the High Court removes / Governor நியமிப்பார்; High Court நீக்கும்"
+          ],
+          "correct": 1,
+          "explanation": "The Governor appoints the Chairman and members of a State PSC, but under Article 317 only the President can remove them, after an inquiry by the Supreme Court. \"The one who appoints also removes\" is the natural guess, and it is exactly what this rule breaks.\n\nState PSC தலைவர், உறுப்பினர்களை Governor நியமிப்பார்; ஆனால் Article 317 படி Supreme Court விசாரணைக்குப் பின் President மட்டுமே நீக்க முடியும். \"நியமிப்பவரே நீக்குவார்\" என்பது இயல்பான ஊகம்; இந்த விதி அதைத்தான் உடைக்கிறது.",
+          "source_ref": "POL-18 lesson pack, Master Reference Table of All Constitutional Bodies (State PSC row, Art 317); Practice Assessment Bank Q1",
+          "label": "practice",
+          "origin": "rewritten:LP-Q1"
+        },
+        {
+          "id": "POL-18-a-09",
+          "topic": "POL-18",
+          "concept": "psc",
+          "qtype": "standard",
+          "question": "Which Amendment raised the retirement age of members of a State Public Service Commission from 60 to 62 years?\n\nState Public Service Commission உறுப்பினர்களின் ஓய்வு வயதை 60-லிருந்து 62 ஆக உயர்த்திய திருத்தம் எது?",
+          "options": [
+            "15th Amendment / 15வது திருத்தம்",
+            "42nd Amendment / 42வது திருத்தம்",
+            "41st Amendment (1976) / 41வது திருத்தம் (1976)",
+            "61st Amendment (1988) / 61வது திருத்தம் (1988)"
+          ],
+          "correct": 2,
+          "explanation": "The 41st Amendment (1976) raised the State PSC retirement age from 60 to 62. The 15th Amendment is the near-miss: it also raised an age from 60 to 62, but for High Court Judges.\n\n41வது திருத்தம் (1976) State PSC ஓய்வு வயதை 60-லிருந்து 62 ஆக்கியது. 15வது திருத்தம்தான் குழப்பும் விடை: அதுவும் 60-லிருந்து 62 ஆக்கியது, ஆனால் High Court Judges-க்கு.",
+          "source_ref": "POL-18 lesson pack, Master Reference Table of All Constitutional Bodies (State PSC row, 41st Amend 1976); Practice Assessment Bank Q2",
+          "label": "practice",
+          "origin": "rewritten:LP-Q2"
+        },
+        {
+          "id": "POL-18-a-10",
+          "topic": "POL-18",
+          "concept": "psc",
+          "qtype": "statement",
+          "question": "Consider the following statements about terms of office in the Public Service Commissions:\n1. A member of the UPSC holds office for 6 years or until the age of 65.\n2. A member of a State PSC holds office for 6 years or until the age of 62.\n3. A member of a Joint State PSC holds office for 6 years or until the age of 65.\nWhich of the statements given above is/are correct?\n\nPublic Service Commission-களின் பதவிக்காலம் பற்றிய கூற்றுகளைக் கவனிக்க:\n1. UPSC உறுப்பினர் 6 ஆண்டுகள் அல்லது 65 வயது வரை பதவி வகிப்பார்.\n2. State PSC உறுப்பினர் 6 ஆண்டுகள் அல்லது 62 வயது வரை பதவி வகிப்பார்.\n3. Joint State PSC உறுப்பினர் 6 ஆண்டுகள் அல்லது 65 வயது வரை பதவி வகிப்பார்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 1,
+          "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: although the President appoints the members of a Joint State PSC, its age limit follows the State pattern, 6 years or 62, not the UPSC limit of 65.\n\nகூற்று 1, 2 சரி. கூற்று 3 தவறு: Joint State PSC உறுப்பினர்களை President நியமித்தாலும், அதன் வயது வரம்பு மாநில முறைப்படி 6 ஆண்டுகள் அல்லது 62; UPSC-யின் 65 அல்ல.",
+          "source_ref": "POL-18 lesson pack, Master Reference Table of All Constitutional Bodies (UPSC row; State PSC row incl. JSPSC 6y/62y)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-18-a-11",
+          "topic": "POL-18",
+          "concept": "psc",
+          "qtype": "conceptual",
+          "question": "How is a Joint State Public Service Commission (JSPSC) for two or more States created, and what kind of body is it?\n\nஇரண்டு அல்லது அதற்கு மேற்பட்ட மாநிலங்களுக்கான Joint State Public Service Commission (JSPSC) எப்படி உருவாகிறது, அது எவ்வகை அமைப்பு?",
+          "options": [
+            "By an order of the President; a constitutional body / President-ன் ஆணையால்; அரசியலமைப்பு அமைப்பு (constitutional body)",
+            "By a joint order of the Governors concerned; an executive body / சம்பந்தப்பட்ட Governors-ன் கூட்டு ஆணையால்; நிர்வாக அமைப்பு (executive body)",
+            "By laws of the State Legislatures concerned; a statutory body / சம்பந்தப்பட்ட State Legislatures இயற்றும் சட்டங்களால்; statutory body",
+            "By an Act of Parliament on the resolutions of the State Legislatures; a statutory body / State Legislatures-ன் தீர்மானங்களின் பேரில் Parliament இயற்றும் சட்டத்தால்; statutory body"
+          ],
+          "correct": 3,
+          "explanation": "The State Legislatures only pass resolutions asking for it; the JSPSC itself is created by an Act of Parliament, so it is a statutory body and not a constitutional one. The UPSC and the State PSCs, by contrast, are created directly by the Constitution.\n\nState Legislatures தீர்மானம் நிறைவேற்றிக் கேட்க மட்டுமே செய்யும்; JSPSC-ஐ உருவாக்குவது Parliament-ன் சட்டம். எனவே அது statutory body; அரசியலமைப்பு அமைப்பு அல்ல. UPSC, State PSC ஆகியவை நேரடியாக அரசியலமைப்பால் உருவானவை.",
+          "source_ref": "POL-18 lesson pack, Master Reference Table of All Constitutional Bodies (State PSC row: Joint SPSC); Practice Assessment Bank Q14",
+          "label": "practice",
+          "origin": "rewritten:LP-Q14"
+        },
+        {
+          "id": "POL-18-a-12",
+          "topic": "POL-18",
+          "concept": "psc",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The Governor cannot remove the Chairman of the State Public Service Commission whom he has appointed.\nReason (R): Under Article 317, the Chairman and members of a Public Service Commission can be removed only by the President, after an inquiry by the Supreme Court.\n\nகூற்று (Assertion - A): தாம் நியமித்த State Public Service Commission தலைவரை Governor நீக்க முடியாது.\nகாரணம் (Reason - R): Article 317 படி, Public Service Commission தலைவர், உறுப்பினர்களை Supreme Court விசாரணைக்குப் பின் President மட்டுமே நீக்க முடியும்.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true and the Reason is exactly why the Assertion holds: Article 317 gives the power of removal to the President alone, so the Governor, though the appointing authority, has no power to remove.\n\nஇரண்டும் சரி; காரணமே கூற்றுக்கான சரியான விளக்கம்: Article 317 நீக்கும் அதிகாரத்தை President-க்கு மட்டுமே தருகிறது. எனவே நியமிப்பவராக இருந்தும் Governor-க்கு நீக்கும் அதிகாரம் இல்லை.",
+          "source_ref": "POL-18 lesson pack, Master Reference Table of All Constitutional Bodies (State PSC row, Art 317)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-18-a-13",
+          "topic": "POL-18",
+          "concept": "psc",
+          "qtype": "application",
+          "question": "A member of the TNPSC is accused of misbehaviour. Which is the correct constitutional route for removing that member?\n\nTNPSC உறுப்பினர் ஒருவர் மீது தவறான நடத்தை (misbehaviour) குற்றச்சாட்டு எழுகிறது. அவரை நீக்குவதற்கான சரியான அரசியலமைப்பு வழி எது?",
+          "options": [
+            "The President removes the member after an inquiry by the Supreme Court / Supreme Court விசாரணைக்குப் பின் President நீக்குவார்",
+            "The Governor removes the member on the advice of the Chief Minister / Chief Minister-ன் ஆலோசனைப்படி Governor நீக்குவார்",
+            "The Governor removes the member after an inquiry by the High Court / High Court விசாரணைக்குப் பின் Governor நீக்குவார்",
+            "The State Legislature removes the member by a special majority / State Legislature சிறப்புப் பெரும்பான்மையால் நீக்கும்"
+          ],
+          "correct": 0,
+          "explanation": "For misbehaviour, Article 317 requires an inquiry by the Supreme Court, and the removal is by the President; this applies to State PSC members as much as to UPSC members. A High Court inquiry followed by the Governor sounds right for a State body, but the Constitution does not provide that route.\n\nMisbehaviour காரணத்துக்கு Article 317 படி Supreme Court விசாரணை வேண்டும்; நீக்குபவர் President. இது UPSC-க்கு மட்டுமல்ல, State PSC உறுப்பினர்களுக்கும் பொருந்தும். மாநில அமைப்பு என்பதால் High Court விசாரணை, Governor நீக்கம் என்பது சரி போலத் தோன்றும்; ஆனால் அரசியலமைப்பில் அப்படி ஒரு வழி இல்லை.",
+          "source_ref": "POL-18 lesson pack, Master Reference Table of All Constitutional Bodies (UPSC row and State PSC row, Art 317)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-18-a-14",
+          "topic": "POL-18",
+          "concept": "psc",
+          "qtype": "conceptual",
+          "question": "What is the position of a Chairman of the UPSC after he leaves that office?\n\nUPSC தலைவர் அந்தப் பதவியை விட்ட பிறகு அவரது நிலை என்ன?",
+          "options": [
+            "He can be reappointed as UPSC Chairman for one more term / மேலும் ஒரு முறை UPSC தலைவராக மறுநியமனம் பெறலாம்",
+            "He can take up a post under a State Government, but not under the Union / மாநில அரசின் கீழ் பதவி ஏற்கலாம்; மத்திய அரசின் கீழ் கூடாது",
+            "He is not eligible for any further employment under the Union or a State Government / மத்திய அல்லது மாநில அரசின் கீழ் எந்தப் பதவிக்கும் தகுதியற்றவர்",
+            "He can take up a Union Government post after a gap of two years / இரண்டு ஆண்டு இடைவெளிக்குப் பின் மத்திய அரசுப் பதவி ஏற்கலாம்"
+          ],
+          "correct": 2,
+          "explanation": "The UPSC Chairman cannot be reappointed and is not eligible for any job under the Union or any State Government. There is no cooling-off period that reopens the door; the bar is complete, and it protects the independence of the office.\n\nUPSC தலைவருக்கு மறுநியமனம் கிடையாது; மத்திய, மாநில அரசுகளின் கீழ் எந்தப் பதவிக்கும் தகுதி இல்லை. குறிப்பிட்ட இடைவெளிக்குப் பின் அனுமதி என்ற விதி எதுவும் இல்லை; தடை முழுமையானது. இது பதவியின் சுதந்திரத்தைக் காக்கிறது.",
+          "source_ref": "POL-18 lesson pack, Master Reference Table of All Constitutional Bodies (UPSC row: no reappointment; Chair ineligible for any Union/State govt job)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-18-a-15",
+          "topic": "POL-18",
+          "concept": "cag",
+          "qtype": "standard",
+          "question": "Which pair of office-holders can be removed only in the same manner and on the same grounds as a Judge of the Supreme Court?\n\nSupreme Court Judge-ஐ நீக்கும் அதே முறையிலும் அதே காரணங்களிலும் மட்டுமே நீக்கப்படக் கூடிய இணை எது?",
+          "options": [
+            "CAG and the Chairman of the UPSC / CAG மற்றும் UPSC தலைவர்",
+            "Chief Election Commissioner and the Attorney General / Chief Election Commissioner மற்றும் Attorney General",
+            "Chairman of the UPSC and Chairman of a State PSC / UPSC தலைவர் மற்றும் State PSC தலைவர்",
+            "CAG and the Chief Election Commissioner / CAG மற்றும் Chief Election Commissioner"
+          ],
+          "correct": 3,
+          "explanation": "The CAG and the Chief Election Commissioner are removed like a Supreme Court Judge, that is, by the President on a special majority of Parliament. The UPSC Chairman is the near-miss: the Supreme Court comes into his removal too, but as an inquiry under Article 317, not as the Judge-removal procedure.\n\nCAG, Chief Election Commissioner இருவரும் Supreme Court Judge-ஐப் போலவே, Parliament-ன் சிறப்புப் பெரும்பான்மையின் பேரில் President-ஆல் நீக்கப்படுவர். UPSC தலைவர்தான் குழப்பும் விடை: அவர் நீக்கத்திலும் Supreme Court வருகிறது, ஆனால் Article 317 விசாரணையாக; Judge-ஐ நீக்கும் நடைமுறையாக அல்ல.",
+          "source_ref": "POL-18 lesson pack, Master Reference Table of All Constitutional Bodies (ECI row; CAG row; UPSC row); Practice Assessment Bank Q7",
+          "label": "practice",
+          "origin": "rewritten:LP-Q7"
+        },
+        {
+          "id": "POL-18-a-16",
+          "topic": "POL-18",
+          "concept": "cag",
+          "qtype": "statement",
+          "question": "Consider the following statements about the audit of State accounts:\n1. Each State has its own Comptroller and Auditor General, appointed by the Governor.\n2. The CAG of India submits the audit report on a State's accounts to the Governor of that State.\nWhich of the statements given above is/are correct?\n\nமாநிலக் கணக்குகளின் தணிக்கை பற்றிய கூற்றுகளைக் கவனிக்க:\n1. ஒவ்வொரு மாநிலத்துக்கும் Governor நியமிக்கும் தனி Comptroller and Auditor General உண்டு.\n2. CAG of India, ஒரு மாநிலக் கணக்குகளின் தணிக்கை அறிக்கையை அந்த மாநில Governor-இடம் அளிப்பார்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 1,
+          "explanation": "Statement 1 is wrong: there is only one CAG, appointed by the President, who audits the accounts of both the Union and the States. Statement 2 is correct: under Article 151 the report on a State goes to its Governor, who places it before the State Legislature.\n\nகூற்று 1 தவறு: President நியமிக்கும் ஒரே CAG-தான் மத்திய, மாநிலக் கணக்குகள் இரண்டையும் தணிக்கை செய்வார். கூற்று 2 சரி: Article 151 படி மாநில அறிக்கை அதன் Governor-இடம் செல்லும்; அவர் அதை State Legislature முன் வைப்பார்.",
+          "source_ref": "POL-18 lesson pack, Master Reference Table of All Constitutional Bodies (CAG row: audits both Union & State accounts; Art 151)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-18-a-17",
+          "topic": "POL-18",
+          "concept": "cag",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): After retirement, the CAG is not eligible for any further office under the Government of India or of any State.\nReason (R): The CAG audits the accounts of both the Union and the States.\n\nகூற்று (Assertion - A): ஓய்வுக்குப் பின் CAG, மத்திய அல்லது எந்த மாநில அரசின் கீழும் எந்தப் பதவிக்கும் தகுதியற்றவர்.\nகாரணம் (Reason - R): CAG, மத்திய அரசு மற்றும் மாநில அரசுகள் இரண்டின் கணக்குகளையும் தணிக்கை செய்கிறார்.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both are true. But the bar on later office is there to keep the CAG independent, so that no post can be held out as a reward; it does not follow from the fact that one CAG audits both levels of government.\n\nஇரண்டும் சரி. ஆனால் ஓய்வுக்குப் பிந்தைய பதவித் தடை, CAG-ன் சுதந்திரத்தைக் காக்க, எந்தப் பதவியும் வெகுமதியாக அமையாமல் இருக்க வைக்கப்பட்டது; ஒரே CAG இரு நிலை அரசுகளையும் தணிக்கை செய்கிறார் என்பதன் விளைவு அல்ல.",
+          "source_ref": "POL-18 lesson pack, Master Reference Table of All Constitutional Bodies (CAG row: ineligible for any govt office after retirement; audits both Union & State)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-18-a-18",
+          "topic": "POL-18",
+          "concept": "cag",
+          "qtype": "conceptual",
+          "question": "Under Article 151, which path does the CAG's audit report on the accounts of the Union take?\n\nArticle 151 படி, மத்திய அரசின் கணக்குகள் பற்றிய CAG தணிக்கை அறிக்கை செல்லும் பாதை எது?",
+          "options": [
+            "Finance Minister → Public Accounts Committee → President",
+            "President → Parliament → Public Accounts Committee",
+            "Parliament → President → Public Accounts Committee",
+            "Prime Minister → Lok Sabha → Estimates Committee"
+          ],
+          "correct": 1,
+          "explanation": "The CAG submits the Union report to the President, who has it laid before Parliament, and there the Public Accounts Committee examines it. The report does not go straight to Parliament: it reaches Parliament through the President.\n\nCAG மத்திய அறிக்கையை President-இடம் அளிப்பார்; President அதை Parliament முன் வைக்கச் செய்வார்; அங்கே Public Accounts Committee அதைப் பரிசீலிக்கும். அறிக்கை நேரடியாக Parliament-க்குப் போவதில்லை: President வழியாகவே போகிறது.",
+          "source_ref": "POL-18 lesson pack, Master Reference Table of All Constitutional Bodies (CAG row: Art 151 reports → President/Governor → Parliament/State Legislature → PAC)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-18-a-19",
+          "topic": "POL-18",
+          "concept": "fc",
+          "qtype": "standard",
+          "question": "Who chaired the 16th Finance Commission, whose award period is 2026–2031?\n\n2026–2031 காலகட்டத்துக்கான 16வது Finance Commission-ன் தலைவர் யார்?",
+          "options": [
+            "N. K. Singh",
+            "K. C. Neogy",
+            "Dr. Arvind Panagariya",
+            "Y. V. Reddy"
+          ],
+          "correct": 2,
+          "explanation": "The 16th Finance Commission (2026–2031) was chaired by Dr. Arvind Panagariya. N. K. Singh is the tempting answer, but he chaired the 15th; K. C. Neogy chaired the very first.\n\n16வது Finance Commission (2026–2031) தலைவர் Dr. Arvind Panagariya. N. K. Singh கவர்ச்சியான விடை; ஆனால் அவர் 15வது ஆணையத்தின் தலைவர். K. C. Neogy முதல் ஆணையத்தின் தலைவர்.",
+          "source_ref": "POL-18 lesson pack, GV Kaksha PDF Critical Error Corrections, item 3 (16th Finance Commission); Practice Assessment Bank Q3",
+          "label": "practice",
+          "origin": "rewritten:LP-Q3"
+        },
+        {
+          "id": "POL-18-a-20",
+          "topic": "POL-18",
+          "concept": "fc",
+          "qtype": "statement",
+          "question": "Consider the following statements about the Finance Commission (Article 280):\n1. It consists of a Chairman and four other members.\n2. The qualifications of its members are laid down in the Constitution itself.\n3. Its recommendations are legally binding on the Union Government.\nWhich of the statements given above is/are correct?\n\nFinance Commission (Article 280) பற்றிய கூற்றுகளைக் கவனிக்க:\n1. இது ஒரு தலைவர் மற்றும் நான்கு உறுப்பினர்களைக் கொண்டது.\n2. இதன் உறுப்பினர்களின் தகுதிகள் அரசியலமைப்பிலேயே வரையறுக்கப்பட்டுள்ளன.\n3. இதன் பரிந்துரைகள் மத்திய அரசைச் சட்டப்படி கட்டுப்படுத்தும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 0,
+          "explanation": "Only statement 1 is correct. The qualifications are fixed by Parliament, in the Finance Commission Act, 1951, not by the Constitution. And the recommendations are advisory: the Government is not legally bound by them.\n\nகூற்று 1 மட்டுமே சரி. தகுதிகளை நிர்ணயிப்பது Parliament (Finance Commission Act, 1951); அரசியலமைப்பு அல்ல. பரிந்துரைகள் ஆலோசனை (advisory) மட்டுமே: அவை அரசைச் சட்டப்படி கட்டுப்படுத்தாது.",
+          "source_ref": "POL-18 lesson pack, Master Reference Table of All Constitutional Bodies (Finance Commission row, Arts 280–281)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-18-a-21",
+          "topic": "POL-18",
+          "concept": "fc",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The Union Government is not legally bound to accept the recommendations of the Finance Commission.\nReason (R): The Finance Commission is constituted by the President every five years.\n\nகூற்று (Assertion - A): Finance Commission-ன் பரிந்துரைகளை ஏற்க மத்திய அரசு சட்டப்படி கட்டுப்பட்டதல்ல.\nகாரணம் (Reason - R): Finance Commission-ஐ President ஒவ்வொரு ஐந்து ஆண்டுக்கும் அமைக்கிறார்.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both are true, but how often the Commission is set up does not explain why its advice is not binding. The recommendations are not binding because the Commission is an advisory body by nature.\n\nஇரண்டும் சரி. ஆனால் ஆணையம் எத்தனை ஆண்டுக்கு ஒருமுறை அமைக்கப்படுகிறது என்பது, அதன் பரிந்துரை ஏன் கட்டுப்படுத்தாது என்பதை விளக்காது. ஆணையம் இயல்பிலேயே ஆலோசனை அமைப்பு என்பதால்தான் பரிந்துரைகள் கட்டுப்படுத்துவதில்லை.",
+          "source_ref": "POL-18 lesson pack, Master Reference Table of All Constitutional Bodies (Finance Commission row: President, every 5 yrs; advisory, not legally binding)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-18-a-22",
+          "topic": "POL-18",
+          "concept": "fc",
+          "qtype": "tricky",
+          "question": "A statement reads: \"The 15th Finance Commission, chaired by N. K. Singh, covers the period 2026–2031.\" What is wrong with it?\n\n\"N. K. Singh தலைமையிலான 15வது Finance Commission, 2026–2031 காலகட்டத்துக்கானது\" என்ற கூற்றில் தவறு என்ன?",
+          "options": [
+            "The chairman is wrong: the 15th Finance Commission was chaired by K. C. Neogy / தலைவர் தவறு: 15வது Finance Commission-ன் தலைவர் K. C. Neogy",
+            "Nothing is wrong with it / கூற்றில் தவறு எதுவும் இல்லை",
+            "The period is wrong: 2026–2031 belongs to the 16th Finance Commission / காலகட்டம் தவறு: 2026–2031 என்பது 16வது Finance Commission-க்குரியது",
+            "The body is wrong: the period 2026–2031 is covered by the GST Council / அமைப்பு தவறு: 2026–2031 காலகட்டம் GST Council-க்குரியது"
+          ],
+          "correct": 2,
+          "explanation": "N. K. Singh did chair the 15th Finance Commission, so that part is right. The error is the period: 2026–2031 is the award period of the 16th Finance Commission under Dr. Arvind Panagariya. K. C. Neogy chaired the first Commission, not the 15th.\n\nN. K. Singh 15வது Finance Commission-ன் தலைவர் என்பது சரியே. தவறு காலகட்டத்தில்: 2026–2031 என்பது Dr. Arvind Panagariya தலைமையிலான 16வது Finance Commission-ன் காலம். K. C. Neogy முதல் ஆணையத்தின் தலைவர்; 15வது அல்ல.",
+          "source_ref": "POL-18 lesson pack, GV Kaksha PDF Critical Error Corrections, item 3; Master Reference Table of All Constitutional Bodies (Finance Commission row: 1st, 15th, 16th FC)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-18-a-23",
+          "topic": "POL-18",
+          "concept": "gst",
+          "qtype": "standard",
+          "question": "How are votes weighted in the GST Council (Article 279A), and what majority does a decision need?\n\nGST Council-ல் (Article 279A) வாக்கு எடை எப்படிப் பிரிக்கப்பட்டுள்ளது, ஒரு முடிவுக்கு எவ்வளவு பெரும்பான்மை தேவை?",
+          "options": [
+            "Centre 1/3, States 2/3; a decision needs a 3/4 majority / மத்திய அரசு 1/3, மாநிலங்கள் 2/3; முடிவுக்கு 3/4 பெரும்பான்மை",
+            "Centre 1/2, States 1/2; a decision needs a 2/3 majority / மத்திய அரசு 1/2, மாநிலங்கள் 1/2; முடிவுக்கு 2/3 பெரும்பான்மை",
+            "Centre 2/3, States 1/3; a decision needs a 3/4 majority / மத்திய அரசு 2/3, மாநிலங்கள் 1/3; முடிவுக்கு 3/4 பெரும்பான்மை",
+            "Centre 1/4, States 3/4; a decision needs a simple majority / மத்திய அரசு 1/4, மாநிலங்கள் 3/4; முடிவுக்கு சாதாரணப் பெரும்பான்மை"
+          ],
+          "correct": 0,
+          "explanation": "The Centre's vote carries one-third of the weight and all the States together carry two-thirds; a decision needs three-fourths of the weighted votes. The reversed split, two-thirds for the Centre, is the common slip.\n\nமத்திய அரசின் வாக்கு எடை மூன்றில் ஒரு பங்கு; எல்லா மாநிலங்களும் சேர்ந்து மூன்றில் இரண்டு பங்கு; முடிவுக்கு எடைபெற்ற வாக்குகளில் நான்கில் மூன்று பங்கு தேவை. மத்திய அரசுக்கு 2/3 என மாற்றிப் போடுவதே வழக்கமான தவறு.",
+          "source_ref": "POL-18 lesson pack, Master Reference Table of All Constitutional Bodies (GST Council row, Art 279A); Practice Assessment Bank Q8",
+          "label": "practice",
+          "origin": "rewritten:LP-Q8"
+        },
+        {
+          "id": "POL-18-a-24",
+          "topic": "POL-18",
+          "concept": "gst",
+          "qtype": "statement",
+          "question": "Consider the following statements about the GST Council:\n1. Article 279A, which provides for it, was inserted by the 101st Amendment (2016).\n2. The quorum for its meeting is one-third of the total members.\nWhich of the statements given above is/are correct?\n\nGST Council பற்றிய கூற்றுகளைக் கவனிக்க:\n1. இதற்கு வழி செய்யும் Article 279A, 101வது திருத்தத்தால் (2016) சேர்க்கப்பட்டது.\n2. இதன் கூட்டத்துக்கான Quorum, மொத்த உறுப்பினர்களில் மூன்றில் ஒரு பங்கு.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct. Statement 2 is wrong: the quorum is 50 per cent of the total members. One-third is the weight of the Centre's vote, which is why it slips in here so easily.\n\nகூற்று 1 சரி. கூற்று 2 தவறு: Quorum என்பது மொத்த உறுப்பினர்களில் 50 சதவீதம். மூன்றில் ஒரு பங்கு என்பது மத்திய அரசின் வாக்கு எடை; அதனால்தான் அது இங்கே எளிதில் நுழைகிறது.",
+          "source_ref": "POL-18 lesson pack, Master Reference Table of All Constitutional Bodies (GST Council row: 101st Amend 2016; Quorum = 50%)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-18-a-25",
+          "topic": "POL-18",
+          "concept": "gst",
+          "qtype": "application",
+          "question": "In a GST Council meeting every State votes for a proposal and the Centre votes against it. All members are present and voting. Is the proposal carried?\n\nGST Council கூட்டத்தில் எல்லா மாநிலங்களும் ஒரு முன்மொழிவுக்கு ஆதரவாகவும், மத்திய அரசு எதிராகவும் வாக்களிக்கின்றன. எல்லா உறுப்பினர்களும் வந்து வாக்களிக்கின்றனர். முன்மொழிவு நிறைவேறுமா?",
+          "options": [
+            "Yes, because the States together hold more than half of the weight / நிறைவேறும்; மாநிலங்களின் மொத்த எடை பாதிக்கு மேல் என்பதால்",
+            "Yes, because the States hold two-thirds and two-thirds is enough / நிறைவேறும்; மாநிலங்களிடம் 2/3 உள்ளது, 2/3 போதும் என்பதால்",
+            "No, because the Union Finance Minister as Chairperson has a veto under Article 279A / நிறைவேறாது; தலைவரான Union Finance Minister-க்கு Article 279A படி veto உண்டு என்பதால்",
+            "No, because the States' two-thirds falls short of the three-fourths needed / நிறைவேறாது; மாநிலங்களின் 2/3, தேவையான 3/4-ஐ எட்டாததால்"
+          ],
+          "correct": 3,
+          "explanation": "All the States together carry two-thirds of the weight, about 67 per cent, and a decision needs three-fourths, 75 per cent. So without the Centre the proposal fails. This is the arithmetic of the numbers, not a veto written into the Article.\n\nஎல்லா மாநிலங்களின் மொத்த எடை மூன்றில் இரண்டு பங்கு, சுமார் 67 சதவீதம்; முடிவுக்குத் தேவை நான்கில் மூன்று பங்கு, 75 சதவீதம். எனவே மத்திய அரசு இல்லாமல் முன்மொழிவு தோற்கும். இது எண்களின் கணக்கு; Article-ல் எழுதப்பட்ட veto அல்ல.",
+          "source_ref": "POL-18 lesson pack, Master Reference Table of All Constitutional Bodies (GST Council row: 3/4th weighted majority; Centre 1/3rd, States 2/3rd)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-18-a-26",
+          "topic": "POL-18",
+          "concept": "commissions",
+          "qtype": "standard",
+          "question": "Which Amendment gave constitutional status to the National Commission for Backward Classes by inserting Article 338B?\n\nArticle 338B-ஐச் சேர்த்து National Commission for Backward Classes-க்கு அரசியலமைப்பு அந்தஸ்து வழங்கிய திருத்தம் எது?",
+          "options": [
+            "89th Amendment (2003) / 89வது திருத்தம் (2003)",
+            "102nd Amendment (2018) / 102வது திருத்தம் (2018)",
+            "101st Amendment (2016) / 101வது திருத்தம் (2016)",
+            "105th Amendment (2021) / 105வது திருத்தம் (2021)"
+          ],
+          "correct": 1,
+          "explanation": "The 102nd Amendment (2018) inserted Article 338B and made the NCBC a constitutional body. The 105th Amendment (2021) is the near-miss: it is also about backward classes, but what it did was restore the States' power to keep their own SEBC lists.\n\n102வது திருத்தம் (2018) Article 338B-ஐச் சேர்த்து NCBC-ஐ அரசியலமைப்பு அமைப்பாக்கியது. 105வது திருத்தம் (2021) குழப்பும் விடை: அதுவும் பிற்படுத்தப்பட்டோர் பற்றியதுதான்; ஆனால் அது செய்தது, மாநிலங்கள் தம் SEBC பட்டியலை வைத்துக்கொள்ளும் அதிகாரத்தை மீட்டது.",
+          "source_ref": "POL-18 lesson pack, Master Reference Table of All Constitutional Bodies (NCSC / NCST / NCBC row); Practice Assessment Bank Q9",
+          "label": "practice",
+          "origin": "rewritten:LP-Q9"
+        },
+        {
+          "id": "POL-18-a-27",
+          "topic": "POL-18",
+          "concept": "commissions",
+          "qtype": "standard",
+          "question": "Which Amendment divided the combined Commission for Scheduled Castes and Scheduled Tribes into a separate NCSC (Article 338) and NCST (Article 338A)?\n\nSC, ST-க்கான ஒருங்கிணைந்த ஆணையத்தைத் தனி NCSC (Article 338), NCST (Article 338A) எனப் பிரித்த திருத்தம் எது?",
+          "options": [
+            "65th Amendment (1990) / 65வது திருத்தம் (1990)",
+            "7th Amendment (1956) / 7வது திருத்தம் (1956)",
+            "102nd Amendment (2018) / 102வது திருத்தம் (2018)",
+            "89th Amendment (2003) / 89வது திருத்தம் (2003)"
+          ],
+          "correct": 3,
+          "explanation": "The 89th Amendment (2003) split the joint body into the NCSC under Article 338 and the NCST under the new Article 338A. The 65th Amendment (1990) came earlier and did a different thing: it made the body multi-member, still as one Commission for both.\n\n89வது திருத்தம் (2003) கூட்டு ஆணையத்தை Article 338-ன் கீழ் NCSC, புதிய Article 338A-ன் கீழ் NCST எனப் பிரித்தது. 65வது திருத்தம் (1990) அதற்கு முன் வந்தது; அது செய்தது வேறு: இருவருக்கும் ஒரே ஆணையமாக வைத்து, அதைப் பல உறுப்பினர் அமைப்பாக்கியது.",
+          "source_ref": "POL-18 lesson pack, GV Kaksha PDF Critical Error Corrections, item 4; Master Reference Table of All Constitutional Bodies (NCSC / NCST / NCBC row); Practice Assessment Bank Q10",
+          "label": "practice",
+          "origin": "rewritten:LP-Q10"
+        },
+        {
+          "id": "POL-18-a-28",
+          "topic": "POL-18",
+          "concept": "commissions",
+          "qtype": "statement",
+          "question": "Consider the following statements about the amendments relating to the Commissions in Part XVI:\n1. The 65th Amendment (1990) made the Commission for SCs and STs a multi-member body.\n2. The 89th Amendment (2003) inserted Article 338B.\n3. The 105th Amendment (2021) restored the power of the States to maintain their own SEBC lists.\nWhich of the statements given above is/are correct?\n\nPart XVI-ல் உள்ள ஆணையங்கள் தொடர்பான திருத்தங்கள் பற்றிய கூற்றுகளைக் கவனிக்க:\n1. 65வது திருத்தம் (1990), SC, ST-க்கான ஆணையத்தைப் பல உறுப்பினர் அமைப்பாக்கியது.\n2. 89வது திருத்தம் (2003), Article 338B-ஐச் சேர்த்தது.\n3. 105வது திருத்தம் (2021), மாநிலங்கள் தம் சொந்த SEBC பட்டியலை வைத்துக்கொள்ளும் அதிகாரத்தை மீட்டது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 2,
+          "explanation": "Statements 1 and 3 are correct. Statement 2 changes one letter: the 89th Amendment inserted Article 338A, for the NCST. Article 338B, for the NCBC, came with the 102nd Amendment (2018).\n\nகூற்று 1, 3 சரி. கூற்று 2-ல் ஒரே ஒரு எழுத்து மாற்றப்பட்டுள்ளது: 89வது திருத்தம் சேர்த்தது NCST-க்கான Article 338A. NCBC-க்கான Article 338B வந்தது 102வது திருத்தத்தில் (2018).",
+          "source_ref": "POL-18 lesson pack, Master Reference Table of All Constitutional Bodies (NCSC / NCST / NCBC row: 65th, 89th, 102nd, 105th Amendments)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-18-a-29",
+          "topic": "POL-18",
+          "concept": "commissions",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): State Governments have the power to maintain their own lists of socially and educationally backward classes (SEBC).\nReason (R): The 102nd Amendment (2018) gave constitutional status to the National Commission for Backward Classes under Article 338B.\n\nகூற்று (Assertion - A): சமூக, கல்வி ரீதியாகப் பிற்படுத்தப்பட்ட வகுப்பினரின் (SEBC) பட்டியலைத் தாமே வைத்துக்கொள்ளும் அதிகாரம் மாநில அரசுகளுக்கு உண்டு.\nகாரணம் (Reason - R): 102வது திருத்தம் (2018), Article 338B-ன் கீழ் National Commission for Backward Classes-க்கு அரசியலமைப்பு அந்தஸ்து வழங்கியது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both are true, but the States' power over their own SEBC lists does not come from the 102nd Amendment. It was the 105th Amendment (2021) that restored that power to the States.\n\nஇரண்டும் சரி. ஆனால் மாநிலங்களின் SEBC பட்டியல் அதிகாரம் 102வது திருத்தத்தால் வந்ததல்ல. அந்த அதிகாரத்தை மாநிலங்களுக்கு மீட்டுத் தந்தது 105வது திருத்தம் (2021).",
+          "source_ref": "POL-18 lesson pack, Master Reference Table of All Constitutional Bodies (NCSC / NCST / NCBC row: 102nd Amend 2018; 105th Amend 2021)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-18-a-30",
+          "topic": "POL-18",
+          "concept": "commissions",
+          "qtype": "tricky",
+          "question": "The Special Officer for Linguistic Minorities (Article 350B) is found in which Part of the Constitution, and by which Amendment was the Article added?\n\nSpecial Officer for Linguistic Minorities (Article 350B) அரசியலமைப்பின் எந்த Part-ல் உள்ளது, அந்த Article எந்தத் திருத்தத்தால் சேர்க்கப்பட்டது?",
+          "options": [
+            "Part XVI; 7th Amendment (1956) / Part XVI; 7வது திருத்தம் (1956)",
+            "Part XVII; 42nd Amendment (1976) / Part XVII; 42வது திருத்தம் (1976)",
+            "Part XVII; 7th Amendment (1956) / Part XVII; 7வது திருத்தம் (1956)",
+            "Part XVI; 65th Amendment (1990) / Part XVI; 65வது திருத்தம் (1990)"
+          ],
+          "correct": 2,
+          "explanation": "Article 350B is in Part XVII and was added by the 7th Amendment (1956). Part XVI is the trap, because the SC, ST and BC Commissions of Articles 338 to 338B sit there, and this officer is often wrongly grouped with them.\n\nArticle 350B இருப்பது Part XVII-ல்; சேர்த்தது 7வது திருத்தம் (1956). Part XVI-தான் பொறி: Articles 338 முதல் 338B வரையிலான SC, ST, BC ஆணையங்கள் அங்கே இருப்பதால், இந்த அதிகாரியையும் அவற்றோடு தவறாகச் சேர்த்துவிடுவார்கள்.",
+          "source_ref": "POL-18 lesson pack, GV Kaksha PDF Critical Error Corrections, item 5; Master Reference Table of All Constitutional Bodies (Special Officer for Linguistic Minorities row); Practice Assessment Bank Q11",
+          "label": "practice",
+          "origin": "rewritten:LP-Q11"
+        },
+        {
+          "id": "POL-18-a-31",
+          "topic": "POL-18",
+          "concept": "law_officers",
+          "qtype": "tricky",
+          "question": "Which of the following is NOT an office created by the Constitution?\n\nபின்வருவனவற்றில் அரசியலமைப்பால் உருவாக்கப்படாத பதவி எது?",
+          "options": [
+            "Attorney General of India",
+            "Advocate General of a State / மாநில Advocate General",
+            "Comptroller and Auditor General of India",
+            "Solicitor General of India"
+          ],
+          "correct": 3,
+          "explanation": "The Solicitor General is a non-constitutional office: Article 76 speaks only of the Attorney General. The Advocate General sounds like the junior and so the likely odd one, but that office is created by Article 165.\n\nSolicitor General என்பது அரசியலமைப்புப் பதவி அல்ல (non-constitutional): Article 76 பேசுவது Attorney General பற்றி மட்டுமே. Advocate General கீழ்நிலைப் பதவி போலத் தோன்றுவதால் அதுவே விடை என்று நினைக்கத் தோன்றும்; ஆனால் அது Article 165-ஆல் உருவான பதவி.",
+          "source_ref": "POL-18 lesson pack, GV Kaksha PDF Critical Error Corrections, item 6; Master Reference Table of All Constitutional Bodies (Attorney General row; Advocate General row); Practice Assessment Bank Q12",
+          "label": "practice",
+          "origin": "rewritten:LP-Q12"
+        },
+        {
+          "id": "POL-18-a-32",
+          "topic": "POL-18",
+          "concept": "law_officers",
+          "qtype": "standard",
+          "question": "What right does Article 88 give the Attorney General of India in Parliament?\n\nArticle 88, Attorney General of India-வுக்கு Parliament-ல் தரும் உரிமை என்ன?",
+          "options": [
+            "To speak and to vote, in the Lok Sabha only / Lok Sabha-வில் மட்டும் பேசவும் வாக்களிக்கவும்",
+            "To speak and take part in both Houses, without the right to vote / இரு அவைகளிலும் பேசவும் பங்கேற்கவும்; வாக்களிக்கும் உரிமை இல்லை",
+            "To attend only when summoned, without the right to speak / அழைக்கப்படும்போது மட்டும் வரலாம்; பேசும் உரிமை இல்லை",
+            "To vote only in a joint sitting of the two Houses / இரு அவைகளின் கூட்டுக் கூட்டத்தில் மட்டும் வாக்களிக்க"
+          ],
+          "correct": 1,
+          "explanation": "Under Article 88 the Attorney General may speak and take part in the proceedings of both Houses and their committees, but has no vote. He is not a member of either House, which is why the right stops short of voting.\n\nArticle 88 படி Attorney General இரு அவைகளிலும் அவற்றின் குழுக்களிலும் பேசலாம், பங்கேற்கலாம்; ஆனால் வாக்கு இல்லை. அவர் எந்த அவையின் உறுப்பினரும் அல்ல என்பதால்தான் உரிமை வாக்களிப்பு வரை நீளவில்லை.",
+          "source_ref": "POL-18 lesson pack, Master Reference Table of All Constitutional Bodies (Attorney General row, Art 88); Practice Assessment Bank Q13",
+          "label": "practice",
+          "origin": "rewritten:LP-Q13"
+        },
+        {
+          "id": "POL-18-a-33",
+          "topic": "POL-18",
+          "concept": "law_officers",
+          "qtype": "standard",
+          "question": "What is the term of office of the Attorney General of India under Article 76?\n\nArticle 76 படி Attorney General of India-வின் பதவிக்காலம் என்ன?",
+          "options": [
+            "6 years or until the age of 65 / 6 ஆண்டுகள் அல்லது 65 வயது வரை",
+            "5 years / 5 ஆண்டுகள்",
+            "Until the age of 65 / 65 வயது வரை",
+            "No fixed term; he holds office during the pleasure of the President / நிலையான பதவிக்காலம் இல்லை; President-ன் விருப்பம் உள்ளவரை பதவியில் இருப்பார்"
+          ],
+          "correct": 3,
+          "explanation": "The Constitution fixes no term for the Attorney General; he holds office during the pleasure of the President. \"6 years or 65\" belongs to the ECI, the UPSC and the CAG, and is carried over to the Attorney General by habit.\n\nAttorney General-க்கு அரசியலமைப்பு பதவிக்காலம் எதையும் நிர்ணயிக்கவில்லை; President-ன் விருப்பம் உள்ளவரை பதவியில் இருப்பார். \"6 ஆண்டுகள் அல்லது 65\" என்பது ECI, UPSC, CAG-க்குரியது; பழக்கத்தால் அதை Attorney General-க்கும் போட்டுவிடுவார்கள்.",
+          "source_ref": "POL-18 lesson pack, Master Reference Table of All Constitutional Bodies (Attorney General row, Art 76); Practice Assessment Bank Q15",
+          "label": "practice",
+          "origin": "rewritten:LP-Q15"
+        },
+        {
+          "id": "POL-18-a-34",
+          "topic": "POL-18",
+          "concept": "law_officers",
+          "qtype": "statement",
+          "question": "Consider the following statements about the law officers:\n1. The Attorney General must be a person qualified to be appointed a Judge of the Supreme Court.\n2. The Advocate General must be a person qualified to be appointed a Judge of a High Court.\n3. The Attorney General is barred from all private practice while in office.\nWhich of the statements given above is/are correct?\n\nசட்ட அதிகாரிகள் பற்றிய கூற்றுகளைக் கவனிக்க:\n1. Attorney General, Supreme Court Judge ஆக நியமிக்கப்படத் தகுதியுடையவராக இருக்க வேண்டும்.\n2. Advocate General, High Court Judge ஆக நியமிக்கப்படத் தகுதியுடையவராக இருக்க வேண்டும்.\n3. Attorney General பதவியில் இருக்கும்போது தனியார் வழக்குகள் எதிலும் ஆஜராகக் கூடாது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 1,
+          "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: the Attorney General is allowed private practice; what he may not do is appear against the Government of India.\n\nகூற்று 1, 2 சரி. கூற்று 3 தவறு: Attorney General தனியார் வழக்குகளில் ஆஜராகலாம்; அவர் செய்யக் கூடாதது, இந்திய அரசுக்கு எதிராக ஆஜராவது.",
+          "source_ref": "POL-18 lesson pack, Master Reference Table of All Constitutional Bodies (Attorney General row: SC Judge qual., private practice allowed, not against GoI; Advocate General row: HC Judge qual.)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-18-a-35",
+          "topic": "POL-18",
+          "concept": "law_officers",
+          "qtype": "conceptual",
+          "question": "Who is an Accountant-General?\n\nAccountant-General என்பவர் யார்?",
+          "options": [
+            "The highest law officer of a State, appointed by the Governor under Article 165 / Article 165 படி Governor நியமிக்கும் மாநிலத்தின் உயர்ந்த சட்ட அதிகாரி",
+            "The State-level CAG, appointed by the Governor / Governor நியமிக்கும் மாநில அளவிலான CAG",
+            "An officer of the Indian Audit and Accounts Service working under the CAG / CAG-ன் கீழ் பணிபுரியும் Indian Audit and Accounts Service (IA&AS) அதிகாரி",
+            "The Chairman of the State Finance Commission / State Finance Commission-ன் தலைவர்"
+          ],
+          "correct": 2,
+          "explanation": "An Accountant-General is an IA&AS officer under the CAG and is not appointed by the Governor. The name is easily confused with the Advocate General, who is the State's highest law officer under Article 165.\n\nAccountant-General என்பவர் CAG-ன் கீழ் பணிபுரியும் IA&AS அதிகாரி; Governor நியமிப்பவர் அல்ல. பெயர் ஒற்றுமையால் Advocate General-ஓடு குழப்புவார்கள்; அவர் Article 165-ன் கீழ் மாநிலத்தின் உயர்ந்த சட்ட அதிகாரி.",
+          "source_ref": "POL-18 lesson pack, GV Kaksha PDF Critical Error Corrections, item 6 (Accountant-General is an IA&AS officer under CAG)",
+          "label": "practice",
+          "origin": "new"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,524 @@
+{
+  "code": "BIO-04",
+  "title": "Animal Kingdom",
+  "paper": "p2",
+  "language": "ta",
+  "video_file": "BIO-04-Animal-Kingdom-Masterclass-V2-1080p.mp4",
+  "video_seconds": 987,
+  "parts": [
+    {
+      "key": "BIO-04-a",
+      "title": "Animal Kingdom",
+      "start_s": 0,
+      "end_s": 987,
+      "concepts": [
+        {
+          "key": "basics_porifera_cnidaria",
+          "title": "Animal Kingdom அடிப்படைகள், Body Symmetry, Phylum Porifera, Phylum Coelenterata (Cnidaria)",
+          "start_s": 0,
+          "end_s": 122
+        },
+        {
+          "key": "worms",
+          "title": "மூன்று worm phyla: Platyhelminthes, Nematoda (Aschelminthes), Annelida",
+          "start_s": 122,
+          "end_s": 248
+        },
+        {
+          "key": "arthropoda_mollusca",
+          "title": "Phylum Arthropoda (largest phylum) மற்றும் Phylum Mollusca",
+          "start_s": 248,
+          "end_s": 367
+        },
+        {
+          "key": "echino_hemi_chordata",
+          "title": "Echinodermata, Hemichordata, Phylum Chordata-வின் அடையாள அம்சங்கள்",
+          "start_s": 367,
+          "end_s": 474
+        },
+        {
+          "key": "pisces_amphibia",
+          "title": "Class Pisces (Fishes) மற்றும் Class Amphibia",
+          "start_s": 474,
+          "end_s": 578
+        },
+        {
+          "key": "reptilia",
+          "title": "Class Reptilia: முதல் முழுமையான land animals, Crocodile விதிவிலக்கு",
+          "start_s": 578,
+          "end_s": 667
+        },
+        {
+          "key": "aves",
+          "title": "Class Aves (Birds): flight adaptations, flightless birds, largest / smallest bird",
+          "start_s": 667,
+          "end_s": 757
+        },
+        {
+          "key": "mammalia",
+          "title": "Class Mammalia: தனித்துவ அம்சங்கள், Prototheria, Metatheria, Eutheria",
+          "start_s": 757,
+          "end_s": 853
+        },
+        {
+          "key": "recap",
+          "title": "Rapid revision: excretory organs, heart chambers ஒப்பீடு, முழு recap",
+          "start_s": 853,
+          "end_s": 987
+        }
+      ],
+      "questions": [
+        {
+          "id": "BIO-04-a-01",
+          "topic": "BIO-04",
+          "concept": "basics_porifera_cnidaria",
+          "qtype": "standard",
+          "question": "In sponges (Phylum Porifera), the pores all over the body through which water enters are called:\n\nSponges-ல் (Phylum Porifera) உடல் முழுவதும் உள்ள, தண்ணீர் உள்ளே நுழையும் துளைகளின் பெயர் என்ன?",
+          "options": [
+            "Spicules",
+            "Hypostome",
+            "Ostia",
+            "Nematocysts"
+          ],
+          "correct": 2,
+          "explanation": "The body pores of a sponge are called Ostia; water from outside enters through them. Spicules are the tempting wrong answer: they also belong to sponges, but they are the skeleton, made of silica or calcium carbonate, not the pores. The hypostome and nematocysts belong to Coelenterata.\n\nSponge-ன் உடல் துளைகளுக்கு Ostia என்று பெயர்; வெளியிலிருந்து தண்ணீர் இவற்றின் வழியாக உள்ளே வருகிறது. Spicules என்பது ஏமாற்றும் தவறான விடை: அதுவும் sponges-க்கு உரியதுதான், ஆனால் அது silica அல்லது calcium carbonate-ஆல் ஆன skeleton, துளை அல்ல. Hypostome, Nematocysts இரண்டும் Coelenterata-வுக்கு உரியவை.",
+          "source_ref": "BIO-04 learning package, fact 20–22 (GV Kaksha Biology p.19); BIO-04 narration block_001",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-04-a-02",
+          "topic": "BIO-04",
+          "concept": "basics_porifera_cnidaria",
+          "qtype": "statement",
+          "question": "Consider the following statements about Phylum Coelenterata (Cnidaria):\n1. The sessile forms are called Polyps and the free-living forms are called Medusa.\n2. Nematocysts, present in the tentacles, are used for capturing and paralysing prey.\n3. They are triploblastic animals with an organ-system grade of organisation.\nWhich of the statements given above is/are correct?\n\nPhylum Coelenterata (Cnidaria) பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. ஓரிடத்தில் ஒட்டி வாழும் (sessile) வடிவம் Polyp என்றும், சுதந்திரமாக வாழும் வடிவம் Medusa என்றும் அழைக்கப்படுகிறது.\n2. Tentacles-ல் உள்ள Nematocysts, இரையைப் பிடிக்கவும் செயலிழக்கச் செய்யவும் பயன்படுகின்றன.\n3. இவை organ-system grade அமைப்பு கொண்ட triploblastic animals ஆகும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 0,
+          "explanation": "Statements 1 and 2 are as taught. Statement 3 is wrong: coelenterates are diploblastic (outer ectoderm and inner endoderm, with mesogloea between them) and show only the tissue grade of organisation. Triploblastic body and organ-system grade begin with the flatworms, Platyhelminthes.\n\nகூற்று 1, 2 பாடத்தில் சொன்னபடி சரி. கூற்று 3 தவறு: Coelenterates, diploblastic (வெளியே ectoderm, உள்ளே endoderm, நடுவில் mesogloea) மற்றும் tissue grade அமைப்பு மட்டுமே கொண்டவை. Triploblastic உடலும் organ-system grade-உம் flatworms ஆன Platyhelminthes-லிருந்துதான் தொடங்குகின்றன.",
+          "source_ref": "BIO-04 learning package, fact 29–31, 34, 39–40 (GV Kaksha Biology p.20); BIO-04 narration block_001",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-04-a-03",
+          "topic": "BIO-04",
+          "concept": "basics_porifera_cnidaria",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Animals of Phylum Coelenterata are described as diploblastic.\nReason (R): Their body has an outer ectoderm and an inner endoderm, with mesogloea separating these two layers.\n\nகூற்று (Assertion - A): Phylum Coelenterata-வின் animals, diploblastic என்று விவரிக்கப்படுகின்றன.\nகாரணம் (Reason - R): அவற்றின் உடலில் வெளியே ectoderm, உள்ளே endoderm என இரு அடுக்குகள் உள்ளன; இவற்றை mesogloea பிரிக்கிறது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true and the reason is exactly why the assertion holds: \"diploblastic\" means the body is built from two layers, ectoderm and endoderm. Mesogloea is only the jelly-like material between them, not a third layer; a true middle layer, the mesoderm, appears in triploblastic animals.\n\nஇரண்டும் சரி; காரணமே கூற்றின் விளக்கம்: \"diploblastic\" என்றால் உடல் ectoderm, endoderm என்ற இரண்டு அடுக்குகளால் ஆனது என்று பொருள். Mesogloea என்பது அவற்றுக்கு இடையே உள்ள jelly போன்ற பொருள் மட்டுமே, மூன்றாவது அடுக்கு அல்ல; உண்மையான நடு அடுக்கான mesoderm, triploblastic animals-ல்தான் வருகிறது.",
+          "source_ref": "BIO-04 learning package, fact 31, 41 (GV Kaksha Biology p.20); BIO-04 narration block_001",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-04-a-04",
+          "topic": "BIO-04",
+          "concept": "worms",
+          "qtype": "standard",
+          "question": "Which phylum contains the first organisms to have a true coelom?\n\nஉண்மையான coelom (true coelom) கொண்ட முதல் உயிரினங்கள் எந்த phylum-ஐச் சேர்ந்தவை?",
+          "options": [
+            "Platyhelminthes",
+            "Annelida",
+            "Nematoda (Aschelminthes)",
+            "Coelenterata"
+          ],
+          "correct": 1,
+          "explanation": "Annelids, the segmented worms, are the first organisms with a true coelom, and it is divided into compartments by intersegmental septa. Nematoda is the tempting wrong answer: roundworms have only a pseudocoelom. Flatworms (Platyhelminthes) are acoelomate, with no body cavity at all.\n\nSegmented worms ஆன Annelids-தான் true coelom கொண்ட முதல் உயிரினங்கள்; அது intersegmental septa-வால் அறைகளாகப் பிரிக்கப்பட்டுள்ளது. Nematoda என்பது ஏமாற்றும் தவறான விடை: roundworms-க்கு இருப்பது pseudocoelom மட்டுமே. Flatworms (Platyhelminthes) acoelomate, அதாவது body cavity-யே இல்லாதவை.",
+          "source_ref": "BIO-04 learning package, facts 42, 51 (GV Kaksha Biology p.20) and 64–65 (p.21); BIO-04 narration block_002",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-04-a-05",
+          "topic": "BIO-04",
+          "concept": "worms",
+          "qtype": "statement",
+          "question": "Consider the following statements about Phylum Platyhelminthes (flatworms):\n1. Their alimentary canal is complete, with both a mouth and an anus.\n2. Excretion takes place by flame cells.\n3. They are hermaphrodite animals.\nWhich of the statements given above is/are correct?\n\nPhylum Platyhelminthes (flatworms) பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. இவற்றின் alimentary canal முழுமையானது; mouth, anus இரண்டும் உள்ளன.\n2. கழிவு நீக்கம் (excretion) flame cells மூலம் நடைபெறுகிறது.\n3. இவை hermaphrodite animals ஆகும்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 1,
+          "explanation": "Statement 1 is wrong: in flatworms the digestive system is incomplete or absent; the alimentary canal has a single opening and the anus is absent. A complete canal with both mouth and anus is the mark of the roundworms. Statements 2 and 3 are correct: flame cells do the excretion, and the same animal carries both sexes.\n\nகூற்று 1 தவறு: flatworms-ல் digestive system முழுமையற்றது அல்லது இல்லை; alimentary canal-க்கு ஒரே ஒரு திறப்புதான், anus இல்லை. Mouth, anus இரண்டும் கொண்ட முழுமையான canal என்பது roundworms-ன் அடையாளம். கூற்று 2, 3 சரி: excretion flame cells மூலம் நடக்கிறது; ஒரே உயிரியில் இரு பாலினமும் உள்ளது.",
+          "source_ref": "BIO-04 learning package, fact 43, 45–47, 55 (GV Kaksha Biology p.20); BIO-04 narration block_002",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-04-a-06",
+          "topic": "BIO-04",
+          "concept": "worms",
+          "qtype": "application",
+          "question": "A small child complains of itching around the anus, vomits often and wets the bed at night. Going by this lesson, which worm is the likely cause, and to which phylum does it belong?\n\nஒரு சிறு குழந்தைக்கு anus பகுதியில் அரிப்பு, அடிக்கடி வாந்தி, இரவில் படுக்கையில் சிறுநீர் கழித்தல் ஆகியவை உள்ளன. இந்தப் பாடத்தின்படி இதற்குக் காரணமான worm எது, அது எந்த phylum-ஐச் சேர்ந்தது?",
+          "options": [
+            "Tapeworm, Phylum Platyhelminthes",
+            "Leech, Phylum Annelida",
+            "Liver fluke, Phylum Platyhelminthes",
+            "Threadworm, Phylum Nematoda (Aschelminthes)"
+          ],
+          "correct": 3,
+          "explanation": "The threadworm is found mainly in the anus of a child and causes itching, frequent vomiting and, in some children, bed-wetting at night. It is a roundworm of Phylum Nematoda (Aschelminthes), listed with Ascaris, hookworm and the filarial worm. Tapeworm is the tempting wrong answer: it is also a parasite, but it is a flatworm.\n\nThreadworm முக்கியமாகக் குழந்தையின் anus-ல் காணப்படுகிறது; அரிப்பு, அடிக்கடி வாந்தி, சில குழந்தைகளில் இரவில் படுக்கையில் சிறுநீர் கழித்தல் ஆகியவற்றை உண்டாக்குகிறது. இது Phylum Nematoda (Aschelminthes)-ஐச் சேர்ந்த roundworm; Ascaris, hookworm, filarial worm ஆகியவற்றுடன் பட்டியலிடப்படுகிறது. Tapeworm என்பது ஏமாற்றும் தவறான விடை: அதுவும் parasite-தான், ஆனால் அது flatworm.",
+          "source_ref": "BIO-04 learning package, facts 48–49 (GV Kaksha Biology p.20) and 59–61 (p.21); BIO-04 narration block_002",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-04-a-07",
+          "topic": "BIO-04",
+          "concept": "arthropoda_mollusca",
+          "qtype": "standard",
+          "question": "Which is the largest phylum of the Animal Kingdom, holding about 80% of all known living animals?\n\nஅறியப்பட்ட அனைத்து உயிருள்ள animals-ல் சுமார் 80% கொண்ட, Animal Kingdom-ன் மிகப்பெரிய phylum எது?",
+          "options": [
+            "Arthropoda",
+            "Mollusca",
+            "Chordata",
+            "Annelida"
+          ],
+          "correct": 0,
+          "explanation": "Arthropoda is the largest phylum, with about 80% of all known living animals; the name means jointed legs (Greek arthron, jointed, and poda, legs). Chordata is the tempting wrong answer because it holds the familiar animals such as fishes, birds and mammals, but it is far smaller than the phylum of insects, spiders and crabs.\n\nArthropoda-தான் மிகப்பெரிய phylum; அறியப்பட்ட உயிருள்ள animals-ல் சுமார் 80% இதில் அடங்கும். பெயரின் பொருள் jointed legs (Greek-ல் arthron = jointed, poda = legs). Chordata என்பது ஏமாற்றும் தவறான விடை: மீன், பறவை, பாலூட்டி போன்ற பழக்கமான animals அதில் இருந்தாலும், insects, spiders, crabs கொண்ட phylum-ஐ விட அது மிகச் சிறியது.",
+          "source_ref": "BIO-04 learning package, fact 76–77, 84 (GV Kaksha Biology p.21); BIO-04 narration block_003",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-04-a-08",
+          "topic": "BIO-04",
+          "concept": "arthropoda_mollusca",
+          "qtype": "standard",
+          "question": "How many chambers does the heart of a cockroach have?\n\nCockroach-ன் heart-ல் எத்தனை chambers உள்ளன?",
+          "options": [
+            "3",
+            "4",
+            "10",
+            "13"
+          ],
+          "correct": 3,
+          "explanation": "The heart of a cockroach has 13 chambers, and its circulatory system is of the open type, as in all arthropods. The numbers 3 and 4 are the tempting wrong answers because they are the heart chambers of vertebrates (amphibians and reptiles 3, birds and mammals 4), not of an insect.\n\nCockroach-ன் heart-ல் 13 chambers உள்ளன; எல்லா arthropods-ஐப் போலவே அதன் circulatory system open type. 3, 4 என்பவை ஏமாற்றும் தவறான விடைகள்: அவை vertebrates-ன் heart chambers (amphibians, reptiles 3; birds, mammals 4), ஒரு insect-உடையவை அல்ல.",
+          "source_ref": "BIO-04 learning package, fact 80, 82 (GV Kaksha Biology p.21); BIO-04 narration block_003",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-04-a-09",
+          "topic": "BIO-04",
+          "concept": "arthropoda_mollusca",
+          "qtype": "statement",
+          "question": "Consider the following statements about Phylum Mollusca:\n1. They show the presence of a foot, a mantle and a mantle cavity.\n2. They have a closed circulatory system.\n3. Respiration takes place through gills, also called ctenidia.\nWhich of the statements given above is/are correct?\n\nPhylum Mollusca பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. இவற்றில் foot, mantle, mantle cavity ஆகியவை உள்ளன.\n2. இவற்றுக்கு closed circulatory system உள்ளது.\n3. சுவாசம் gills (ctenidia) மூலம் நடைபெறுகிறது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 2,
+          "explanation": "Statements 1 and 3 are correct: foot, mantle and mantle cavity are the three signature parts of a mollusc, and it breathes through gills or ctenidia. Statement 2 is wrong: molluscs have an open circulatory system, like the arthropods. In this lesson the closed system, with blood flowing in closed vessels, is taught for the annelids.\n\nகூற்று 1, 3 சரி: foot, mantle, mantle cavity ஆகிய மூன்றும் mollusc-ன் அடையாள உறுப்புகள்; சுவாசம் gills அல்லது ctenidia மூலம். கூற்று 2 தவறு: arthropods-ஐப் போலவே molluscs-க்கும் open circulatory system-தான். இந்தப் பாடத்தில் closed system, அதாவது மூடிய குழாய்களில் ரத்தம் ஓடுவது, annelids-க்குச் சொல்லப்படுகிறது.",
+          "source_ref": "BIO-04 learning package, facts 89, 91, 93 (GV Kaksha Biology p.22) and 70 (p.21); BIO-04 narration block_003",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-04-a-10",
+          "topic": "BIO-04",
+          "concept": "arthropoda_mollusca",
+          "qtype": "tricky",
+          "question": "Which one of the following molluscs is INCORRECTLY matched with its common name?\n\nபின்வரும் molluscs-ல் எது அதன் பொதுப் பெயருடன் தவறாகப் பொருத்தப்பட்டுள்ளது?",
+          "options": [
+            "Octopus: Devil fish",
+            "Sepia: Sea cucumber",
+            "Aplysia: Sea rabbit",
+            "Doris: Sea lemon"
+          ],
+          "correct": 1,
+          "explanation": "Sepia is the cuttle fish, not the sea cucumber. The sea cucumber is not a mollusc at all: it is an echinoderm, listed with the starfish and the sea urchin. The other three are as taught: Octopus is the devil fish, Aplysia the sea rabbit and Doris the sea lemon.\n\nSepia என்பது cuttle fish, sea cucumber அல்ல. Sea cucumber ஒரு mollusc-ஏ அல்ல: அது echinoderm; starfish, sea urchin ஆகியவற்றுடன் பட்டியலிடப்படுகிறது. மற்ற மூன்றும் பாடத்தில் சொன்னபடியே: Octopus = devil fish, Aplysia = sea rabbit, Doris = sea lemon.",
+          "source_ref": "BIO-04 learning package, fact 95, 104 (GV Kaksha Biology p.22); BIO-04 narration block_003, block_004",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-04-a-11",
+          "topic": "BIO-04",
+          "concept": "echino_hemi_chordata",
+          "qtype": "standard",
+          "question": "Which are the only invertebrate animals that contain proper bone-like structures, called ossicles?\n\nOssicles எனப்படும் எலும்பு போன்ற அமைப்புகளைக் கொண்ட ஒரே invertebrate animals எவை?",
+          "options": [
+            "Molluscs",
+            "Arthropods",
+            "Sponges",
+            "Echinoderms"
+          ],
+          "correct": 3,
+          "explanation": "Echinoderms (starfish, sea urchin, sea cucumber, sea lily) are the only invertebrates with proper bone-like structures, the ossicles. Sponges are the tempting wrong answer: they do have a skeleton, but it is made of minute spicules of silica or calcium carbonate. Arthropods have a chitin exoskeleton and molluscs a shell.\n\nEchinoderms (starfish, sea urchin, sea cucumber, sea lily) மட்டுமே எலும்பு போன்ற அமைப்புகளான ossicles கொண்ட invertebrates. Sponges என்பது ஏமாற்றும் தவறான விடை: அவற்றுக்கும் skeleton உண்டு, ஆனால் அது silica அல்லது calcium carbonate-ஆல் ஆன நுண்ணிய spicules. Arthropods-க்கு chitin exoskeleton, molluscs-க்கு shell.",
+          "source_ref": "BIO-04 learning package, facts 103–104 (GV Kaksha Biology p.22), 20, 24 (p.19), 79 (p.21); BIO-04 narration block_004",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-04-a-12",
+          "topic": "BIO-04",
+          "concept": "echino_hemi_chordata",
+          "qtype": "standard",
+          "question": "Balanoglossus, also called the acorn worm, is the example given for the phylum that bridges non-chordates and chordates. Which phylum is it?\n\nAcorn worm என்றும் அழைக்கப்படும் Balanoglossus, non-chordates-க்கும் chordates-க்கும் இடையே பாலமாக உள்ள phylum-க்கு எடுத்துக்காட்டு. அந்த phylum எது?",
+          "options": [
+            "Hemichordata",
+            "Echinodermata",
+            "Annelida",
+            "Nematoda (Aschelminthes)"
+          ],
+          "correct": 0,
+          "explanation": "Balanoglossus belongs to Hemichordata, the marine animals that bridge the non-chordates (Porifera to Echinodermata) and the chordates. Annelida is the tempting wrong answer because of the word \"worm\" in acorn worm, but the acorn worm is not a segmented worm.\n\nBalanoglossus, Hemichordata-வைச் சேர்ந்தது; இவை non-chordates (Porifera முதல் Echinodermata வரை) மற்றும் chordates இடையே பாலமாக உள்ள கடல்வாழ் animals. Acorn worm என்ற பெயரில் \"worm\" இருப்பதால் Annelida என்பது ஏமாற்றும் தவறான விடை; ஆனால் acorn worm ஒரு segmented worm அல்ல.",
+          "source_ref": "BIO-04 learning package, fact 105, 107–109 (GV Kaksha Biology p.22); BIO-04 narration block_004",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-04-a-13",
+          "topic": "BIO-04",
+          "concept": "echino_hemi_chordata",
+          "qtype": "statement",
+          "question": "Consider the following statements about the features of Phylum Chordata:\n1. A dorsal, tubular, hollow nerve cord is present.\n2. Pharyngeal gill slits are present.\n3. A post-anal tail is present.\nWhich of the statements given above is/are correct?\n\nPhylum Chordata-வின் அம்சங்கள் பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Dorsal, tubular, hollow nerve cord உள்ளது.\n2. Pharyngeal gill slits உள்ளன.\n3. Post-anal tail உள்ளது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 3,
+          "explanation": "All three are correct. Together with the notochord, these are the four signature features of a chordate: a dorsal hollow nerve cord, a notochord, pharyngeal gill slits and a post-anal tail. The detail to hold on to is that the nerve cord is dorsal while the heart is ventral; exchanging the two words is the usual trap.\n\nமூன்றும் சரி. Notochord-உடன் சேர்த்து இவையே chordate-ன் நான்கு அடையாள அம்சங்கள்: dorsal hollow nerve cord, notochord, pharyngeal gill slits, post-anal tail. நினைவில் வைக்க வேண்டியது: nerve cord dorsal, ஆனால் heart ventral; இந்த இரு சொற்களை மாற்றிப் போடுவதுதான் வழக்கமான trap.",
+          "source_ref": "BIO-04 learning package, fact 111–114, 118 (GV Kaksha Biology p.23); BIO-04 narration block_004",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-04-a-14",
+          "topic": "BIO-04",
+          "concept": "echino_hemi_chordata",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): Echinoderms move forward with the help of a water-driven tube system, the water vascular system.\nReason (R): Echinoderms have a special capacity of regeneration.\n\nகூற்று (Assertion - A): Echinoderms, தண்ணீரால் இயங்கும் tube system ஆன water vascular system-ன் உதவியால் முன்னோக்கி நகர்கின்றன.\nகாரணம் (Reason - R): Echinoderms-க்கு regeneration என்ற சிறப்புத் திறன் உள்ளது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both statements are true facts about echinoderms, but one does not explain the other. Movement is the work of the water vascular system; regeneration, the regrowing of lost parts, is a separate ability. Choosing \"R explains A\" is the usual mistake when two true facts about the same phylum are placed side by side.\n\nஇரண்டும் echinoderms பற்றிய சரியான உண்மைகள்; ஆனால் ஒன்று மற்றொன்றை விளக்கவில்லை. நகர்வது water vascular system-ன் வேலை; இழந்த பாகங்களை மீண்டும் வளர்க்கும் regeneration ஒரு தனித் திறன். ஒரே phylum பற்றிய இரண்டு சரியான உண்மைகளை அருகருகே வைக்கும்போது \"R, A-ஐ விளக்குகிறது\" என்று தேர்வதுதான் வழக்கமான தவறு.",
+          "source_ref": "BIO-04 learning package, fact 100–102 (GV Kaksha Biology p.22); BIO-04 narration block_004",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-04-a-15",
+          "topic": "BIO-04",
+          "concept": "pisces_amphibia",
+          "qtype": "standard",
+          "question": "A well-developed lateral line system, gills for respiration and a two-chambered heart together describe which class?\n\nநன்கு வளர்ச்சியடைந்த lateral line system, சுவாசத்துக்கு gills, two-chambered heart: இவை மூன்றும் சேர்ந்து எந்த class-ஐக் குறிக்கின்றன?",
+          "options": [
+            "Amphibia",
+            "Pisces",
+            "Reptilia",
+            "Aves"
+          ],
+          "correct": 1,
+          "explanation": "These are the features of Class Pisces, the fishes: exclusively aquatic, cold-blooded, a two-chambered heart, gills and a well-developed lateral line system. Amphibia is the tempting wrong answer because amphibians also use gills in the larval stage, but their heart is three-chambered.\n\nஇவை Class Pisces, அதாவது மீன்களின் அம்சங்கள்: முழுக்க நீர்வாழ்வன, cold-blooded, two-chambered heart, gills, நன்கு வளர்ந்த lateral line system. Amphibians-உம் larval stage-ல் gills பயன்படுத்துவதால் Amphibia என்பது ஏமாற்றும் தவறான விடை; ஆனால் அவற்றின் heart three-chambered.",
+          "source_ref": "BIO-04 learning package, fact 122–127, 131, 133 (GV Kaksha Biology p.23); BIO-04 narration block_005",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-04-a-16",
+          "topic": "BIO-04",
+          "concept": "pisces_amphibia",
+          "qtype": "statement",
+          "question": "Consider the following statements about Class Amphibia:\n1. Amphibians are cold-blooded animals with a three-chambered heart.\n2. Amphibians lay their eggs on land, and the eggs have tough coverings.\nWhich of the statements given above is/are correct?\n\nClass Amphibia பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Amphibians, three-chambered heart கொண்ட cold-blooded animals ஆகும்.\n2. Amphibians தம் முட்டைகளை நிலத்தில் இடுகின்றன; அம்முட்டைகளுக்குக் கடினமான உறை உண்டு.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct. Statement 2 is wrong: amphibians live both on land and in water, but they lay their eggs in water. Eggs with tough coverings are a feature of the reptiles, which is why reptiles, not amphibians, are called the first completely land animals.\n\nகூற்று 1 சரி. கூற்று 2 தவறு: Amphibians நிலத்திலும் நீரிலும் வாழ்ந்தாலும், முட்டைகளை நீரில்தான் இடுகின்றன. கடினமான உறை கொண்ட முட்டைகள் reptiles-ன் அம்சம்; அதனால்தான் amphibians அல்ல, reptiles-தான் முதல் முழுமையான land animals என அழைக்கப்படுகின்றன.",
+          "source_ref": "BIO-04 learning package, facts 130, 132–133, 137 (GV Kaksha Biology p.23) and 141 (p.24); BIO-04 narration block_005, block_006",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-04-a-17",
+          "topic": "BIO-04",
+          "concept": "reptilia",
+          "qtype": "standard",
+          "question": "Reptiles have a three-chambered heart. Which reptile is the exception, with a four-chambered heart?\n\nReptiles-க்கு three-chambered heart உள்ளது. இதற்கு விதிவிலக்காக four-chambered heart கொண்ட reptile எது?",
+          "options": [
+            "Turtle",
+            "Lizard",
+            "Crocodile",
+            "Snake"
+          ],
+          "correct": 2,
+          "explanation": "The crocodile is the one reptile taught with a four-chambered heart; all the other reptiles have three chambers. The other options are all ordinary reptiles with three-chambered hearts, so only the exception has to be remembered.\n\nFour-chambered heart கொண்டதாகப் பாடத்தில் சொல்லப்படும் ஒரே reptile, crocodile; மற்ற reptiles அனைத்துக்கும் மூன்று chambers. மற்ற விடைகள் எல்லாம் three-chambered heart கொண்ட சாதாரண reptiles; எனவே நினைவில் வைக்க வேண்டியது இந்த ஒரு விதிவிலக்கை மட்டுமே.",
+          "source_ref": "BIO-04 learning package, fact 141, 143 (GV Kaksha Biology p.24); BIO-04 narration block_006",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-04-a-18",
+          "topic": "BIO-04",
+          "concept": "reptilia",
+          "qtype": "tricky",
+          "question": "Which class of vertebrates is described as the \"first completely land animals\"?\n\n\"முதல் முழுமையான land animals\" என்று விவரிக்கப்படும் vertebrates class எது?",
+          "options": [
+            "Amphibia",
+            "Aves",
+            "Mammalia",
+            "Reptilia"
+          ],
+          "correct": 3,
+          "explanation": "Reptilia are the first completely land animals: they breathe through lungs and lay eggs with tough coverings. Amphibia is the tempting wrong answer: amphibians are called the first land vertebrates, but they still go back to water to lay their eggs, so they are not completely land animals.\n\nReptilia-தான் முதல் முழுமையான land animals: இவை lungs மூலம் சுவாசிக்கின்றன, கடினமான உறை கொண்ட முட்டைகளை இடுகின்றன. Amphibia என்பது ஏமாற்றும் தவறான விடை: amphibians \"first land vertebrates\" என அழைக்கப்பட்டாலும், முட்டையிட நீருக்குத் திரும்புவதால் அவை முழுமையான land animals அல்ல.",
+          "source_ref": "BIO-04 learning package, facts 129–130, 136–137, 140 (GV Kaksha Biology p.23) and 141 (p.24); BIO-04 narration block_006",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-04-a-19",
+          "topic": "BIO-04",
+          "concept": "aves",
+          "qtype": "statement",
+          "question": "Consider the following statements about Class Aves (birds):\n1. Their jaws are modified into beaks that carry small teeth for feeding.\n2. Their bones are hollow, and most of them are fused, to reduce body weight.\n3. They have a single ovary.\nWhich of the statements given above is/are correct?\n\nClass Aves (பறவைகள்) பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. இவற்றின் jaws, உணவு உண்ணச் சிறிய பற்கள் கொண்ட beaks ஆக மாறியுள்ளன.\n2. உடல் எடையைக் குறைக்க இவற்றின் bones உள்ளீடற்றவை (hollow); பெரும்பாலானவை ஒன்றிணைந்தவை (fused).\n3. இவற்றுக்கு ஒரே ஒரு ovary (single ovary) உள்ளது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 1,
+          "explanation": "Statement 1 is wrong: the jaws are modified into beaks, but birds have no teeth; the beak itself helps in feeding. Statements 2 and 3 are correct: hollow, pneumatic and mostly fused bones and a single ovary all reduce the weight a bird has to carry in flight.\n\nகூற்று 1 தவறு: jaws, beaks ஆக மாறியுள்ளன என்பது சரி, ஆனால் பறவைகளுக்குப் பற்கள் இல்லை; உணவு உண்ண beak-ஏ உதவுகிறது. கூற்று 2, 3 சரி: hollow, pneumatic, பெரும்பாலும் fused ஆன bones மற்றும் single ovary ஆகியவை பறக்கும்போது சுமக்க வேண்டிய எடையைக் குறைக்கின்றன.",
+          "source_ref": "BIO-04 learning package, fact 150–152, 154 (GV Kaksha Biology p.24); BIO-04 narration block_007",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-04-a-20",
+          "topic": "BIO-04",
+          "concept": "aves",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): All birds, without exception, are able to fly.\nReason (R): In birds the forelimbs are modified into wings.\n\nகூற்று (Assertion - A): எல்லாப் பறவைகளும், விதிவிலக்கின்றி, பறக்கக்கூடியவை.\nகாரணம் (Reason - R): பறவைகளில் forelimbs, wings ஆக மாறியுள்ளன.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 3,
+          "explanation": "The assertion is false: the lesson names flightless birds, the Kiwi and the Emu. The reason is true: the forelimbs of birds are modified into wings. The word \"all\" is the trap; having wings does not mean that every bird can fly.\n\nகூற்று தவறு: பறக்க முடியாத பறவைகளாக Kiwi, Emu ஆகியவற்றைப் பாடம் குறிப்பிடுகிறது. காரணம் சரி: பறவைகளின் forelimbs, wings ஆக மாறியுள்ளன. \"எல்லா\" என்ற சொல்தான் trap; wings இருப்பதால் எல்லாப் பறவையும் பறக்கும் என்று பொருளல்ல.",
+          "source_ref": "BIO-04 learning package, fact 149, 155 (GV Kaksha Biology p.24); BIO-04 narration block_007",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-04-a-21",
+          "topic": "BIO-04",
+          "concept": "mammalia",
+          "qtype": "standard",
+          "question": "Which of the following pairs consists of egg-laying mammals?\n\nபின்வரும் இணைகளில் முட்டையிடும் mammals (egg-laying mammals) எவை?",
+          "options": [
+            "Kangaroo and Platypus",
+            "Whale and Bat",
+            "Echidna and Platypus",
+            "Echidna and Kangaroo"
+          ],
+          "correct": 2,
+          "explanation": "Echidna and Platypus are the egg-laying mammals, placed in the sub-class Prototheria. The pairs with the Kangaroo are the tempting wrong answers: the kangaroo belongs to Metatheria and bears an immature young one; it does not lay eggs. Whales and bats give birth to well-developed young.\n\nEchidna, Platypus ஆகிய இரண்டும் முட்டையிடும் mammals; இவை Prototheria sub-class-ல் உள்ளன. Kangaroo உள்ள இணைகள் ஏமாற்றும் தவறான விடைகள்: kangaroo, Metatheria-வைச் சேர்ந்தது; முதிர்ச்சியடையாத குட்டியை ஈனுகிறது, முட்டையிடுவதில்லை. Whales, bats ஆகியவை நன்கு வளர்ந்த குட்டிகளை ஈனுகின்றன.",
+          "source_ref": "BIO-04 learning package, fact 167, 169–172 (GV Kaksha Biology p.24); BIO-04 narration block_008",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-04-a-22",
+          "topic": "BIO-04",
+          "concept": "mammalia",
+          "qtype": "tricky",
+          "question": "Which one of the following is CORRECTLY matched?\n\nபின்வருவனவற்றில் சரியாகப் பொருத்தப்பட்டது எது?",
+          "options": [
+            "Metatheria: bears a well-developed young one: Humans / Metatheria: நன்கு வளர்ந்த குட்டியை ஈனும்: Humans",
+            "Prototheria: lays eggs: Echidna / Prototheria: முட்டையிடும்: Echidna",
+            "Eutheria: bears an immature young one: Kangaroo / Eutheria: முதிர்ச்சியடையாத குட்டியை ஈனும்: Kangaroo",
+            "Metatheria: lays eggs: Platypus / Metatheria: முட்டையிடும்: Platypus"
+          ],
+          "correct": 1,
+          "explanation": "Prototheria lay eggs, and the Echidna is the example. The trap is that the other two sub-classes have been exchanged: Metatheria bear an immature young one (Kangaroo), while Eutheria bear a well-developed young one (Humans). The Platypus lays eggs, so it goes with Prototheria, not Metatheria.\n\nPrototheria முட்டையிடுபவை; எடுத்துக்காட்டு Echidna. மற்ற இரண்டு sub-classes-ஐ மாற்றிப் போட்டிருப்பதுதான் trap: Metatheria முதிர்ச்சியடையாத குட்டியை ஈனும் (Kangaroo); Eutheria நன்கு வளர்ந்த குட்டியை ஈனும் (Humans). Platypus முட்டையிடுவதால் அது Prototheria-வில் சேரும், Metatheria-வில் அல்ல.",
+          "source_ref": "BIO-04 learning package, fact 168–172 (GV Kaksha Biology p.24); BIO-04 narration block_008",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-04-a-23",
+          "topic": "BIO-04",
+          "concept": "mammalia",
+          "qtype": "statement",
+          "question": "Consider the following statements about Class Mammalia:\n1. Hair on the body and sweat and oil glands are exclusive characters of mammals.\n2. The pinna, that is the external ear, is seen only in mammals.\n3. Among vertebrates, a four-chambered heart is found only in mammals.\nWhich of the statements given above is/are correct?\n\nClass Mammalia பற்றிய பின்வரும் கூற்றுகளைக் கவனிக்க:\n1. உடலில் hair, sweat glands, oil glands ஆகியவை mammals-க்கு மட்டுமே உரிய அம்சங்கள்.\n2. Pinna, அதாவது external ear, mammals-ல் மட்டுமே காணப்படுகிறது.\n3. Vertebrates-ல் four-chambered heart, mammals-ல் மட்டுமே காணப்படுகிறது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 0,
+          "explanation": "Statements 1 and 2 are correct: hair, sweat and oil glands and the pinna are found only in mammals. Statement 3 is wrong: mammals do have a four-chambered heart, but so do the birds, and so does the crocodile among reptiles. The heart is shared; the hair, glands and pinna are not.\n\nகூற்று 1, 2 சரி: hair, sweat மற்றும் oil glands, pinna ஆகியவை mammals-ல் மட்டுமே உள்ளன. கூற்று 3 தவறு: mammals-க்கு four-chambered heart உண்டு என்பது சரி; ஆனால் பறவைகளுக்கும், reptiles-ல் crocodile-க்கும் அதுவே உண்டு. Heart பொதுவானது; hair, glands, pinna ஆகியவை மட்டுமே தனித்துவமானவை.",
+          "source_ref": "BIO-04 learning package, fact 141, 148, 159–161 (GV Kaksha Biology p.24); BIO-04 narration block_007, block_008",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-04-a-24",
+          "topic": "BIO-04",
+          "concept": "recap",
+          "qtype": "application",
+          "question": "A student lists five animals in this order: Rohu (a fish), Frog, Crocodile, Crow, Whale. Which sequence gives the number of chambers in their hearts, in the same order?\n\nஒரு மாணவர் ஐந்து animals-ஐ இந்த வரிசையில் எழுதுகிறார்: Rohu (மீன்), Frog, Crocodile, Crow, Whale. அதே வரிசையில் அவற்றின் heart chambers எண்ணிக்கையைத் தரும் வரிசை எது?",
+          "options": [
+            "2, 3, 3, 4, 4",
+            "2, 2, 3, 4, 4",
+            "2, 3, 4, 4, 4",
+            "3, 3, 4, 4, 4"
+          ],
+          "correct": 2,
+          "explanation": "Fishes have a two-chambered heart, amphibians three, birds four and mammals four; the whale is a mammal even though it lives in water. Reptiles have three chambers, but the crocodile is the exception with four. The sequence with 3 for the crocodile is the trap: it applies the general reptile rule and forgets the exception.\n\nமீன்களுக்கு two-chambered heart, amphibians-க்கு மூன்று, பறவைகளுக்கு நான்கு, mammals-க்கு நான்கு; whale நீரில் வாழ்ந்தாலும் அது mammal. Reptiles-க்கு மூன்று chambers; ஆனால் crocodile மட்டும் விதிவிலக்காக நான்கு. Crocodile-க்கு 3 என்று தரும் வரிசைதான் trap: அது reptiles-ன் பொது விதியைப் பயன்படுத்தி, விதிவிலக்கை மறந்துவிடுகிறது.",
+          "source_ref": "BIO-04 learning package, facts 125, 128, 133 (GV Kaksha Biology p.23) and 141, 148, 159, 167 (p.24); BIO-04 narration block_009",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "BIO-04-a-25",
+          "topic": "BIO-04",
+          "concept": "recap",
+          "qtype": "standard",
+          "question": "Flame cells and nephridia are the excretory structures of which phyla, in that order?\n\nFlame cells, nephridia ஆகியவை முறையே எந்த phyla-வின் excretory அமைப்புகள்?",
+          "options": [
+            "Annelida and Platyhelminthes",
+            "Platyhelminthes and Annelida",
+            "Porifera and Arthropoda",
+            "Mollusca and Echinodermata"
+          ],
+          "correct": 1,
+          "explanation": "Flame cells carry out excretion in the flatworms (Platyhelminthes) and nephridia in the segmented worms (Annelida). The reversed pair is the tempting wrong answer; both are worm phyla, which is why the two get mixed up. Molluscs excrete through kidneys.\n\nFlatworms (Platyhelminthes)-ல் excretion flame cells மூலமும், segmented worms (Annelida)-ல் nephridia மூலமும் நடைபெறுகிறது. இவற்றைத் தலைகீழாக மாற்றிய இணைதான் ஏமாற்றும் தவறான விடை; இரண்டும் worm phyla என்பதால் குழப்பம் வருகிறது. Molluscs-ல் excretion kidneys மூலம்.",
+          "source_ref": "BIO-04 learning package, facts 46 (GV Kaksha Biology p.20), 73 (p.21), 94 (p.22); BIO-04 narration block_009",
+          "label": "practice",
+          "origin": "new"
+        }
+      ]
+    }
+  ]
+}

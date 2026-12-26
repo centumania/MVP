@@ -54,7 +54,7 @@ const sets = [
   { table: 'tournament_days', key: 'course_key,day_no', order: 'course_key' },
   { table: 'tournament_tasks', key: 'id', order: 'id' },
   { table: 'day0_segments', key: 'key', order: 'key', where: (q) => q.neq('lesson_group', 'day0') },
-  { table: 'day0_questions', key: 'id', order: 'id', where: (q) => q.eq('use_in', 'segment').or('segment_key.like.POL-%,segment_key.like.GEO-%'),
+  { table: 'day0_questions', key: 'id', order: 'id', where: (q) => q.eq('use_in', 'segment').or('segment_key.like.POL-%,segment_key.like.GEO-%,segment_key.like.BIO-%'),
     clean: (r) => ({ ...r, source_question_id: null, approved_by: null, created_by: null }) },
   { table: 'tournament_daily_questions', key: 'id', order: 'id' },
 ]
@@ -93,6 +93,15 @@ if (!args.includes('--check')) {
     if (s.table === 'tournament_tasks') await put(s.table, rows.map((r) => ({ ...r, position: r.position + 1000 })), s.key)
     await put(s.table, rows, s.key)
     console.log(`copied ${s.table}: ${rows.length}`)
+    // Days taken out of the schedule on dev (a shorter course) are taken out of production once no task sits on them.
+    if (s.table === 'tournament_tasks') {
+      const want = new Set((await all(dev, 'tournament_days')).map((d) => d.course_key + ':' + d.day_no))
+      for (const d of (await all(prod, 'tournament_days')).filter((d) => !want.has(d.course_key + ':' + d.day_no))) {
+        const { error } = await prod.from('tournament_days').delete().eq('course_key', d.course_key).eq('day_no', d.day_no)
+        if (error) throw new Error(`tournament_days: ${error.message}`)
+        console.log(`removed day from production: ${d.course_key} day ${d.day_no}`)
+      }
+    }
   }
 }
 

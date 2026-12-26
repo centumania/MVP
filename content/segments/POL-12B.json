@@ -1,0 +1,788 @@
+{
+  "code": "POL-12B",
+  "title": "Parliament — Part 2",
+  "paper": "p2",
+  "language": "ta",
+  "video_file": "POL-12B-Parliament-Part2-Masterclass-V2-1080p.mp4",
+  "video_seconds": 1733,
+  "parts": [
+    {
+      "key": "POL-12B-a",
+      "title": "இந்தியப் பாராளுமன்றம் (Parliament) Part 2: சட்டமியற்றும் நடைமுறை, Joint Sitting, Money Bill, Financial Bills, Union Budget, Parliamentary Committees",
+      "start_s": 0,
+      "end_s": 1733,
+      "concepts": [
+        {
+          "key": "bills_readings",
+          "title": "Government Bill vs Private Member Bill, Ordinary Bill-ன் மூன்று வாசிப்புகள் (Article 107)",
+          "start_s": 0,
+          "end_s": 218
+        },
+        {
+          "key": "joint_sitting",
+          "title": "Joint Sitting (Article 108): யார் கூட்டுவார், யார் தலைமை, எந்த மசோதாக்களுக்கு இல்லை, மூன்று முறை",
+          "start_s": 218,
+          "end_s": 434
+        },
+        {
+          "key": "money_bill",
+          "title": "Money Bill (Articles 109–110): Lok Sabha மட்டும், Speaker சான்று, Rajya Sabha 14 நாள் விதி",
+          "start_s": 434,
+          "end_s": 622
+        },
+        {
+          "key": "financial_bills",
+          "title": "Money Bill vs Financial Bill (I) Article 117(1) vs Financial Bill (II) Article 117(3)",
+          "start_s": 622,
+          "end_s": 811
+        },
+        {
+          "key": "budget_funds",
+          "title": "Union Budget (Article 112, Annual Financial Statement) மற்றும் மூன்று நிதிகள் (Articles 266–267)",
+          "start_s": 811,
+          "end_s": 994
+        },
+        {
+          "key": "budget_stages",
+          "title": "Budget-ன் 6 கட்டங்கள், Demands for Grants, Cut Motions (Policy, Economy, Token)",
+          "start_s": 994,
+          "end_s": 1186
+        },
+        {
+          "key": "committees",
+          "title": "Financial Committees: PAC (22), Estimates Committee (30, Lok Sabha மட்டும்), CoPU (22)",
+          "start_s": 1186,
+          "end_s": 1390
+        },
+        {
+          "key": "traps",
+          "title": "Statement கேள்விப் பொறிகள்: Speaker oath, Panel of Chairpersons, Article 102 vs Tenth Schedule, Prorogation",
+          "start_s": 1390,
+          "end_s": 1554
+        }
+      ],
+      "questions": [
+        {
+          "id": "POL-12B-a-01",
+          "topic": "POL-12B",
+          "concept": "bills_readings",
+          "qtype": "standard",
+          "question": "How much notice is required to introduce a Private Member's Bill in Parliament?\n\nParliament-ல் ஒரு Private Member's Bill-ஐ அறிமுகப்படுத்த எவ்வளவு முன்னறிவிப்பு (notice) தேவை?",
+          "options": [
+            "7 days / 7 நாட்கள்",
+            "14 days / 14 நாட்கள்",
+            "1 month / 1 மாதம்",
+            "6 months / 6 மாதங்கள்"
+          ],
+          "correct": 2,
+          "explanation": "A Private Member's Bill needs one month's notice. Seven days is the notice for a Government Bill; mixing up the two figures is the usual mistake. Fourteen days and six months belong to other rules of this lesson (the Money Bill and the Joint Sitting).\n\nPrivate Member's Bill-க்கு 1 மாத முன்னறிவிப்பு தேவை. 7 நாட்கள் என்பது Government Bill-க்கான முன்னறிவிப்பு; இந்த இரு எண்களையும் மாற்றிப் போடுவதே வழக்கமான தவறு. 14 நாட்கள், 6 மாதங்கள் ஆகியவை இதே பாடத்தின் வேறு விதிகளுக்குரியவை (Money Bill, Joint Sitting).",
+          "source_ref": "POL-12 NotebookLM extraction, section 9 (Legislative Procedure & Money Bill vs Financial Bills)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12B-a-02",
+          "topic": "POL-12B",
+          "concept": "bills_readings",
+          "qtype": "statement",
+          "question": "Consider the following statements about the passage of an Ordinary Bill:\n1. General Discussion, the Committee Stage and the Consideration Stage all belong to the Second Reading.\n2. Amendments to the clauses of the Bill are moved in the Third Reading.\nWhich of the statements given above is/are correct?\n\nOrdinary Bill நிறைவேறும் முறை பற்றிய கூற்றுகளைக் கவனிக்க:\n1. General Discussion, Committee Stage, Consideration Stage ஆகிய மூன்றும் Second Reading-ஐச் சேர்ந்தவை.\n2. மசோதாவின் உட்பிரிவுகளுக்கான திருத்தங்கள் Third Reading-ல் கொண்டு வரப்படுகின்றன.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct: the Second Reading has three stages, General Discussion, Committee Stage and Consideration Stage. Statement 2 is wrong: in the Third Reading the Bill is only accepted or rejected as a whole, and no amendment is allowed.\n\nகூற்று 1 சரி: Second Reading-ல் General Discussion, Committee Stage, Consideration Stage என மூன்று நிலைகள் உள்ளன. கூற்று 2 தவறு: Third Reading-ல் முழு மசோதாவையும் ஏற்பது அல்லது நிராகரிப்பது மட்டுமே; எந்தத் திருத்தமும் அனுமதிக்கப்படாது.",
+          "source_ref": "POL-12 NotebookLM extraction, section 9 (Legislative Procedure & Money Bill vs Financial Bills)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12B-a-03",
+          "topic": "POL-12B",
+          "concept": "bills_readings",
+          "qtype": "tricky",
+          "question": "At which stage is an Ordinary Bill introduced and published in the Gazette, with no debate taking place?\n\nஓர் Ordinary Bill அறிமுகப்படுத்தப்பட்டு Gazette-ல் வெளியிடப்படும், ஆனால் எந்த விவாதமும் நடக்காத கட்டம் எது?",
+          "options": [
+            "First Reading / First Reading (முதல் வாசிப்பு)",
+            "Second Reading: General Discussion / Second Reading: General Discussion",
+            "Second Reading: Committee Stage / Second Reading: Committee Stage",
+            "Third Reading / Third Reading (மூன்றாம் வாசிப்பு)"
+          ],
+          "correct": 0,
+          "explanation": "The First Reading is only the introduction of the Bill and its publication in the Gazette; there is no debate. The Third Reading also has a restriction, but a different one: there the Bill is voted on as a whole and no amendment is allowed.\n\nFirst Reading என்பது மசோதாவை அறிமுகப்படுத்தி Gazette-ல் வெளியிடுவது மட்டுமே; விவாதம் இல்லை. Third Reading-லும் ஒரு கட்டுப்பாடு உண்டு, ஆனால் அது வேறு: அங்கு முழு மசோதா மீது வாக்கெடுப்பு நடக்கும், திருத்தம் அனுமதிக்கப்படாது.",
+          "source_ref": "POL-12 NotebookLM extraction, section 9 (Legislative Procedure & Money Bill vs Financial Bills)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12B-a-04",
+          "topic": "POL-12B",
+          "concept": "bills_readings",
+          "qtype": "conceptual",
+          "question": "An Ordinary Bill passed by one House is kept pending by the second House without passing it. After how long does this open the way to a Joint Sitting under Article 108?\n\nஓர் அவை நிறைவேற்றிய Ordinary Bill-ஐ இரண்டாவது அவை நிறைவேற்றாமல் நிலுவையில் வைத்திருக்கிறது. எவ்வளவு காலத்துக்குப் பின் இது Article 108 Joint Sitting-க்கு வழி திறக்கும்?",
+          "options": [
+            "More than 14 days / 14 நாட்களுக்கு மேல்",
+            "More than 1 month / 1 மாதத்துக்கு மேல்",
+            "More than 6 months / 6 மாதங்களுக்கு மேல்",
+            "More than 1 year / 1 ஆண்டுக்கு மேல்"
+          ],
+          "correct": 2,
+          "explanation": "If the second House holds the Bill for more than six months, that deadlock triggers a Joint Sitting under Article 108. Fourteen days is the Money Bill limit for the Rajya Sabha, and a Money Bill never goes to a Joint Sitting at all.\n\nஇரண்டாவது அவை மசோதாவை 6 மாதங்களுக்கு மேல் வைத்திருந்தால், அந்த முடக்கம் (deadlock) Article 108 Joint Sitting-க்கு வழிவகுக்கும். 14 நாட்கள் என்பது Money Bill-ல் Rajya Sabha-வுக்கான கால வரம்பு; Money Bill-க்கு Joint Sitting கிடையவே கிடையாது.",
+          "source_ref": "POL-12 NotebookLM extraction, section 9 (Legislative Procedure & Money Bill vs Financial Bills)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12B-a-05",
+          "topic": "POL-12B",
+          "concept": "joint_sitting",
+          "qtype": "standard",
+          "question": "Who presides over a Joint Sitting of Parliament held under Article 108?\n\nArticle 108-ன் கீழ் நடைபெறும் Parliament Joint Sitting-க்கு யார் தலைமை தாங்குவார்?",
+          "options": [
+            "The President / President",
+            "The Vice-President / Vice-President",
+            "The Prime Minister / Prime Minister",
+            "The Speaker of the Lok Sabha / Lok Sabha Speaker"
+          ],
+          "correct": 3,
+          "explanation": "The Speaker of the Lok Sabha presides over a Joint Sitting. The President only summons it. The Vice-President, who is the Chairman of the Rajya Sabha, never presides over a Joint Sitting.\n\nJoint Sitting-க்கு Lok Sabha Speaker தலைமை தாங்குவார். President அதைக் கூட்டுவது (summon) மட்டுமே. Rajya Sabha Chairman ஆகிய Vice-President ஒருபோதும் Joint Sitting-க்குத் தலைமை தாங்க மாட்டார்.",
+          "source_ref": "POL-12 lesson pack, Unit 4 (Lessons 10–12), Joint Sitting (Art 108)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q6"
+        },
+        {
+          "id": "POL-12B-a-06",
+          "topic": "POL-12B",
+          "concept": "joint_sitting",
+          "qtype": "standard",
+          "question": "For which pair of Bills can a Joint Sitting under Article 108 never be held?\n\nஎந்த இரு வகை மசோதாக்களுக்கு Article 108 Joint Sitting ஒருபோதும் நடத்த முடியாது?",
+          "options": [
+            "Ordinary Bills and Financial Bills / Ordinary Bills, Financial Bills",
+            "Ordinary Bills and Money Bills / Ordinary Bills, Money Bills",
+            "Money Bills and Constitutional Amendment Bills / Money Bills, Constitutional Amendment Bills",
+            "Financial Bills and Constitutional Amendment Bills / Financial Bills, Constitutional Amendment Bills"
+          ],
+          "correct": 2,
+          "explanation": "A Joint Sitting is never held for a Money Bill or for a Constitutional Amendment Bill. It is allowed only for Ordinary Bills and Financial Bills, so any pair that contains one of those two is wrong.\n\nMoney Bill-க்கும் Constitutional Amendment Bill-க்கும் Joint Sitting ஒருபோதும் கிடையாது. Ordinary Bills, Financial Bills ஆகியவற்றுக்கு மட்டுமே அது அனுமதிக்கப்படுகிறது; எனவே இவ்விரண்டில் ஒன்றைக் கொண்ட எந்த இணையும் தவறு.",
+          "source_ref": "POL-12 lesson pack, Unit 4 (Lessons 10–12), Joint Sitting (Art 108)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q7"
+        },
+        {
+          "id": "POL-12B-a-07",
+          "topic": "POL-12B",
+          "concept": "joint_sitting",
+          "qtype": "tricky",
+          "question": "Joint Sittings of Parliament have been held only three times. Which of the following Bills was NOT passed at a Joint Sitting?\n\nParliament Joint Sitting இதுவரை மூன்று முறை மட்டுமே நடந்துள்ளது. பின்வருவனவற்றுள் Joint Sitting-ல் நிறைவேற்றப்படாத மசோதா எது?",
+          "options": [
+            "Dowry Prohibition Bill, 1961 / Dowry Prohibition Bill, 1961",
+            "Banking Service Commission (Repeal) Bill, 1978 / Banking Service Commission (Repeal) Bill, 1978",
+            "Prevention of Terrorism Bill (POTA), 2002 / Prevention of Terrorism Bill (POTA), 2002",
+            "A Constitutional Amendment Bill / ஒரு Constitutional Amendment Bill"
+          ],
+          "correct": 3,
+          "explanation": "The three Joint Sittings were for the Dowry Prohibition Bill (1961), the Banking Service Commission (Repeal) Bill (1978) and POTA (2002). A Constitutional Amendment Bill can never be taken to a Joint Sitting, so it cannot be on that list.\n\nமூன்று Joint Sittings: Dowry Prohibition Bill (1961), Banking Service Commission (Repeal) Bill (1978), POTA (2002). Constitutional Amendment Bill-ஐ ஒருபோதும் Joint Sitting-க்குக் கொண்டு செல்ல முடியாது; எனவே அது அந்தப் பட்டியலில் இருக்க முடியாது.",
+          "source_ref": "POL-12 lesson pack, Unit 4 (Lessons 10–12), Joint Sitting (Art 108)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q20"
+        },
+        {
+          "id": "POL-12B-a-08",
+          "topic": "POL-12B",
+          "concept": "joint_sitting",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The Chairman of the Rajya Sabha never presides over a Joint Sitting of Parliament.\nReason (R): The provision for a Joint Sitting was borrowed from the Constitution of Australia.\n\nகூற்று (Assertion - A): Rajya Sabha Chairman ஒருபோதும் Parliament Joint Sitting-க்குத் தலைமை தாங்குவதில்லை.\nகாரணம் (Reason - R): Joint Sitting முறை ஆஸ்திரேலியா அரசியலமைப்பிலிருந்து எடுக்கப்பட்டது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both are true facts about Article 108, but one does not explain the other. The Speaker of the Lok Sabha presides, and in his absence the Deputy Speaker and then the Deputy Chairman of the Rajya Sabha; the country from which the idea was borrowed has nothing to do with who presides.\n\nஇரண்டும் Article 108 பற்றிய உண்மைகளே; ஆனால் ஒன்று மற்றொன்றை விளக்கவில்லை. தலைமை தாங்குபவர் Lok Sabha Speaker; அவர் இல்லையெனில் Deputy Speaker, பின்னர் Rajya Sabha Deputy Chairman. இந்த முறை எந்த நாட்டிலிருந்து எடுக்கப்பட்டது என்பதற்கும் யார் தலைமை தாங்குவார் என்பதற்கும் தொடர்பில்லை.",
+          "source_ref": "POL-12 lesson pack, Unit 4 (Lessons 10–12), Joint Sitting (Art 108)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12B-a-09",
+          "topic": "POL-12B",
+          "concept": "joint_sitting",
+          "qtype": "application",
+          "question": "A Joint Sitting has been summoned, but both the Speaker and the Deputy Speaker of the Lok Sabha are absent. Who presides?\n\nJoint Sitting கூட்டப்பட்டுள்ளது; ஆனால் Lok Sabha Speaker, Deputy Speaker இருவருமே வரவில்லை. யார் தலைமை தாங்குவார்?",
+          "options": [
+            "The Deputy Chairman of the Rajya Sabha / Rajya Sabha Deputy Chairman",
+            "The Chairman of the Rajya Sabha / Rajya Sabha Chairman",
+            "The President / President",
+            "The Prime Minister / Prime Minister"
+          ],
+          "correct": 0,
+          "explanation": "The order is Speaker, then Deputy Speaker, then the Deputy Chairman of the Rajya Sabha. The Chairman of the Rajya Sabha (the Vice-President) looks like the natural next choice, but he never presides over a Joint Sitting.\n\nவரிசை: Speaker, பின் Deputy Speaker, பின் Rajya Sabha Deputy Chairman. Rajya Sabha Chairman (Vice-President) அடுத்த இயல்பான தேர்வாகத் தோன்றினாலும், அவர் ஒருபோதும் Joint Sitting-க்குத் தலைமை தாங்குவதில்லை.",
+          "source_ref": "POL-12 lesson pack, Unit 4 (Lessons 10–12), Joint Sitting (Art 108)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12B-a-10",
+          "topic": "POL-12B",
+          "concept": "joint_sitting",
+          "qtype": "statement",
+          "question": "Consider the following statements about a Joint Sitting under Article 108:\n1. It is summoned by the Speaker of the Lok Sabha.\n2. It can be held for a Financial Bill.\n3. It has been held three times so far.\nWhich of the statements given above is/are correct?\n\nArticle 108 Joint Sitting பற்றிய கூற்றுகளைக் கவனிக்க:\n1. அதைக் கூட்டுபவர் (summon) Lok Sabha Speaker.\n2. Financial Bill-க்கு அதை நடத்தலாம்.\n3. இதுவரை அது மூன்று முறை நடந்துள்ளது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 2,
+          "explanation": "Statement 1 is wrong: the President summons a Joint Sitting; the Speaker presides over it. Statements 2 and 3 are correct: it is allowed for Ordinary and Financial Bills, and it has been held three times (1961, 1978, 2002).\n\nகூற்று 1 தவறு: Joint Sitting-ஐக் கூட்டுபவர் President; Speaker அதற்குத் தலைமை தாங்குபவர். கூற்றுகள் 2, 3 சரி: Ordinary Bills, Financial Bills-க்கு அது அனுமதிக்கப்படுகிறது; இதுவரை மூன்று முறை (1961, 1978, 2002) நடந்துள்ளது.",
+          "source_ref": "POL-12 lesson pack, Unit 4 (Lessons 10–12), Joint Sitting (Art 108)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12B-a-11",
+          "topic": "POL-12B",
+          "concept": "money_bill",
+          "qtype": "standard",
+          "question": "Within how many days must the Rajya Sabha return a Money Bill to the Lok Sabha?\n\nRajya Sabha ஒரு Money Bill-ஐ எத்தனை நாட்களுக்குள் Lok Sabha-வுக்குத் திருப்பி அனுப்ப வேண்டும்?",
+          "options": [
+            "7 days / 7 நாட்கள்",
+            "14 days / 14 நாட்கள்",
+            "30 days / 30 நாட்கள்",
+            "6 months / 6 மாதங்கள்"
+          ],
+          "correct": 1,
+          "explanation": "The Rajya Sabha must return a Money Bill within 14 days. Six months is the period for an Ordinary Bill, after which a Joint Sitting becomes possible; it does not apply to a Money Bill.\n\nRajya Sabha, Money Bill-ஐ 14 நாட்களுக்குள் திருப்பி அனுப்ப வேண்டும். 6 மாதங்கள் என்பது Ordinary Bill-க்கான காலம்; அதன் பின் Joint Sitting சாத்தியமாகும்; அது Money Bill-க்குப் பொருந்தாது.",
+          "source_ref": "POL-12 lesson pack, Unit 4 (Lessons 10–12), Money Bill (Art 110)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q8"
+        },
+        {
+          "id": "POL-12B-a-12",
+          "topic": "POL-12B",
+          "concept": "money_bill",
+          "qtype": "standard",
+          "question": "If a question arises whether a Bill is a Money Bill or not, whose decision is final under Article 110(3)?\n\nஒரு மசோதா Money Bill-ஆ இல்லையா என்ற கேள்வி எழுந்தால், Article 110(3) படி யாருடைய முடிவு இறுதியானது?",
+          "options": [
+            "The President / President",
+            "The Finance Minister / Finance Minister (நிதியமைச்சர்)",
+            "The Chairman of the Rajya Sabha / Rajya Sabha Chairman",
+            "The Speaker of the Lok Sabha / Lok Sabha Speaker"
+          ],
+          "correct": 3,
+          "explanation": "The decision of the Speaker of the Lok Sabha is final, and the Speaker certifies the Bill as a Money Bill. The President recommends the introduction of a Money Bill, but does not decide whether a Bill is one.\n\nLok Sabha Speaker-ன் முடிவே இறுதியானது; அவரே அதை Money Bill என்று சான்றளிக்கிறார். President, Money Bill-ஐ அறிமுகப்படுத்த முன் பரிந்துரை தருகிறார்; ஆனால் ஒரு மசோதா Money Bill-ஆ என்பதை அவர் முடிவு செய்வதில்லை.",
+          "source_ref": "POL-12 lesson pack, Unit 4 (Lessons 10–12), Money Bill (Art 110); Unit 3 (Lessons 7–9), Speaker of Lok Sabha (Art 110(3))",
+          "label": "practice",
+          "origin": "rewritten:LP-Q9"
+        },
+        {
+          "id": "POL-12B-a-13",
+          "topic": "POL-12B",
+          "concept": "money_bill",
+          "qtype": "statement",
+          "question": "Consider the following statements about a Money Bill:\n1. It can be introduced only in the Lok Sabha.\n2. It needs the prior recommendation of the President.\n3. The Rajya Sabha can reject it.\nWhich of the statements given above is/are correct?\n\nMoney Bill பற்றிய கூற்றுகளைக் கவனிக்க:\n1. அதை Lok Sabha-வில் மட்டுமே அறிமுகப்படுத்த முடியும்.\n2. அதற்கு President-ன் முன் பரிந்துரை (prior recommendation) தேவை.\n3. Rajya Sabha அதை நிராகரிக்கலாம்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 1,
+          "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: the Rajya Sabha can neither amend nor reject a Money Bill; it can only make recommendations and must return the Bill within 14 days.\n\nகூற்றுகள் 1, 2 சரி. கூற்று 3 தவறு: Rajya Sabha, Money Bill-ஐத் திருத்தவோ நிராகரிக்கவோ முடியாது; பரிந்துரைகள் மட்டுமே செய்து 14 நாட்களுக்குள் திருப்பி அனுப்ப வேண்டும்.",
+          "source_ref": "POL-12 lesson pack, Unit 4 (Lessons 10–12), Money Bill (Art 110)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12B-a-14",
+          "topic": "POL-12B",
+          "concept": "money_bill",
+          "qtype": "statement",
+          "question": "A Bill is NOT a Money Bill merely because it provides for:\n1. the imposition of fines or other pecuniary penalties\n2. the payment of licence fees or fees for services\n3. a tax levied by a local body for local purposes\nWhich of the statements given above is/are correct?\n\nஒரு மசோதா பின்வருவனவற்றைக் கொண்டிருக்கிறது என்பதால் மட்டும் அது Money Bill ஆகாது:\n1. அபராதம் அல்லது தண்டனைத் தொகை (fines or pecuniary penalties) விதித்தல்\n2. உரிமக் கட்டணம் அல்லது சேவைக் கட்டணம் (licence fees or fees for services)\n3. உள்ளாட்சி அமைப்பு உள்ளூர்த் தேவைக்காக விதிக்கும் வரி (local body tax)\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 3,
+          "explanation": "All three are excluded from the definition of a Money Bill: fines and penalties, licence and service fees, and local body taxes. The local body tax is the one students wrongly leave out, because it is a \"tax\"; it is still not Money Bill matter.\n\nமூன்றுமே Money Bill வரையறையிலிருந்து விலக்கப்பட்டவை: அபராதம்/தண்டனைத் தொகை, உரிமக்/சேவைக் கட்டணம், உள்ளாட்சி வரி. \"வரி\" என்பதால் உள்ளாட்சி வரியை மாணவர்கள் தவறாக விட்டுவிடுவார்கள்; ஆனாலும் அது Money Bill விஷயம் அல்ல.",
+          "source_ref": "POL-12 NotebookLM extraction, section 1 (Art 110: what is NOT included)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12B-a-15",
+          "topic": "POL-12B",
+          "concept": "money_bill",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The Rajya Sabha cannot amend or reject a Money Bill.\nReason (R): A Money Bill can be introduced only in the Lok Sabha.\n\nகூற்று (Assertion - A): Rajya Sabha ஒரு Money Bill-ஐத் திருத்தவோ நிராகரிக்கவோ முடியாது.\nகாரணம் (Reason - R): Money Bill-ஐ Lok Sabha-வில் மட்டுமே அறிமுகப்படுத்த முடியும்.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 1,
+          "explanation": "Both statements are true, but the second does not explain the first. A Financial Bill (I) is also introduced only in the Lok Sabha, yet the Rajya Sabha can amend or reject it. The limit on the Rajya Sabha is a separate rule for Money Bills, not a result of where the Bill starts.\n\nஇரண்டும் சரி; ஆனால் இரண்டாவது முதலாவதை விளக்கவில்லை. Financial Bill (I)-யும் Lok Sabha-வில் மட்டுமே அறிமுகமாகிறது; இருந்தும் Rajya Sabha அதைத் திருத்தலாம், நிராகரிக்கலாம். Rajya Sabha மீதான கட்டுப்பாடு Money Bill-க்கான தனி விதி; மசோதா எங்கு தொடங்குகிறது என்பதன் விளைவு அல்ல.",
+          "source_ref": "POL-12 lesson pack, Unit 4 (Lessons 10–12), Money Bill (Art 110) vs Financial Bill I (117(1))",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12B-a-16",
+          "topic": "POL-12B",
+          "concept": "money_bill",
+          "qtype": "application",
+          "question": "The Lok Sabha passes a Money Bill and sends it to the Rajya Sabha. Members of the Rajya Sabha want one clause changed. What can the Rajya Sabha do?\n\nLok Sabha ஒரு Money Bill-ஐ நிறைவேற்றி Rajya Sabha-வுக்கு அனுப்புகிறது. Rajya Sabha உறுப்பினர்கள் ஓர் உட்பிரிவை மாற்ற விரும்புகின்றனர். Rajya Sabha என்ன செய்ய முடியும்?",
+          "options": [
+            "Amend the clause and send the Bill back / உட்பிரிவைத் திருத்தி மசோதாவைத் திருப்பி அனுப்பலாம்",
+            "Only recommend the change and return the Bill within 14 days / மாற்றத்தைப் பரிந்துரை மட்டும் செய்து 14 நாட்களுக்குள் திருப்பி அனுப்பலாம்",
+            "Reject the Bill / மசோதாவை நிராகரிக்கலாம்",
+            "Ask the President to summon a Joint Sitting / Joint Sitting கூட்டுமாறு President-ஐக் கேட்கலாம்"
+          ],
+          "correct": 1,
+          "explanation": "On a Money Bill the Rajya Sabha can only make recommendations and must return the Bill within 14 days. It cannot amend or reject the Bill, and there is no Joint Sitting for a Money Bill.\n\nMoney Bill-ல் Rajya Sabha பரிந்துரைகள் மட்டுமே செய்ய முடியும்; 14 நாட்களுக்குள் திருப்பி அனுப்ப வேண்டும். அதைத் திருத்தவோ நிராகரிக்கவோ முடியாது; Money Bill-க்கு Joint Sitting-ம் கிடையாது.",
+          "source_ref": "POL-12 lesson pack, Unit 4 (Lessons 10–12), Money Bill (Art 110); POL-12 NotebookLM extraction, section 9 (Legislative Procedure & Money Bill vs Financial Bills)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12B-a-17",
+          "topic": "POL-12B",
+          "concept": "money_bill",
+          "qtype": "conceptual",
+          "question": "When a Money Bill passed by Parliament is presented to the President, which of these can the President NOT do?\n\nParliament நிறைவேற்றிய Money Bill, President-இடம் சமர்ப்பிக்கப்படும்போது, பின்வருவனவற்றுள் President செய்ய முடியாதது எது?",
+          "options": [
+            "Give assent to the Bill / மசோதாவுக்கு ஒப்புதல் அளித்தல்",
+            "Recommend its introduction beforehand / அறிமுகத்துக்கு முன்பே பரிந்துரை அளித்தல்",
+            "Return the Bill for reconsideration / மசோதாவை மறுபரிசீலனைக்குத் திருப்பி அனுப்புதல்",
+            "Sign the Bill into law / மசோதாவில் கையெழுத்திட்டுச் சட்டமாக்குதல்"
+          ],
+          "correct": 2,
+          "explanation": "The President cannot return a Money Bill for reconsideration. That power exists for an Ordinary Bill; a Money Bill comes to Parliament with the President's prior recommendation in the first place.\n\nPresident, Money Bill-ஐ மறுபரிசீலனைக்குத் திருப்பி அனுப்ப முடியாது. அந்த அதிகாரம் Ordinary Bill-க்கு உண்டு; Money Bill என்பதே President-ன் முன் பரிந்துரையுடன்தான் Parliament-க்கு வருகிறது.",
+          "source_ref": "POL-12 NotebookLM extraction, section 9 (Legislative Procedure & Money Bill vs Financial Bills); POL-12 lesson pack, Unit 4 (Lessons 10–12), Money Bill (Art 110)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12B-a-18",
+          "topic": "POL-12B",
+          "concept": "financial_bills",
+          "qtype": "tricky",
+          "question": "Which of the following Bills can be introduced in either House of Parliament?\n\nபின்வருவனவற்றுள் Parliament-ன் எந்த அவையிலும் அறிமுகப்படுத்தக்கூடிய மசோதா எது?",
+          "options": [
+            "Money Bill (Article 110) / Money Bill (Article 110)",
+            "Financial Bill (I) (Article 117(1)) / Financial Bill (I) (Article 117(1))",
+            "Financial Bill (II) (Article 117(3)) / Financial Bill (II) (Article 117(3))",
+            "Both a Money Bill and a Financial Bill (I) / Money Bill, Financial Bill (I) இரண்டும்"
+          ],
+          "correct": 2,
+          "explanation": "Only a Financial Bill (II) under Article 117(3) can be introduced in either House. A Money Bill and a Financial Bill (I) can both be introduced only in the Lok Sabha, and both need the President's prior recommendation.\n\nArticle 117(3) Financial Bill (II) மட்டுமே எந்த அவையிலும் அறிமுகப்படுத்தப்படலாம். Money Bill, Financial Bill (I) இரண்டும் Lok Sabha-வில் மட்டுமே அறிமுகமாகும்; இரண்டுக்கும் President-ன் முன் பரிந்துரை தேவை.",
+          "source_ref": "POL-12 lesson pack, Unit 4 (Lessons 10–12), Money Bill (Art 110) vs Financial Bill I (117(1)) vs Financial Bill II (117(3))",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12B-a-19",
+          "topic": "POL-12B",
+          "concept": "financial_bills",
+          "qtype": "application",
+          "question": "The Lok Sabha passes a Financial Bill (I) under Article 117(1), and the Rajya Sabha rejects it. What is the constitutional way forward?\n\nLok Sabha, Article 117(1) Financial Bill (I)-ஐ நிறைவேற்றுகிறது; Rajya Sabha அதை நிராகரிக்கிறது. அரசியலமைப்புப்படி அடுத்த வழி என்ன?",
+          "options": [
+            "The Bill is deemed passed after 14 days / 14 நாட்களுக்குப் பின் மசோதா நிறைவேறியதாகக் கருதப்படும்",
+            "The Speaker's certificate overrides the Rajya Sabha / Speaker-ன் சான்று Rajya Sabha முடிவை மீறும்",
+            "The Rajya Sabha's rejection is invalid, as it can only recommend / Rajya Sabha பரிந்துரை மட்டுமே செய்ய முடியும் என்பதால் நிராகரிப்பு செல்லாது",
+            "The President can summon a Joint Sitting / President, Joint Sitting-ஐக் கூட்டலாம்"
+          ],
+          "correct": 3,
+          "explanation": "On a Financial Bill (I) the Rajya Sabha has the power to amend or reject, and a deadlock can be resolved at a Joint Sitting. The 14-day rule and the \"recommendations only\" limit apply to Money Bills alone.\n\nFinancial Bill (I)-ல் Rajya Sabha-வுக்குத் திருத்தவும் நிராகரிக்கவும் அதிகாரம் உண்டு; முடக்கத்தை Joint Sitting மூலம் தீர்க்கலாம். 14 நாள் விதியும் \"பரிந்துரை மட்டும்\" என்ற கட்டுப்பாடும் Money Bill-க்கு மட்டுமே.",
+          "source_ref": "POL-12 lesson pack, Unit 4 (Lessons 10–12), Financial Bill (I) (117(1))",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12B-a-20",
+          "topic": "POL-12B",
+          "concept": "financial_bills",
+          "qtype": "conceptual",
+          "question": "For a Financial Bill (II) under Article 117(3), at what point is the President's recommendation required?\n\nArticle 117(3) Financial Bill (II)-க்கு President-ன் பரிந்துரை எந்தக் கட்டத்தில் தேவை?",
+          "options": [
+            "Before the Bill is introduced / மசோதா அறிமுகப்படுத்தப்படுவதற்கு முன்",
+            "At the consideration stage / Consideration stage-ல் (விவாதத்துக்கு எடுக்கும் கட்டம்)",
+            "Only after both Houses have passed it / இரு அவைகளும் நிறைவேற்றிய பின் மட்டும்",
+            "At no stage / எந்தக் கட்டத்திலும் தேவையில்லை"
+          ],
+          "correct": 1,
+          "explanation": "A Financial Bill (II) needs no recommendation for its introduction, but the President's recommendation is needed at the consideration stage. \"Before introduction\" is the rule for a Money Bill and a Financial Bill (I).\n\nFinancial Bill (II)-ஐ அறிமுகப்படுத்தப் பரிந்துரை தேவையில்லை; ஆனால் consideration stage-ல் President-ன் பரிந்துரை தேவை. \"அறிமுகத்துக்கு முன்\" என்பது Money Bill, Financial Bill (I) ஆகியவற்றுக்கான விதி.",
+          "source_ref": "POL-12 lesson pack, Unit 4 (Lessons 10–12), Financial Bill (II) (117(3)); POL-12 NotebookLM extraction, section 9 (Legislative Procedure & Money Bill vs Financial Bills)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12B-a-21",
+          "topic": "POL-12B",
+          "concept": "financial_bills",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): A Financial Bill (II) under Article 117(3) can be introduced only in the Lok Sabha.\nReason (R): In the case of a Financial Bill (II), the Rajya Sabha has equal powers and a Joint Sitting is allowed.\n\nகூற்று (Assertion - A): Article 117(3) Financial Bill (II)-ஐ Lok Sabha-வில் மட்டுமே அறிமுகப்படுத்த முடியும்.\nகாரணம் (Reason - R): Financial Bill (II)-ல் Rajya Sabha-வுக்குச் சம அதிகாரம் உண்டு; Joint Sitting-ம் அனுமதிக்கப்படுகிறது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 3,
+          "explanation": "The assertion is false: a Financial Bill (II) can be introduced in either House. The reason is true: the Rajya Sabha has equal powers over it and a Joint Sitting is allowed. \"Lok Sabha only\" is true of a Money Bill and a Financial Bill (I).\n\nகூற்று தவறு: Financial Bill (II)-ஐ எந்த அவையிலும் அறிமுகப்படுத்தலாம். காரணம் சரி: அதில் Rajya Sabha-வுக்குச் சம அதிகாரம் உண்டு; Joint Sitting-ம் உண்டு. \"Lok Sabha மட்டும்\" என்பது Money Bill, Financial Bill (I) ஆகியவற்றுக்கே பொருந்தும்.",
+          "source_ref": "POL-12 lesson pack, Unit 4 (Lessons 10–12), Financial Bill (II) (117(3))",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12B-a-22",
+          "topic": "POL-12B",
+          "concept": "financial_bills",
+          "qtype": "conceptual",
+          "question": "Which statement correctly describes the relation between Money Bills and Financial Bills?\n\nMoney Bills, Financial Bills ஆகியவற்றின் தொடர்பைச் சரியாகக் கூறுவது எது?",
+          "options": [
+            "All Financial Bills are Money Bills / எல்லா Financial Bills-ம் Money Bills",
+            "No Money Bill is a Financial Bill / எந்த Money Bill-ம் Financial Bill அல்ல",
+            "Money Bills and Financial Bills are the same thing / Money Bills, Financial Bills இரண்டும் ஒன்றே",
+            "All Money Bills are Financial Bills, but not all Financial Bills are Money Bills / எல்லா Money Bills-ம் Financial Bills; ஆனால் எல்லா Financial Bills-ம் Money Bills அல்ல"
+          ],
+          "correct": 3,
+          "explanation": "A Money Bill is one kind of Financial Bill. The Financial Bills under Article 117(1) and 117(3) are not Money Bills, which is why the Rajya Sabha can amend or reject them and a Joint Sitting is possible.\n\nMoney Bill என்பது Financial Bill-ன் ஒரு வகை. Article 117(1), 117(3) Financial Bills ஆகியவை Money Bills அல்ல; அதனால்தான் Rajya Sabha அவற்றைத் திருத்தலாம், நிராகரிக்கலாம்; Joint Sitting-ம் சாத்தியம்.",
+          "source_ref": "POL-12 NotebookLM extraction, section 9 (Legislative Procedure & Money Bill vs Financial Bills)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12B-a-23",
+          "topic": "POL-12B",
+          "concept": "budget_funds",
+          "qtype": "standard",
+          "question": "By what name does Article 112 of the Constitution refer to the Union Budget?\n\nஅரசியலமைப்பின் Article 112, Union Budget-ஐ எந்தப் பெயரால் குறிப்பிடுகிறது?",
+          "options": [
+            "Union Budget / Union Budget",
+            "Annual Financial Statement / Annual Financial Statement (ஆண்டு நிதிநிலை அறிக்கை)",
+            "Appropriation Statement / Appropriation Statement",
+            "Finance Bill / Finance Bill"
+          ],
+          "correct": 1,
+          "explanation": "Article 112 calls it the \"Annual Financial Statement\". The word \"Budget\" does not appear in the Constitution, so the everyday name is the trap.\n\nArticle 112 இதை \"Annual Financial Statement\" என்று அழைக்கிறது. \"Budget\" என்ற சொல் அரசியலமைப்பில் இல்லை; அன்றாடப் பெயரே இங்கு பொறி.",
+          "source_ref": "POL-12 lesson pack, Unit 4 (Lessons 10–12), Union Budget (Art 112)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q18"
+        },
+        {
+          "id": "POL-12B-a-24",
+          "topic": "POL-12B",
+          "concept": "budget_funds",
+          "qtype": "standard",
+          "question": "The Contingency Fund of India (Article 267) is placed at the disposal of:\n\nContingency Fund of India (Article 267) யாருடைய பொறுப்பில் (disposal) வைக்கப்பட்டுள்ளது?",
+          "options": [
+            "The President / President",
+            "Parliament / Parliament",
+            "The Comptroller and Auditor General / Comptroller and Auditor General (CAG)",
+            "The Speaker of the Lok Sabha / Lok Sabha Speaker"
+          ],
+          "correct": 0,
+          "explanation": "The Contingency Fund is at the disposal of the President, for unforeseen urgent expenditure. Parliament's appropriation is the rule for the Consolidated Fund, not for the Contingency Fund.\n\nContingency Fund, எதிர்பாராத அவசரச் செலவுகளுக்காக President-ன் பொறுப்பில் உள்ளது. Parliament-ன் ஒதுக்கீடு (appropriation) தேவை என்பது Consolidated Fund-க்கான விதி; Contingency Fund-க்கு அல்ல.",
+          "source_ref": "POL-12 lesson pack, Unit 4 (Lessons 10–12), Union Budget (Art 112), Contingency Fund (Art 267)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q19"
+        },
+        {
+          "id": "POL-12B-a-25",
+          "topic": "POL-12B",
+          "concept": "budget_funds",
+          "qtype": "application",
+          "question": "A sudden cyclone calls for urgent spending that was not provided for and cannot wait for Parliament to approve it. From which fund is the money advanced?\n\nதிடீர்ப் புயலால், முன்பே ஒதுக்கப்படாத அவசரச் செலவு தேவைப்படுகிறது; Parliament ஒப்புதலுக்காகக் காத்திருக்க முடியாது. எந்த நிதியிலிருந்து பணம் வழங்கப்படும்?",
+          "options": [
+            "Consolidated Fund of India / Consolidated Fund of India",
+            "Public Account of India / Public Account of India",
+            "Contingency Fund of India / Contingency Fund of India",
+            "Demands for Grants / Demands for Grants"
+          ],
+          "correct": 2,
+          "explanation": "The Contingency Fund (Article 267) exists for unforeseen urgent spending and is at the President's disposal. Money cannot be taken out of the Consolidated Fund without Parliament's appropriation.\n\nContingency Fund (Article 267) எதிர்பாராத அவசரச் செலவுகளுக்கானது; அது President-ன் பொறுப்பில் உள்ளது. Parliament-ன் ஒதுக்கீடு இல்லாமல் Consolidated Fund-லிருந்து பணம் எடுக்க முடியாது.",
+          "source_ref": "POL-12 lesson pack, Unit 4 (Lessons 10–12), Union Budget (Art 112), three funds (Arts 266–267)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12B-a-26",
+          "topic": "POL-12B",
+          "concept": "budget_funds",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. Money can be withdrawn from the Consolidated Fund of India only with Parliament's appropriation.\n2. The Public Account of India is provided for in Article 267.\n3. The Contingency Fund of India is at the disposal of the President.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. Parliament-ன் ஒதுக்கீடு (appropriation) இருந்தால் மட்டுமே Consolidated Fund of India-விலிருந்து பணம் எடுக்க முடியும்.\n2. Public Account of India பற்றி Article 267 கூறுகிறது.\n3. Contingency Fund of India, President-ன் பொறுப்பில் உள்ளது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1 and 3 only / 1, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 2,
+          "explanation": "Statements 1 and 3 are correct. Statement 2 is wrong: the Public Account, like the Consolidated Fund, comes under Article 266; Article 267 is the Contingency Fund.\n\nகூற்றுகள் 1, 3 சரி. கூற்று 2 தவறு: Public Account, Consolidated Fund போலவே Article 266-ன் கீழ் வருகிறது; Article 267 என்பது Contingency Fund.",
+          "source_ref": "POL-12 lesson pack, Unit 4 (Lessons 10–12), Union Budget (Art 112), three funds (Arts 266–267)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12B-a-27",
+          "topic": "POL-12B",
+          "concept": "budget_stages",
+          "qtype": "standard",
+          "question": "A Policy Cut Motion seeks to reduce the amount of a Demand for Grant to:\n\nPolicy Cut Motion, ஒரு Demand for Grant தொகையை எவ்வளவாகக் குறைக்கக் கோருகிறது?",
+          "options": [
+            "Re 1 / 1 ரூபாய்",
+            "Rs 100 / 100 ரூபாய்",
+            "Half the amount / பாதித் தொகை",
+            "Zero / பூஜ்யம்"
+          ],
+          "correct": 0,
+          "explanation": "A Policy Cut reduces the demand to Re 1, showing disapproval of the policy itself. Rs 100 belongs to the Token Cut, which is the figure students mix it up with.\n\nPolicy Cut, கோரிக்கைத் தொகையை 1 ரூபாயாகக் குறைக்கிறது; இது கொள்கையையே எதிர்ப்பதைக் காட்டுகிறது. 100 ரூபாய் என்பது Token Cut-க்குரியது; மாணவர்கள் குழப்பும் எண் அதுவே.",
+          "source_ref": "POL-12 lesson pack, Unit 4 (Lessons 10–12), Union Budget, 6 Stages (Cut motions)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q17"
+        },
+        {
+          "id": "POL-12B-a-28",
+          "topic": "POL-12B",
+          "concept": "budget_stages",
+          "qtype": "tricky",
+          "question": "Where does voting on the Demands for Grants take place?\n\nDemands for Grants மீதான வாக்கெடுப்பு எங்கு நடைபெறுகிறது?",
+          "options": [
+            "In both Houses, separately / இரு அவைகளிலும் தனித்தனியாக",
+            "Only in the Lok Sabha / Lok Sabha-வில் மட்டும்",
+            "Only in the Rajya Sabha / Rajya Sabha-வில் மட்டும்",
+            "At a Joint Sitting of both Houses / இரு அவைகளின் Joint Sitting-ல்"
+          ],
+          "correct": 1,
+          "explanation": "Voting on the Demands for Grants is the exclusive power of the Lok Sabha. \"Both Houses\" feels right because the Budget is placed before Parliament, but the Rajya Sabha has no vote on the demands.\n\nDemands for Grants மீது வாக்களிப்பது Lok Sabha-வின் தனி அதிகாரம். Budget, Parliament முன் வைக்கப்படுவதால் \"இரு அவைகளும்\" என்பது சரி போலத் தோன்றும்; ஆனால் Rajya Sabha-வுக்கு இக்கோரிக்கைகள் மீது வாக்கு இல்லை.",
+          "source_ref": "POL-12 lesson pack, Unit 4 (Lessons 10–12), Union Budget, 6 Stages (Voting on Demands for Grants — Lok Sabha ONLY)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12B-a-29",
+          "topic": "POL-12B",
+          "concept": "budget_stages",
+          "qtype": "statement",
+          "question": "Consider the following statements about the six stages of the Budget:\n1. The General Discussion comes before the Voting on Demands for Grants.\n2. The Appropriation Bill comes before the Finance Bill.\n3. Scrutiny by the Departmental Standing Committees comes after the Voting on Demands for Grants.\nWhich of the statements given above is/are correct?\n\nBudget-ன் ஆறு கட்டங்கள் பற்றிய கூற்றுகளைக் கவனிக்க:\n1. General Discussion, Voting on Demands for Grants-க்கு முன் வருகிறது.\n2. Appropriation Bill, Finance Bill-க்கு முன் வருகிறது.\n3. Departmental Standing Committees ஆய்வு, Voting on Demands for Grants-க்குப் பின் வருகிறது.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 1,
+          "explanation": "The order is: Presentation, General Discussion, scrutiny by the Departmental Standing Committees, Voting on Demands for Grants, Appropriation Bill, Finance Bill. So 1 and 2 are correct; 3 reverses the order, because the committees examine the demands before the House votes on them.\n\nவரிசை: Presentation, General Discussion, Departmental Standing Committees ஆய்வு, Voting on Demands for Grants, Appropriation Bill, Finance Bill. எனவே 1, 2 சரி; 3 வரிசையைத் தலைகீழாக்குகிறது: அவை வாக்களிப்பதற்கு முன்பே குழுக்கள் கோரிக்கைகளை ஆராய்கின்றன.",
+          "source_ref": "POL-12 lesson pack, Unit 4 (Lessons 10–12), Union Budget, 6 Stages",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12B-a-30",
+          "topic": "POL-12B",
+          "concept": "budget_stages",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): A Policy Cut Motion seeks to reduce a Demand for Grant to Re 1.\nReason (R): A Token Cut Motion also seeks to reduce a Demand for Grant to Re 1.\n\nகூற்று (Assertion - A): Policy Cut Motion, ஒரு Demand for Grant-ஐ 1 ரூபாயாகக் குறைக்கக் கோருகிறது.\nகாரணம் (Reason - R): Token Cut Motion-ம் ஒரு Demand for Grant-ஐ 1 ரூபாயாகக் குறைக்கக் கோருகிறது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 2,
+          "explanation": "The assertion is true: Re 1 is the mark of the Policy Cut. The reason is false: the Token Cut is the Rs 100 motion, not a Re 1 motion.\n\nகூற்று சரி: 1 ரூபாய் என்பது Policy Cut-ன் அடையாளம். காரணம் தவறு: Token Cut என்பது 100 ரூபாய் தீர்மானம்; 1 ரூபாய் தீர்மானம் அல்ல.",
+          "source_ref": "POL-12 lesson pack, Unit 4 (Lessons 10–12), Union Budget, 6 Stages (Cut motions)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12B-a-31",
+          "topic": "POL-12B",
+          "concept": "committees",
+          "qtype": "standard",
+          "question": "What is the composition of the Public Accounts Committee (PAC)?\n\nPublic Accounts Committee (PAC)-ன் அமைப்பு என்ன?",
+          "options": [
+            "30 members, all from the Lok Sabha / 30 உறுப்பினர்கள்; அனைவரும் Lok Sabha",
+            "22 members: 15 Lok Sabha + 7 Rajya Sabha / 22 உறுப்பினர்கள்: Lok Sabha 15 + Rajya Sabha 7",
+            "22 members, all from the Lok Sabha / 22 உறுப்பினர்கள்; அனைவரும் Lok Sabha",
+            "30 members: 20 Lok Sabha + 10 Rajya Sabha / 30 உறுப்பினர்கள்: Lok Sabha 20 + Rajya Sabha 10"
+          ],
+          "correct": 1,
+          "explanation": "The PAC has 22 members, 15 from the Lok Sabha and 7 from the Rajya Sabha. Thirty members, all from the Lok Sabha, is the Estimates Committee.\n\nPAC-ல் 22 உறுப்பினர்கள்: Lok Sabha 15, Rajya Sabha 7. 30 உறுப்பினர்கள், அனைவரும் Lok Sabha என்பது Estimates Committee.",
+          "source_ref": "POL-12 lesson pack, Unit 4 (Lessons 10–12), 3 Financial Standing Committees (PAC)",
+          "label": "practice",
+          "origin": "rewritten:LP-Q16"
+        },
+        {
+          "id": "POL-12B-a-32",
+          "topic": "POL-12B",
+          "concept": "committees",
+          "qtype": "application",
+          "question": "A Rajya Sabha member wishes to serve on one of the three financial committees. On which of them can she NOT be a member?\n\nஒரு Rajya Sabha உறுப்பினர் மூன்று நிதிக் குழுக்களில் ஒன்றில் பணியாற்ற விரும்புகிறார். எந்தக் குழுவில் அவர் உறுப்பினராக முடியாது?",
+          "options": [
+            "Public Accounts Committee / Public Accounts Committee",
+            "Committee on Public Undertakings / Committee on Public Undertakings",
+            "Estimates Committee / Estimates Committee",
+            "She can be a member of all three / மூன்றிலும் உறுப்பினராகலாம்"
+          ],
+          "correct": 2,
+          "explanation": "All 30 members of the Estimates Committee come from the Lok Sabha; the Rajya Sabha has no member on it. The PAC and the Committee on Public Undertakings each have 7 Rajya Sabha members.\n\nEstimates Committee-ன் 30 உறுப்பினர்களும் Lok Sabha-விலிருந்து மட்டுமே; அதில் Rajya Sabha உறுப்பினர் இல்லை. PAC, Committee on Public Undertakings ஆகிய இரண்டிலும் தலா 7 Rajya Sabha உறுப்பினர்கள் உள்ளனர்.",
+          "source_ref": "POL-12 lesson pack, Unit 4 (Lessons 10–12), 3 Financial Standing Committees",
+          "label": "practice",
+          "origin": "rewritten:LP-Q15"
+        },
+        {
+          "id": "POL-12B-a-33",
+          "topic": "POL-12B",
+          "concept": "committees",
+          "qtype": "statement",
+          "question": "Consider the following statements:\n1. No Minister can be a member of the Public Accounts Committee.\n2. The Committee on Public Undertakings has 22 members: 15 from the Lok Sabha and 7 from the Rajya Sabha.\n3. The Estimates Committee has 20 members from the Lok Sabha and 10 from the Rajya Sabha.\nWhich of the statements given above is/are correct?\n\nபின்வரும் கூற்றுகளைக் கவனிக்க:\n1. எந்த Minister-ம் Public Accounts Committee-ல் உறுப்பினராக முடியாது.\n2. Committee on Public Undertakings-ல் 22 உறுப்பினர்கள்: Lok Sabha 15, Rajya Sabha 7.\n3. Estimates Committee-ல் Lok Sabha 20, Rajya Sabha 10 உறுப்பினர்கள்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "1 and 2 only / 1, 2 மட்டும்",
+            "2 and 3 only / 2, 3 மட்டும்",
+            "1, 2 and 3 / 1, 2, 3 அனைத்தும்"
+          ],
+          "correct": 1,
+          "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong: all 30 members of the Estimates Committee are from the Lok Sabha. The \"20 + 10\" split is the trap the lesson warns about.\n\nகூற்றுகள் 1, 2 சரி. கூற்று 3 தவறு: Estimates Committee-ன் 30 உறுப்பினர்களும் Lok Sabha-விலிருந்து மட்டுமே. \"20 + 10\" என்ற பிரிவே பாடம் எச்சரிக்கும் பொறி.",
+          "source_ref": "POL-12 lesson pack, Unit 4 (Lessons 10–12), 3 Financial Standing Committees",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12B-a-34",
+          "topic": "POL-12B",
+          "concept": "committees",
+          "qtype": "assertion_reason",
+          "question": "Assertion (A): The Comptroller and Auditor General (CAG) is called the \"friend, philosopher and guide\" of the Public Accounts Committee.\nReason (R): The Public Accounts Committee examines the audit reports of the CAG.\n\nகூற்று (Assertion - A): Comptroller and Auditor General (CAG), Public Accounts Committee-ன் \"friend, philosopher and guide\" என்று அழைக்கப்படுகிறார்.\nகாரணம் (Reason - R): Public Accounts Committee, CAG-ன் தணிக்கை அறிக்கைகளை ஆராய்கிறது.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A. / A, R இரண்டும் சரி; R என்பது A-க்கான சரியான விளக்கம்.",
+            "Both A and R are true, but R is not the correct explanation of A. / A, R இரண்டும் சரி; ஆனால் R என்பது A-க்கான சரியான விளக்கம் அல்ல.",
+            "A is true, but R is false. / A சரி; R தவறு.",
+            "A is false, but R is true. / A தவறு; R சரி."
+          ],
+          "correct": 0,
+          "explanation": "Both are true and the second explains the first. The committee's work is built on the CAG's audit reports, and that working relationship is why the CAG is described as its friend, philosopher and guide.\n\nஇரண்டும் சரி; இரண்டாவது முதலாவதை விளக்குகிறது. குழுவின் பணி CAG-ன் தணிக்கை அறிக்கைகளை அடிப்படையாகக் கொண்டது; அந்தப் பணித் தொடர்பினால்தான் CAG அதன் friend, philosopher and guide எனப்படுகிறார்.",
+          "source_ref": "POL-12 lesson pack, Unit 4 (Lessons 10–12), 3 Financial Standing Committees (PAC)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12B-a-35",
+          "topic": "POL-12B",
+          "concept": "committees",
+          "qtype": "standard",
+          "question": "Which committee is known as the \"Continuous Economy Committee\"?\n\n\"Continuous Economy Committee\" என்று அழைக்கப்படும் குழு எது?",
+          "options": [
+            "Public Accounts Committee / Public Accounts Committee",
+            "Committee on Public Undertakings / Committee on Public Undertakings",
+            "Departmental Standing Committee / Departmental Standing Committee",
+            "Estimates Committee / Estimates Committee"
+          ],
+          "correct": 3,
+          "explanation": "The Estimates Committee is called the Continuous Economy Committee. The PAC is linked with a different phrase: the CAG is its \"friend, philosopher and guide\".\n\nEstimates Committee-யே Continuous Economy Committee எனப்படுகிறது. PAC வேறொரு சொற்றொடருடன் தொடர்புடையது: CAG அதன் \"friend, philosopher and guide\".",
+          "source_ref": "POL-12 lesson pack, Unit 4 (Lessons 10–12), 3 Financial Standing Committees (Estimates Committee)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12B-a-36",
+          "topic": "POL-12B",
+          "concept": "committees",
+          "qtype": "tricky",
+          "question": "By a convention followed since 1967, the Chairperson of the Public Accounts Committee comes from:\n\n1967 முதல் பின்பற்றப்படும் மரபுப்படி, Public Accounts Committee-ன் தலைவர் எங்கிருந்து வருகிறார்?",
+          "options": [
+            "The ruling party / ஆளுங்கட்சி",
+            "The Council of Ministers / Council of Ministers",
+            "The Opposition / எதிர்க்கட்சி (Opposition)",
+            "The Rajya Sabha members only / Rajya Sabha உறுப்பினர்கள் மட்டும்"
+          ],
+          "correct": 2,
+          "explanation": "Since 1967 the Chairperson of the PAC has come from the Opposition. A Minister cannot even be a member of the committee, so the Council of Ministers is ruled out twice over.\n\n1967 முதல் PAC தலைவர் எதிர்க்கட்சியிலிருந்து வருகிறார். Minister இக்குழுவில் உறுப்பினராகக்கூட முடியாது; எனவே Council of Ministers என்பது இரு வகையிலும் தவறு.",
+          "source_ref": "POL-12 lesson pack, Unit 4 (Lessons 10–12), 3 Financial Standing Committees (PAC)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12B-a-37",
+          "topic": "POL-12B",
+          "concept": "traps",
+          "qtype": "tricky",
+          "question": "The offices of both the Speaker and the Deputy Speaker of the Lok Sabha are vacant. Who performs the duties of the Speaker?\n\nLok Sabha Speaker, Deputy Speaker ஆகிய இரு பதவிகளும் காலியாக (vacant) உள்ளன. Speaker-ன் பணிகளை யார் செய்வார்?",
+          "options": [
+            "A member of the Panel of Chairpersons / Panel of Chairpersons-ல் உள்ள ஓர் உறுப்பினர்",
+            "A member of the Lok Sabha appointed by the President / President நியமிக்கும் ஒரு Lok Sabha உறுப்பினர்",
+            "The Chairman of the Rajya Sabha / Rajya Sabha Chairman",
+            "The Prime Minister / Prime Minister"
+          ],
+          "correct": 1,
+          "explanation": "The Panel of Chairpersons presides only when the Speaker and Deputy Speaker are absent from a sitting. When the offices themselves are vacant, the President appoints a member for the purpose. Absence versus vacancy is the whole trap.\n\nSpeaker, Deputy Speaker அவைக்கு வராத (absence) நேரத்தில் மட்டுமே Panel of Chairpersons தலைமை தாங்கும். பதவிகளே காலியாக (vacancy) இருந்தால், President அதற்காக ஓர் உறுப்பினரை நியமிக்கிறார். Absence, vacancy வேறுபாடே இங்கு பொறி.",
+          "source_ref": "POL-12 NotebookLM extraction, section 4 (Panel of Chairpersons)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12B-a-38",
+          "topic": "POL-12B",
+          "concept": "traps",
+          "qtype": "statement",
+          "question": "Consider the following statements about the Speaker of the Lok Sabha:\n1. The Speaker takes a separate oath of office as Speaker before the President.\n2. On the dissolution of the Lok Sabha, the Speaker continues in office until immediately before the first meeting of the new Lok Sabha.\nWhich of the statements given above is/are correct?\n\nLok Sabha Speaker பற்றிய கூற்றுகளைக் கவனிக்க:\n1. Speaker, President முன்னிலையில் Speaker பதவிக்கெனத் தனிப் பதவிப்பிரமாணம் (oath) எடுக்கிறார்.\n2. Lok Sabha கலைக்கப்பட்டாலும், புதிய Lok Sabha-வின் முதல் கூட்டத்துக்கு உடனடி முன்பு வரை Speaker பதவியில் தொடர்கிறார்.\nமேற்கண்ட கூற்றுகளில் சரியானவை எவை?",
+          "options": [
+            "1 only / 1 மட்டும்",
+            "2 only / 2 மட்டும்",
+            "Both 1 and 2 / 1, 2 இரண்டும்",
+            "Neither 1 nor 2 / 1, 2 இரண்டும் அல்ல"
+          ],
+          "correct": 1,
+          "explanation": "Statement 1 is wrong: the Speaker takes no separate oath as Speaker, only the oath of a member under Article 99. Statement 2 is correct: the Speaker does not vacate office when the Lok Sabha is dissolved.\n\nகூற்று 1 தவறு: Speaker பதவிக்கெனத் தனி oath இல்லை; Article 99-ன் கீழ் உறுப்பினராக எடுக்கும் oath மட்டுமே. கூற்று 2 சரி: Lok Sabha கலைக்கப்பட்டாலும் Speaker பதவியை இழப்பதில்லை.",
+          "source_ref": "POL-12 lesson pack, GV Kaksha PDF Critical Error Corrections 4 (Speaker Oath Error); Unit 3 (Lessons 7–9), Speaker of Lok Sabha (Arts 93–96)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12B-a-39",
+          "topic": "POL-12B",
+          "concept": "traps",
+          "qtype": "application",
+          "question": "An MP is alleged to have voted against the party whip, and a petition seeks his disqualification under the Tenth Schedule. Who decides it?\n\nஒரு MP, party whip-க்கு எதிராக வாக்களித்ததாகக் குற்றச்சாட்டு; Tenth Schedule-ன் கீழ் அவரைத் தகுதி நீக்கம் செய்ய மனு அளிக்கப்படுகிறது. யார் முடிவு செய்வார்?",
+          "options": [
+            "The President, on the opinion of the Election Commission / Election Commission கருத்தின்படி President",
+            "The Election Commission, on its own / Election Commission தானாகவே",
+            "The Supreme Court, in the first instance / முதல் நிலையிலேயே Supreme Court",
+            "The Presiding Officer of the House / அந்த அவையின் Presiding Officer (Speaker / Chairman)"
+          ],
+          "correct": 3,
+          "explanation": "Defection cases under the Tenth Schedule are decided by the Presiding Officer of the House, and that decision is open to judicial review (Kihoto Hollohan, 1992). The President acting on the Election Commission's opinion is the route for Article 102 disqualifications such as an office of profit.\n\nTenth Schedule கட்சித் தாவல் வழக்குகளை அவையின் Presiding Officer முடிவு செய்கிறார்; அந்த முடிவு judicial review-க்கு உட்பட்டது (Kihoto Hollohan, 1992). Election Commission கருத்தின்படி President முடிவு செய்வது, office of profit போன்ற Article 102 தகுதி நீக்கங்களுக்கான வழி.",
+          "source_ref": "POL-12 lesson pack, Unit 2 (Lessons 4–6), Disqualification Decision Trap (Art 103 vs 10th Schedule)",
+          "label": "practice",
+          "origin": "new"
+        },
+        {
+          "id": "POL-12B-a-40",
+          "topic": "POL-12B",
+          "concept": "traps",
+          "qtype": "conceptual",
+          "question": "What happens to the Bills pending in Parliament when a session is prorogued?\n\nஒரு கூட்டத்தொடர் prorogue செய்யப்படும்போது (Prorogation), Parliament-ல் நிலுவையில் உள்ள மசோதாக்களுக்கு என்ன ஆகும்?",
+          "options": [
+            "All pending Bills lapse / நிலுவையிலுள்ள எல்லா மசோதாக்களும் காலாவதியாகும்",
+            "Only Bills pending in the Lok Sabha lapse / Lok Sabha-வில் நிலுவையிலுள்ளவை மட்டும் காலாவதியாகும்",
+            "Pending Bills do not lapse / நிலுவையிலுள்ள மசோதாக்கள் காலாவதியாகாது",
+            "Only Money Bills lapse / Money Bills மட்டும் காலாவதியாகும்"
+          ],
+          "correct": 2,
+          "explanation": "Prorogation only ends the session; pending Bills do not lapse. Bills lapse on dissolution of the Lok Sabha, and even then only those pending in the Lok Sabha or passed by it and pending in the Rajya Sabha.\n\nProrogation என்பது கூட்டத்தொடரை மட்டுமே முடிக்கிறது; நிலுவையிலுள்ள மசோதாக்கள் காலாவதியாகாது. Lok Sabha கலைக்கப்படும்போது (dissolution) தான் மசோதாக்கள் காலாவதியாகும்; அப்போதும் Lok Sabha-வில் நிலுவையிலுள்ளவையும், அது நிறைவேற்றி Rajya Sabha-வில் நிலுவையிலுள்ளவையும் மட்டுமே.",
+          "source_ref": "POL-12 lesson pack, Unit 3 (Lessons 7–9), Sessions (Art 85)",
+          "label": "practice",
+          "origin": "new"
+        }
+      ]
+    }
+  ]
+}

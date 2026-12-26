@@ -4,7 +4,7 @@ import Tournament from '@/src/components/tournament/Tournament'
 
 export const metadata: Metadata = {
   title: 'The Tournament · CentuMania',
-  description: 'Two tournaments for the Puducherry UDC exam: Paper I in 30 days of timed tests, Paper II in 34 days of classes and questions.',
+  description: 'Two tournaments for the Puducherry UDC exam: Paper I in 30 days of timed tests, Paper II in 26 days of classes and questions.',
 }
 
 // The hub's telemetry face and the Tamil face for bilingual labels.
